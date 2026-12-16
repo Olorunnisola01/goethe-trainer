@@ -3,12 +3,13 @@ import { notFound } from 'next/navigation';
 import { Topbar } from '@/components/layout/Topbar';
 import { Badge } from '@/components/ui/Badge';
 import { VocabClient } from './VocabClient';
+import { VOCAB_COUNTS } from '@/lib/vocabCounts';
 
 const LEVELS = {
-  A1: { words: 720,  desc: 'Grundlegende Alltagsvokabeln' },
-  A2: { words: 666,  desc: 'Erweiterte Kommunikationsvokabeln' },
-  B1: { words: 1339, desc: 'Fortgeschrittene Vokabeln für Beruf & Gesellschaft' },
-  B2: { words: 2753, desc: 'Differenzierte Vokabeln für Beruf, Umwelt, Medien & Gesellschaft' },
+  A1: { words: VOCAB_COUNTS.A1, desc: 'Grundlegende Alltagsvokabeln' },
+  A2: { words: VOCAB_COUNTS.A2, desc: 'Erweiterte Kommunikationsvokabeln' },
+  B1: { words: VOCAB_COUNTS.B1, desc: 'Fortgeschrittene Vokabeln für Beruf & Gesellschaft' },
+  B2: { words: VOCAB_COUNTS.B2, desc: 'Differenzierte Vokabeln für Beruf, Umwelt, Medien & Gesellschaft' },
 };
 
 type Level = keyof typeof LEVELS;

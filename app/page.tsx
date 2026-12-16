@@ -5,6 +5,10 @@
  */
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { VOCAB_TOTAL } from '@/lib/vocabCounts';
+
+// Shown as e.g. "6,400+ words": rounded down to the nearest hundred
+const wordsLabel = `${(Math.floor(VOCAB_TOTAL / 100) * 100).toLocaleString('en-US')}+ words`;
 
 export const metadata: Metadata = {
   title: 'Learn German · A1 · A2 · B1 Complete',
@@ -40,7 +44,7 @@ export default function LandingPage() {
       </div>
 
       <div className="flex gap-6 text-sm text-gray-400 flex-wrap justify-center">
-        <span>📚 2,600+ words</span>
+        <span>📚 {wordsLabel}</span>
         <span>✍️ 200 writing tasks</span>
         <span>🎯 Quizzes &amp; flashcards</span>
       </div>

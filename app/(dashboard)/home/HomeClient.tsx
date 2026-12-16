@@ -6,13 +6,15 @@ import { useT } from '@/context/LanguageContext';
 import { Topbar } from '@/components/layout/Topbar';
 import { HomeStats } from '@/components/gamification/HomeStats';
 import { QuickReview } from '@/components/gamification/QuickReview';
+import { VOCAB_COUNTS } from '@/lib/vocabCounts';
 
+// Word counts come from vocab.json (see lib/vocabCounts.ts)
 const levelCards = [
-  { level: 'A1', color: 'green', icon: '🌱', labelKey: 'home.level.A1', words: 720 },
-  { level: 'A2', color: 'blue',  icon: '📘', labelKey: 'home.level.A2', words: 666 },
-  { level: 'B1', color: 'violet', icon: '🏆', labelKey: 'home.level.B1', words: 1339 },
-  { level: 'B2', color: 'amber', icon: '🎓', labelKey: 'home.level.B2', words: 2753 },
-];
+  { level: 'A1', color: 'green', icon: '🌱', labelKey: 'home.level.A1' },
+  { level: 'A2', color: 'blue',  icon: '📘', labelKey: 'home.level.A2' },
+  { level: 'B1', color: 'violet', icon: '🏆', labelKey: 'home.level.B1' },
+  { level: 'B2', color: 'amber', icon: '🎓', labelKey: 'home.level.B2' },
+] as const;
 const levelDesc: Record<string, string> = {
   A1: 'Grundlegende Kommunikation meistern: Familie, Alltag, einfache Sätze.',
   A2: 'Einfache Situationen bewältigen: Einkaufen, Reisen, Beziehungen.',
@@ -65,7 +67,7 @@ export function HomeClient() {
         <section className="mb-8">
           <h2 className="text-sm font-bold text-gray-500 uppercase tracking-wider mb-3">{t('home.vocabByLevel')}</h2>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {levelCards.map(({ level, color, icon, labelKey, words }) => (
+            {levelCards.map(({ level, color, icon, labelKey }) => (
               <Link
                 key={level}
                 href={`/vocab/${level}`}
@@ -74,7 +76,7 @@ export function HomeClient() {
                 <div className="flex items-center gap-2 mb-2">
                   <span className="text-xl">{icon}</span>
                   <span className="font-bold text-lg">{level}</span>
-                  <span className="text-xs font-semibold ml-auto">{words} {t('home.words')}</span>
+                  <span className="text-xs font-semibold ml-auto">{VOCAB_COUNTS[level]} {t('home.words')}</span>
                 </div>
                 <div className="font-semibold text-sm mb-1">{t(labelKey)}</div>
                 <div className="text-xs opacity-75 leading-relaxed">{levelDesc[level]}</div>

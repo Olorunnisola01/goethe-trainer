@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
 import { useT } from '@/context/LanguageContext';
+import { VOCAB_COUNTS } from '@/lib/vocabCounts';
 
 interface NavItem {
   href: string;
@@ -27,10 +28,10 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
   {
     labelKey: 'nav.group.vocabGrammar',
     items: [
-      { href: '/vocab/A1',          labelKey: 'nav.vocab', suffix: ' A1', icon: '📚', protected: true, badge: '720' },
-      { href: '/vocab/A2',          labelKey: 'nav.vocab', suffix: ' A2', icon: '📚', protected: true, badge: '666' },
-      { href: '/vocab/B1',          labelKey: 'nav.vocab', suffix: ' B1', icon: '📚', protected: true, badge: '1339' },
-      { href: '/vocab/B2',          labelKey: 'nav.vocab', suffix: ' B2', icon: '📚', protected: true, badge: '2753' },
+      { href: '/vocab/A1',          labelKey: 'nav.vocab', suffix: ' A1', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.A1) },
+      { href: '/vocab/A2',          labelKey: 'nav.vocab', suffix: ' A2', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.A2) },
+      { href: '/vocab/B1',          labelKey: 'nav.vocab', suffix: ' B1', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.B1) },
+      { href: '/vocab/B2',          labelKey: 'nav.vocab', suffix: ' B2', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.B2) },
       { href: '/grammatik',         labelKey: 'nav.grammar',       icon: '🏗', protected: true },
       { href: '/konjugation',       labelKey: 'nav.conjugation',   icon: '🔡', protected: true, badge: '639' },
       { href: '/ueben/verb-quiz',    labelKey: 'nav.verbQuiz',      icon: '🔤', protected: true, badge: '6000' },
@@ -242,7 +243,7 @@ export function Sidebar({ onAuthRequired, open, onClose }: SidebarProps) {
           </button>
         )}
         <div style={{ marginTop: 10, fontSize: 10, color: 'var(--muted)', textAlign: 'center', lineHeight: 1.6 }}>
-          A1 720 · A2 666 · B1 1339 · B2 2753<br/>
+          A1 {VOCAB_COUNTS.A1} · A2 {VOCAB_COUNTS.A2} · B1 {VOCAB_COUNTS.B1} · B2 {VOCAB_COUNTS.B2}<br/>
           532 Redemittel · 21 Grammatikkapitel
         </div>
       </div>
