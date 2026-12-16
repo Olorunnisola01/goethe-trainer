@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
 import { useT } from '@/context/LanguageContext';
 import { VOCAB_COUNTS } from '@/lib/vocabCounts';
+import { DATA_COUNTS } from '@/lib/dataCounts';
 
 interface NavItem {
   href: string;
@@ -33,9 +34,9 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
       { href: '/vocab/B1',          labelKey: 'nav.vocab', suffix: ' B1', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.B1) },
       { href: '/vocab/B2',          labelKey: 'nav.vocab', suffix: ' B2', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.B2) },
       { href: '/grammatik',         labelKey: 'nav.grammar',       icon: '🏗', protected: true },
-      { href: '/konjugation',       labelKey: 'nav.conjugation',   icon: '🔡', protected: true, badge: '639' },
-      { href: '/ueben/verb-quiz',    labelKey: 'nav.verbQuiz',      icon: '🔤', protected: true, badge: '6000' },
-      { href: '/ueben/satzstellung', labelKey: 'nav.satzstellung',  icon: '🧩', protected: true, badge: '5000' },
+      { href: '/konjugation',       labelKey: 'nav.conjugation',   icon: '🔡', protected: true, badge: String(DATA_COUNTS.verbs) },
+      { href: '/ueben/verb-quiz',    labelKey: 'nav.verbQuiz',      icon: '🔤', protected: true, badge: String(DATA_COUNTS.verbQuiz) },
+      { href: '/ueben/satzstellung', labelKey: 'nav.satzstellung',  icon: '🧩', protected: true, badge: String(DATA_COUNTS.wordOrder) },
     ],
   },
   {

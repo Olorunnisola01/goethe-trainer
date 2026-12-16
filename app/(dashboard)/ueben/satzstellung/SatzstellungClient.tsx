@@ -303,7 +303,7 @@ export function SatzstellungClient() {
   }, [storageKey]);
 
   useEffect(() => {
-    fetch('/data/sentence_order.json')
+    fetch('/data/sentence_order.json?v=2')
       .then(r => r.json())
       .then((d: SatzItem[]) => { setAllItems(d); setLoading(false); })
       .catch(() => setLoading(false));
@@ -591,7 +591,7 @@ export function SatzstellungClient() {
           <div className="gch-sub">
             {questions.length > 0 && !finished
               ? `Frage ${qIdx + 1} von ${questions.length} · ${score} richtig`
-              : `${pool.length.toLocaleString()} Sätze verfügbar · A1, A2 & B1 · 3.882 gesamt`}
+              : `${pool.length.toLocaleString()} Sätze verfügbar · A1, A2 & B1 · ${allItems.length.toLocaleString('de-DE')} gesamt`}
           </div>
 
           {/* Progress bar */}

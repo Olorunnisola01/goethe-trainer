@@ -87,7 +87,7 @@ export function KonjugationClient() {
 
   useEffect(() => {
     warmUpVoices();
-    fetch('/data/verbs.json?v=4').then(r => r.json())
+    fetch('/data/verbs.json?v=5').then(r => r.json())
       .then((data: Verb[]) => { setVerbs(data); setLoading(false); })
       .catch(() => setLoading(false));
   }, []);

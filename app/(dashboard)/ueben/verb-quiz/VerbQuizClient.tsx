@@ -8,7 +8,7 @@ import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/compo
 import { translateToEnglish } from '@/lib/translateGerman';
 
 /* ─── Types ─────────────────────────────────────────────────── */
-type Level     = 'A1' | 'A2';
+type Level     = 'A1' | 'A2' | 'B1';
 type VerbType  = 'Regular' | 'Irregular';
 type Tense     = 'Präsens' | 'Präteritum' | 'Perfekt';
 type Format    = 'Multiple Choice' | 'Fill-in-the-Gap';
@@ -29,6 +29,7 @@ interface VerbQuestion {
   sentence?: string;
   alt?: string;      // alternative accepted answer (conjugated verb without prefix/pronoun)
   sep?: boolean;     // separable verb
+  en?: string;       // English meaning of the verb
   ch: string;
   tip: string;
 }
@@ -84,6 +85,9 @@ const SEP_PREFIXES_CLIENT = new Set([
   'ab','an','auf','aus','ein','mit','nach','vor','zu','zurück','weg','fest',
   'los','her','hin','um','bei','durch','über','unter','wieder','fort','heim',
   'statt','zusammen','teil','frei','nieder','empor','voran','bereit','wahr',
+  'kaputt','weh','leid','dar','hoch','runter','weiter','entgegen','zurecht','aufrecht',
+  'gegenüber','herunter','hervor','heran','hinzu','vorher','fertig','kennen','spazieren',
+  'voraus','vorbei','herein','heraus','hinaus','hinein','fern','wohl',
 ]);
 
 /* ─── Build the question with a blank at EACH position the verb form occupies ───
@@ -254,7 +258,7 @@ export function VerbQuizClient() {
 
   /* Load */
   useEffect(() => {
-    fetch('/data/verbquiz.json')
+    fetch('/data/verbquiz.json?v=2')
       .then(r => r.json())
       .then((d: VerbQuestion[]) => { setAllItems(d); setLoading(false); })
       .catch(() => setLoading(false));
@@ -288,6 +292,7 @@ export function VerbQuizClient() {
   }, [qIdx, finished, questions]);
 
   const current = questions[qIdx];
+  const verbCount = useMemo(() => new Set(allItems.map(i => i.verb)).size, [allItems]);
   const { asideStyle, DragHandle, collapsed, SidebarToggle } = useResizableSidebar();
 
   /* When an answer is revealed, fetch the English translation of the full sentence. */
@@ -362,6 +367,10 @@ export function VerbQuizClient() {
         <SideItem active={levelFilter === 'A2'} onClick={() => setLevelFilter('A2')} indent>
           <span className="lvl lvl-a2" style={{ fontSize: 8, padding: '1px 4px' }}>A2</span>
           <span>A2 — Grundstufe</span>
+        </SideItem>
+        <SideItem active={levelFilter === 'B1'} onClick={() => setLevelFilter('B1')} indent>
+          <span className="lvl lvl-b1" style={{ fontSize: 8, padding: '1px 4px' }}>B1</span>
+          <span>B1 — Mittelstufe</span>
         </SideItem>
 
         <SideDivider />
@@ -484,7 +493,7 @@ export function VerbQuizClient() {
           <div className="gch-sub">
             {questions.length > 0 && !finished
               ? `Frage ${qIdx + 1} von ${questions.length} · ${score} richtig`
-              : `${pool.length.toLocaleString()} Fragen verfügbar · 200 Verben · A1 & A2`}
+              : `${pool.length.toLocaleString()} Fragen verfügbar · ${verbCount} Verben · A1–B1`}
           </div>
 
           {/* Progress bar */}
@@ -786,7 +795,7 @@ export function VerbQuizClient() {
               {/* ── Post-answer panel ── */}
               {(selected !== null || fitgDone) && (() => {
                 const fullSentence = buildFullSentence(current.q, current.correct, current.sentence);
-                const verbEn = VERB_EN[current.verb.toLowerCase()];
+                const verbEn = current.en ?? VERB_EN[current.verb.toLowerCase()];
                 const isRight = current.format === 'Multiple Choice'
                   ? selected === current.ans
                   : fitgOk;
