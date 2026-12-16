@@ -8,6 +8,8 @@ import { useEffect, useMemo, useState, useCallback } from 'react';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { speakDE } from '@/lib/cloudVoice';
+import { getRate } from '@/lib/speechRates';
+import { VOCAB_URL } from '@/lib/dataUrls';
 
 interface VEntry { w: string; t: string; }
 interface VCat { id: string; level: string; entries: VEntry[]; }
@@ -27,7 +29,7 @@ export function QuickReview() {
 
   useEffect(() => {
     let cancelled = false;
-    fetch('/data/vocab.json').then(r => r.json()).then((cats: VCat[]) => {
+    fetch(VOCAB_URL).then(r => r.json()).then((cats: VCat[]) => {
       if (cancelled) return;
       const cefr = state.cefr;
       const flat: VEntry[] = [];
@@ -92,7 +94,7 @@ export function QuickReview() {
             </div>
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, marginBottom: 16 }}>
               <span style={{ fontFamily: 'var(--font-lora, Lora), serif', fontSize: 28, fontWeight: 800, color: 'var(--ink)', textAlign: 'center' }}>{cur.word}</span>
-              <button onClick={() => speakDE(cur.word, 0.9)} title="Vorlesen"
+              <button onClick={() => speakDE(cur.word, getRate('deWord'))} title="Vorlesen"
                 style={{ width: 30, height: 30, borderRadius: '50%', border: '1px solid var(--blue-bd)', background: 'var(--blue-bg)', color: 'var(--blue)', cursor: 'pointer', fontSize: 12, flexShrink: 0 }}>🔊</button>
             </div>
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>

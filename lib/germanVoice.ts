@@ -32,6 +32,7 @@
    ────────────────────────────────────────────────────────────────────────── */
 
 import { isNative, nativeSpeak, nativeStop } from './nativeTts';
+import { toSpeech } from './speechText';
 
 /* ── Platform helper ──────────────────────────────────────────────────── */
 function _isMobile(): boolean {
@@ -250,6 +251,7 @@ export function getGermanVoicePair(): {
  * Convenience wrapper — safe to call from any component.
  */
 export function speakDE(text: string, rate = 0.9): void {
+  text = toSpeech(text, 'de');
   if (isNative()) {
     nativeStop();
     nativeSpeak(text, 'de', rate).catch(() => { /* ignore */ });
@@ -401,6 +403,7 @@ export function applyEnglishVoice(utt: SpeechSynthesisUtterance, rate = 0.92): v
  * Convenience wrapper — safe to call from any component.
  */
 export function speakEN(text: string, rate = 0.92): void {
+  text = toSpeech(text, 'en');
   if (isNative()) {
     nativeStop();
     nativeSpeak(text, 'en', rate).catch(() => { /* ignore */ });

@@ -5,6 +5,7 @@
 import { useGame } from '@/context/GamificationContext';
 import { topWeakWords } from '@/lib/gamification';
 import { speakDE } from '@/lib/cloudVoice';
+import { getRate } from '@/lib/speechRates';
 import { Card } from '@/components/ui/Card';
 
 export function WeakWordsPanel() {
@@ -23,7 +24,7 @@ export function WeakWordsPanel() {
       <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
         {weak.map(w => (
           <div key={w.de} className="weak-chip">
-            <button onClick={() => speakDE(w.de, 0.9)} title="Vorlesen"
+            <button onClick={() => speakDE(w.de, getRate('deWord'))} title="Vorlesen"
               style={{ width: 26, height: 26, borderRadius: '50%', border: '1px solid var(--red-bd)', background: 'var(--bg)', color: 'var(--red)', cursor: 'pointer', fontSize: 11, flexShrink: 0 }}>🔊</button>
             <span style={{ fontWeight: 700, color: 'var(--ink)' }}>{w.de}</span>
             <span style={{ color: 'var(--muted)', fontSize: 12 }}>{w.en}</span>

@@ -14,6 +14,7 @@
 
 import { applyGermanVoice, applyEnglishVoice, getGermanVoicePair } from './germanVoice';
 import { isNative, nativeSpeak, nativeStop } from './nativeTts';
+import { toSpeech } from './speechText';
 
 export {
   warmUpVoices,
@@ -81,6 +82,7 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
   const lang: SpeakLang = opts.lang ?? 'de';
   const voiceGender: SpeakVoiceGender = opts.voice ?? 'female';
   const rate = opts.rate ?? (lang === 'de' ? 0.9 : 0.92);
+  text = toSpeech(text, lang);  // study notation (der/die, z. B., Pl.) → clear spoken form
 
   stopAll();
 

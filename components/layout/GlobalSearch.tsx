@@ -6,6 +6,7 @@
 
 import { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
+import { VOCAB_URL } from '@/lib/dataUrls';
 
 interface PageEntry { label: string; href: string; icon: string; kw?: string }
 const PAGES: PageEntry[] = [
@@ -66,7 +67,7 @@ export function GlobalSearch() {
   /* Lazy-load vocab the first time the palette opens. */
   useEffect(() => {
     if (!open || vocab.length) return;
-    fetch('/data/vocab.json').then(r => r.json()).then((cats: { level: string; entries: { w: string; t: string }[] }[]) => {
+    fetch(VOCAB_URL).then(r => r.json()).then((cats: { level: string; entries: { w: string; t: string }[] }[]) => {
       const out: VHit[] = [];
       cats.forEach(c => c.entries.forEach(e => out.push({ w: e.w, t: e.t, level: c.level })));
       setVocab(out);

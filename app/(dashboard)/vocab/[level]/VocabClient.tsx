@@ -6,6 +6,9 @@ import { useAuth } from '@/context/AuthContext';
 import { useFavourites } from '@/hooks/useFavourites';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
 import { warmUpVoices, warmUpEnglishVoice, speakAwait, stopAll } from '@/lib/cloudVoice';
+import { getRate } from '@/lib/speechRates';
+import { VOCAB_URL } from '@/lib/dataUrls';
+import { SpeedControl } from '@/components/vocab/SpeedControl';
 
 const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
 
@@ -77,7 +80,7 @@ export function VocabClient({ level }: Props) {
   useEffect(() => {
     warmUpVoices();        // German
     warmUpEnglishVoice();  // English for bilingual DE-EN reading
-    fetch('/data/vocab.json')
+    fetch(VOCAB_URL)
       .then(r => r.json())
       .then((data: VocabCategory[]) => { setAllCategories(data); setLoading(false); })
       .catch(() => setLoading(false));
@@ -186,10 +189,6 @@ export function VocabClient({ level }: Props) {
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [activeCat, search]);
 
-  /** Clean text for TTS: replace "/" with " oder " */
-  // Strip everything from the first "/" onward — abbreviations like "/kg" should not be read aloud
-  const forSpeech = (text: string) => text.split('/')[0].trim();
-
   /** Skip entries that are pure grammatical gender abbreviations like "r/s", "r/e", "e/s" */
   const shouldSkip = (word: string) =>
     /^[rse]\/[rse]$/i.test(word.trim()) || word.toLowerCase().includes('r/s');
@@ -251,12 +250,12 @@ export function VocabClient({ level }: Props) {
       if (stopRef.current) break;
       // ── Speak the German word twice (yellow highlight on word) ──
       setReadingPhase('word');
-      await speakAwait(forSpeech(entry.w), { lang: 'de', rate: 0.85 });
+      await speakAwait(entry.w, { lang: 'de', rate: getRate('deWord') });
       if (stopRef.current) break;
       while (userPausedRef.current && !stopRef.current) await sleep(80);
       if (stopRef.current) break;
       await sleep(650);
-      await speakAwait(forSpeech(entry.w), { lang: 'de', rate: 0.85 });
+      await speakAwait(entry.w, { lang: 'de', rate: getRate('deWord') });
       if (stopRef.current) break;
       while (userPausedRef.current && !stopRef.current) await sleep(80);
       if (stopRef.current) break;
@@ -264,15 +263,15 @@ export function VocabClient({ level }: Props) {
 
       const ex = entry.ex ?? entry.de;
       if (ex && !stopRef.current) {
-        const exClean = forSpeech(ex);
+        const exClean = ex;  // speechText.ts turns study notation into its spoken form
         // ── Speak the example phrase (yellow underline on example) ──
         setReadingPhase('example');
-        await speakAwait(exClean, { lang: 'de', rate: 0.85 });
+        await speakAwait(exClean, { lang: 'de', rate: getRate('deSentence') });
         if (stopRef.current) break;
         while (userPausedRef.current && !stopRef.current) await sleep(80);
         if (stopRef.current) break;
         await sleep(750);
-        await speakAwait(exClean, { lang: 'de', rate: 0.85 });
+        await speakAwait(exClean, { lang: 'de', rate: getRate('deSentence') });
         if (stopRef.current) break;
         while (userPausedRef.current && !stopRef.current) await sleep(80);
         if (stopRef.current) break;
@@ -413,7 +412,7 @@ export function VocabClient({ level }: Props) {
           setReadingIdx(localIdx);
           setReadingLang('de');
           setReadingPhase('word');
-          await speakAwait(wordDE, { lang: 'de', rate: 0.87 });
+          await speakAwait(wordDE, { lang: 'de', rate: getRate('deWord') });
           if (bilingualStopRef.current) break;
           while (bilingualPausedRef.current && !bilingualStopRef.current) await sleep(80);
           if (bilingualStopRef.current) break;
@@ -425,7 +424,7 @@ export function VocabClient({ level }: Props) {
           setReadingIdx(localIdx);
           setReadingLang('en');
           setReadingPhase('word');
-          await speakAwait(wordEN, { lang: 'en', rate: 0.87 });
+          await speakAwait(wordEN, { lang: 'en', rate: getRate('enWord') });
           if (bilingualStopRef.current) break;
           while (bilingualPausedRef.current && !bilingualStopRef.current) await sleep(80);
           if (bilingualStopRef.current) break;
@@ -444,7 +443,7 @@ export function VocabClient({ level }: Props) {
           setReadingIdx(localIdx);
           setReadingLang('de');
           setReadingPhase('example');
-          await speakAwait(exDE, { lang: 'de', rate: 0.87 });
+          await speakAwait(exDE, { lang: 'de', rate: getRate('deSentence') });
           if (bilingualStopRef.current) break;
           while (bilingualPausedRef.current && !bilingualStopRef.current) await sleep(80);
           if (bilingualStopRef.current) break;
@@ -456,7 +455,7 @@ export function VocabClient({ level }: Props) {
           setReadingIdx(localIdx);
           setReadingLang('en');
           setReadingPhase('example');
-          await speakAwait(exEN, { lang: 'en', rate: 0.87 });
+          await speakAwait(exEN, { lang: 'en', rate: getRate('enSentence') });
           if (bilingualStopRef.current) break;
           while (bilingualPausedRef.current && !bilingualStopRef.current) await sleep(80);
           if (bilingualStopRef.current) break;
@@ -577,6 +576,9 @@ export function VocabClient({ level }: Props) {
           </button>
         </>
       )}
+
+      {/* Reading speed for German/English words and sentences */}
+      <SpeedControl />
     </div>
   );
 

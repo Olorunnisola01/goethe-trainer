@@ -1,6 +1,7 @@
 'use client';
 import { useState, useEffect } from 'react';
 import { speakDE } from '@/lib/germanVoice';
+import { getRate } from '@/lib/speechRates';
 
 interface VocabEntry {
   w: string;
@@ -35,8 +36,8 @@ function wordFontSize(word: string): number {
   return 13;
 }
 
-function speak(text: string, _lang: string) {
-  speakDE(text, 0.9);
+function speak(text: string, kind: 'word' | 'sentence') {
+  speakDE(text, getRate(kind === 'word' ? 'deWord' : 'deSentence'));
 }
 
 export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourite, isActive, readingPhase, readingLang }: VocabCardProps) {
@@ -56,7 +57,7 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
   const handleSpeak = (e: React.MouseEvent) => {
     e.stopPropagation();
     setSpeaking(true);
-    speak(entry.w, 'de-DE');
+    speak(entry.w, 'word');
     setTimeout(() => setSpeaking(false), 2500);
   };
 
@@ -210,7 +211,7 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
                   <div className="vex-de" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
                     <button
                       title="Beispiel vorlesen"
-                      onClick={e => { e.stopPropagation(); speak(exampleDE, 'de-DE'); }}
+                      onClick={e => { e.stopPropagation(); speak(exampleDE, 'sentence'); }}
                       style={{
                         flexShrink: 0,
                         width: 20, height: 20, minWidth: 20, minHeight: 20,

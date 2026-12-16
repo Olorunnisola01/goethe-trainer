@@ -6,6 +6,8 @@ import { useProgress } from '@/hooks/useProgress';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { warmUpVoices, speakDE } from '@/lib/cloudVoice';
+import { getRate } from '@/lib/speechRates';
+import { VOCAB_URL } from '@/lib/dataUrls';
 import { shareScoreCard } from '@/lib/shareCard';
 import { createChallenge, challengeUrl } from '@/lib/challenge';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
@@ -83,7 +85,7 @@ function buildQuestionsAdaptive(pool: FlatEntry[], count: number, weak: WeakMap)
 }
 
 function speak(text: string, _lang = 'de-DE') {
-  speakDE(text, 0.9);
+  speakDE(text, getRate('deWord'));
 }
 
 /* ── Sidebar item — top-level so React component identity is stable ── */
@@ -160,7 +162,7 @@ export function QuizClient() {
   useEffect(() => { warmUpVoices(); }, []);
 
   useEffect(() => {
-    fetch('/data/vocab.json')
+    fetch(VOCAB_URL)
       .then(r => r.json())
       .then((data: VocabCategory[]) => { setAllCategories(data); setLoading(false); })
       .catch(() => setLoading(false));

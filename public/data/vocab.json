@@ -3546,8 +3546,8 @@
         "en": "Can you give an example?"
       },
       {
-        "w": "der/die Bekannte",
-        "t": "The acquaintance",
+        "w": "der Bekannte oder die Bekannte",
+        "t": "The acquaintance (male or female)",
         "de": "Heute besucht mich eine Bekannte.",
         "en": "An acquaintance is visiting me today."
       },
@@ -4026,13 +4026,13 @@
         "en": "She saw a guitar in a shop window."
       },
       {
-        "w": "die Lebensmittel (Pl.)",
+        "w": "die Lebensmittel (Plural)",
         "t": "Groceries / food",
         "de": "Lebensmittel kaufe ich im Supermarkt.",
         "en": "I buy groceries at the supermarket."
       },
       {
-        "w": "die Leute (Pl.)",
+        "w": "die Leute (Plural)",
         "t": "People",
         "de": "Auf der Party waren viele Leute.",
         "en": "There were lots of people at the party."
@@ -4146,7 +4146,7 @@
         "en": "Papers cover the table."
       },
       {
-        "w": "die Papiere (Pl.)",
+        "w": "die Papiere (Plural)",
         "t": "The documents / papers",
         "de": "Haben Sie Ihre Papiere dabei?",
         "en": "Do you have your documents with you?"
@@ -4182,7 +4182,7 @@
         "en": "Do you have a map of the town?"
       },
       {
-        "w": "die Pommes frites (Pl.)",
+        "w": "die Pommes frites (Plural)",
         "t": "French fries / chips",
         "de": "Ich möchte Pommes frites mit Ketchup.",
         "en": "I'd like chips with ketchup."
@@ -4718,7 +4718,7 @@
         "en": "Does the book belong to you?"
       },
       {
-        "w": "gern / gerne",
+        "w": "gern oder gerne",
         "t": "Gladly / to like doing",
         "de": "Ich schwimme gern.",
         "en": "I like swimming."
@@ -5020,13 +5020,13 @@
         "en": "Attention, the train is leaving!"
       },
       {
-        "w": "alle / alles",
+        "w": "alle oder alles",
         "t": "All / everything",
         "de": "Alle Kinder spielen im Garten.",
         "en": "All the children are playing in the garden."
       },
       {
-        "w": "am besten / der beste",
+        "w": "am besten oder der beste",
         "t": "Best",
         "de": "Am besten fährst du mit dem Bus.",
         "en": "It is best to take the bus."
@@ -5038,7 +5038,7 @@
         "en": "The radio is on."
       },
       {
-        "w": "andere / anderer / anderes",
+        "w": "andere, anderer oder anderes",
         "t": "Other / different",
         "de": "Ich möchte eine andere Farbe.",
         "en": "I would like a different colour."
@@ -5122,7 +5122,7 @@
         "en": "Are you angry with me?"
       },
       {
-        "w": "circa / ca.",
+        "w": "circa oder ca.",
         "t": "About / approximately",
         "de": "Die Fahrt dauert circa zwei Stunden.",
         "en": "The journey takes about two hours."
@@ -5140,13 +5140,13 @@
         "en": "I eat, then I go for a walk."
       },
       {
-        "w": "dein / deine",
+        "w": "dein oder deine",
         "t": "Your (informal)",
         "de": "Ist das dein Fahrrad?",
         "en": "Is that your bike?"
       },
       {
-        "w": "der/die/das Beste",
+        "w": "der Beste, die Beste oder das Beste",
         "t": "The best",
         "de": "Das ist das beste Restaurant hier.",
         "en": "This is the best restaurant here."
@@ -5158,7 +5158,7 @@
         "en": "I love you."
       },
       {
-        "w": "dieser / diese / dieses",
+        "w": "dieser, diese oder dieses",
         "t": "This",
         "de": "Dieser Rock gefällt mir.",
         "en": "I like this skirt."
@@ -5182,7 +5182,7 @@
         "en": "I am in a hurry."
       },
       {
-        "w": "ein / eine",
+        "w": "ein oder eine",
         "t": "A / an / one",
         "de": "Ich habe eine Schwester und einen Bruder.",
         "en": "I have a sister and a brother."
@@ -5206,7 +5206,7 @@
         "en": "It is raining."
       },
       {
-        "w": "euer / eure",
+        "w": "euer oder eure",
         "t": "Your (plural, informal)",
         "de": "Wo ist euer Auto?",
         "en": "Where is your car?"
@@ -5278,7 +5278,7 @@
         "en": "My name is Maria."
       },
       {
-        "w": "ihr / ihm / ihn",
+        "w": "ihr, ihm oder ihn",
         "t": "Her / him",
         "de": "Ich helfe ihm und gebe ihr das Buch.",
         "en": "I help him and give her the book."
@@ -5290,7 +5290,7 @@
         "en": "This is an international school."
       },
       {
-        "w": "jeder / jede / jedes",
+        "w": "jeder, jede oder jedes",
         "t": "Every / each",
         "de": "Ich lerne jeden Tag Deutsch.",
         "en": "I learn German every day."
@@ -5302,7 +5302,7 @@
         "en": "The heater is broken."
       },
       {
-        "w": "kein / keine",
+        "w": "kein oder keine",
         "t": "No / not a",
         "de": "Ich habe keine Zeit.",
         "en": "I have no time."
@@ -5326,13 +5326,13 @@
         "en": "I've been waiting for a long time."
       },
       {
-        "w": "letzte / letzter / letztes",
+        "w": "letzte, letzter oder letztes",
         "t": "Last",
         "de": "Letzte Woche war ich krank.",
         "en": "Last week I was ill."
       },
       {
-        "w": "lieb / liebe / lieber",
+        "w": "lieb, liebe oder lieber",
         "t": "Dear / kind",
         "de": "Liebe Anna, vielen Dank für deinen Brief.",
         "en": "Dear Anna, many thanks for your letter."
@@ -5344,7 +5344,7 @@
         "en": "I prefer tea to coffee."
       },
       {
-        "w": "Lieblings- (z. B. das Lieblingsessen)",
+        "w": "Lieblings- (zum Beispiel das Lieblingsessen)",
         "t": "Favourite",
         "de": "Pizza ist mein Lieblingsessen.",
         "en": "Pizza is my favourite food."
@@ -5368,7 +5368,7 @@
         "en": "Please tick: male or female."
       },
       {
-        "w": "mein / meine",
+        "w": "mein oder meine",
         "t": "My",
         "de": "Das ist mein Bruder.",
         "en": "This is my brother."
@@ -5380,7 +5380,7 @@
         "en": "Is it possible to move the appointment?"
       },
       {
-        "w": "nächste / nächster / nächstes",
+        "w": "nächste, nächster oder nächstes",
         "t": "Next",
         "de": "Nächste Woche habe ich Urlaub.",
         "en": "I am on holiday next week."
@@ -5476,7 +5476,7 @@
         "en": "The film starts at eight o'clock."
       },
       {
-        "w": "unser / unsere",
+        "w": "unser oder unsere",
         "t": "Our",
         "de": "Unsere Wohnung ist klein.",
         "en": "Our flat is small."
@@ -8270,7 +8270,7 @@
         "en": "We eat in the cafeteria."
       },
       {
-        "w": "der Club / der Klub",
+        "w": "der Club oder der Klub",
         "t": "The club",
         "de": "Sie ist Mitglied in einem Tennisclub.",
         "en": "She is a member of a tennis club."
@@ -8336,7 +8336,7 @@
         "en": "Please open the window."
       },
       {
-        "w": "die Ferien (Pl.)",
+        "w": "die Ferien (Plural)",
         "t": "The holidays (school, university)",
         "de": "In den Ferien fahren wir ans Meer.",
         "en": "In the holidays we're going to the seaside."
@@ -8366,7 +8366,7 @@
         "en": "I forgot my camera."
       },
       {
-        "w": "die Fundsachen (Pl.)",
+        "w": "die Fundsachen (Plural)",
         "t": "Lost property",
         "de": "Fragen Sie bei den Fundsachen nach.",
         "en": "Ask at lost property."
@@ -9068,7 +9068,7 @@
         "en": "Chicken soup helps with a cold."
       },
       {
-        "w": "die Süßigkeiten (Pl.)",
+        "w": "die Süßigkeiten (Plural)",
         "t": "Sweets",
         "de": "Kinder essen gern Süßigkeiten.",
         "en": "Children like eating sweets."
@@ -9514,7 +9514,7 @@
         "en": "Enter your details in the form."
       },
       {
-        "w": "einzeln / Einzel-",
+        "w": "einzeln oder Einzel- (zum Beispiel das Einzelzimmer)",
         "t": "Single / individual",
         "de": "Die Äpfel kann man auch einzeln kaufen.",
         "en": "You can also buy the apples individually."
@@ -9748,7 +9748,7 @@
         "en": "Hurry up, we're late!"
       },
       {
-        "w": "sich beschweren (über)",
+        "w": "sich beschweren über",
         "t": "To complain (about)",
         "de": "Er beschwert sich über den Service.",
         "en": "He complains about the service."
@@ -9766,13 +9766,13 @@
         "en": "I don't feel well today."
       },
       {
-        "w": "sich informieren (über)",
+        "w": "sich informieren über",
         "t": "To find out (about)",
         "de": "Ich informiere mich über Sprachkurse.",
         "en": "I'm finding out about language courses."
       },
       {
-        "w": "sich interessieren (für)",
+        "w": "sich interessieren für",
         "t": "To be interested (in)",
         "de": "Ich interessiere mich für Fußball.",
         "en": "I'm interested in football."
@@ -9904,7 +9904,7 @@
         "en": "The doctor examines the child."
       },
       {
-        "w": "verbieten / verboten sein",
+        "w": "verbieten oder verboten sein",
         "t": "To forbid / to be forbidden",
         "de": "Hier ist Rauchen verboten.",
         "en": "Smoking is forbidden here."
@@ -10092,7 +10092,7 @@
         "en": "Are you joining in on Saturday too?"
       },
       {
-        "w": "dafür sein / dagegen sein",
+        "w": "dafür sein oder dagegen sein",
         "t": "To be for / against",
         "de": "Ich bin dafür, dass wir zu Hause bleiben.",
         "en": "I'm in favour of staying at home."
@@ -10170,7 +10170,7 @@
         "en": "I don't mind."
       },
       {
-        "w": "eigen / eigene",
+        "w": "eigen oder eigene",
         "t": "Own",
         "de": "Ich habe ein eigenes Zimmer.",
         "en": "I have my own room."
@@ -10320,13 +10320,13 @@
         "en": "The water is hot."
       },
       {
-        "w": "her / her-",
+        "w": "her oder her- (zum Beispiel herkommen)",
         "t": "Here (towards the speaker)",
         "de": "Komm bitte her!",
         "en": "Please come here!"
       },
       {
-        "w": "heraus / raus",
+        "w": "heraus oder raus",
         "t": "Out",
         "de": "Komm raus, die Sonne scheint!",
         "en": "Come out, the sun is shining!"
@@ -10338,7 +10338,7 @@
         "en": "She comes in and stops."
       },
       {
-        "w": "hin / hin-",
+        "w": "hin oder hin- (zum Beispiel hingehen)",
         "t": "There (away from the speaker)",
         "de": "Wo gehst du hin?",
         "en": "Where are you going?"
@@ -10404,7 +10404,7 @@
         "en": "I'm sorry, I'm late."
       },
       {
-        "w": "mal / das Mal",
+        "w": "mal oder das Mal",
         "t": "Once / time(s)",
         "de": "Ich war schon dreimal in Wien. Das nächste Mal komme ich mit.",
         "en": "I've been to Vienna three times. Next time I'll come along."
@@ -10614,7 +10614,7 @@
         "en": "German is sometimes difficult."
       },
       {
-        "w": "Sehr geehrte / Sehr geehrter",
+        "w": "Sehr geehrte oder Sehr geehrter",
         "t": "Dear (formal letter)",
         "de": "Sehr geehrte Damen und Herren, ...",
         "en": "Dear Sir or Madam, ..."
@@ -10710,7 +10710,7 @@
         "en": "I'm totally tired."
       },
       {
-        "w": "tschüs / tschüss",
+        "w": "tschüs oder tschüss",
         "t": "Bye",
         "de": "Tschüs, bis morgen!",
         "en": "Bye, see you tomorrow!"
@@ -10764,7 +10764,7 @@
         "en": "Please call me beforehand."
       },
       {
-        "w": "vorn / vorne",
+        "w": "vorn oder vorne",
         "t": "At the front",
         "de": "Ich sitze gern vorne.",
         "en": "I like sitting at the front."
@@ -10936,31 +10936,31 @@
         "en": "I travel to work comfortably with the e-bike."
       },
       {
-        "w": "der Azubi (Auszubildende",
-        "t": "The trainee",
+        "w": "der Azubi oder der Auszubildende",
+        "t": "The trainee (apprentice)",
         "de": "Er ist Azubi bei einer Versicherung.",
         "en": "He is a trainee at an insurance company."
       },
       {
-        "w": "die WG (Wohngemeinschaft)",
-        "t": "The shared flat (abbreviation)",
+        "w": "die WG oder die Wohngemeinschaft",
+        "t": "The shared flat",
         "de": "Ich wohne in einer WG mit vier Studenten.",
         "en": "I live in a shared apartment with four students."
       },
       {
-        "w": "der ICE (InterCityExpress)",
+        "w": "der ICE oder der Intercity-Express",
         "t": "The high-speed train",
         "de": "Mit dem ICE bin ich in zwei Stunden in München.",
         "en": "I can get to Munich in two hours with the ICE."
       },
       {
-        "w": "das Kfz (Kraftfahrzeug)",
-        "t": "The motor vehicle (abbreviation)",
+        "w": "das Kfz oder das Kraftfahrzeug",
+        "t": "The motor vehicle",
         "de": "Die Kfz-Steuer wird jährlich bezahlt.",
         "en": "The vehicle tax is paid annually."
       },
       {
-        "w": "die GmbH (Gesellschaft mit beschränkter Haftung)",
+        "w": "die GmbH oder die Gesellschaft mit beschränkter Haftung",
         "t": "Limited liability company",
         "de": "Das Unternehmen wurde als GmbH gegründet.",
         "en": "The company was founded as a GmbH."
@@ -11296,8 +11296,8 @@
         "en": "Germany exports a lot of cars."
       },
       {
-        "w": "der/die Angestellte",
-        "t": "employee",
+        "w": "der Angestellte oder die Angestellte",
+        "t": "The employee (male or female)",
         "de": "Sie fragte die Angestellte im Café.",
         "en": "She asked the employee in the café."
       },
@@ -11510,7 +11510,7 @@
         "en": "He is always very polite."
       },
       {
-        "w": "deuten (auf)",
+        "w": "deuten auf",
         "t": "to point (at)",
         "de": "Er deutet auf ihr Buch.",
         "en": "He points at her book."
@@ -13108,19 +13108,19 @@
         "en": "I am deregistering from the course."
       },
       {
-        "w": "sich entscheiden (für",
-        "t": "To decide (for",
+        "w": "sich entscheiden für",
+        "t": "To decide (on)",
         "de": "Ich entscheide mich für das rote Kleid.",
         "en": "I choose the red dress."
       },
       {
-        "w": "sich verabschieden (von)",
+        "w": "sich verabschieden von",
         "t": "To say goodbye to",
         "de": "Ich verabschiede mich von meinen Kollegen.",
         "en": "I say goodbye to my colleagues."
       },
       {
-        "w": "sich besorgten (um)",
+        "w": "sich sorgen um",
         "t": "To worry about",
         "de": "Sie sorgt sich um ihre Gesundheit.",
         "en": "She worries about her health."
@@ -13218,13 +13218,13 @@
         "en": "If I were you, I would go to the doctor."
       },
       {
-        "w": "das Passiv: werden + Partizip II",
+        "w": "das Passiv: werden plus Partizip II",
         "t": "Passive voice: to be + past participle",
         "de": "Das Haus wird gebaut.",
         "en": "The house is being built."
       },
       {
-        "w": "wurde + Partizip II (Passiv Vergangenheit)",
+        "w": "wurde plus Partizip II (Passiv in der Vergangenheit)",
         "t": "Was + past participle (past passive)",
         "de": "Das Haus wurde 1950 gebaut.",
         "en": "The house was built in 1950."
@@ -15648,7 +15648,7 @@
     "level": "B1",
     "entries": [
       {
-        "w": "sich auskennen (in",
+        "w": "sich auskennen in",
         "t": "To know one's way around",
         "de": "Ich kenne mich in Berlin gut aus.",
         "en": "I know my way around Berlin well."
@@ -15672,7 +15672,7 @@
         "en": "I've lost my way."
       },
       {
-        "w": "sich verlassen (auf)",
+        "w": "sich verlassen auf",
         "t": "To rely on",
         "de": "Ich verlasse mich auf dich.",
         "en": "I'm relying on you."
@@ -16270,7 +16270,7 @@
         "en": "He left without giving notice."
       },
       {
-        "w": "es sei denn, (dass)",
+        "w": "es sei denn oder es sei denn, dass",
         "t": "Unless",
         "de": "Ich komme, es sei denn, es regnet.",
         "en": "I'll come unless it rains."
@@ -16444,7 +16444,7 @@
     "level": "B1",
     "entries": [
       {
-        "w": "sich befinden (in",
+        "w": "sich befinden in",
         "t": "To be located",
         "de": "Das Hotel befindet sich im Zentrum.",
         "en": "The hotel is located in the center."
@@ -17372,7 +17372,7 @@
         "en": "I was surprised that the food here is so cheap."
       },
       {
-        "w": "abhängen (von)",
+        "w": "abhängen von",
         "t": "to depend (on)",
         "de": "Vielleicht bleiben wir ein paar Tage länger, das hängt vom Wetter ab.",
         "en": "Maybe we'll stay a few days longer, it depends on the weather."
@@ -18426,7 +18426,7 @@
         "en": "Throw the paper in the bin."
       },
       {
-        "w": "die Abgase (Pl.)",
+        "w": "die Abgase (Plural)",
         "t": "Exhaust fumes",
         "de": "Die Abgase der Autos sind schlecht für die Luft.",
         "en": "Car exhaust fumes are bad for the air."
@@ -18678,7 +18678,7 @@
         "en": "The author has written many books."
       },
       {
-        "w": "der Backofen / der Ofen",
+        "w": "der Backofen oder der Ofen",
         "t": "The oven",
         "de": "Der Kuchen ist im Ofen.",
         "en": "The cake is in the oven."
@@ -18858,7 +18858,7 @@
         "en": "I sit in front of the screen all day."
       },
       {
-        "w": "das Billett (Schweiz)",
+        "w": "das Billett (in der Schweiz)",
         "t": "The ticket (Swiss)",
         "de": "Ich kaufe ein Billett nach Zürich.",
         "en": "I'm buying a ticket to Zurich."
@@ -19002,7 +19002,7 @@
         "en": "The depiction in the film is very realistic."
       },
       {
-        "w": "die Daten (Pl.)",
+        "w": "die Daten (Plural)",
         "t": "The data",
         "de": "Ihre Daten werden gespeichert.",
         "en": "Your data is being saved."
@@ -19368,7 +19368,7 @@
         "en": "My uncle works in a factory."
       },
       {
-        "w": "die Fachleute (Pl.)",
+        "w": "die Fachleute (Plural)",
         "t": "Experts",
         "de": "Fachleute warnen vor dem Sturm.",
         "en": "Experts are warning about the storm."
@@ -19410,7 +19410,7 @@
         "en": "In this case call the police."
       },
       {
-        "w": "die Fantasie / die Phantasie",
+        "w": "die Fantasie oder die Phantasie",
         "t": "The imagination",
         "de": "Kinder haben viel Fantasie.",
         "en": "Children have a lot of imagination."
@@ -19554,7 +19554,7 @@
         "en": "Our friendship is very important to me."
       },
       {
-        "w": "der Friede / der Frieden",
+        "w": "der Friede oder der Frieden",
         "t": "The peace",
         "de": "Alle Menschen wünschen sich Frieden.",
         "en": "Everyone wishes for peace."
@@ -20596,8 +20596,8 @@
       {
         "w": "die Mahlzeit",
         "t": "The meal",
-        "de": "Mahlzeit! (Enjoy your meal!)",
-        "en": "Have a good meal! (Enjoy your meal!)"
+        "de": "Mahlzeit! Guten Appetit!",
+        "en": "Enjoy your meal!"
       },
       {
         "w": "der Maler",
@@ -20924,8 +20924,8 @@
         "en": "I'm a non-smoker."
       },
       {
-        "w": "die Nordsee / die Ostsee",
-        "t": "The North Sea / Baltic Sea",
+        "w": "die Nordsee und die Ostsee",
+        "t": "The North Sea and the Baltic Sea",
         "de": "Im Sommer fahren wir an die Ostsee.",
         "en": "In summer we go to the Baltic coast."
       },
@@ -21032,7 +21032,7 @@
         "en": "The staff are very friendly."
       },
       {
-        "w": "die Personalien (Pl.)",
+        "w": "die Personalien (Plural)",
         "t": "Personal details",
         "de": "Die Polizei nimmt die Personalien auf.",
         "en": "The police take down the personal details."
@@ -21068,7 +21068,7 @@
         "en": "The nurse brings the food."
       },
       {
-        "w": "die Phantasie / die Fantasie",
+        "w": "die Phantasie oder die Fantasie",
         "t": "The imagination",
         "de": "Für diesen Beruf braucht man viel Phantasie.",
         "en": "You need a lot of imagination for this job."
@@ -21380,7 +21380,7 @@
         "en": "A sack of potatoes, please."
       },
       {
-        "w": "die Sahne / die Schlagsahne",
+        "w": "die Sahne oder die Schlagsahne",
         "t": "The cream / whipped cream",
         "de": "Möchtest du Sahne zum Kuchen?",
         "en": "Would you like cream with the cake?"
@@ -21482,7 +21482,7 @@
         "en": "I have a cold."
       },
       {
-        "w": "der Schreck / der Schrecken",
+        "w": "der Schreck oder der Schrecken",
         "t": "The fright",
         "de": "Ich habe einen großen Schreck bekommen.",
         "en": "I got a big fright."
@@ -21554,7 +21554,7 @@
         "en": "Which channel is the film on?"
       },
       {
-        "w": "die Senioren (Pl.)",
+        "w": "die Senioren (Plural)",
         "t": "Senior citizens",
         "de": "Senioren bekommen eine Ermäßigung.",
         "en": "Senior citizens get a discount."
@@ -21794,8 +21794,8 @@
         "en": "She is wearing black stockings."
       },
       {
-        "w": "der/die Studierende",
-        "t": "The student",
+        "w": "der Studierende oder die Studierende",
+        "t": "The student (male or female)",
         "de": "Alle Studierenden bekommen einen Ausweis.",
         "en": "All students get an ID card."
       },
@@ -22016,7 +22016,7 @@
         "en": "Christmas is a lovely tradition."
       },
       {
-        "w": "das Tram / die Tram",
+        "w": "das Tram oder die Tram",
         "t": "The tram",
         "de": "Ich fahre mit dem Tram zur Arbeit.",
         "en": "I take the tram to work."
@@ -22184,7 +22184,7 @@
         "en": "We had a nice conversation."
       },
       {
-        "w": "die Unterlagen (Pl.)",
+        "w": "die Unterlagen (Plural)",
         "t": "The documents / papers",
         "de": "Schicken Sie uns bitte Ihre Unterlagen.",
         "en": "Please send us your documents."
@@ -22568,7 +22568,7 @@
         "en": "I've forgotten my toothbrush."
       },
       {
-        "w": "die Zahncreme / die Zahnpasta",
+        "w": "die Zahncreme oder die Zahnpasta",
         "t": "The toothpaste",
         "de": "Die Zahnpasta ist leer.",
         "en": "The toothpaste has run out."
@@ -22598,13 +22598,13 @@
         "en": "The timing isn't ideal."
       },
       {
-        "w": "das Zeug / -zeug (z. B. das Werkzeug)",
+        "w": "das Zeug oder -zeug (zum Beispiel das Werkzeug)",
         "t": "The stuff / things",
         "de": "Räum bitte dein Zeug weg.",
         "en": "Please clear your stuff away."
       },
       {
-        "w": "die Zinsen (Pl.)",
+        "w": "die Zinsen (Plural)",
         "t": "The interest (bank)",
         "de": "Die Bank zahlt kaum Zinsen.",
         "en": "The bank pays hardly any interest."
@@ -22682,7 +22682,7 @@
         "en": "I need my boss's approval for that."
       },
       {
-        "w": "die Zutaten (Pl.)",
+        "w": "die Zutaten (Plural)",
         "t": "The ingredients",
         "de": "Welche Zutaten braucht man für den Kuchen?",
         "en": "What ingredients do you need for the cake?"
@@ -22732,7 +22732,7 @@
         "en": "I wash up after the meal."
       },
       {
-        "w": "achten (auf)",
+        "w": "achten auf",
         "t": "To pay attention (to)",
         "de": "Bitte achten Sie auf Ihr Gepäck.",
         "en": "Please keep an eye on your luggage."
@@ -23772,7 +23772,7 @@
         "en": "The hotel is right in the middle of town."
       },
       {
-        "w": "nachdenken (über)",
+        "w": "nachdenken über",
         "t": "To think (about)",
         "de": "Ich muss darüber nachdenken.",
         "en": "I need to think about it."
@@ -23964,7 +23964,7 @@
         "en": "Don't get so worked up!"
       },
       {
-        "w": "sich beschäftigen (mit)",
+        "w": "sich beschäftigen mit",
         "t": "To deal with / to employ",
         "de": "Die Firma beschäftigt 50 Mitarbeiter.",
         "en": "The company employs 50 staff."
@@ -23988,13 +23988,13 @@
         "en": "I try to eat healthily."
       },
       {
-        "w": "sich fürchten (vor)",
+        "w": "sich fürchten vor",
         "t": "To be afraid (of)",
         "de": "Das Kind fürchtet sich vor dem Hund.",
         "en": "The child is afraid of the dog."
       },
       {
-        "w": "sich gewöhnen (an)",
+        "w": "sich gewöhnen an",
         "t": "To get used (to)",
         "de": "Ich habe mich an das Wetter gewöhnt.",
         "en": "I've got used to the weather."
@@ -24054,7 +24054,7 @@
         "en": "The cat is hiding under the bed."
       },
       {
-        "w": "sich zwingen / zwingen",
+        "w": "sich zwingen oder zwingen",
         "t": "To force (oneself)",
         "de": "Ich zwinge mich, früh aufzustehen.",
         "en": "I force myself to get up early."
@@ -24078,7 +24078,7 @@
         "en": "He isn't stupid, but lazy."
       },
       {
-        "w": "sorgen (für) / sich sorgen (um)",
+        "w": "sorgen für oder sich sorgen um",
         "t": "To take care of / to worry about",
         "de": "Sie sorgt für ihre Familie.",
         "en": "She takes care of her family."
@@ -24096,7 +24096,7 @@
         "en": "I sense that something is not right."
       },
       {
-        "w": "stammen (aus)",
+        "w": "stammen aus",
         "t": "To come from",
         "de": "Meine Familie stammt aus Polen.",
         "en": "My family comes from Poland."
@@ -24408,7 +24408,7 @@
         "en": "Can you forgive me?"
       },
       {
-        "w": "verzichten (auf)",
+        "w": "verzichten auf",
         "t": "To do without / to give up",
         "de": "Ich verzichte auf Zucker.",
         "en": "I do without sugar."
@@ -24426,7 +24426,7 @@
         "en": "Read the text out loud!"
       },
       {
-        "w": "warnen (vor)",
+        "w": "warnen vor",
         "t": "To warn (about)",
         "de": "Die Polizei warnt vor Glatteis.",
         "en": "The police are warning about black ice."
@@ -24542,7 +24542,7 @@
         "en": "The path now goes downhill."
       },
       {
-        "w": "aller- (z. B. allerbeste, allerletzte)",
+        "w": "aller- (zum Beispiel allerbeste, allerletzte)",
         "t": "Very (superlative intensifier)",
         "de": "Das ist die allerletzte Chance.",
         "en": "This is the very last chance."
@@ -24680,7 +24680,7 @@
         "en": "Please let me know when you arrive."
       },
       {
-        "w": "besondere / besonderer / besonderes",
+        "w": "besondere, besonderer oder besonderes",
         "t": "Special / particular",
         "de": "Heute ist ein besonderer Tag.",
         "en": "Today is a special day."
@@ -24698,7 +24698,7 @@
         "en": "Before I sleep, I brush my teeth."
       },
       {
-        "w": "Bio- (z. B. das Biogemüse)",
+        "w": "Bio- (zum Beispiel das Biogemüse)",
         "t": "Organic",
         "de": "Wir kaufen nur Biogemüse.",
         "en": "We only buy organic vegetables."
@@ -24758,7 +24758,7 @@
         "en": "The phone rings constantly."
       },
       {
-        "w": "derselbe / dieselbe / dasselbe",
+        "w": "derselbe, dieselbe oder dasselbe",
         "t": "The same",
         "de": "Wir haben dasselbe Handy.",
         "en": "We have the same phone."
@@ -24776,7 +24776,7 @@
         "en": "This time they added a lock."
       },
       {
-        "w": "Doppel- (z. B. das Doppelbett)",
+        "w": "Doppel- (zum Beispiel das Doppelbett)",
         "t": "Double",
         "de": "Das Zimmer hat ein Doppelbett.",
         "en": "The room has a double bed."
@@ -24866,7 +24866,7 @@
         "en": "You feel lonely in a new city."
       },
       {
-        "w": "einzige / einziger / einziges",
+        "w": "einzige, einziger oder einziges",
         "t": "Only / single",
         "de": "Er ist der einzige Arzt im Dorf.",
         "en": "He is the only doctor in the village."
@@ -24884,7 +24884,7 @@
         "en": "I have an electric toothbrush."
       },
       {
-        "w": "Elektro- (z. B. das Elektroauto)",
+        "w": "Elektro- (zum Beispiel das Elektroauto)",
         "t": "Electric",
         "de": "Er fährt ein Elektroauto.",
         "en": "He drives an electric car."
@@ -25094,7 +25094,7 @@
         "en": "The costs are low."
       },
       {
-        "w": "gesamt / Gesamt-",
+        "w": "gesamt oder Gesamt- (zum Beispiel die Gesamtzahl)",
         "t": "Total / entire",
         "de": "Die Gesamtkosten betragen 500 Euro.",
         "en": "The total cost is 500 euros."
@@ -25178,13 +25178,13 @@
         "en": "After the party we're going home."
       },
       {
-        "w": "herunter- / runter-",
+        "w": "herunter- oder runter- (zum Beispiel herunterladen)",
         "t": "Down (towards the speaker)",
         "de": "Komm bitte herunter!",
         "en": "Please come down!"
       },
       {
-        "w": "heutige / heutiger / heutiges",
+        "w": "heutige, heutiger oder heutiges",
         "t": "Today's / present-day",
         "de": "In der heutigen Zeit hat jeder ein Handy.",
         "en": "Nowadays everyone has a mobile."
@@ -25244,13 +25244,13 @@
         "en": "In summer we eat outdoors."
       },
       {
-        "w": "in Pension gehen / in Pension sein",
+        "w": "in Pension gehen oder in Pension sein",
         "t": "To retire / to be retired (civil servants)",
         "de": "Der Lehrer geht nächstes Jahr in Pension.",
         "en": "The teacher retires next year."
       },
       {
-        "w": "in Rente gehen / in Rente sein",
+        "w": "in Rente gehen oder in Rente sein",
         "t": "To retire / to be retired",
         "de": "Meine Mutter geht nächstes Jahr in Rente.",
         "en": "My mother is retiring next year."
@@ -25268,7 +25268,7 @@
         "en": "The price includes breakfast."
       },
       {
-        "w": "innere / innerer / inneres",
+        "w": "innere, innerer oder inneres",
         "t": "Inner / internal",
         "de": "Die innere Tür ist abgeschlossen.",
         "en": "The inner door is locked."
@@ -25304,7 +25304,7 @@
         "en": "Intercultural communication can be learned."
       },
       {
-        "w": "irgend- / irgendein",
+        "w": "irgend- oder irgendein (zum Beispiel irgendwo)",
         "t": "Some / any",
         "de": "Hast du irgendeine Idee?",
         "en": "Do you have any idea?"
@@ -25388,7 +25388,7 @@
         "en": "The answer is correct."
       },
       {
-        "w": "Kriminal- (z. B. die Kriminalpolizei)",
+        "w": "Kriminal- (zum Beispiel die Kriminalpolizei)",
         "t": "Criminal (police, novel)",
         "de": "Die Kriminalpolizei sucht den Täter.",
         "en": "The criminal police are looking for the culprit."
@@ -25466,7 +25466,7 @@
         "en": "The difference is minimal."
       },
       {
-        "w": "mittlere / mittlerer / mittleres",
+        "w": "mittlere, mittlerer oder mittleres",
         "t": "Middle / medium",
         "de": "Ich nehme die mittlere Größe.",
         "en": "I'll take the medium size."
@@ -25534,7 +25534,7 @@
         "en": "See you later."
       },
       {
-        "w": "nah / nahe",
+        "w": "nah oder nahe",
         "t": "Near / close",
         "de": "Der Supermarkt ist ganz nah.",
         "en": "The supermarket is very close."
@@ -25624,7 +25624,7 @@
         "en": "Do you know whether he's coming?"
       },
       {
-        "w": "obere / oberer / oberes",
+        "w": "obere, oberer oder oberes",
         "t": "Upper / top",
         "de": "Die Gläser stehen im oberen Fach.",
         "en": "The glasses are on the top shelf."
@@ -25642,7 +25642,7 @@
         "en": "That's not official yet."
       },
       {
-        "w": "Öko- / ökologisch",
+        "w": "Öko- oder ökologisch (zum Beispiel der Ökostrom)",
         "t": "Eco- / ecological",
         "de": "Wir kaufen ökologische Produkte.",
         "en": "We buy ecological products."
@@ -25678,7 +25678,7 @@
         "en": "That was a very embarrassing situation."
       },
       {
-        "w": "pensioniert werden / pensioniert sein",
+        "w": "pensioniert werden oder pensioniert sein",
         "t": "To be pensioned off / to be retired",
         "de": "Mein Vater ist seit einem Jahr pensioniert.",
         "en": "My father has been retired for a year."
@@ -25732,13 +25732,13 @@
         "en": "The car is standing across the road."
       },
       {
-        "w": "rauf / rauf-",
+        "w": "rauf oder rauf- (zum Beispiel raufkommen)",
         "t": "Up (informal)",
         "de": "Komm rauf, wir sind im zweiten Stock!",
         "en": "Come up, we're on the second floor!"
       },
       {
-        "w": "raus / raus-",
+        "w": "raus oder raus- (zum Beispiel rausgehen)",
         "t": "Out (informal)",
         "de": "Raus hier!",
         "en": "Get out of here!"
@@ -25804,7 +25804,7 @@
         "en": "I'm full."
       },
       {
-        "w": "schick / chic",
+        "w": "schick oder chic",
         "t": "Smart / stylish",
         "de": "Du siehst heute sehr schick aus.",
         "en": "You look very smart today."
@@ -25828,7 +25828,7 @@
         "en": "What do I owe you?"
       },
       {
-        "w": "Schwieger- (z. B. die Schwiegermutter)",
+        "w": "Schwieger- (zum Beispiel die Schwiegermutter)",
         "t": "In-law",
         "de": "Meine Schwiegermutter kommt zu Besuch.",
         "en": "My mother-in-law is coming to visit."
@@ -25840,7 +25840,7 @@
         "en": "Since we moved, I've been cycling."
       },
       {
-        "w": "selbe / selber / selbes (z. B. am selben Tag)",
+        "w": "selbe, selber oder selbes (zum Beispiel am selben Tag)",
         "t": "Same",
         "de": "Wir sind am selben Tag geboren.",
         "en": "We were born on the same day."
@@ -25900,7 +25900,7 @@
         "en": "The programme is very sensible."
       },
       {
-        "w": "so viel / so viel wie",
+        "w": "so viel oder so viel wie",
         "t": "As much (as)",
         "de": "Iss so viel, wie du willst.",
         "en": "Eat as much as you like."
@@ -25912,7 +25912,7 @@
         "en": "I'll call as soon as I'm home."
       },
       {
-        "w": "sogenannte / sogenannter / sogenanntes",
+        "w": "sogenannte, sogenannter oder sogenanntes",
         "t": "So-called",
         "de": "Das ist der sogenannte Feierabendverkehr.",
         "en": "That's the so-called rush-hour traffic."
@@ -25924,7 +25924,7 @@
         "en": "As long as it's raining, we're staying inside."
       },
       {
-        "w": "solche / solcher / solches",
+        "w": "solche, solcher oder solches",
         "t": "Such",
         "de": "Solche Schuhe trage ich nicht.",
         "en": "I don't wear shoes like that."
@@ -25966,13 +25966,13 @@
         "en": "I'll be home by eight at the latest."
       },
       {
-        "w": "Speise- / -speise (z. B. die Speisekarte, die Nachspeise)",
+        "w": "Speise- oder -speise (zum Beispiel die Speisekarte, die Nachspeise)",
         "t": "Food / dish (in compounds)",
         "de": "Bringen Sie mir bitte die Speisekarte.",
         "en": "Please bring me the menu."
       },
       {
-        "w": "Spezial- (z. B. das Spezialangebot)",
+        "w": "Spezial- (zum Beispiel das Spezialangebot)",
         "t": "Special",
         "de": "Heute gibt es ein Spezialangebot.",
         "en": "There's a special offer today."
@@ -26302,7 +26302,7 @@
         "en": "Many thanks in advance!"
       },
       {
-        "w": "vordere / vorderer / vorderes",
+        "w": "vordere, vorderer oder vorderes",
         "t": "Front",
         "de": "Wir sitzen in der vorderen Reihe.",
         "en": "We're sitting in the front row."
@@ -26338,7 +26338,7 @@
         "en": "He doesn't drink coffee or tea."
       },
       {
-        "w": "-weise (z. B. glücklicherweise)",
+        "w": "-weise (zum Beispiel glücklicherweise)",
         "t": "-ly (adverb ending)",
         "de": "Glücklicherweise ist nichts passiert.",
         "en": "Fortunately nothing happened."

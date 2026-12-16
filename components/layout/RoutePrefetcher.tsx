@@ -7,6 +7,7 @@
 
 import { useEffect } from 'react';
 import { useRouter } from 'next/navigation';
+import { VOCAB_URL } from '@/lib/dataUrls';
 
 const ROUTES = [
   '/home', '/fortschritt', '/favoriten', '/notizen',
@@ -31,7 +32,7 @@ export function RoutePrefetcher() {
     };
 
     const start = () => {
-      fetch('/data/vocab.json').catch(() => { /* warm the SW cache */ });
+      fetch(VOCAB_URL).catch(() => { /* warm the SW cache */ });
       tick();
     };
 

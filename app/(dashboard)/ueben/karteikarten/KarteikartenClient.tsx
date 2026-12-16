@@ -7,6 +7,9 @@ import { useGame } from '@/context/GamificationContext';
 import { isDue } from '@/lib/gamification';
 import { clsx } from 'clsx';
 import { warmUpVoices, speakDE } from '@/lib/cloudVoice';
+import { getRate } from '@/lib/speechRates';
+import { VOCAB_URL } from '@/lib/dataUrls';
+import { SpeedControl } from '@/components/vocab/SpeedControl';
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
 type LevelFilter = 'ALL' | Level;
@@ -39,7 +42,7 @@ function shuffle<T>(arr: T[]): T[] {
 }
 
 function speak(text: string, _lang: string) {
-  speakDE(text, 0.9);
+  speakDE(text, getRate('deWord'));
 }
 
 export function KarteikartenClient() {
@@ -68,7 +71,7 @@ export function KarteikartenClient() {
 
   // Load data
   useEffect(() => {
-    fetch('/data/vocab.json')
+    fetch(VOCAB_URL)
       .then(r => r.json())
       .then((data: VocabCategory[]) => {
         const flat: FlatEntry[] = [];
@@ -247,6 +250,7 @@ export function KarteikartenClient() {
         >
           🔀 Mischen
         </button>
+        <SpeedControl />
       </div>
 
       {/* Progress bar */}

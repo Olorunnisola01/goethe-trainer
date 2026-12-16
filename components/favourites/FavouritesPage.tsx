@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { FavouriteItem } from '@/types';
 import { Button } from '@/components/ui/Button';
 import { speakDE, speakEN } from '@/lib/germanVoice';
+import { getRate } from '@/lib/speechRates';
 import { Card } from '@/components/ui/Card';
 import { clsx } from 'clsx';
 
@@ -21,8 +22,8 @@ export function FavouritesPage({ favs, onRemove, onClear }: FavouritesPageProps)
   const [flipped, setFlip]  = useState(false);
 
   const speak = (text: string, lang: 'de' | 'en') => {
-    if (lang === 'en') speakEN(text, 0.9);
-    else               speakDE(text, 0.9);
+    if (lang === 'en') speakEN(text, getRate('enWord'));
+    else               speakDE(text, getRate('deWord'));
   };
 
   const current = favs[Math.min(idx, favs.length - 1)];
