@@ -56,7 +56,7 @@ function ActivityChart({ days }: { days: { date: string; exercises: number; corr
 }
 
 export function FortschrittClient() {
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { progress, overall } = useProgress(user?.uid ?? null);
   const { state, ready } = useGame();
 
@@ -134,7 +134,7 @@ export function FortschrittClient() {
         {/* Settings */}
         <SettingsPanel />
 
-        {!user && (
+        {!user && !authLoading && (
           <p className="mt-6 text-sm text-center" style={{ color: 'var(--muted)' }}>Melde dich an, um deinen Fortschritt dauerhaft auf allen Geräten zu speichern.</p>
         )}
         {!ready && null}

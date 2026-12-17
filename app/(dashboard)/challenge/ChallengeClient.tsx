@@ -17,7 +17,7 @@ import { getChallenge, addChallengeResult, Challenge } from '@/lib/challenge';
 export function ChallengeClient() {
   const search = useSearchParams();
   const id = String(search.get('id') ?? '');
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { record } = useGame();
 
   const [ch, setCh] = useState<Challenge | null>(null);
@@ -32,14 +32,14 @@ export function ChallengeClient() {
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
-    if (!user) { setLoading(false); return; }
+    if (!user) { if (!authLoading) setLoading(false); return; }
     if (!id) { setError('Kein Herausforderungs-Code gefunden.'); setLoading(false); return; }
     let cancelled = false;
     getChallenge(id)
       .then(c => { if (!cancelled) { if (c) setCh(c); else setError('Diese Herausforderung wurde nicht gefunden.'); setLoading(false); } })
       .catch(() => { if (!cancelled) { setError('Konnte die Herausforderung nicht laden.'); setLoading(false); } });
     return () => { cancelled = true; };
-  }, [id, user]);
+  }, [id, user, authLoading]);
 
   const cur = ch?.questions[qIdx];
 
@@ -68,7 +68,7 @@ export function ChallengeClient() {
   useEffect(() => { if (finished) submit(); }, [finished, submit]);
 
   /* ── States ── */
-  if (!user) {
+  if (!user && !authLoading) {
     return (
       <>
         <Topbar title="Quiz-Duell" />

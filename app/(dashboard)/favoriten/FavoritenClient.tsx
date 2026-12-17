@@ -6,10 +6,12 @@ import { FavouritesPage } from '@/components/favourites/FavouritesPage';
 import { Topbar } from '@/components/layout/Topbar';
 
 export function FavoritenClient() {
-  const { user } = useAuth();
+  const { user, loading: authLoading } = useAuth();
   const { favs, remove, clear } = useFavourites(user?.uid ?? null);
 
   if (!user) {
+    // Still restoring the session: show the empty page, not the sign-in prompt
+    if (authLoading) return <Topbar title="Meine Favoriten" />;
     return (
       <>
         <Topbar title="Meine Favoriten" />

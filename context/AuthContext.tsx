@@ -1,6 +1,6 @@
 'use client';
 
-import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react';
+import React, { createContext, useContext, useEffect, useLayoutEffect, useState, ReactNode } from 'react';
 import { Capacitor } from '@capacitor/core';
 import { FirebaseAuthentication } from '@capacitor-firebase/authentication';
 import {
@@ -16,9 +16,25 @@ import {
 } from 'firebase/auth';
 import { auth } from '@/lib/firebase';
 
+/** Display fields of the last signed-in user, kept on this device. While Firebase
+    is still restoring the session after a reload, the UI shows this profile
+    instead of a sign-in button or an empty placeholder. */
+export interface CachedProfile {
+  displayName: string | null;
+  email: string | null;
+  photoURL: string | null;
+}
+
+const PROFILE_HINT = 'dl_auth_profile';
+
+/* Read the hint before the first paint on the client, with a server fallback */
+const useIsoLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
+
 interface AuthContextValue {
   user: User | null;
   loading: boolean;
+  /** Profile from the last session on this device; null once Firebase says signed out */
+  cachedProfile: CachedProfile | null;
   signInWithGoogle: () => Promise<void>;
   signInEmail: (email: string, password: string) => Promise<void>;
   registerEmail: (email: string, password: string) => Promise<void>;
@@ -33,11 +49,29 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser]       = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError]     = useState<string | null>(null);
+  const [cachedProfile, setCachedProfile] = useState<CachedProfile | null>(null);
+
+  useIsoLayoutEffect(() => {
+    try {
+      const raw = localStorage.getItem(PROFILE_HINT);
+      if (raw) setCachedProfile(JSON.parse(raw));
+    } catch { /* ignore */ }
+  }, []);
 
   useEffect(() => {
     const unsub = onAuthStateChanged(auth, (u) => {
       setUser(u);
       setLoading(false);
+      try {
+        if (u) {
+          const p: CachedProfile = { displayName: u.displayName, email: u.email, photoURL: u.photoURL };
+          localStorage.setItem(PROFILE_HINT, JSON.stringify(p));
+          setCachedProfile(p);
+        } else {
+          localStorage.removeItem(PROFILE_HINT);
+          setCachedProfile(null);
+        }
+      } catch { /* ignore */ }
     });
     return unsub;
   }, []);
@@ -97,7 +131,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   return (
     <AuthContext.Provider value={{
-      user, loading, signInWithGoogle, signInEmail, registerEmail, signOut,
+      user, loading, cachedProfile, signInWithGoogle, signInEmail, registerEmail, signOut,
       error, clearError: () => setError(null),
     }}>
       {children}
