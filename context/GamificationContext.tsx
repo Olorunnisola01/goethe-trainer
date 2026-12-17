@@ -38,6 +38,9 @@ interface GamificationValue {
 
 const Ctx = createContext<GamificationValue | null>(null);
 const LS = (uid: string) => `dlgame_${uid}`;
+/** Vocab practice (quiz, flashcards, quick review, challenges): XP still counts,
+    but no "+N XP" pop-up after every answer. */
+const QUIET_XP: ActivityType[] = ['quiz', 'flash'];
 
 export function GamificationProvider({ children }: { children: ReactNode }) {
   const { user } = useAuth();
@@ -112,7 +115,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
       const { state: next, newAchievements, xpGained, goalJustHit } = recordActivity(prev, opts);
       // Toasts (after render, to avoid setState-in-render)
       queueMicrotask(() => {
-        pushToast({ kind: 'xp', icon: '✨', title: `+${xpGained} XP` });
+        if (!QUIET_XP.includes(opts.type)) pushToast({ kind: 'xp', icon: '✨', title: `+${xpGained} XP` });
         if (goalJustHit) pushToast({ kind: 'goal', icon: '🎯', title: 'Tagesziel erreicht!', sub: `+25 Bonus-XP` });
         const newIdx = rankForXp(next.xp).index;
         if (newIdx > prevRankIdx.current) {
