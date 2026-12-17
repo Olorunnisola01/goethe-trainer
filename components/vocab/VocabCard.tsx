@@ -36,6 +36,19 @@ function wordFontSize(word: string): number {
   return 13;
 }
 
+/** Length of the longest word, which must fit on one line of the card */
+function longestWord(text: string): number {
+  return Math.max(1, ...text.split(/\s+/).map(t => t.length));
+}
+
+/** Words as unbreakable chunks joined by plain spaces: lines break only between words */
+function unbreakableWords(text: string) {
+  return text.split(/\s+/).filter(Boolean).flatMap((t, i) => {
+    const word = <span key={i} className="hw-word">{t}</span>;
+    return i === 0 ? [word] : [' ', word];
+  });
+}
+
 function speak(text: string, kind: 'word' | 'sentence') {
   speakDE(text, getRate(kind === 'word' ? 'deWord' : 'deSentence'));
 }
@@ -99,35 +112,30 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
             const parts = entry.w.split('/').map(p => p.trim());
             const fontSize = Math.min(...parts.map(p => wordFontSize(p)));
             return (
-              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, maxWidth: 'calc(100% - 88px)', textAlign: 'center' }}>
-                {parts.map((part, i) => (
-                  <span key={i} style={{
-                    fontSize: i === 0 ? fontSize : Math.min(fontSize - 2, 13),
-                    lineHeight: 1.25,
-                    wordBreak: 'break-word',
-                    overflowWrap: 'break-word',
-                    hyphens: 'auto',
-                    color: i > 0 ? 'var(--ink2)' : undefined,
-                    userSelect: 'text',
-                  }}>
-                    {i === 0 ? part : `(${part})`}
-                  </span>
-                ))}
+              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, maxWidth: '100%', textAlign: 'center' }}>
+                {parts.map((part, i) => {
+                  const text = i === 0 ? part : `(${part})`;
+                  return (
+                    <span key={i} className="vip-hw" style={{
+                      '--hw-fs': `${i === 0 ? fontSize : Math.min(fontSize - 2, 13)}px`,
+                      '--hw-len': longestWord(text),
+                      color: i > 0 ? 'var(--ink2)' : undefined,
+                      userSelect: 'text',
+                    } as React.CSSProperties}>
+                      {unbreakableWords(text)}
+                    </span>
+                  );
+                })}
               </div>
             );
           })()
         ) : (
-          <span style={{
-            fontSize: wordFontSize(entry.w),
-            lineHeight: 1.25,
-            wordBreak: 'break-word',
-            overflowWrap: 'break-word',
-            hyphens: 'auto',
-            maxWidth: 'calc(100% - 88px)',
-            textAlign: 'center',
+          <span className="vip-hw" style={{
+            '--hw-fs': `${wordFontSize(entry.w)}px`,
+            '--hw-len': longestWord(entry.w),
             userSelect: 'text',
-          }}>
-            {entry.w}
+          } as React.CSSProperties}>
+            {unbreakableWords(entry.w)}
           </span>
         )}
 
@@ -183,7 +191,8 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
             transition: 'background .25s',
             display: 'inline-block',
             alignSelf: 'center',
-          }}
+            '--hw-len': longestWord(entry.w),
+          } as React.CSSProperties}
         >{entry.w.includes('/') ? entry.w.split('/').map((p, i) => i === 0 ? p.trim() : ` (${p.trim()})`).join('') : entry.w}</div>
         <div className="vt" style={{ userSelect: 'text' }}>
           <span style={{

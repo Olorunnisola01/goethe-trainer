@@ -9,6 +9,10 @@ import { warmUpVoices, warmUpEnglishVoice, speakAwait, stopAll } from '@/lib/clo
 import { getRate } from '@/lib/speechRates';
 import { VOCAB_URL } from '@/lib/dataUrls';
 import { SpeedControl } from '@/components/vocab/SpeedControl';
+import {
+  LevelChips, GroupList, describeSelection, selectedLevels, selectionKey,
+  readStoredSelection, storeSelection,
+} from '@/components/vocab/GroupPicker';
 
 const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
 
@@ -28,10 +32,6 @@ interface VocabCategory {
 
 interface Props { level: Level; }
 
-const LEVEL_COLOR: Record<string, string> = {
-  A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed', B2: '#b45309',
-};
-
 export function VocabClient({ level }: Props) {
   const { user } = useAuth();
   const { add, remove, has } = useFavourites(user?.uid ?? null);
@@ -39,7 +39,10 @@ export function VocabClient({ level }: Props) {
   const [allCategories, setAllCategories] = useState<VocabCategory[]>([]);
   const [loading, setLoading]             = useState(true);
   const [search, setSearch]               = useState('');
-  const [activeCat, setActiveCat]         = useState<string>('all');
+  // Selected groups (any level). Starts as every group of this page's level and is
+  // remembered per page, together with the current page, on this device.
+  const [sel, setSel]                     = useState<Set<string>>(new Set());
+  const [hydrated, setHydrated]           = useState(false);
   const [page, setPage]                   = useState(0);
   const [perPage, setPerPage]             = useState(4);
   const [pageInput, setPageInput]         = useState('1');
@@ -82,36 +85,60 @@ export function VocabClient({ level }: Props) {
     warmUpEnglishVoice();  // English for bilingual DE-EN reading
     fetch(VOCAB_URL)
       .then(r => r.json())
-      .then((data: VocabCategory[]) => { setAllCategories(data); setLoading(false); })
+      .then((data: VocabCategory[]) => {
+        setAllCategories(data);
+        // Restore this page's saved groups and page; default: every group of this level
+        const valid = new Set(data.map(c => c.id));
+        const saved = readStoredSelection(`dl_vocab_sel_${level}`);
+        const kept = saved ? saved.filter(id => valid.has(id)) : [];
+        setSel(new Set(saved && (kept.length || saved.length === 0)
+          ? kept
+          : data.filter(c => c.level === level).map(c => c.id)));
+        try {
+          // Saved as the first card's position, so it works for 1 card/page (mobile) and 4 (desktop)
+          const pos = parseInt(localStorage.getItem(`dl_vocab_pos_${level}`) ?? '', 10);
+          const p = pos > 0 ? Math.floor(pos / perPageRef.current) : 0;
+          if (p > 0) { setPage(p); setPageInput(String(p + 1)); }
+        } catch { /* ignore */ }
+        setHydrated(true);
+        setLoading(false);
+      })
       .catch(() => setLoading(false));
-  }, []);
+  }, [level]);
 
-  /* Categories for this level */
-  const categories = useMemo(
-    () => allCategories.filter(c => c.level === level),
-    [allCategories, level]
-  );
+  /* Remember the selection for this level page (the position is saved further down) */
+  useEffect(() => { if (hydrated) storeSelection(`dl_vocab_sel_${level}`, sel); }, [hydrated, sel, level]);
 
-  /* Flat ALL array for this level */
+  const selKey    = useMemo(() => selectionKey(sel), [sel]);
+  const selLabel  = useMemo(() => describeSelection(allCategories, sel), [allCategories, sel]);
+  const selLevels = useMemo(() => selectedLevels(allCategories, sel), [allCategories, sel]);
+  /* Is the selection exactly "every group of this page's level"? */
+  const isDefaultSel = useMemo(() => {
+    const own = allCategories.filter(c => c.level === level);
+    return own.length > 0 && sel.size === own.length && own.every(c => sel.has(c.id));
+  }, [allCategories, sel, level]);
+
+  /* Flat array of the selected groups, in level and group order */
   const flat = useMemo<VocabEntry[]>(() => {
     const out: VocabEntry[] = [];
-    categories.forEach(cat =>
+    allCategories.forEach(cat => {
+      if (!sel.has(cat.id)) return;
       cat.entries.forEach(e =>
         out.push({ ...e, ex: e.ex ?? e.de, exT: e.exT ?? e.en, cat: cat.title, emoji: cat.emoji, level: cat.level })
-      )
-    );
+      );
+    });
     return out;
-  }, [categories]);
+  }, [allCategories, sel]);
 
-  /* Filtered pool — by category chip + search */
+  /* Filtered pool — selected groups + search */
   const pool = useMemo<VocabEntry[]>(() => {
-    let items = activeCat === 'all' ? flat : flat.filter(e => e.cat === activeCat);
+    let items = flat;
     if (search.trim()) {
       const q = search.toLowerCase();
       items = items.filter(e => e.w.toLowerCase().includes(q) || e.t.toLowerCase().includes(q));
     }
     return items;
-  }, [flat, activeCat, search]);
+  }, [flat, search]);
 
   const totalPages = Math.max(1, Math.ceil(pool.length / effectivePerPage));
   const safePage   = Math.min(page, totalPages - 1);
@@ -121,9 +148,13 @@ export function VocabClient({ level }: Props) {
   useEffect(() => { poolRef.current    = pool;             }, [pool]);
   useEffect(() => { perPageRef.current = effectivePerPage; }, [effectivePerPage]);
   useEffect(() => { pageRef.current    = safePage;         }, [safePage]);
+  useEffect(() => {
+    if (!hydrated) return;
+    try { localStorage.setItem(`dl_vocab_pos_${level}`, String(safePage * effectivePerPage)); } catch { /* ignore */ }
+  }, [hydrated, safePage, effectivePerPage, level]);
 
   /* Reset to page 0 when filter changes */
-  const selectCat = (cat: string) => { setActiveCat(cat); setPage(0); setPageInput('1'); };
+  const changeSel = (next: Set<string>) => { setSel(next); setPage(0); setPageInput('1'); };
   const doSearch  = (q: string)   => { setSearch(q); setPage(0); setPageInput('1'); };
 
   const goPage = (delta: number) => {
@@ -187,7 +218,7 @@ export function VocabClient({ level }: Props) {
 
     playlistPaging.current = false;
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [activeCat, search]);
+  }, [selKey, search]);
 
   /** Skip entries that are pure grammatical gender abbreviations like "r/s", "r/e", "e/s" */
   const shouldSkip = (word: string) =>
@@ -472,8 +503,6 @@ export function VocabClient({ level }: Props) {
     stopAll();
   }, [stopPlaylist]); // only stable dependency now; page info comes from refs at runtime
 
-  const lvColor = LEVEL_COLOR[level] ?? '#1d4ed8';
-
   if (loading) {
     return (
       <div style={{ padding: '28px 32px', background: 'var(--bg2)' }}>
@@ -585,7 +614,7 @@ export function VocabClient({ level }: Props) {
   /* ── Shared card grid + pager ── */
   const cardGrid = (
     <>
-      <div ref={gridRef}>
+      <div ref={gridRef} className="vocab-grid-wrap">
         {slice.length > 0 ? (
           <div className="vocab-grid">
             {slice.map((entry, i) => (
@@ -612,8 +641,12 @@ export function VocabClient({ level }: Props) {
             <svg width="38" height="38" viewBox="0 0 38 38" fill="none" stroke="var(--border2)" strokeWidth="1.5">
               <circle cx="16" cy="16" r="11"/><path d="M25 25l11 11"/>
             </svg>
-            <h4 style={{ fontSize: 14, fontWeight: 600, color: 'var(--ink2)', marginTop: 10, marginBottom: 3 }}>Keine Wörter gefunden</h4>
-            <p style={{ fontSize: 12 }}>Anderen Suchbegriff versuchen</p>
+            <h4 style={{ fontSize: 14, fontWeight: 600, color: 'var(--ink2)', marginTop: 10, marginBottom: 3 }}>
+              {sel.size === 0 ? 'Keine Gruppe ausgewählt' : 'Keine Wörter gefunden'}
+            </h4>
+            <p style={{ fontSize: 12 }}>
+              {sel.size === 0 ? 'Wähle unter „Filter“ mindestens eine Gruppe.' : 'Anderen Suchbegriff versuchen'}
+            </p>
           </div>
         )}
       </div>
@@ -654,20 +687,16 @@ export function VocabClient({ level }: Props) {
     </>
   );
 
-  /* Title Case: capitalise first letter of every word */
-  const toTitleCase = (s: string) => s.toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
-  const catLabel = (title: string) => toTitleCase(title.replace(/\s*\(A[12B1]+\)/g, ''));
-
   return (
     <div>
       {/* ── Desktop: sticky top bar — title + word count + playback ── */}
       {!isMobile && (
         <div className="filter-bar" style={{ top: 51 }}>
           <span style={{ fontFamily: 'var(--font-lora, Lora), serif', fontWeight: 700, fontSize: 15, color: 'var(--ink)' }}>
-            Vokabeln {level}
+            Vokabeln {selLevels.length ? selLevels.join(' + ') : level}
           </span>
           <span style={{ fontSize: 11.5, color: 'var(--muted)', marginLeft: 6 }}>
-            {pool.length} Wörter{activeCat !== 'all' ? ` · ${catLabel(activeCat)}` : ''}
+            {pool.length} Wörter{!isDefaultSel ? ` · ${selLabel}` : ''}
           </span>
 
           <button
@@ -701,8 +730,8 @@ export function VocabClient({ level }: Props) {
       {isMobile && (
         <>
           <div className="sec-head">
-            <h3>Vokabeln {level}</h3>
-            <p>{pool.length} Wörter{activeCat !== 'all' ? ` · ${catLabel(activeCat)}` : ''}{search ? ` · "${search}"` : ''}</p>
+            <h3>Vokabeln {selLevels.length ? selLevels.join(' + ') : level}</h3>
+            <p>{pool.length} Wörter{!isDefaultSel ? ` · ${selLabel}` : ''}{search ? ` · "${search}"` : ''}</p>
           </div>
           <MobileFilterDrawer open={filterOpen} onClose={() => setFilterOpen(false)} title="Vokabel-Filter">
             <div style={{ padding: '10px 14px 6px' }}>
@@ -711,18 +740,17 @@ export function VocabClient({ level }: Props) {
                 <input type="search" placeholder="Wort suchen…" value={search} onChange={e => doSearch(e.target.value)} />
               </div>
             </div>
-            <div style={{ padding: '10px 14px 4px', fontSize: 9.5, fontWeight: 600, color: 'var(--muted)', letterSpacing: '.04em' }}>Thema</div>
-            <button className={`gtoc-it${activeCat === 'all' ? ' active' : ''}`} onClick={() => { selectCat('all'); setFilterOpen(false); }}>
-              Alle Themen
-            </button>
-            {categories.map(c => (
-              <button key={c.id}
-                className={`gtoc-it${activeCat === c.title ? ' active' : ''}`}
-                style={{ fontSize: 12 }}
-                onClick={() => { selectCat(activeCat === c.title ? 'all' : c.title); setFilterOpen(false); }}>
-                {catLabel(c.title)}
+            <div style={{ padding: '10px 14px 4px', fontSize: 9.5, fontWeight: 600, color: 'var(--muted)', letterSpacing: '.04em' }}>Niveaus und Gruppen</div>
+            <div style={{ padding: '0 12px 12px' }}>
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
+                <LevelChips groups={allCategories} selected={sel} onChange={changeSel} />
+              </div>
+              <GroupList groups={allCategories} selected={sel} onChange={changeSel} />
+              <button type="button" onClick={() => setFilterOpen(false)}
+                style={{ width: '100%', marginTop: 12, padding: '11px 0', borderRadius: 10, background: 'var(--blue)', color: '#fff', border: 'none', fontSize: 14, fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}>
+                ✓ Fertig · {pool.length} Wörter
               </button>
-            ))}
+            </div>
           </MobileFilterDrawer>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '10px 16px', borderBottom: '1px solid var(--border)', flexWrap: 'wrap' }}>
             <FilterToggleButton onClick={() => setFilterOpen(true)} label="⚙ Filter" />
@@ -744,8 +772,10 @@ export function VocabClient({ level }: Props) {
               <aside className="gram-toc" style={{ width: tocWidth, flexShrink: 0, minWidth: 160, maxWidth: 400 }}>
 
                 {/* Level badge */}
-                <div style={{ padding: '12px 14px 10px', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', gap: 6 }}>
-                  <span className={`lvl lvl-${level.toLowerCase()}`}>{level}</span>
+                <div style={{ padding: '12px 14px 10px', borderBottom: '1px solid var(--border)', display: 'flex', alignItems: 'center', gap: 6, flexWrap: 'wrap' }}>
+                  {(selLevels.length ? selLevels : [level]).map(l => (
+                    <span key={l} className={`lvl lvl-${l.toLowerCase()}`}>{l}</span>
+                  ))}
                   <span style={{ fontSize: 11, color: 'var(--muted)' }}>{pool.length} Wörter</span>
                 </div>
 
@@ -758,30 +788,20 @@ export function VocabClient({ level }: Props) {
                   </div>
                 </div>
 
-                {/* All themes */}
-                <button
-                  className={`gtoc-it${activeCat === 'all' ? ' active' : ''}`}
-                  onClick={() => selectCat('all')}
-                  style={activeCat === 'all' ? { borderLeftColor: lvColor, color: lvColor, background: 'var(--blue-bg)' } : {}}
-                >
-                  📚 Alle Themen
-                </button>
-
-                {/* Category list — emoji + Title Case */}
-                {categories.map(c => {
-                  const label = catLabel(c.title);
-                  const isOn  = activeCat === c.title;
-                  return (
-                    <button key={c.id}
-                      className={`gtoc-it${isOn ? ' active' : ''}`}
-                      onClick={() => selectCat(isOn ? 'all' : c.title)}
-                      style={isOn ? { borderLeftColor: lvColor, color: lvColor, background: 'var(--blue-bg)' } : {}}
-                      title={label}
-                    >
-                      {c.emoji} {label}
+                {/* Levels + groups: tick any groups from any levels */}
+                <div style={{ padding: '10px 10px 4px', display: 'flex', gap: 5, flexWrap: 'wrap' }}>
+                  <LevelChips groups={allCategories} selected={sel} onChange={changeSel} />
+                  {!isDefaultSel && (
+                    <button type="button" className="chip"
+                      onClick={() => changeSel(new Set(allCategories.filter(c => c.level === level).map(c => c.id)))}
+                      title={`Zurück zu allen Gruppen von ${level}`}>
+                      ↺ Nur {level}
                     </button>
-                  );
-                })}
+                  )}
+                </div>
+                <div style={{ padding: '6px 8px 12px' }}>
+                  <GroupList groups={allCategories} selected={sel} onChange={changeSel} />
+                </div>
               </aside>
 
               {/* Drag handle */}

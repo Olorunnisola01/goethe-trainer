@@ -34,15 +34,19 @@ function computeGrade(overall: number): Grade {
   return '—';
 }
 
-export function useProgress(uid: string | null) {
+export function useProgress(userId: string | null) {
+  // Signed out, practice still counts: it is kept under a device-local "guest"
+  // record (the same way the XP/streak state in GamificationContext works).
+  const uid = userId ?? 'guest';
   const [progress, setProgress] = useState<UserProgress>(EMPTY_PROGRESS());
 
   useEffect(() => {
-    if (!uid) { setProgress(EMPTY_PROGRESS()); return; }
+    let next = EMPTY_PROGRESS();
     try {
       const raw = localStorage.getItem(storageKey(uid));
-      if (raw) setProgress({ ...EMPTY_PROGRESS(), ...JSON.parse(raw) });
+      if (raw) next = { ...EMPTY_PROGRESS(), ...JSON.parse(raw) };
     } catch { /* ignore */ }
+    setProgress(next);
   }, [uid]);
 
   const save = useCallback((next: UserProgress) => {

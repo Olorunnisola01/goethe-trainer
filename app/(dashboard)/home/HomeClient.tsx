@@ -24,7 +24,7 @@ const levelDesc: Record<string, string> = {
 
 const featureCards = [
   { href: '/ueben/karteikarten', icon: '🃏', titleKey: 'home.feat.flashcards', descKey: 'home.feat.flashcards.d', protected: true },
-  { href: '/ueben/quiz',         icon: '🎯', titleKey: 'home.feat.quiz', descKey: 'home.feat.quiz.d', protected: true },
+  { href: '/ueben/quiz',         icon: '🎯', titleKey: 'home.feat.quiz', descKey: 'home.feat.quiz.d' },
   { href: '/ueben/schreiben',    icon: '✍️', titleKey: 'home.feat.writing', descKey: 'home.feat.writing.d', protected: true, badge: '200' },
   { href: '/ueben/lesen',        icon: '📖', titleKey: 'home.feat.reading', descKey: 'home.feat.reading.d', protected: true, badge: '12' },
   { href: '/pruefungsinfo',      icon: '📋', titleKey: 'home.feat.exam', descKey: 'home.feat.exam.d' },
@@ -80,7 +80,6 @@ export function HomeClient() {
                 </div>
                 <div className="font-semibold text-sm mb-1">{t(labelKey)}</div>
                 <div className="text-xs opacity-75 leading-relaxed">{levelDesc[level]}</div>
-                {!user && !authLoading && <div className="mt-2 text-xs opacity-50">{t('common.signInRequired')}</div>}
               </Link>
             ))}
           </div>

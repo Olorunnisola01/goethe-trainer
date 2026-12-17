@@ -1,6 +1,6 @@
 'use client';
 
-import { useState, useEffect, useMemo, useCallback } from 'react';
+import { useState, useEffect, useMemo, useCallback, useRef } from 'react';
 import { useAuth } from '@/context/AuthContext';
 import { useProgress } from '@/hooks/useProgress';
 import { useGame } from '@/context/GamificationContext';
@@ -11,22 +11,45 @@ import { VOCAB_URL } from '@/lib/dataUrls';
 import { shareScoreCard } from '@/lib/shareCard';
 import { createChallenge, challengeUrl } from '@/lib/challenge';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
-
-type Level = 'A1' | 'A2' | 'B1' | 'B2';
-type LevelFilter = 'ALL' | Level;
+import {
+  Level, LEVEL_COLOR, LevelChips, GroupList,
+  describeSelection, selectedLevels, selectionKey, groupLabel,
+} from '@/components/vocab/GroupPicker';
 
 interface VocabEntry { w: string; t: string; }
 interface VocabCategory { id: string; emoji: string; title: string; level: Level; entries: VocabEntry[]; }
 
-/* Consistent Title Case helper (matches VocabClient) */
-const toTitleCase = (s: string) => s.toLowerCase().replace(/\b\w/g, c => c.toUpperCase());
-const catLabel = (title: string) => toTitleCase(title.replace(/\s*\(A[12B1]+\)/g, ''));
-
 interface Question { word: string; correct: string; options: string[]; catTitle: string; catEmoji: string; level: Level; }
+interface Answer { word: string; correct: string; chosen: string; level: Level; }
 
-const LEVEL_COLOR: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed' };
-const LEVEL_BG:    Record<string, string> = { A1: '#f0fdf4', A2: '#eff6ff', B1: '#faf5ff' };
-const LEVEL_BD:    Record<string, string> = { A1: '#bbf7d0', A2: '#bfdbfe', B1: '#e9d5ff' };
+/* One quiz run. Saved on the device after every step, so a reload, another page,
+   or signing out never loses it: the quiz picks up at the same question. */
+interface Run {
+  selKey: string;          // selection the run was built from
+  label: string;           // its human label (for share / challenge)
+  questions: Question[];
+  qIdx: number;
+  selected: string | null; // answer picked for the current question
+  score: number;
+  history: Answer[];
+  finished: boolean;
+}
+
+interface SavedQuiz {
+  sel: string[];
+  quizLength: '10' | 'all';
+  adaptive: boolean;
+  view: 'setup' | 'quiz';
+  run: Run | null;
+  /** Words already answered per selection: the next quiz continues with the rest */
+  asked: Record<string, string[]>;
+}
+
+const SAVE_KEY = 'dl_vquiz_v1';
+const MAX_ROUNDS = 6;   // remember the round progress of this many selections
+
+const LEVEL_BG: Record<Level, string> = { A1: '#f0fdf4', A2: '#eff6ff', B1: '#faf5ff', B2: '#fffbeb' };
+const LEVEL_BD: Record<Level, string> = { A1: '#bbf7d0', A2: '#bfdbfe', B1: '#e9d5ff', B2: '#fde68a' };
 
 function shuffle<T>(arr: T[]): T[] {
   const a = [...arr];
@@ -40,38 +63,54 @@ function shuffle<T>(arr: T[]): T[] {
 interface FlatEntry extends VocabEntry { level: Level; catId: string; catTitle: string; catEmoji: string; }
 interface WeakMap { [de: string]: { misses: number; hits: number } }
 
-/* Turn a chosen entry into a question with 3 distractors drawn from the pool. */
+/* Turn a chosen entry into a question with 3 different distractors drawn from the pool.
+   Random sampling keeps "all words" quizzes over several levels fast; small or
+   repetitive pools fall back to a full scan. */
 function toQuestion(entry: FlatEntry, pool: FlatEntry[]): Question | null {
-  const distractors = shuffle(pool.filter(e => e.t !== entry.t)).slice(0, 3).map(e => e.t);
-  if (distractors.length < 3) return null;
+  const picks = new Set<string>();
+  for (let tries = 0; picks.size < 3 && tries < 60; tries++) {
+    const t = pool[Math.floor(Math.random() * pool.length)].t;
+    if (t !== entry.t) picks.add(t);
+  }
+  if (picks.size < 3) {
+    for (const e of shuffle(pool)) {
+      if (picks.size >= 3) break;
+      if (e.t !== entry.t) picks.add(e.t);
+    }
+  }
+  if (picks.size < 3) return null;
   return {
     word: entry.w,
     correct: entry.t,
-    options: shuffle([entry.t, ...distractors]),
+    options: shuffle([entry.t, ...picks]),
     catTitle: entry.catTitle,
     catEmoji: entry.catEmoji,
     level: entry.level,
   };
 }
 
-function buildQuestions(pool: FlatEntry[], count: number): Question[] {
+/* Questions for `count` of the candidate words; distractors come from the whole selection. */
+function buildQuestions(candidates: FlatEntry[], pool: FlatEntry[], count: number): Question[] {
   if (pool.length < 4) return [];
-  return shuffle(pool).slice(0, count).map(e => toQuestion(e, pool)).filter(Boolean) as Question[];
+  return shuffle(candidates).slice(0, count).map(e => toQuestion(e, pool)).filter(Boolean) as Question[];
 }
 
 /* Adaptive selection: seed ~40% of the set with the learner's weakest words
-   (most net-misses first) that appear in the pool, then fill the rest evenly
-   across the levels present so multi-level sessions stay balanced. */
-function buildQuestionsAdaptive(pool: FlatEntry[], count: number, weak: WeakMap): Question[] {
+   (most net-misses first) from the whole selection, then fill the rest evenly
+   across the levels present from the words not yet practised in this round. */
+function buildQuestionsAdaptive(candidates: FlatEntry[], pool: FlatEntry[], count: number, weak: WeakMap): Question[] {
   if (pool.length < 4) return [];
   const net = (w: string) => (weak[w] ? weak[w].misses - weak[w].hits : -Infinity);
-  const weakEntries = pool.filter(e => weak[e.w] && weak[e.w].misses > 0).sort((a, b) => net(b.w) - net(a.w));
+  const seen = new Set<string>();
+  const weakEntries = pool
+    .filter(e => weak[e.w] && weak[e.w].misses > 0 && !seen.has(e.w) && seen.add(e.w))
+    .sort((a, b) => net(b.w) - net(a.w));
   const seed = weakEntries.slice(0, Math.min(weakEntries.length, Math.ceil(count * 0.4)));
   const seedKeys = new Set(seed.map(e => e.w));
 
   // Balanced round-robin fill across levels.
   const byLevel: Record<string, FlatEntry[]> = {};
-  shuffle(pool.filter(e => !seedKeys.has(e.w))).forEach(e => { (byLevel[e.level] ??= []).push(e); });
+  shuffle(candidates.filter(e => !seedKeys.has(e.w))).forEach(e => { (byLevel[e.level] ??= []).push(e); });
   const levels = Object.keys(byLevel);
   const fill: FlatEntry[] = [];
   let i = 0;
@@ -84,54 +123,37 @@ function buildQuestionsAdaptive(pool: FlatEntry[], count: number, weak: WeakMap)
   return shuffle([...seed, ...fill]).slice(0, count).map(e => toQuestion(e, pool)).filter(Boolean) as Question[];
 }
 
-function speak(text: string, _lang = 'de-DE') {
-  speakDE(text, getRate('deWord'));
+/* Record a practised word for a selection, keeping only the most recent selections */
+function addAsked(prev: Record<string, string[]>, key: string, word: string): Record<string, string[]> {
+  const list = prev[key] ?? [];
+  if (list.includes(word)) return prev;
+  const next: Record<string, string[]> = {};
+  Object.keys(prev).filter(k => k !== key).slice(-(MAX_ROUNDS - 1)).forEach(k => { next[k] = prev[k]; });
+  next[key] = [...list, word];
+  return next;
 }
 
-/* ── Sidebar item — top-level so React component identity is stable ── */
-function VQSidebarItem({
-  id, emoji, title, level, count, isAll, selectedCat, onSelect,
-}: {
-  id: string; emoji: string; title: string; level?: Level;
-  count: number; isAll?: boolean;
-  selectedCat: string;
-  onSelect: (id: string) => void;
-}) {
-  const active = selectedCat === id;
-  return (
-    <button
-      type="button"
-      onClick={() => onSelect(id)}
-      style={{
-        display: 'flex', alignItems: 'center', gap: 9,
-        width: '100%', padding: '9px 12px', borderRadius: 8,
-        border: 'none', cursor: 'pointer', fontFamily: 'inherit',
-        textAlign: 'left', transition: 'all .13s', marginBottom: 3,
-        background: active ? 'var(--blue)' : 'transparent',
-        color: active ? '#fff' : 'var(--ink2)',
-      }}
-    >
-      <span style={{ fontSize: 16, flexShrink: 0 }}>{emoji}</span>
-      <div style={{ flex: 1, minWidth: 0 }}>
-        <div style={{
-          fontSize: 12.5, fontWeight: active ? 700 : 500,
-          whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis',
-          color: active ? '#fff' : 'var(--ink)',
-        }}>{title}</div>
-        <div style={{ fontSize: 10.5, color: active ? 'rgba(255,255,255,.65)' : 'var(--muted)', marginTop: 1 }}>
-          {count} Wörter
-        </div>
-      </div>
-      {!isAll && level && (
-        <span style={{
-          fontSize: 9, fontWeight: 700, padding: '2px 5px', borderRadius: 100, flexShrink: 0,
-          background: active ? 'rgba(255,255,255,.22)' : LEVEL_BG[level],
-          color: active ? '#fff' : LEVEL_COLOR[level],
-          border: `1px solid ${active ? 'rgba(255,255,255,.3)' : LEVEL_BD[level]}`,
-        }}>{level}</span>
-      )}
-    </button>
-  );
+function readSaved(): SavedQuiz | null {
+  try {
+    const raw = localStorage.getItem(SAVE_KEY);
+    if (!raw) return null;
+    const s = JSON.parse(raw) as Partial<SavedQuiz>;
+    const run = s.run;
+    const runOk = !!run && Array.isArray(run.questions) && run.questions.length > 0
+      && typeof run.qIdx === 'number' && Array.isArray(run.history);
+    return {
+      sel: Array.isArray(s.sel) ? s.sel.filter((x): x is string => typeof x === 'string') : [],
+      quizLength: s.quizLength === 'all' ? 'all' : '10',
+      adaptive: s.adaptive !== false,
+      view: s.view === 'quiz' ? 'quiz' : 'setup',
+      run: runOk ? { ...run, qIdx: Math.max(0, Math.min(run.qIdx, run.questions.length - 1)) } : null,
+      asked: s.asked && typeof s.asked === 'object' ? s.asked : {},
+    };
+  } catch { return null; }
+}
+
+function speak(text: string) {
+  speakDE(text, getRate('deWord'));
 }
 
 export function QuizClient() {
@@ -143,106 +165,145 @@ export function QuizClient() {
 
   const [allCategories, setAllCategories] = useState<VocabCategory[]>([]);
   const [loading, setLoading] = useState(true);
-  const [levelFilter, setLevelFilter] = useState<LevelFilter>('ALL');
-  const [selectedCat, setSelectedCat] = useState<string>('ALL');
+  const [hydrated, setHydrated] = useState(false);       // saved state restored → start saving
+  const [sel, setSel] = useState<Set<string>>(new Set()); // selected group ids (any levels)
 
-  const [questions, setQuestions]     = useState<Question[]>([]);
-  const [qIdx, setQIdx]               = useState(0);
-  const [selected, setSelected]       = useState<string | null>(null);
-  const [score, setScore]             = useState(0);
-  const [finished, setFinished]       = useState(false);
-  const [history, setHistory]         = useState<{ word: string; correct: string; chosen: string; level: Level }[]>([]);
-  const [quizStarted, setQuizStarted] = useState(false);
-  const [canAdvance, setCanAdvance]   = useState(false);
+  const [run, setRun]               = useState<Run | null>(null);
+  const [view, setView]             = useState<'setup' | 'quiz'>('setup');
+  const [asked, setAsked]           = useState<Record<string, string[]>>({});
   const [challengeBusy, setChallengeBusy] = useState(false);
   const [challengeLink, setChallengeLink] = useState('');
-  const [quizLength, setQuizLength]   = useState<'10' | 'all'>('10');  // 10 questions vs. whole section
-  const [adaptive, setAdaptive]       = useState(true);                // adaptive selection (multi-level)
+  const [quizLength, setQuizLength] = useState<'10' | 'all'>('10');  // 10 questions vs. all remaining words
+  const [adaptive, setAdaptive]     = useState(true);                // adaptive selection (multi-level)
+  const skipSpeak = useRef(false);  // don't read the word aloud when a saved quiz is restored on page load
 
   useEffect(() => { warmUpVoices(); }, []);
 
+  /* Load the words, then restore the saved selection and quiz run */
   useEffect(() => {
     fetch(VOCAB_URL)
       .then(r => r.json())
-      .then((data: VocabCategory[]) => { setAllCategories(data); setLoading(false); })
+      .then((data: VocabCategory[]) => {
+        setAllCategories(data);
+        const saved = readSaved();
+        const valid = new Set(data.map(c => c.id));
+        const kept = saved ? saved.sel.filter(id => valid.has(id)) : [];
+        // First visit (or the saved groups no longer exist): every group of every level
+        setSel(new Set(saved && (kept.length || saved.sel.length === 0) ? kept : data.map(c => c.id)));
+        if (saved) {
+          setQuizLength(saved.quizLength);
+          setAdaptive(saved.adaptive);
+          setAsked(saved.asked);
+          if (saved.run) {
+            setRun(saved.run);
+            if (saved.view === 'quiz') { skipSpeak.current = true; setView('quiz'); }
+          }
+        }
+        setHydrated(true);
+        setLoading(false);
+      })
       .catch(() => setLoading(false));
   }, []);
 
-  const levelCats = useMemo(
-    () => levelFilter === 'ALL' ? allCategories : allCategories.filter(c => c.level === levelFilter),
-    [allCategories, levelFilter]
-  );
+  /* Save after every change (selection, options, each answer) */
+  useEffect(() => {
+    if (!hydrated) return;
+    const data: SavedQuiz = { sel: Array.from(sel), quizLength, adaptive, view, run, asked };
+    try { localStorage.setItem(SAVE_KEY, JSON.stringify(data)); } catch { /* storage full or blocked */ }
+  }, [hydrated, sel, quizLength, adaptive, view, run, asked]);
 
   const pool = useMemo<FlatEntry[]>(() => {
-    const cats = selectedCat === 'ALL' ? levelCats : levelCats.filter(c => c.id === selectedCat);
     const out: FlatEntry[] = [];
-    cats.forEach(cat => cat.entries.forEach(e => out.push({
-      ...e, level: cat.level, catId: cat.id, catTitle: cat.title, catEmoji: cat.emoji,
-    })));
+    allCategories.forEach(cat => {
+      if (!sel.has(cat.id)) return;
+      cat.entries.forEach(e => out.push({ ...e, level: cat.level, catId: cat.id, catTitle: cat.title, catEmoji: cat.emoji }));
+    });
     return out;
-  }, [levelCats, selectedCat]);
+  }, [allCategories, sel]);
+
+  const selKey    = useMemo(() => selectionKey(sel), [sel]);
+  const selLabel  = useMemo(() => describeSelection(allCategories, sel), [allCategories, sel]);
+  const selLevels = useMemo(() => selectedLevels(allCategories, sel), [allCategories, sel]);
+  const selGroups = useMemo(() => allCategories.filter(c => sel.has(c.id)), [allCategories, sel]);
+
+  /* Round progress: which words of this selection were already practised */
+  const poolWords = useMemo(() => Array.from(new Set(pool.map(e => e.w))), [pool]);
+  const askedSet  = useMemo(() => new Set(asked[selKey] ?? []), [asked, selKey]);
+  const doneCount = useMemo(() => poolWords.filter(w => askedSet.has(w)).length, [poolWords, askedSet]);
+  const remaining = useMemo(() => pool.filter(e => !askedSet.has(e.w)), [pool, askedSet]);
+  // When every word was practised, the next quiz starts a new round over the whole selection
+  const candidateCount = remaining.length > 0 ? remaining.length : pool.length;
 
   // Distinct CEFR levels represented in the current pool.
-  const poolLevels = useMemo(() => Array.from(new Set(pool.map(e => e.level))), [pool]);
-  const multiLevel = poolLevels.length > 1;
+  const multiLevel = selLevels.length > 1;
 
-  // How many questions: "10" → 10 (or fewer if the pool is small); "all" → whole pool.
-  const questionCount = useMemo(() => {
-    const max = Math.max(4, pool.length);
-    return quizLength === 'all' ? max : Math.min(10, max);
-  }, [quizLength, pool.length]);
+  // How many questions: "10" → 10 (or fewer when fewer words are left); "all" → every remaining word.
+  const questionCount = quizLength === 'all' ? candidateCount : Math.min(10, candidateCount);
 
   // Adaptive only applies when the pool spans more than one level.
   const useAdaptive = adaptive && multiLevel;
 
   const startQuiz = useCallback(() => {
     const weak = game.weakWords as unknown as WeakMap;
+    const fresh = remaining.length === 0;
+    const candidates = fresh ? pool : remaining;
+    const count = quizLength === 'all' ? candidates.length : Math.min(10, candidates.length);
     const qs = useAdaptive
-      ? buildQuestionsAdaptive(pool, questionCount, weak)
-      : buildQuestions(pool, questionCount);
-    setQuestions(qs);
-    setQIdx(0);
-    setSelected(null);
-    setScore(0);
-    setFinished(false);
-    setHistory([]);
-    setQuizStarted(true);
-    setCanAdvance(false);
-  }, [pool, questionCount, useAdaptive, game.weakWords]);
+      ? buildQuestionsAdaptive(candidates, pool, count, weak)
+      : buildQuestions(candidates, pool, count);
+    if (!qs.length) return;
+    if (fresh) setAsked(prev => ({ ...prev, [selKey]: [] }));
+    setRun({ selKey, label: selLabel, questions: qs, qIdx: 0, selected: null, score: 0, history: [], finished: false });
+    setView('quiz');
+    setChallengeLink('');
+  }, [game.weakWords, remaining, pool, quizLength, useAdaptive, selKey, selLabel]);
 
-  const advanceQuestion = () => {
-    if (qIdx + 1 >= questions.length) setFinished(true);
-    else { setQIdx(i => i + 1); setSelected(null); setCanAdvance(false); }
-  };
+  const questions = run?.questions ?? [];
+  const qIdx      = run?.qIdx ?? 0;
+  const selected  = run?.selected ?? null;
+  const score     = run?.score ?? 0;
+  const history   = run?.history ?? [];
+  const finished  = run?.finished ?? false;
+  const inQuiz    = view === 'quiz' && !!run;
+  const canAdvance = inQuiz && !finished && selected !== null;
 
   // Must be before any early return (Rules of Hooks)
   const current = questions[qIdx];
 
-  useEffect(() => {
-    if (quizStarted && !finished && current) speak(current.word);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [qIdx, quizStarted, finished]);
-
-  const choose = (opt: string) => {
-    if (selected !== null || !current) return;
-    setSelected(opt);
-    const isCorrect = opt === current.correct;
-    if (isCorrect) setScore(s => s + 1);
-    trackQuiz(isCorrect);
-    record({ type: 'quiz', correct: isCorrect, word: { de: current.word, en: current.correct } });
-    setHistory(h => [...h, { word: current.word, correct: current.correct, chosen: opt, level: current.level }]);
-    setCanAdvance(true);
+  const advanceQuestion = () => {
+    if (!run) return;
+    if (run.qIdx + 1 >= run.questions.length) {
+      setRun({ ...run, finished: true });
+      if (run.score === run.questions.length) markPerfectQuiz();
+    } else {
+      setRun({ ...run, qIdx: run.qIdx + 1, selected: null });
+    }
   };
 
-  /* Perfect-quiz achievement when finishing with a clean sheet. */
   useEffect(() => {
-    if (finished && questions.length > 0 && score === questions.length) markPerfectQuiz();
+    if (!inQuiz || finished || !current) return;
+    if (skipSpeak.current) { skipSpeak.current = false; return; }
+    speak(current.word);
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [finished]);
+  }, [qIdx, inQuiz, finished, questions]);
+
+  const choose = (opt: string) => {
+    if (!run || run.selected !== null || run.finished || !current) return;
+    const isCorrect = opt === current.correct;
+    setRun({
+      ...run,
+      selected: opt,
+      score: run.score + (isCorrect ? 1 : 0),
+      history: [...run.history, { word: current.word, correct: current.correct, chosen: opt, level: current.level }],
+    });
+    setAsked(prev => addAsked(prev, run.selKey, current.word));
+    trackQuiz(isCorrect);
+    record({ type: 'quiz', correct: isCorrect, word: { de: current.word, en: current.correct } });
+  };
 
   /* Keyboard shortcuts: 1-4 pick an option · Enter/Space advance. */
   useEffect(() => {
-    if (!quizStarted || finished) return;
+    if (!inQuiz || finished) return;
     const h = (e: KeyboardEvent) => {
       if (e.key >= '1' && e.key <= '4' && current && selected === null) {
         const i = Number(e.key) - 1;
@@ -254,18 +315,21 @@ export function QuizClient() {
     window.addEventListener('keydown', h);
     return () => window.removeEventListener('keydown', h);
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [quizStarted, finished, current, selected, canAdvance]);
+  }, [inQuiz, finished, current, selected, canAdvance, run]);
+
+  const runLabel = run?.label ?? selLabel;
 
   const createFriendChallenge = async () => {
     if (challengeBusy || !questions.length) return;
     setChallengeBusy(true);
     try {
+      const runLevels = Array.from(new Set(questions.map(q => q.level)));
       const id = await createChallenge({
         creatorName: user?.displayName ?? user?.email?.split('@')[0] ?? 'Anonym',
         creatorScore: score,
         total: questions.length,
-        level: levelFilter === 'ALL' ? 'Gemischt' : levelFilter,
-        category: catName,
+        level: runLevels.length === 1 ? runLevels[0] : 'Gemischt',
+        category: runLabel,
         questions: questions.map(q => ({ word: q.word, correct: q.correct, options: q.options })),
       });
       const url = challengeUrl(id);
@@ -281,51 +345,52 @@ export function QuizClient() {
     }
   };
 
-  const handleSidebarSelect = useCallback((id: string) => {
-    setSelectedCat(id);
-    setQuizStarted(false);
-    setFinished(false);
-    setCanAdvance(false);
-    setFilterOpen(false);
-  }, [setFilterOpen]);
+  /* Changing the groups shows the setup screen; an unfinished quiz stays saved and can be resumed */
+  const handleSelChange = useCallback((next: Set<string>) => {
+    setSel(next);
+    setView('setup');
+  }, []);
 
-  const handleLevelFilter = (l: LevelFilter) => {
-    setLevelFilter(l);
-    setSelectedCat('ALL');
-    setQuizStarted(false);
-    setFinished(false);
-  };
+  const resetRound = () => setAsked(prev => { const next = { ...prev }; delete next[selKey]; return next; });
 
   const pct = questions.length ? Math.round((qIdx / questions.length) * 100) : 0;
-  const activeCat = levelCats.find(c => c.id === selectedCat);
-  const catName = selectedCat === 'ALL' ? 'Alle Gruppen' : (activeCat ? catLabel(activeCat.title) : '');
-  const totalWords = levelCats.reduce((s, c) => s + c.entries.length, 0);
+  const roundPct = poolWords.length ? Math.round((doneCount / poolWords.length) * 100) : 0;
+  const unfinishedRun = run && !run.finished ? run : null;
+  const singleGroup = selGroups.length === 1 ? selGroups[0] : null;
+  const nextCount = Math.min(quizLength === 'all' ? Infinity : 10, candidateCount);
 
-  /* Category list — shared between desktop sidebar and mobile drawer */
-  const categoryList = loading ? (
+  /* Round progress bar (setup + results) */
+  const roundProgress = poolWords.length > 0 && (
+    <div style={{ background: 'var(--bg2)', border: '1px solid var(--border)', borderRadius: 12, padding: '12px 16px', marginBottom: 16 }}>
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginBottom: 7 }}>
+        <span style={{ fontSize: 12.5, fontWeight: 600, color: 'var(--ink2)' }}>
+          🔁 {doneCount} / {poolWords.length} Wörter dieser Auswahl geübt
+        </span>
+        {doneCount > 0 && (
+          <button type="button" onClick={resetRound} title="Alle Wörter dieser Auswahl wieder als neu zählen"
+            style={{ fontSize: 11, color: 'var(--muted)', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'inherit', padding: 0, whiteSpace: 'nowrap' }}>
+            Neu beginnen
+          </button>
+        )}
+      </div>
+      <div style={{ height: 6, borderRadius: 100, background: 'var(--border)', overflow: 'hidden' }}>
+        <div style={{ height: '100%', borderRadius: 100, background: 'var(--green)', width: `${roundPct}%`, transition: 'width .4s ease' }} />
+      </div>
+      <div style={{ fontSize: 11, color: 'var(--muted)', marginTop: 6 }}>
+        {remaining.length > 0
+          ? 'Jedes Quiz fragt die Wörter ab, die du noch nicht hattest. Der Stand bleibt auf diesem Gerät gespeichert, auch nach dem Abmelden.'
+          : 'Alle Wörter geübt! Das nächste Quiz beginnt eine neue Runde.'}
+      </div>
+    </div>
+  );
+
+  /* Group list — shared between desktop sidebar and mobile drawer */
+  const groupPicker = loading ? (
     <div style={{ display: 'flex', justifyContent: 'center', paddingTop: 40 }}>
       <div style={{ width: 24, height: 24, border: '3px solid var(--border)', borderTopColor: 'var(--blue)', borderRadius: '50%', animation: 'spin .9s linear infinite' }} />
     </div>
   ) : (
-    <>
-      {/* "All categories" option */}
-      <VQSidebarItem
-        id="ALL" emoji="🔀" title="Alle Gruppen"
-        count={totalWords} isAll
-        selectedCat={selectedCat} onSelect={handleSidebarSelect}
-      />
-      <div style={{ height: 1, background: 'var(--border)', margin: '6px 4px 8px' }} />
-
-      {/* Individual categories */}
-      {levelCats.map(cat => (
-        <VQSidebarItem
-          key={cat.id}
-          id={cat.id} emoji={cat.emoji} title={catLabel(cat.title)}
-          level={cat.level} count={cat.entries.length}
-          selectedCat={selectedCat} onSelect={handleSidebarSelect}
-        />
-      ))}
-    </>
+    <GroupList groups={allCategories} selected={sel} onChange={handleSelChange} />
   );
 
   return (
@@ -337,22 +402,14 @@ export function QuizClient() {
           <FilterToggleButton onClick={() => setFilterOpen(true)} label="⚙ Gruppen" />
         )}
         <span className="fl-lbl">Level:</span>
-        {(['ALL', 'A1', 'A2', 'B1', 'B2'] as LevelFilter[]).map(l => (
-          <button key={l} type="button"
-            className={`chip${levelFilter === l ? ' on' : ''}`}
-            onClick={() => handleLevelFilter(l)}
-            style={levelFilter === l && l !== 'ALL' ? { background: LEVEL_COLOR[l], borderColor: LEVEL_COLOR[l], color: '#fff' } : {}}
-          >
-            {l === 'ALL' ? 'Alle' : <span className={`lvl lvl-${l.toLowerCase()}`}>{l}</span>}
-          </button>
-        ))}
-        <span className="ub-note">{levelCats.length} Gruppen · {pool.length} Wörter</span>
+        {!loading && <LevelChips groups={allCategories} selected={sel} onChange={handleSelChange} />}
+        <span className="ub-note">{selGroups.length} Gruppen · {pool.length} Wörter</span>
       </div>
 
       {/* ── Layout: sidebar (desktop) + quiz pane ── */}
-      <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '260px 1fr', flex: 1, minHeight: 0, overflow: isMobile ? 'visible' : 'hidden' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '280px 1fr', flex: 1, minHeight: 0, overflow: isMobile ? 'visible' : 'hidden' }}>
 
-        {/* Left sidebar — category list (desktop only; mobile uses drawer) */}
+        {/* Left sidebar — group picker (desktop only; mobile uses drawer) */}
         {!isMobile && (
           <aside style={{
             borderRight: '1px solid var(--border)',
@@ -361,7 +418,7 @@ export function QuizClient() {
             padding: '12px 10px',
             height: '100%',
           }}>
-            {categoryList}
+            {groupPicker}
           </aside>
         )}
 
@@ -371,29 +428,52 @@ export function QuizClient() {
             <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', height: 280 }}>
               <div style={{ width: 32, height: 32, border: '4px solid var(--border)', borderTopColor: 'var(--blue)', borderRadius: '50%', animation: 'spin .9s linear infinite' }} />
             </div>
-          ) : !quizStarted ? (
+          ) : !inQuiz ? (
 
             /* ── Setup / start screen ── */
             <div className="quiz-page" style={{ padding: '36px 40px', maxWidth: 560 }}>
-              <div style={{ marginBottom: 28, display: 'flex', alignItems: 'center', gap: 14 }}>
+              <div style={{ marginBottom: 24, display: 'flex', alignItems: 'center', gap: 14 }}>
                 <div style={{ fontSize: 42, lineHeight: 1 }}>
-                  {selectedCat === 'ALL' ? '🎯' : (activeCat?.emoji ?? '🎯')}
+                  {singleGroup ? singleGroup.emoji : '🎯'}
                 </div>
-                <div>
+                <div style={{ minWidth: 0 }}>
                   <h2 style={{ fontFamily: 'var(--font-lora)', fontSize: 20, fontWeight: 700, color: 'var(--ink)', margin: 0 }}>
-                    {catName}
+                    {selLabel}
                   </h2>
-                  {selectedCat !== 'ALL' && activeCat && (
-                    <div style={{ marginTop: 4 }}>
-                      <span style={{
-                        fontSize: 10, fontWeight: 700, padding: '2px 8px', borderRadius: 100,
-                        background: LEVEL_BG[activeCat.level], color: LEVEL_COLOR[activeCat.level],
-                        border: `1px solid ${LEVEL_BD[activeCat.level]}`,
-                      }}>{activeCat.level}</span>
+                  {selLevels.length > 0 && (
+                    <div style={{ marginTop: 6, display: 'flex', gap: 5, flexWrap: 'wrap' }}>
+                      {selLevels.map(l => (
+                        <span key={l} style={{
+                          fontSize: 10, fontWeight: 700, padding: '2px 8px', borderRadius: 100,
+                          background: LEVEL_BG[l], color: LEVEL_COLOR[l], border: `1px solid ${LEVEL_BD[l]}`,
+                        }}>{l}</span>
+                      ))}
                     </div>
                   )}
                 </div>
               </div>
+
+              {/* Unfinished quiz → resume */}
+              {unfinishedRun && (
+                <div style={{ background: 'var(--amber-bg, #fffbeb)', border: '1px solid var(--amber-bd, #fde68a)', borderRadius: 14, padding: '14px 18px', marginBottom: 16 }}>
+                  <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--ink)', marginBottom: 3 }}>
+                    ⏸ Unterbrochenes Quiz
+                  </div>
+                  <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 10 }}>
+                    {unfinishedRun.label} · Frage {unfinishedRun.qIdx + 1} / {unfinishedRun.questions.length} · ✓ {unfinishedRun.score}
+                  </div>
+                  <div style={{ display: 'flex', gap: 8 }}>
+                    <button type="button" onClick={() => setView('quiz')}
+                      style={{ flex: 1, padding: '10px 0', borderRadius: 10, background: 'var(--blue)', color: '#fff', border: 'none', fontSize: 13.5, fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}>
+                      ▶ Fortsetzen
+                    </button>
+                    <button type="button" onClick={() => setRun(null)}
+                      style={{ padding: '10px 14px', borderRadius: 10, background: 'var(--bg)', color: 'var(--muted)', border: '1px solid var(--border)', fontSize: 12.5, fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>
+                      Verwerfen
+                    </button>
+                  </div>
+                </div>
+              )}
 
               {/* Info card */}
               <div style={{ background: 'var(--blue-bg)', border: '1px solid var(--blue-bd)', borderRadius: 14, padding: '18px 22px', marginBottom: 16 }}>
@@ -406,17 +486,19 @@ export function QuizClient() {
                 </div>
               </div>
 
+              {roundProgress}
+
               {/* Quiz options */}
               <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginBottom: 24 }}>
                 {/* Number of questions */}
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap' }}>
                   <span style={{ fontSize: 13, fontWeight: 600, color: 'var(--ink2)' }}>{tr('quiz.numQuestions')}</span>
                   <div className="seg">
-                    <button className={quizLength === '10' ? 'on' : ''} onClick={() => setQuizLength('10')} disabled={pool.length <= 10}>
+                    <button className={quizLength === '10' ? 'on' : ''} onClick={() => setQuizLength('10')} disabled={candidateCount <= 10}>
                       {tr('quiz.tenQuestions')}
                     </button>
                     <button className={quizLength === 'all' ? 'on' : ''} onClick={() => setQuizLength('all')}>
-                      {tr('quiz.allQuestions', { n: Math.max(4, pool.length) })}
+                      {tr('quiz.allQuestions', { n: candidateCount })}
                     </button>
                   </div>
                 </div>
@@ -427,7 +509,7 @@ export function QuizClient() {
                     <div style={{ minWidth: 0, flex: 1 }}>
                       <div style={{ fontSize: 13, fontWeight: 600, color: 'var(--ink2)' }}>{tr('quiz.adaptive')}</div>
                       <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 2 }}>
-                        {tr('quiz.adaptiveHint', { levels: poolLevels.join(', ') })}
+                        {tr('quiz.adaptiveHint', { levels: selLevels.join(', ') })}
                       </div>
                     </div>
                     <button
@@ -445,10 +527,10 @@ export function QuizClient() {
               </div>
 
               {/* Finished result (if returning to setup after quiz) */}
-              {finished && (
+              {run?.finished && (
                 <div style={{ background: 'var(--green-bg)', border: '1px solid var(--green-bd)', borderRadius: 12, padding: '14px 18px', marginBottom: 20 }}>
                   <div style={{ fontSize: 14, fontWeight: 700, color: 'var(--green)' }}>
-                    Letztes Ergebnis: {score} / {questions.length} ✓
+                    Letztes Ergebnis: {run.score} / {run.questions.length} ✓
                   </div>
                 </div>
               )}
@@ -459,15 +541,19 @@ export function QuizClient() {
                 disabled={pool.length < 4}
                 style={{
                   width: '100%', padding: '14px 0', borderRadius: 12,
-                  background: pool.length < 4 ? 'var(--bg3)' : 'var(--blue)',
-                  color: pool.length < 4 ? 'var(--muted)' : '#fff',
-                  border: 'none', fontSize: 15, fontWeight: 700,
+                  background: pool.length < 4 ? 'var(--bg3)' : unfinishedRun ? 'var(--bg)' : 'var(--blue)',
+                  color: pool.length < 4 ? 'var(--muted)' : unfinishedRun ? 'var(--blue)' : '#fff',
+                  border: unfinishedRun && pool.length >= 4 ? '1.5px solid var(--blue)' : 'none',
+                  fontSize: 15, fontWeight: 700,
                   cursor: pool.length < 4 ? 'not-allowed' : 'pointer',
                   fontFamily: 'inherit', transition: 'background .15s',
-                  boxShadow: pool.length >= 4 ? 'var(--sh-md)' : 'none',
+                  boxShadow: pool.length >= 4 && !unfinishedRun ? 'var(--sh-md)' : 'none',
                 }}
               >
-                {pool.length < 4 ? tr('quiz.tooFew') : tr('quiz.start')}
+                {sel.size === 0 ? 'Wähle mindestens eine Gruppe'
+                  : pool.length < 4 ? tr('quiz.tooFew')
+                  : unfinishedRun ? '▶ Neues Quiz starten'
+                  : tr('quiz.start')}
               </button>
 
             </div>
@@ -494,6 +580,19 @@ export function QuizClient() {
                     background: score >= questions.length * 0.8 ? 'var(--green)' : score >= questions.length * 0.5 ? 'var(--blue)' : 'var(--amber)',
                     transition: 'width 1s ease' }} />
                 </div>
+              </div>
+
+              {run && run.selKey === selKey && roundProgress}
+
+              {/* Keep going through the selection */}
+              <div style={{ display: 'flex', gap: 10, marginBottom: 20 }}>
+                <button type="button" onClick={startQuiz} disabled={pool.length < 4}
+                  style={{ flex: 1, padding: '13px 0', borderRadius: 12, background: 'var(--blue)', color: '#fff', border: 'none', fontSize: 14, fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}>
+                  {remaining.length > 0 ? `▶ Weiter: ${nextCount} neue Wörter` : '🔁 Neue Runde starten'}
+                </button>
+                <button type="button" onClick={() => setView('setup')} style={{ flex: 1, padding: '13px 0', borderRadius: 12, background: 'var(--bg2)', color: 'var(--ink2)', border: '1px solid var(--border)', fontSize: 14, fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>
+                  ⚙ Auswahl ändern
+                </button>
               </div>
 
               {/* Answer review */}
@@ -524,17 +623,9 @@ export function QuizClient() {
               </div>
 
               <div style={{ display: 'flex', gap: 10 }}>
-                <button type="button" onClick={startQuiz} style={{ flex: 1, padding: '13px 0', borderRadius: 12, background: 'var(--blue)', color: '#fff', border: 'none', fontSize: 14, fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}>
-                  🔄 Nochmal
-                </button>
-                <button type="button" onClick={() => { setQuizStarted(false); setFinished(false); }} style={{ flex: 1, padding: '13px 0', borderRadius: 12, background: 'var(--bg2)', color: 'var(--ink2)', border: '1px solid var(--border)', fontSize: 14, fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit' }}>
-                  ⚙ Neue Auswahl
-                </button>
-              </div>
-              <div style={{ display: 'flex', gap: 10, marginTop: 10 }}>
                 <button
                   type="button"
-                  onClick={() => shareScoreCard({ score, total: questions.length, title: `${catName} · Vokabel-Quiz` })}
+                  onClick={() => shareScoreCard({ score, total: questions.length, title: `${runLabel} · Vokabel-Quiz` })}
                   style={{ flex: 1, padding: '12px 0', borderRadius: 12, background: 'var(--green)', color: '#fff', border: 'none', fontSize: 14, fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}
                 >
                   📤 Teilen
@@ -569,16 +660,16 @@ export function QuizClient() {
             <div className="quiz-page" style={{ padding: '28px 40px', maxWidth: 560 }}>
               {/* Progress */}
               <div style={{ marginBottom: 22 }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                    <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--muted)' }}>Frage {qIdx + 1} / {questions.length}</span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8, gap: 8 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 8, minWidth: 0 }}>
+                    <span style={{ fontSize: 12, fontWeight: 600, color: 'var(--muted)', whiteSpace: 'nowrap' }}>Frage {qIdx + 1} / {questions.length}</span>
                     {current && (
-                      <span style={{ fontSize: 10, padding: '2px 8px', borderRadius: 100, background: LEVEL_BG[current.level], color: LEVEL_COLOR[current.level], fontWeight: 700, border: `1px solid ${LEVEL_COLOR[current.level]}30` }}>
-                        {current.catEmoji} {current.catTitle}
+                      <span style={{ fontSize: 10, padding: '2px 8px', borderRadius: 100, background: LEVEL_BG[current.level], color: LEVEL_COLOR[current.level], fontWeight: 700, border: `1px solid ${LEVEL_COLOR[current.level]}30`, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', minWidth: 0 }}>
+                        {current.catEmoji} {current.level} · {groupLabel(current.catTitle)}
                       </span>
                     )}
                   </div>
-                  <span style={{ fontSize: 12, fontWeight: 700, color: 'var(--green)' }}>✓ {score}</span>
+                  <span style={{ fontSize: 12, fontWeight: 700, color: 'var(--green)', flexShrink: 0 }}>✓ {score}</span>
                 </div>
                 <div style={{ height: 6, borderRadius: 100, background: 'var(--border)', overflow: 'hidden' }}>
                   <div style={{ height: '100%', borderRadius: 100, background: 'var(--blue)', transition: 'width .4s ease', width: `${pct}%` }} />
@@ -647,7 +738,7 @@ export function QuizClient() {
                     })}
                   </div>
 
-                  {/* Weiter / End */}
+                  {/* Weiter / Pause */}
                   <div style={{ marginTop: 16, display: 'flex', flexDirection: 'column', gap: 10 }}>
                     {canAdvance && (
                       <button
@@ -668,10 +759,11 @@ export function QuizClient() {
                     <div style={{ textAlign: 'center' }}>
                       <button
                         type="button"
-                        onClick={() => { setQuizStarted(false); setFinished(false); setCanAdvance(false); }}
+                        onClick={() => setView('setup')}
+                        title="Das Quiz bleibt gespeichert und kann später fortgesetzt werden"
                         style={{ fontSize: 11.5, color: 'var(--muted)', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'inherit' }}
                       >
-                        ✕ Quiz beenden
+                        ⏸ Pause · später fortsetzen
                       </button>
                     </div>
                   </div>
@@ -682,10 +774,21 @@ export function QuizClient() {
         </div>
       </div>
 
-      {/* Mobile category drawer */}
+      {/* Mobile group drawer */}
       {isMobile && (
         <MobileFilterDrawer open={filterOpen} onClose={() => setFilterOpen(false)} title="Quiz-Gruppen">
-          {categoryList}
+          <div style={{ padding: '10px 12px' }}>
+            {!loading && (
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
+                <LevelChips groups={allCategories} selected={sel} onChange={handleSelChange} />
+              </div>
+            )}
+            {groupPicker}
+            <button type="button" onClick={() => setFilterOpen(false)}
+              style={{ width: '100%', marginTop: 12, padding: '11px 0', borderRadius: 10, background: 'var(--blue)', color: '#fff', border: 'none', fontSize: 14, fontWeight: 700, cursor: 'pointer', fontFamily: 'inherit' }}>
+              ✓ Fertig · {pool.length} Wörter
+            </button>
+          </div>
         </MobileFilterDrawer>
       )}
     </div>

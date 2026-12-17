@@ -29,10 +29,10 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
   {
     labelKey: 'nav.group.vocabGrammar',
     items: [
-      { href: '/vocab/A1',          labelKey: 'nav.vocab', suffix: ' A1', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.A1) },
-      { href: '/vocab/A2',          labelKey: 'nav.vocab', suffix: ' A2', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.A2) },
-      { href: '/vocab/B1',          labelKey: 'nav.vocab', suffix: ' B1', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.B1) },
-      { href: '/vocab/B2',          labelKey: 'nav.vocab', suffix: ' B2', icon: '📚', protected: true, badge: String(VOCAB_COUNTS.B2) },
+      { href: '/vocab/A1',          labelKey: 'nav.vocab', suffix: ' A1', icon: '📚', badge: String(VOCAB_COUNTS.A1) },
+      { href: '/vocab/A2',          labelKey: 'nav.vocab', suffix: ' A2', icon: '📚', badge: String(VOCAB_COUNTS.A2) },
+      { href: '/vocab/B1',          labelKey: 'nav.vocab', suffix: ' B1', icon: '📚', badge: String(VOCAB_COUNTS.B1) },
+      { href: '/vocab/B2',          labelKey: 'nav.vocab', suffix: ' B2', icon: '📚', badge: String(VOCAB_COUNTS.B2) },
       { href: '/grammatik',         labelKey: 'nav.grammar',       icon: '🏗', protected: true },
       { href: '/konjugation',       labelKey: 'nav.conjugation',   icon: '🔡', protected: true, badge: String(DATA_COUNTS.verbs) },
       { href: '/ueben/verb-quiz',    labelKey: 'nav.verbQuiz',      icon: '🔤', protected: true, badge: String(DATA_COUNTS.verbQuiz) },
@@ -60,7 +60,7 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
       { href: '/pruefungsinfo',         labelKey: 'nav.examInfo',      icon: '📋' },
       { href: '/lernplan',              labelKey: 'nav.lernplan',      icon: '📅', protected: true },
       { href: '/ueben/karteikarten',    labelKey: 'nav.flashcards',    icon: '🃏', protected: true },
-      { href: '/ueben/quiz',             labelKey: 'nav.vocabQuiz',     icon: '🎯', protected: true },
+      { href: '/ueben/quiz',             labelKey: 'nav.vocabQuiz',     icon: '🎯' },  // open without sign-in; progress is kept on the device
       { href: '/ueben/redemittel-quiz', labelKey: 'nav.redemittelQuiz', icon: '💬', protected: true },
       { href: '/ueben/grammatik-quiz',  labelKey: 'nav.grammarQuiz',   icon: '🏗', protected: true },
       { href: '/ueben/schreiben',       labelKey: 'nav.writing',       icon: '✍️', protected: true, badge: '200' },
@@ -80,12 +80,15 @@ interface SidebarProps {
 }
 
 export function Sidebar({ onAuthRequired, open, onClose }: SidebarProps) {
-  const { user, loading: authLoading, signOut } = useAuth();
+  const { user, loading: authLoading, cachedProfile, signOut } = useAuth();
+  // While Firebase restores the session after a reload, show the profile from the
+  // last session on this device, so signed-in users never see the panel change.
+  const profile = user ?? (authLoading ? cachedProfile : null);
   const { t } = useT();
   const pathname = usePathname();
 
   const handleProtectedClick = (e: React.MouseEvent, item: NavItem) => {
-    if (item.protected && !user) {
+    if (item.protected && !user && !(authLoading && cachedProfile)) {
       e.preventDefault();
       onAuthRequired?.();
     }
@@ -198,7 +201,7 @@ export function Sidebar({ onAuthRequired, open, onClose }: SidebarProps) {
 
       {/* User panel */}
       <div style={{ borderTop: '1px solid var(--border)', padding: 12 }}>
-        {!user && authLoading ? (
+        {!profile && authLoading ? (
           /* Neutral placeholder while Firebase auth resolves — prevents the
              login-button → user-panel flash on every app open. */
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, opacity: .6 }}>
@@ -208,19 +211,19 @@ export function Sidebar({ onAuthRequired, open, onClose }: SidebarProps) {
               <div style={{ height: 8, width: '90%', borderRadius: 4, background: 'var(--bg3)' }} />
             </div>
           </div>
-        ) : user ? (
+        ) : profile ? (
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
             <div style={{ width: 32, height: 32, borderRadius: '50%', background: 'var(--blue)', color: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 12, fontWeight: 700, flexShrink: 0, overflow: 'hidden' }}>
-              {user.photoURL
-                ? <img src={user.photoURL} alt={user.displayName ?? ''} style={{ width: '100%', height: '100%', objectFit: 'cover' }}/>
-                : (user.displayName ?? user.email ?? '?')[0].toUpperCase()}
+              {profile.photoURL
+                ? <img src={profile.photoURL} alt={profile.displayName ?? ''} style={{ width: '100%', height: '100%', objectFit: 'cover' }}/>
+                : (profile.displayName ?? profile.email ?? '?')[0].toUpperCase()}
             </div>
             <div style={{ flex: 1, minWidth: 0 }}>
               <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--ink)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {user.displayName ?? user.email?.split('@')[0]}
+                {profile.displayName ?? profile.email?.split('@')[0]}
               </div>
               <div style={{ fontSize: 10, color: 'var(--muted)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                {user.email}
+                {profile.email}
               </div>
             </div>
             <button
