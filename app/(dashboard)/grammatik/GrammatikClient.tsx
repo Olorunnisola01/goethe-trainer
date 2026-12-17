@@ -16,6 +16,7 @@ const GRAM_CH_LEVELS: Record<string, 'A1' | 'A2' | 'B1' | 'B2'> = {
   'Partizipialkonstruktionen': 'B2',
   'Erweiterte Syntax & Konnektoren': 'B2',
   'Indirekte Rede & Konjunktiv I': 'B2',
+  'Quick Reference & Study Guide': 'A1',
 };
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
@@ -25,6 +26,7 @@ interface GrammarSection {
   intro: string;
   tables: string[][][];
   examples: (string | { de: string; en: string })[];
+  notes?: string[];
 }
 
 interface GrammarChapter {
@@ -46,6 +48,30 @@ function renderMd(text: string): ReactNode {
   }
   if (last < text.length) parts.push(<span key={k++}>{text.slice(last)}</span>);
   return <>{parts}</>;
+}
+
+/* ─── Intro: paragraphs per line, "- " lines become a bullet list ─── */
+function GIntro({ text }: { text: string }) {
+  const blocks: ReactNode[] = [];
+  let items: string[] = [];
+  const flush = () => {
+    if (!items.length) return;
+    blocks.push(
+      <ul key={blocks.length} style={{ margin: 0, paddingLeft: 20 }}>
+        {items.map((it, i) => <li key={i}>{renderMd(it)}</li>)}
+      </ul>
+    );
+    items = [];
+  };
+  for (const raw of text.split('\n')) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (/^[-•]\s+/.test(line)) { items.push(line.replace(/^[-•]\s+/, '')); continue; }
+    flush();
+    blocks.push(<p key={blocks.length} style={{ margin: 0 }}>{renderMd(line)}</p>);
+  }
+  flush();
+  return <div className="g-intro" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{blocks}</div>;
 }
 
 /* ─── Grammar table ─── */
@@ -83,7 +109,7 @@ function GSection({ section, defaultOpen }: { section: GrammarSection; defaultOp
       </button>
       {open && (
         <div className="gsec-body">
-          {section.intro && <p className="g-intro">{renderMd(section.intro)}</p>}
+          {section.intro && <GIntro text={section.intro} />}
           {section.tables?.map((tbl, ti) => <GTable key={ti} table={tbl} />)}
           {section.examples?.length > 0 && (
             <div className="g-exs">
@@ -94,12 +120,28 @@ function GSection({ section, defaultOpen }: { section: GrammarSection; defaultOp
                   </div>
                 ) : (
                   <div key={ei} className="g-ex">
-                    <div className="g-ex-de">{ex.de}</div>
+                    <div className="g-ex-de">{renderMd(ex.de)}</div>
                     <div style={{ color: 'var(--muted)', flexShrink: 0, fontSize: 11.5, paddingTop: 2 }}>→</div>
-                    <div className="g-ex-en">{ex.en}</div>
+                    <div className="g-ex-en">{renderMd(ex.en)}</div>
                   </div>
                 )
               )}
+            </div>
+          )}
+          {section.notes && section.notes.length > 0 && (
+            <div
+              className="g-notes"
+              style={{
+                marginTop: 12, padding: '10px 14px', borderRadius: 8,
+                background: 'var(--amber-bg)', border: '1px solid var(--amber-bd)',
+              }}
+            >
+              <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.04em', textTransform: 'uppercase', color: 'var(--amber)', marginBottom: 6 }}>
+                💡 Merke · Remember
+              </div>
+              <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 4, fontSize: 12.5, lineHeight: 1.65, color: 'var(--ink2)' }}>
+                {section.notes.map((n, ni) => <li key={ni}>{renderMd(n)}</li>)}
+              </ul>
             </div>
           )}
         </div>
@@ -117,7 +159,7 @@ export function GrammatikClient() {
   const { filterOpen, setFilterOpen, isMobile } = useMobileFilter();
 
   useEffect(() => {
-    fetch('/data/grammar.json?v=2')
+    fetch('/data/grammar.json?v=3')
       .then(r => r.json())
       .then((data: GrammarChapter[]) => {
         setChapters(data);
