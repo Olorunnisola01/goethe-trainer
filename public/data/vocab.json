@@ -91,7 +91,7 @@
       },
       {
         "w": "Bitte schön",
-        "t": "Here you go",
+        "t": "Here you go / You're welcome",
         "de": "Hier ist Ihre Bestellung. Bitte schön!",
         "en": "Here is your order. Here you go!"
       },
@@ -5729,7 +5729,7 @@
     "entries": [
       {
         "w": "Sport treiben",
-        "t": "To do",
+        "t": "To do sport / to exercise",
         "de": "Ich treibe dreimal pro Woche Sport.",
         "en": "I exercise three times a week."
       },
@@ -5857,7 +5857,7 @@
     "entries": [
       {
         "w": "ein Zimmer buchen",
-        "t": "To book",
+        "t": "To book a room",
         "de": "Ich möchte ein Zimmer für zwei Nächte buchen.",
         "en": "I would like to book a room for two nights."
       },
@@ -6711,7 +6711,7 @@
       },
       {
         "w": "bis zur",
-        "t": "As far as",
+        "t": "As far as (the) / up to (the)",
         "de": "Gehen Sie bis zur Ampel.",
         "en": "Walk to the traffic lights."
       },
@@ -7322,8 +7322,8 @@
         "en": "It would be better if you came earlier."
       },
       {
-        "w": "an deiner",
-        "t": "In your position I would",
+        "w": "an deiner Stelle",
+        "t": "In your place / if I were you",
         "de": "An deiner Stelle würde ich den Arzt fragen.",
         "en": "If I were you, I would ask the doctor."
       },
@@ -7913,7 +7913,7 @@
       },
       {
         "w": "jemanden an etwas erinnern",
-        "t": "To remind (someone of)",
+        "t": "To remind someone of something",
         "de": "Erinnere mich bitte daran.",
         "en": "Please remind me."
       }
@@ -13065,7 +13065,7 @@
       },
       {
         "w": "aufhören mit",
-        "t": "To stop",
+        "t": "To stop (doing something)",
         "de": "Hör auf mit dem Lärm!",
         "en": "Stop the noise!"
       },
@@ -13313,7 +13313,7 @@
       },
       {
         "w": "in Frage kommen",
-        "t": "To be considered",
+        "t": "To be an option (nicht in Frage kommen: to be out of the question)",
         "de": "Das kommt nicht in Frage.",
         "en": "That's out of the question."
       },
@@ -13325,7 +13325,7 @@
       },
       {
         "w": "Bescheid geben",
-        "t": "To let know",
+        "t": "To let someone know",
         "de": "Gib mir Bescheid, wann du kommst.",
         "en": "Let me know when you're coming."
       },
@@ -13397,7 +13397,7 @@
       },
       {
         "w": "im Hinblick auf",
-        "t": "With a view to",
+        "t": "With regard to / in view of",
         "de": "Im Hinblick auf die Zukunft plane ich.",
         "en": "I plan for the future."
       }
@@ -13985,13 +13985,13 @@
       },
       {
         "w": "die indirekte Rede",
-        "t": "Indirect",
+        "t": "Indirect speech",
         "de": "Er sagt, dass er müde sei.",
         "en": "He says that he is tired."
       },
       {
         "w": "das Partizip I",
-        "t": "Present",
+        "t": "Present participle",
         "de": "Das laufende Gerät muss man abschalten.",
         "en": "The running device must be switched off."
       },
@@ -14939,7 +14939,7 @@
       },
       {
         "w": "Vorurteile überwinden",
-        "t": "To overcome",
+        "t": "To overcome prejudices",
         "de": "Wir müssen Vorurteile abbauen.",
         "en": "We have to break down prejudices."
       }
@@ -15421,13 +15421,13 @@
       },
       {
         "w": "es ist umstritten, ob",
-        "t": "It is debated",
+        "t": "It is disputed whether",
         "de": "Es ist umstritten, ob das sinnvoll ist.",
         "en": "It is controversial whether this makes sense."
       },
       {
         "w": "auf der einen Seite",
-        "t": "On the one side",
+        "t": "On the one hand",
         "de": "Auf der einen Seite hilft es, auf der anderen schadet es.",
         "en": "On the one hand it helps, on the other it hurts."
       },
@@ -15703,7 +15703,7 @@
       },
       {
         "w": "sich entscheiden für",
-        "t": "To decide for",
+        "t": "To decide on / to choose",
         "de": "Ich entscheide mich für das Angebot.",
         "en": "I decide on the offer."
       },
@@ -16351,9 +16351,9 @@
       },
       {
         "w": "auf etwas verzichten",
-        "t": "To forgo",
+        "t": "To do without something / to give something up",
         "de": "Ich verzichte auf Fleisch.",
-        "en": "I avoid meat."
+        "en": "I do without meat."
       },
       {
         "w": "sich vornehmen",
@@ -16445,7 +16445,7 @@
     "entries": [
       {
         "w": "sich befinden in",
-        "t": "To be located",
+        "t": "To be located in",
         "de": "Das Hotel befindet sich im Zentrum.",
         "en": "The hotel is located in the center."
       },
@@ -16463,13 +16463,13 @@
       },
       {
         "w": "sich erstrecken über",
-        "t": "To extend",
+        "t": "To extend over / to stretch across",
         "de": "Das Waldgebiet erstreckt sich über 100 km.",
         "en": "The forest area extends over 100 km."
       },
       {
         "w": "sich verteilen auf",
-        "t": "To be spread",
+        "t": "To be spread across",
         "de": "Die Schulen verteilen sich auf die ganze Stadt.",
         "en": "The schools are spread across the entire city."
       },
@@ -16729,7 +16729,7 @@
       },
       {
         "w": "Missverständnisse vermeiden",
-        "t": "To avoid",
+        "t": "To avoid misunderstandings",
         "de": "Ich versuche Missverständnisse zu vermeiden.",
         "en": "I try to avoid misunderstandings."
       },
@@ -17641,7 +17641,7 @@
       },
       {
         "w": "der CO₂-neutrale Fußabdruck",
-        "t": "Carbon-neutral",
+        "t": "Carbon-neutral footprint",
         "de": "Das Unternehmen ist klimaneutral.",
         "en": "The company is climate neutral."
       },
@@ -17942,7 +17942,7 @@
         "en": "I am taking a language certificate exam."
       },
       {
-        "w": "heimweh haben",
+        "w": "Heimweh haben",
         "t": "To be homesick",
         "de": "Am Anfang hatte ich Heimweh.",
         "en": "At first I was homesick."
@@ -23965,7 +23965,7 @@
       },
       {
         "w": "sich beschäftigen mit",
-        "t": "To deal with / to employ",
+        "t": "To deal with / to occupy oneself with",
         "de": "Die Firma beschäftigt 50 Mitarbeiter.",
         "en": "The company employs 50 staff."
       },
@@ -26527,9 +26527,9 @@
       },
       {
         "w": "die Erfahrung machen",
-        "t": "to have",
+        "t": "to learn from experience / to find (that)",
         "de": "Ich habe die Erfahrung gemacht, dass Offenheit hilft.",
-        "en": "I have had the experience that openness helps."
+        "en": "Experience has taught me that openness helps."
       },
       {
         "w": "der Blog",
@@ -26845,7 +26845,7 @@
       },
       {
         "w": "mit etwas vertraut machen",
-        "t": "to familiarise with",
+        "t": "to familiarise (someone) with something",
         "de": "Man sollte Kinder früh mit Fremdsprachen vertraut machen.",
         "en": "Children should be familiarised with foreign languages early."
       },
@@ -26889,7 +26889,7 @@
       },
       {
         "w": "Kritik einstecken",
-        "t": "to take",
+        "t": "to take criticism",
         "de": "Man muss auch Kritik einstecken können.",
         "en": "One must also be able to take criticism."
       },
@@ -27603,9 +27603,9 @@
       },
       {
         "w": "jemanden in Aufregung versetzen",
-        "t": "to put (sb into excitement)",
+        "t": "to get someone worked up / to excite someone",
         "de": "Die Nachricht hat sie in Aufregung versetzt.",
-        "en": "The news put her into excitement."
+        "en": "The news got her all worked up."
       },
       {
         "w": "ergreifen",
@@ -28909,7 +28909,7 @@
       },
       {
         "w": "Gefahr laufen",
-        "t": "to risk",
+        "t": "to run the risk (of)",
         "de": "Man läuft Gefahr, Fehler zu wiederholen.",
         "en": "One runs the risk of repeating mistakes."
       },
@@ -29241,7 +29241,7 @@
     "entries": [
       {
         "w": "eine Meinung vertreten",
-        "t": "to represent",
+        "t": "to hold an opinion",
         "de": "Er vertritt die Meinung, dass Änderungen nötig sind.",
         "en": "He holds the opinion that changes are necessary."
       },
@@ -29277,9 +29277,9 @@
       },
       {
         "w": "einen Standpunkt vertreten",
-        "t": "to represent a position",
+        "t": "to hold a position / to take a stance",
         "de": "Sie vertritt klar ihren Standpunkt.",
-        "en": "She clearly represents her position."
+        "en": "She states her position clearly."
       },
       {
         "w": "einen Beitrag leisten",
@@ -29914,8 +29914,8 @@
         "en": "He originates from a working-class family."
       },
       {
-        "w": "einig sein",
-        "t": "to be in agreement on",
+        "w": "sich einig sein",
+        "t": "to agree / to be in agreement",
         "de": "Wir sind uns in diesem Punkt einig.",
         "en": "We are in agreement on this point."
       },
@@ -30569,7 +30569,7 @@
       },
       {
         "w": "gezeichnet sein",
-        "t": "to be marked",
+        "t": "to be marked / scarred (by)",
         "de": "Er ist von seiner schweren Kindheit gezeichnet.",
         "en": "He is scarred by his difficult childhood."
       },
@@ -30681,9 +30681,9 @@
       },
       {
         "w": "auf dem Vormarsch sein",
-        "t": "to be on the advance",
+        "t": "to be on the rise / to gain ground",
         "de": "Englisch ist weltweit auf dem Vormarsch.",
-        "en": "English is on the advance worldwide."
+        "en": "English is on the rise worldwide."
       },
       {
         "w": "in Windeseile",
@@ -30711,15 +30711,15 @@
       },
       {
         "w": "ins Leben rufen",
-        "t": "to create",
+        "t": "to launch / to found (bring into being)",
         "de": "Der Verein wurde vor zehn Jahren ins Leben gerufen.",
         "en": "The association was launched ten years ago."
       },
       {
         "w": "in Aufregung versetzen",
-        "t": "to cause excitement",
+        "t": "to cause a stir / to get people worked up",
         "de": "Die Neuigkeit hat alle in Aufregung versetzt.",
-        "en": "The news caused excitement among everyone."
+        "en": "The news caused a stir among everyone."
       },
       {
         "w": "auf einen Schlag",
@@ -33208,8 +33208,8 @@
         "en": "The court proceedings lasted two years."
       },
       {
-        "w": "die Berufung einlegen",
-        "t": "to appeal",
+        "w": "Berufung einlegen",
+        "t": "to lodge an appeal",
         "de": "Er legte Berufung gegen das Urteil ein.",
         "en": "He appealed against the verdict."
       },
@@ -33350,8 +33350,8 @@
         "en": "The stage set was spectacular."
       },
       {
-        "w": "die Regie führen",
-        "t": "to direct",
+        "w": "Regie führen",
+        "t": "to direct (a film or play)",
         "de": "Er führte Regie bei mehreren Filmen.",
         "en": "He directed several films."
       },
@@ -34424,7 +34424,7 @@
         "en": "Learning motivation arises from experiences of success."
       },
       {
-        "w": "die Soziale Kompetenz",
+        "w": "die soziale Kompetenz",
         "t": "social competence",
         "de": "Soziale Kompetenz ist mindestens so wichtig wie Fachwissen.",
         "en": "Social competence is at least as important as specialist knowledge."
@@ -34511,7 +34511,7 @@
       },
       {
         "w": "auf den Punkt bringen",
-        "t": "to get to the point",
+        "t": "to sum up concisely / to get to the point",
         "de": "Bitte bringen Sie es auf den Punkt.",
         "en": "Please get to the point."
       }
@@ -35132,7 +35132,7 @@
         "en": "The digitalisation of work creates new professions."
       },
       {
-        "w": "das lebenslanges Lernen",
+        "w": "das lebenslange Lernen",
         "t": "lifelong learning",
         "de": "Lebenslanges Lernen ist im digitalen Zeitalter unverzichtbar.",
         "en": "Lifelong learning is indispensable in the digital age."
@@ -35480,7 +35480,7 @@
         "en": "Aggression often has social causes."
       },
       {
-        "w": "die prosoziales Verhalten",
+        "w": "das prosoziale Verhalten",
         "t": "prosocial behaviour",
         "de": "Prosoziales Verhalten stärkt die Gemeinschaft.",
         "en": "Prosocial behaviour strengthens the community."
@@ -36092,8 +36092,8 @@
         "en": "Net neutrality protects equal internet access."
       },
       {
-        "w": "die künstliche Intelligenz Regulierung",
-        "t": "AI regulation",
+        "w": "die Regulierung künstlicher Intelligenz",
+        "t": "regulation of artificial intelligence (AI regulation)",
         "de": "KI-Regulierung schützt vor diskriminierenden Systemen.",
         "en": "AI regulation protects against discriminatory systems."
       },
@@ -36342,7 +36342,7 @@
         "en": "The platform model enables scalable businesses."
       },
       {
-        "w": "die Datengesteuerte Entscheidung",
+        "w": "die datengesteuerte Entscheidung",
         "t": "data-driven decision",
         "de": "Datengesteuerte Entscheidungen sind effizienter.",
         "en": "Data-driven decisions are more efficient."
@@ -36402,7 +36402,7 @@
         "en": "Berlin has a lively start-up ecosystem."
       },
       {
-        "w": "der Venture Capital",
+        "w": "das Venture Capital",
         "t": "venture capital",
         "de": "Venture Capital finanziert riskante Innovationen.",
         "en": "Venture capital finances risky innovations."
@@ -36611,9 +36611,9 @@
       },
       {
         "w": "auf der Kippe stehen",
-        "t": "to be on the brink",
+        "t": "to hang in the balance",
         "de": "Das Ergebnis stand lange auf der Kippe.",
-        "en": "The result was touch and go for a long time."
+        "en": "The result hung in the balance for a long time."
       },
       {
         "w": "ins Rollen bringen",
@@ -36756,7 +36756,7 @@
         "en": "Sustainable consumption conserves resources."
       },
       {
-        "w": "der ethischer Konsum",
+        "w": "der ethische Konsum",
         "t": "ethical consumption",
         "de": "Ethischer Konsum berücksichtigt soziale Folgen.",
         "en": "Ethical consumption takes social consequences into account."
@@ -36982,7 +36982,7 @@
         "en": "Biomarkers help with early detection of cancer."
       },
       {
-        "w": "die Personalisierte Medizin",
+        "w": "die personalisierte Medizin",
         "t": "personalised medicine",
         "de": "Personalisierte Medizin passt Behandlung an den Patienten an.",
         "en": "Personalised medicine adapts treatment to the patient."
@@ -37618,7 +37618,7 @@
         "en": "Sponsoring finances many sporting events."
       },
       {
-        "w": "der Kommerzialisierung des Sports",
+        "w": "die Kommerzialisierung des Sports",
         "t": "commercialisation of sport",
         "de": "Die Kommerzialisierung des Sports nimmt zu.",
         "en": "The commercialisation of sport is increasing."
@@ -37740,7 +37740,7 @@
         "en": "Spatial design influences wellbeing."
       },
       {
-        "w": "die Nachhaltiges Bauen",
+        "w": "das nachhaltige Bauen",
         "t": "sustainable building",
         "de": "Nachhaltiges Bauen spart Energie und Ressourcen.",
         "en": "Sustainable building saves energy and resources."
@@ -38150,7 +38150,7 @@
         "en": "Traumas can influence life long-term."
       },
       {
-        "w": "die Posttraumatische Belastungsstörung",
+        "w": "die posttraumatische Belastungsstörung",
         "t": "post-traumatic stress disorder (PTSD)",
         "de": "PTBS entsteht nach schwerwiegenden Erlebnissen.",
         "en": "PTSD arises after severe experiences."
@@ -38412,7 +38412,7 @@
         "en": "Athletes are often cultural ambassadors of their country."
       },
       {
-        "w": "das Immaterielles Kulturerbe",
+        "w": "das immaterielle Kulturerbe",
         "t": "intangible cultural heritage",
         "de": "Volkslieder gehören zum immateriellen Kulturerbe.",
         "en": "Folk songs are part of intangible cultural heritage."
@@ -38596,10 +38596,10 @@
         "en": "Doomscrolling causes depression."
       },
       {
-        "w": "die digitale Detox",
+        "w": "das Digital Detox",
         "t": "digital detox",
-        "de": "Eine digitale Detox tut gut.",
-        "en": "A digital detox does good."
+        "de": "Ein Digital Detox tut gut.",
+        "en": "A digital detox does you good."
       },
       {
         "w": "die Onlinepräsenz",
@@ -39452,7 +39452,7 @@
         "en": "The visual language of a film is very important."
       },
       {
-        "w": "das zeitgenössische Kunst",
+        "w": "die zeitgenössische Kunst",
         "t": "contemporary art",
         "de": "Zeitgenössische Kunst ist oft provokant.",
         "en": "Contemporary art is often provocative."
@@ -39924,7 +39924,7 @@
         "en": "Cultural bridges connect different worlds."
       },
       {
-        "w": "das Interkulturelles Lernen",
+        "w": "das interkulturelle Lernen",
         "t": "intercultural learning",
         "de": "Interkulturelles Lernen fördert das Verständnis.",
         "en": "Intercultural learning promotes understanding."
@@ -40118,7 +40118,7 @@
         "en": "A quiet learning environment promotes concentration."
       },
       {
-        "w": "das Selbstreguliertes Lernen",
+        "w": "das selbstregulierte Lernen",
         "t": "self-regulated learning",
         "de": "Selbstreguliertes Lernen ist eine Schlüsselkompetenz.",
         "en": "Self-regulated learning is a key competence."
@@ -40192,7 +40192,7 @@
         "en": "The parties signed the agreement."
       },
       {
-        "w": "der Kompromiss finden",
+        "w": "einen Kompromiss finden",
         "t": "to find a compromise",
         "de": "Ohne Kompromiss ist keine Lösung möglich.",
         "en": "Without compromise no solution is possible."
@@ -40204,7 +40204,7 @@
         "en": "The resolution is binding on all UN members."
       },
       {
-        "w": "das humanitäres Völkerrecht",
+        "w": "das humanitäre Völkerrecht",
         "t": "international humanitarian law",
         "de": "Das humanitäre Völkerrecht schützt Zivilisten.",
         "en": "International humanitarian law protects civilians."
@@ -40712,7 +40712,7 @@
         "en": "Good trade relations strengthen the economy."
       },
       {
-        "w": "die geopolitische Spannungen",
+        "w": "die geopolitischen Spannungen",
         "t": "geopolitical tensions",
         "de": "Geopolitische Spannungen beeinflussen die Weltwirtschaft.",
         "en": "Geopolitical tensions affect the global economy."
@@ -40730,13 +40730,13 @@
         "en": "Climate diplomacy is becoming increasingly important."
       },
       {
-        "w": "die multinationale Unternehmen",
+        "w": "die multinationalen Unternehmen",
         "t": "multinational companies",
         "de": "Multinationale Unternehmen haben großen Einfluss.",
         "en": "Multinational companies have great influence."
       },
       {
-        "w": "die weltweite Lieferketten",
+        "w": "die weltweiten Lieferketten",
         "t": "global supply chains",
         "de": "Weltweite Lieferketten sind anfällig für Krisen.",
         "en": "Global supply chains are vulnerable to crises."
