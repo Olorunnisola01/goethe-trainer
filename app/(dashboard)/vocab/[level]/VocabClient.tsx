@@ -16,18 +16,39 @@ import {
 
 const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
 
+/* Card pictures that are loaded and decoded ahead of time, so a new page shows its
+   pictures at once instead of empty boxes that fill in a moment later. Only the most
+   recent ones are kept. */
+const pictureCache = new Map<string, { img: HTMLImageElement; ready: Promise<void> }>();
+function preloadPicture(url: string): Promise<void> {
+  const hit = pictureCache.get(url);
+  if (hit) { pictureCache.delete(url); pictureCache.set(url, hit); return hit.ready; }
+  const img = new Image();
+  img.src = url;
+  const ready = img.decode().catch(() => { /* a missing picture must never hold up paging */ });
+  pictureCache.set(url, { img, ready });
+  while (pictureCache.size > 40) pictureCache.delete(pictureCache.keys().next().value!);
+  return ready;
+}
+/** Resolves when all the pictures are ready, or after maxMs at the latest */
+function picturesReady(urls: string[], maxMs: number): Promise<void> {
+  if (urls.length === 0) return Promise.resolve();
+  return Promise.race([Promise.all(urls.map(preloadPicture)).then(() => {}), sleep(maxMs)]);
+}
+
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
 
 interface VocabEntry {
   w: string; t: string;
   ex?: string; exT?: string;
   de?: string; en?: string;
+  img?: string;
   cat?: string; emoji?: string; level?: Level;
 }
 
 interface VocabCategory {
   id: string; emoji: string; title: string; level: Level;
-  entries: { w: string; t: string; ex?: string; exT?: string; de?: string; en?: string }[];
+  entries: { w: string; t: string; ex?: string; exT?: string; de?: string; en?: string; img?: string }[];
 }
 
 interface Props { level: Level; }
@@ -48,6 +69,10 @@ export function VocabClient({ level }: Props) {
   const [pageInput, setPageInput]         = useState('1');
   const [perInput, setPerInput]           = useState('4');
   const gridRef    = useRef<HTMLDivElement>(null);
+  // Direction of the last page turn: the new cards slide in from that side
+  const [turnDir, setTurnDir]             = useState<'next' | 'prev' | null>(null);
+  const pageTurn    = useRef(0);                   // id of the latest page-turn request
+  const pendingPage = useRef<number | null>(null); // page being turned to while its pictures load
 
   /* Mobile filter drawer + 1-card-per-page ── declared early so effectivePerPage
      is available before totalPages / safePage / slice computations below */
@@ -153,29 +178,76 @@ export function VocabClient({ level }: Props) {
     try { localStorage.setItem(`dl_vocab_pos_${level}`, String(safePage * effectivePerPage)); } catch { /* ignore */ }
   }, [hydrated, safePage, effectivePerPage, level]);
 
-  /* Reset to page 0 when filter changes */
-  const changeSel = (next: Set<string>) => { setSel(next); setPage(0); setPageInput('1'); };
-  const doSearch  = (q: string)   => { setSearch(q); setPage(0); setPageInput('1'); };
+  /* Get the pictures of the neighbouring pages ready in the background, so turning the
+     page (by hand or by the read-aloud playlist) shows them straight away */
+  useEffect(() => {
+    const pp = effectivePerPage;
+    const t = setTimeout(() => {
+      for (const p of [safePage + 1, safePage - 1, safePage + 2]) {
+        if (p < 0 || p >= totalPages) continue;
+        pool.slice(p * pp, p * pp + pp).forEach(e => { if (e.img) preloadPicture(e.img); });
+      }
+    }, 150);
+    return () => clearTimeout(t);
+  }, [pool, safePage, effectivePerPage, totalPages]);
 
-  const goPage = (delta: number) => {
-    const next = Math.max(0, Math.min(totalPages - 1, safePage + delta));
-    setPage(next);
-    setPageInput(String(next + 1));
-    gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  /* Back to the first page, without animation, dropping any page turn still in progress */
+  const resetPage = () => {
+    pageTurn.current++; pendingPage.current = null;
+    setTurnDir(null); setPage(0); setPageInput('1');
   };
+
+  /* Reset to page 0 when filter changes */
+  const changeSel = (next: Set<string>) => { setSel(next); resetPage(); };
+  const doSearch  = (q: string)   => { setSearch(q); resetPage(); };
+
+  /* After a page turn, bring the top of the cards back into view just below the sticky
+     bars, but only if it has scrolled out of sight above them. It never scrolls down:
+     that was the small jump on every page turn. */
+  const revealGrid = () => {
+    const grid = gridRef.current;
+    if (!grid) return;
+    let barsBottom = 0;
+    document.querySelectorAll<HTMLElement>('.mobile-topbar, .topbar, .filter-bar').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.height > 0 && r.top < 200) barsBottom = Math.max(barsBottom, r.bottom);
+    });
+    const hidden = barsBottom + 8 - grid.getBoundingClientRect().top;
+    if (hidden > 0 && window.scrollY > 0) {
+      window.scrollTo({ top: Math.max(0, window.scrollY - hidden), behavior: 'smooth' });
+    }
+  };
+
+  /* Turn to another page: wait briefly until its pictures are ready, so the new cards
+     appear complete in one go, then let them slide in from the side of travel. */
+  const showPage = (next: number) => {
+    const target = Math.max(0, Math.min(totalPages - 1, next));
+    const from = pendingPage.current ?? safePage;
+    setPageInput(String(target + 1));
+    if (target === from) return;
+    const turn = ++pageTurn.current;
+    pendingPage.current = target;
+    const pp = effectivePerPage;
+    const urls = pool.slice(target * pp, target * pp + pp).flatMap(e => (e.img ? [e.img] : []));
+    picturesReady(urls, 400).then(() => {
+      if (turn !== pageTurn.current) return; // a later click wins
+      pendingPage.current = null;
+      setTurnDir(target > from ? 'next' : 'prev');
+      setPage(target);
+      revealGrid();
+    });
+  };
+
+  const goPage = (delta: number) => showPage((pendingPage.current ?? safePage) + delta);
 
   const jumpPage = () => {
     const n = parseInt(pageInput, 10);
-    if (!isNaN(n)) {
-      const next = Math.max(0, Math.min(totalPages - 1, n - 1));
-      setPage(next); setPageInput(String(next + 1));
-      gridRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
+    if (!isNaN(n)) showPage(n - 1);
   };
 
   const changePerPage = () => {
     const n = Math.max(1, Math.min(50, parseInt(perInput, 10) || 4));
-    setPerPage(n); setPerInput(String(n)); setPage(0); setPageInput('1');
+    setPerPage(n); setPerInput(String(n)); resetPage();
   };
 
   /* Sidebar drag-to-resize */
@@ -265,6 +337,7 @@ export function VocabClient({ level }: Props) {
 
       if (pageRef.current !== targetPage) {
         playlistPaging.current = true;
+        setTurnDir(targetPage > pageRef.current ? 'next' : 'prev');
         setPage(targetPage);
         setPageInput(String(targetPage + 1));
         setReadingIdx(-1);
@@ -429,6 +502,7 @@ export function VocabClient({ level }: Props) {
         playlistPaging.current = true;
         setReadingIdx(-1);       // clear the outgoing card's highlight BEFORE the page swaps
         setReadingPhase(null);   // → fixes the micro-flash of the old phase on the next card (esp. mobile, 1 card/page)
+        setTurnDir(itemTargetPage > pageRef.current ? 'next' : 'prev');
         setPage(itemTargetPage);
         setPageInput(String(itemTargetPage + 1));
         await sleep(350);
@@ -616,7 +690,7 @@ export function VocabClient({ level }: Props) {
     <>
       <div ref={gridRef} className="vocab-grid-wrap">
         {slice.length > 0 ? (
-          <div className="vocab-grid">
+          <div key={safePage} className={`vocab-grid${turnDir ? ` turn-${turnDir}` : ''}`}>
             {slice.map((entry, i) => (
               <div key={`${safePage}-${i}`} data-read-idx={i} style={{ display: 'flex', flexDirection: 'column' }}>
                 <VocabCard
