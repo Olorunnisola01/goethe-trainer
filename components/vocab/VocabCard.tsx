@@ -13,6 +13,7 @@ interface VocabEntry {
   cat?: string;
   emoji?: string;
   level?: string;
+  img?: string;      // optional picture of the word, e.g. /img/vocab/rucksack.webp
 }
 
 interface VocabCardProps {
@@ -105,7 +106,10 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
       )}
 
       {/* Top: German word with gradient — speak + favourite both anchored top-right */}
-      <div className="vip-word" style={{ position: 'relative', justifyContent: 'center', flexDirection: 'column', gap: 0 }}>
+      <div className={`vip-word${entry.img ? ' has-img' : ''}`} style={{ position: 'relative', justifyContent: 'center', flexDirection: 'column', gap: 0 }}>
+        {/* Optional picture of the word: full card width, the buttons sit on top of it */}
+        {/* eslint-disable-next-line @next/next/no-img-element -- static export: pictures are small pre-sized WebP files */}
+        {entry.img && <img className="vimg" src={entry.img} alt="" loading="lazy" decoding="async" />}
         {entry.w.includes('/') ? (
           /* Split on "/" → pick the smallest font size across all parts and use it for all */
           (() => {
