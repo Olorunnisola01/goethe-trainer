@@ -69,7 +69,7 @@ export function VocabClient({ level }: Props) {
   const [pageInput, setPageInput]         = useState('1');
   const [perInput, setPerInput]           = useState('4');
   const gridRef    = useRef<HTMLDivElement>(null);
-  // Direction of the last page turn: the new cards slide in from that side
+  // Set on a page turn (with its direction): the new cards fade in
   const [turnDir, setTurnDir]             = useState<'next' | 'prev' | null>(null);
   const pageTurn    = useRef(0);                   // id of the latest page-turn request
   const pendingPage = useRef<number | null>(null); // page being turned to while its pictures load
@@ -219,7 +219,7 @@ export function VocabClient({ level }: Props) {
   };
 
   /* Turn to another page: wait briefly until its pictures are ready, so the new cards
-     appear complete in one go, then let them slide in from the side of travel. */
+     appear complete in one go, then let them fade in. */
   const showPage = (next: number) => {
     const target = Math.max(0, Math.min(totalPages - 1, next));
     const from = pendingPage.current ?? safePage;

@@ -258,12 +258,10 @@ body {
 @container vocab-grid (max-width: 479px) {
   .vocab-grid { grid-template-columns: minmax(0, 1fr); }
 }
-/* Page turn: the new cards glide in from the side of travel. Only the cards move;
-   the grid's grey background stays put, so nothing flashes. */
-@keyframes vcards-in-next { from { opacity: .5; transform: translateX(16px); } to { opacity: 1; transform: none; } }
-@keyframes vcards-in-prev { from { opacity: .5; transform: translateX(-16px); } to { opacity: 1; transform: none; } }
-.vocab-grid.turn-next > * { animation: vcards-in-next .22s cubic-bezier(.2, .7, .3, 1); }
-.vocab-grid.turn-prev > * { animation: vcards-in-prev .22s cubic-bezier(.2, .7, .3, 1); }
+/* Page turn: the new cards fade in where they stand. Only the cards fade; the grid's
+   grey background stays put, so nothing flashes. */
+@keyframes vcards-fade-in { from { opacity: .2; } to { opacity: 1; } }
+.vocab-grid.turn-next > *, .vocab-grid.turn-prev > * { animation: vcards-fade-in .25s ease-out; }
 @media (prefers-reduced-motion: reduce) {
   .vocab-grid.turn-next > *, .vocab-grid.turn-prev > * { animation: none; }
 }
