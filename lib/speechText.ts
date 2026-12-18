@@ -49,6 +49,11 @@ export function toSpeech(text: string, lang: SpeechLang): string {
   }
 
   s = s
+    // three or more alternatives: andere / anderer / anderes → andere, anderer oder anderes
+    .replace(/[^/]+(?:\s+\/\s+[^/]+){2,}/g, chain => {
+      const p = chain.split(/\s+\/\s+/);
+      return `${p.slice(0, -1).join(', ')} ${or} ${p[p.length - 1]}`;
+    })
     // word / word and word/word (both sides at least two letters, so km/h stays)
     .replace(/\s+\/\s+/g, ` ${or} `)
     .replace(new RegExp(`([${L}]{2,})/(?=[${L}]{2,})`, 'g'), `$1 ${or} `)

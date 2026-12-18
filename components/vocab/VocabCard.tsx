@@ -37,14 +37,21 @@ function wordFontSize(word: string): number {
   return 13;
 }
 
+/** A " / " between alternatives (mein / meine) stays with the word before it,
+    so a line never starts with the slash */
+const keepSlash = (text: string) => text.replace(/\s+\/\s*/g, '\u00A0/ ');
+
+/** Words of a headword, split at ordinary spaces only (the kept slash stays attached) */
+const hwTokens = (text: string) => keepSlash(text).split(/[ \t\r\n]+/).filter(Boolean);
+
 /** Length of the longest word, which must fit on one line of the card */
 function longestWord(text: string): number {
-  return Math.max(1, ...text.split(/\s+/).map(t => t.length));
+  return Math.max(1, ...hwTokens(text).map(t => t.length));
 }
 
 /** Words as unbreakable chunks joined by plain spaces: lines break only between words */
 function unbreakableWords(text: string) {
-  return text.split(/\s+/).filter(Boolean).flatMap((t, i) => {
+  return hwTokens(text).flatMap((t, i) => {
     const word = <span key={i} className="hw-word">{t}</span>;
     return i === 0 ? [word] : [' ', word];
   });
@@ -112,38 +119,15 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
             lazy or async loading left an empty box for a moment on every page turn */}
         {/* eslint-disable-next-line @next/next/no-img-element -- static export: pictures are small pre-sized WebP files */}
         {entry.img && <img className="vimg" src={entry.img} alt="" decoding="sync" />}
-        {entry.w.includes('/') ? (
-          /* Split on "/" → pick the smallest font size across all parts and use it for all */
-          (() => {
-            const parts = entry.w.split('/').map(p => p.trim());
-            const fontSize = Math.min(...parts.map(p => wordFontSize(p)));
-            return (
-              <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 2, maxWidth: '100%', textAlign: 'center' }}>
-                {parts.map((part, i) => {
-                  const text = i === 0 ? part : `(${part})`;
-                  return (
-                    <span key={i} className="vip-hw" style={{
-                      '--hw-fs': `${i === 0 ? fontSize : Math.min(fontSize - 2, 13)}px`,
-                      '--hw-len': longestWord(text),
-                      color: i > 0 ? 'var(--ink2)' : undefined,
-                      userSelect: 'text',
-                    } as React.CSSProperties}>
-                      {unbreakableWords(text)}
-                    </span>
-                  );
-                })}
-              </div>
-            );
-          })()
-        ) : (
-          <span className="vip-hw" style={{
-            '--hw-fs': `${wordFontSize(entry.w)}px`,
-            '--hw-len': longestWord(entry.w),
-            userSelect: 'text',
-          } as React.CSSProperties}>
-            {unbreakableWords(entry.w)}
-          </span>
-        )}
+        {/* Alternatives are written with "/" (mein / meine) and shown as written;
+            read aloud, the "/" becomes "oder" (lib/speechText.ts) */}
+        <span className="vip-hw" style={{
+          '--hw-fs': `${wordFontSize(entry.w)}px`,
+          '--hw-len': longestWord(entry.w),
+          userSelect: 'text',
+        } as React.CSSProperties}>
+          {unbreakableWords(entry.w)}
+        </span>
 
         {/* 🔊 Speak button — top-right corner */}
         <button
@@ -199,7 +183,7 @@ export function VocabCard({ entry, onAddFavourite, onRemoveFavourite, isFavourit
             alignSelf: 'center',
             '--hw-len': longestWord(entry.w),
           } as React.CSSProperties}
-        >{entry.w.includes('/') ? entry.w.split('/').map((p, i) => i === 0 ? p.trim() : ` (${p.trim()})`).join('') : entry.w}</div>
+        >{keepSlash(entry.w)}</div>
         <div className="vt" style={{ userSelect: 'text' }}>
           <span style={{
             background: readingPhase === 'word' && readingLang === 'en' ? 'var(--reading-highlight)' : 'transparent',
