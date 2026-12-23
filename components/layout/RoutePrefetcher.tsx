@@ -15,6 +15,7 @@ const ROUTES = [
   '/ueben/karteikarten', '/ueben/quiz', '/ueben/satzstellung', '/ueben/verb-quiz',
   '/grammatik', '/konjugation', '/redemittel/A1',
   '/nachrichten', '/pruefungsinfo', '/lernplan',
+  '/lernpfad/A2', '/lernpfad/B1', '/lernpfad/B2',
 ];
 
 export function RoutePrefetcher() {

@@ -24,15 +24,16 @@ interface WriteExercise {
 interface Blank { index: number; }
 
 /* ── colour maps ── */
-const LEVEL_COLOR: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed' };
-const LEVEL_BG:    Record<string, string> = { A1: '#f0fdf4', A2: '#eff6ff', B1: '#faf5ff' };
-const LEVEL_BD:    Record<string, string> = { A1: '#bbf7d0', A2: '#bfdbfe', B1: '#e9d5ff' };
+const LEVEL_COLOR: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed', B2: '#b45309' };
+const LEVEL_BG:    Record<string, string> = { A1: '#f0fdf4', A2: '#eff6ff', B1: '#faf5ff', B2: '#fffbeb' };
+const LEVEL_BD:    Record<string, string> = { A1: '#bbf7d0', A2: '#bfdbfe', B1: '#e9d5ff', B2: '#fde68a' };
 
 const TYPE_ICON: Record<string, string> = {
   'E-Mail': '✉️', 'Postkarte': '📮', 'Formular': '📋', 'Nachricht': '💬',
   'Dialog': '🗨️', 'Steckbrief': '👤', 'Tagebuch': '📓', 'Beschreibung': '🖊️',
   'Satzergänzung': '🔤', 'Bericht': '📰', 'Brief': '📜', 'Forumsbeitrag': '🌐',
   'Essay': '📝', 'Einladung': '🎉', 'Bestellung': '🛒', 'Formeller Brief': '🏛️',
+  'Formelle Nachricht': '📨',
 };
 
 /* ── template parser ── */
@@ -124,7 +125,7 @@ export function SchreibenClient() {
 
   /* fetch exercises */
   useEffect(() => {
-    fetch('/data/write.json')
+    fetch('/data/write.json?v=2')
       .then(r => r.json())
       .then((data: WriteExercise[]) => { setExercises(data); setLoading(false); })
       .catch(() => setLoading(false));
@@ -279,7 +280,7 @@ export function SchreibenClient() {
               <div style={{ fontFamily: 'var(--font-lora)', fontWeight: 600, fontSize: 16, color: 'var(--ink2)', fontStyle: 'normal', marginBottom: 6 }}>Schreibübungen</div>
               <div style={{ color: 'var(--muted)', fontSize: 13 }}>Wähle eine Übung aus der Liste</div>
               <div style={{ marginTop: 20, display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center' }}>
-                {(['A1','A2','B1'] as Level[]).map(lv => (
+                {(['A1','A2','B1','B2'] as Level[]).map(lv => (
                   <div key={lv} style={{ padding: '8px 16px', borderRadius: 10, background: LEVEL_BG[lv], border: `1px solid ${LEVEL_BD[lv]}`, fontSize: 12, color: LEVEL_COLOR[lv], fontWeight: 700 }}>
                     {lv} · {exercises.filter(e => e.level === lv).length} Übungen
                   </div>

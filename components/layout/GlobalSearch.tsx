@@ -12,6 +12,9 @@ interface PageEntry { label: string; href: string; icon: string; kw?: string }
 const PAGES: PageEntry[] = [
   { label: 'Startseite', href: '/home', icon: '🏠' },
   { label: 'Lernpfad A1', href: '/lernpfad/A1', icon: '🗺️', kw: 'learning path roadmap plan kurs lektion' },
+  { label: 'Lernpfad A2', href: '/lernpfad/A2', icon: '🗺️', kw: 'learning path roadmap plan kurs lektion' },
+  { label: 'Lernpfad B1', href: '/lernpfad/B1', icon: '🗺️', kw: 'learning path roadmap plan kurs lektion' },
+  { label: 'Lernpfad B2', href: '/lernpfad/B2', icon: '🗺️', kw: 'learning path roadmap plan kurs lektion' },
   { label: 'Mein Fortschritt', href: '/fortschritt', icon: '📊', kw: 'xp streak erfolge stufe einstellungen dark mode' },
   { label: 'Meine Favoriten', href: '/favoriten', icon: '⭐' },
   { label: 'Notizen', href: '/notizen', icon: '📓' },

@@ -97,5 +97,181 @@
     "examplePrompt": "Welche Lösungen sehen Sie für die genannten Probleme?",
     "duration": 180,
     "rubric": "Did they propose at least 2 concrete solutions, justify them, and acknowledge limitations? Use of \"Eine mögliche Lösung wäre...\", \"Man könnte...\", \"Allerdings...\""
+  },
+  {
+    "id": "SPK_B2_1",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Im Ausland leben",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Im Ausland leben“ (etwa 4 Minuten). Beschreiben Sie verschiedene Möglichkeiten, z. B. Studium, Arbeit oder Freiwilligendienst. Gehen Sie auf eine Möglichkeit genauer ein. Nennen Sie Vor- und Nachteile und sagen Sie Ihre Meinung.",
+    "instructionsEn": "Give a short talk about living abroad (about 4 minutes). Describe several options, for example studying, working or volunteering. Say more about one of them. Name advantages and disadvantages and give your opinion.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Welche Möglichkeiten gibt es, im Ausland zu leben, und was halten Sie davon?",
+    "duration": 240,
+    "rubric": "Did they structure the talk (introduction, options, one option in detail, pros and cons, conclusion)? Use of \"In meinem Vortrag geht es um …\", \"Ein weiterer Vorteil besteht darin, dass …\", \"Wenn ich die Wahl hätte, würde ich …\""
+  },
+  {
+    "id": "SPK_B2_2",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Bewerbung ohne Namen und Foto?",
+    "instructions": "Diskutieren Sie die Frage: „Sollten Bewerbungen immer ohne Namen, Alter und Foto verschickt werden?“ Sagen Sie Ihren Standpunkt und begründen Sie ihn. Reagieren Sie auf mögliche Gegenargumente. Fassen Sie am Ende zusammen, ob Sie dafür oder dagegen sind.",
+    "instructionsEn": "Discuss the question: should applications always be sent without name, age and photo? State and justify your position. React to possible counter-arguments. At the end, sum up whether you are for or against it.",
+    "examplePrompt": "Sollten Bewerbungen immer ohne Namen, Alter und Foto verschickt werden? Was meinen Sie?",
+    "duration": 300,
+    "rubric": "Did they state a clear position, give at least two reasons, react to a counter-argument and sum up? Use of \"Ich bin der Ansicht, dass …\", \"Dagegen spricht, dass …\", \"Da haben Sie recht, allerdings …\""
+  },
+  {
+    "id": "SPK_B2_3",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Was Musik mit uns macht",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Die Wirkung von Musik“ (etwa 4 Minuten). Beschreiben Sie verschiedene Situationen, in denen Musik wichtig ist. Gehen Sie auf eine Situation genauer ein. Nennen Sie positive und negative Wirkungen und sagen Sie, welche Rolle Musik für Sie spielt.",
+    "instructionsEn": "Give a short talk about the effect of music (about 4 minutes). Describe several situations in which music is important. Say more about one of them. Name positive and negative effects and say what role music plays for you.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Welche Wirkung hat Musik auf uns Menschen?",
+    "duration": 240,
+    "rubric": "Did they describe several situations, one of them in detail with an example, and give a personal view? Use of \"Musik kann dazu beitragen, dass …\", \"Besonders interessant finde ich …\", \"Ohne Musik wäre mein Leben …\""
+  },
+  {
+    "id": "SPK_B2_4",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Sind Notlügen erlaubt?",
+    "instructions": "Diskutieren Sie die Frage: „Darf man lügen, um andere nicht zu verletzen?“ Sagen Sie Ihren Standpunkt und nennen Sie Beispiele aus dem Alltag. Reagieren Sie auf mögliche Gegenargumente. Fassen Sie Ihre Meinung am Ende zusammen.",
+    "instructionsEn": "Discuss the question: is it all right to lie so as not to hurt others? State your position and give examples from everyday life. React to possible counter-arguments. Sum up your opinion at the end.",
+    "examplePrompt": "Darf man lügen, um andere nicht zu verletzen? Was ist Ihre Meinung?",
+    "duration": 300,
+    "rubric": "Did they state a position, give everyday examples, consider the other side and sum up? Use of \"Meiner Meinung nach …\", \"Es kommt darauf an, ob …\", \"Viele sagen, man solle immer ehrlich sein. Ich finde jedoch …\""
+  },
+  {
+    "id": "SPK_B2_5",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Medizin im Internet",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Digitale Medizin“ (etwa 4 Minuten). Beschreiben Sie verschiedene Angebote, z. B. Videosprechstunde, Gesundheits-Apps oder die Suche nach Symptomen im Netz. Gehen Sie auf ein Angebot genauer ein. Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+    "instructionsEn": "Give a short talk about digital medicine (about 4 minutes). Describe several services, for example video consultations, health apps or searching for symptoms online. Say more about one of them. Name advantages and disadvantages and assess them.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Welche digitalen Angebote gibt es in der Medizin, und wie bewerten Sie sie?",
+    "duration": 240,
+    "rubric": "Did they present several services, one in detail, with pros, cons and an assessment? Use of \"Ein Beispiel dafür ist …\", \"Für Patienten auf dem Land ist das besonders hilfreich, weil …\", \"Man darf jedoch nicht vergessen, dass …\""
+  },
+  {
+    "id": "SPK_B2_6",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Zu viel Englisch im Deutschen?",
+    "instructions": "Diskutieren Sie die Frage: „Sollte man im Deutschen auf englische Wörter verzichten?“ Sagen Sie Ihren Standpunkt und nennen Sie Beispiele. Vergleichen Sie die Situation mit Ihrer Muttersprache. Reagieren Sie auf Gegenargumente und fassen Sie am Ende zusammen.",
+    "instructionsEn": "Discuss the question: should people avoid English words in German? State your position and give examples. Compare the situation with your native language. React to counter-arguments and sum up at the end.",
+    "examplePrompt": "Sollte man im Deutschen auf englische Wörter verzichten? Wie sehen Sie das?",
+    "duration": 300,
+    "rubric": "Did they give examples of anglicisms, compare with their own language, react to a counter-argument and sum up? Use of \"In meiner Muttersprache ist es ähnlich: …\", \"Wegen der vielen englischen Wörter …\", \"Das mag sein, trotzdem …\""
+  },
+  {
+    "id": "SPK_B2_7",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Wege in den Beruf",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Studium, Ausbildung oder beides?“ (etwa 4 Minuten). Beschreiben Sie verschiedene Wege in den Beruf. Gehen Sie auf einen Weg genauer ein, z. B. das duale Studium. Nennen Sie Vor- und Nachteile und sagen Sie, was Sie jungen Leuten empfehlen würden.",
+    "instructionsEn": "Give a short talk about university, vocational training or both (about 4 minutes). Describe different ways into a career. Say more about one of them, for example the dual study programme. Name advantages and disadvantages and say what you would recommend to young people.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Welche Wege führen in den Beruf, und welchen würden Sie jungen Leuten empfehlen?",
+    "duration": 240,
+    "rubric": "Did they present several ways, one in detail, with pros, cons and a recommendation? Use of \"Nach dem Abschluss der Schule …\", \"Im Vergleich zum Studium …\", \"Jungen Leuten würde ich empfehlen, …\""
+  },
+  {
+    "id": "SPK_B2_8",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Werbung für Kinder verbieten?",
+    "instructions": "Diskutieren Sie die Frage: „Sollte Werbung, die sich an Kinder richtet, verboten werden?“ Sagen Sie Ihren Standpunkt und begründen Sie ihn mit Beispielen. Reagieren Sie auf mögliche Gegenargumente. Fassen Sie am Ende zusammen, ob Sie dafür oder dagegen sind.",
+    "instructionsEn": "Discuss the question: should advertising aimed at children be banned? State your position and support it with examples. React to possible counter-arguments. At the end, sum up whether you are for or against it.",
+    "examplePrompt": "Sollte Werbung, die sich an Kinder richtet, verboten werden? Was denken Sie darüber?",
+    "duration": 300,
+    "rubric": "Did they state a position, give reasons and examples, react to a counter-argument and sum up? Use of \"Kinder können noch nicht erkennen, dass …\", \"Man könnte einwenden, dass …\", \"Alles in allem bin ich dafür, dass …\""
+  },
+  {
+    "id": "SPK_B2_9",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Kunst für alle",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Kunst im Alltag“ (etwa 4 Minuten). Beschreiben Sie verschiedene Formen, z. B. Museen, Straßenkunst oder Konzerte im Park. Gehen Sie auf eine Form genauer ein. Nennen Sie Vor- und Nachteile und sagen Sie, ob der Staat Kunst bezahlen sollte.",
+    "instructionsEn": "Give a short talk about art in everyday life (about 4 minutes). Describe different forms, for example museums, street art or concerts in the park. Say more about one of them. Name advantages and disadvantages and say whether the state should pay for art.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Wo begegnet uns Kunst im Alltag, und wer sollte dafür bezahlen?",
+    "duration": 240,
+    "rubric": "Did they describe several forms, one in detail, and take a position on public funding? Use of \"Während man im Museum …, kann man auf der Straße …\", \"Solange der Eintritt so teuer ist, …\", \"Ich plädiere dafür, dass …\""
+  },
+  {
+    "id": "SPK_B2_10",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Eine Innenstadt ohne Autos?",
+    "instructions": "Diskutieren Sie die Frage: „Sollten Autos in Innenstädten verboten werden?“ Sagen Sie Ihren Standpunkt. Denken Sie dabei auch an Geschäfte, ältere Menschen und Anwohner. Reagieren Sie auf mögliche Gegenargumente und suchen Sie einen Kompromiss.",
+    "instructionsEn": "Discuss the question: should cars be banned from city centres? State your position. Think of shops, older people and residents too. React to possible counter-arguments and look for a compromise.",
+    "examplePrompt": "Sollten Autos in Innenstädten verboten werden? Was halten Sie davon?",
+    "duration": 300,
+    "rubric": "Did they consider different groups of people, react to a counter-argument and propose a compromise? Use of \"Viele Menschen sind auf das Auto angewiesen.\", \"Ich könnte mir vorstellen, dass …\", \"Wir könnten uns darauf einigen, dass …\""
+  },
+  {
+    "id": "SPK_B2_11",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Umweltfreundlich leben",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Was kann jeder für die Umwelt tun?“ (etwa 4 Minuten). Beschreiben Sie verschiedene Möglichkeiten, z. B. beim Einkaufen, Reisen und Wohnen. Gehen Sie auf eine Möglichkeit genauer ein. Nennen Sie Vor- und Nachteile und berichten Sie, was Sie selbst tun.",
+    "instructionsEn": "Give a short talk about what everyone can do for the environment (about 4 minutes). Describe different options, for example when shopping, travelling and at home. Say more about one of them. Name advantages and disadvantages and tell us what you do yourself.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Was kann jeder Einzelne für die Umwelt tun?",
+    "duration": 240,
+    "rubric": "Did they present several options, one in detail, and talk about their own habits? Use of \"Man kann viel Energie sparen, indem man …\", \"Es wird so viel weggeworfen, dass …\", \"Ich persönlich achte darauf, dass …\""
+  },
+  {
+    "id": "SPK_B2_12",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Mehr Kameras, mehr Sicherheit?",
+    "instructions": "Diskutieren Sie die Frage: „Sollte es auf öffentlichen Plätzen mehr Kameras geben?“ Sagen Sie Ihren Standpunkt. Sprechen Sie über Sicherheit und über den Schutz persönlicher Daten. Reagieren Sie auf mögliche Gegenargumente und fassen Sie am Ende zusammen.",
+    "instructionsEn": "Discuss the question: should there be more cameras in public places? State your position. Talk about safety and about the protection of personal data. React to possible counter-arguments and sum up at the end.",
+    "examplePrompt": "Sollte es auf öffentlichen Plätzen mehr Kameras geben? Wie ist Ihre Meinung dazu?",
+    "duration": 300,
+    "rubric": "Did they weigh safety against privacy, react to a counter-argument and sum up? Use of \"Straftaten lassen sich so leichter aufklären.\", \"Es ist nicht zu akzeptieren, dass …\", \"Einerseits …, andererseits …\""
+  },
+  {
+    "id": "SPK_B2_13",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Politisch mitreden",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Wie kann man in der Politik mitreden?“ (etwa 4 Minuten). Beschreiben Sie verschiedene Wege, z. B. Wahlen, Petitionen, Demonstrationen oder ein Ehrenamt. Gehen Sie auf einen Weg genauer ein. Nennen Sie Vor- und Nachteile und sagen Sie, was Sie am wirksamsten finden.",
+    "instructionsEn": "Give a short talk about how people can have a say in politics (about 4 minutes). Describe different ways, for example elections, petitions, demonstrations or voluntary work. Say more about one of them. Name advantages and disadvantages and say what you find most effective.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Wie können Bürger in der Politik mitreden?",
+    "duration": 240,
+    "rubric": "Did they present several ways, one in detail, with pros, cons and a judgement? Use of \"Einfluss nehmen auf\", \"eine Entscheidung treffen\", \"Verantwortung übernehmen\", \"Am wirksamsten finde ich …, weil …\""
+  },
+  {
+    "id": "SPK_B2_14",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Sprachkurs als Pflicht?",
+    "instructions": "Diskutieren Sie die Frage: „Sollte jeder, der in ein neues Land zieht, einen Sprachkurs machen müssen?“ Sagen Sie Ihren Standpunkt und nennen Sie eigene Erfahrungen. Reagieren Sie auf mögliche Gegenargumente. Fassen Sie Ihre Meinung am Ende zusammen.",
+    "instructionsEn": "Discuss the question: should everyone who moves to a new country have to take a language course? State your position and mention your own experience. React to possible counter-arguments. Sum up your opinion at the end.",
+    "examplePrompt": "Sollte jeder, der in ein neues Land zieht, einen Sprachkurs machen müssen? Was meinen Sie?",
+    "duration": 300,
+    "rubric": "Did they state a position, use their own experience, react to a counter-argument and sum up? Use of \"Aus eigener Erfahrung weiß ich, dass …\", \"Ohne Sprachkenntnisse ist es schwer, …\", \"Ich verstehe diesen Einwand, aber …\""
+  },
+  {
+    "id": "SPK_B2_15",
+    "level": "B2",
+    "part": "Teil 1",
+    "title": "Vortrag: Was ist ein gutes Leben?",
+    "instructions": "Halten Sie einen kurzen Vortrag zum Thema „Was macht ein gutes Leben aus?“ (etwa 4 Minuten). Beschreiben Sie verschiedene Vorstellungen, z. B. Erfolg, Freiheit, Familie oder Gesundheit. Gehen Sie auf eine Vorstellung genauer ein. Nennen Sie ein Beispiel und erklären Sie, was für Sie selbst am wichtigsten ist.",
+    "instructionsEn": "Give a short talk about what makes a good life (about 4 minutes). Describe different ideas, for example success, freedom, family or health. Say more about one of them. Give an example and explain what matters most to you.",
+    "examplePrompt": "Halten Sie bitte einen kurzen Vortrag: Was macht für Sie ein gutes Leben aus?",
+    "duration": 240,
+    "rubric": "Did they compare several ideas, develop one with an example and give a personal conclusion? Use of \"Für viele Menschen bedeutet das …\", \"Manche leben so, als ob …\", \"Am wichtigsten ist mir, dass …\""
+  },
+  {
+    "id": "SPK_B2_16",
+    "level": "B2",
+    "part": "Teil 2",
+    "title": "Diskussion: Verdienen Sportstars zu viel?",
+    "instructions": "Diskutieren Sie die Frage: „Sollte es für Profisportler eine Obergrenze beim Gehalt geben?“ Sagen Sie Ihren Standpunkt und vergleichen Sie mit anderen Berufen. Reagieren Sie auf mögliche Gegenargumente. Fassen Sie am Ende zusammen, ob Sie dafür oder dagegen sind.",
+    "instructionsEn": "Discuss the question: should there be an upper limit on salaries for professional athletes? State your position and compare with other jobs. React to possible counter-arguments. At the end, sum up whether you are for or against it.",
+    "examplePrompt": "Sollte es für Profisportler eine Obergrenze beim Gehalt geben? Was denken Sie?",
+    "duration": 300,
+    "rubric": "Did they compare with other jobs, react to a counter-argument and sum up? Use of \"Ein Profi verdient viel mehr als …\", \"Je mehr Geld im Spiel ist, desto …\", \"Meines Erachtens …\""
   }
 ]

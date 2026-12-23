@@ -7,10 +7,11 @@ import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { stopAll, warmUpVoices } from '@/lib/cloudVoice';
 import {
-  PASS_MARK, PATH_LEVELS, SKIPPED, currentLesson, findLesson, isDone, isOpen, lessonHref, loadChapter, pathHref,
-  readStep, saveStep, type LessonPlace, type PathProgress,
+  PASS_MARK, PATH_LEVELS, SKIPPED, currentLesson, findLesson, isDone, isOpen, lessonHref, levelOf, loadChapter, nextLevel, pathHref,
+  readStep, saveLevel, saveStep, type LessonPlace, type PathProgress,
 } from '@/lib/path';
 import type { ChapterContent, Step } from '@/lib/path/types';
+import { useRoad } from '@/lib/path/useRoad';
 import { AutoSound, Frame, Next } from './Frame';
 import type { Miss, QuizResult } from './QuizRunner';
 import { StepView } from './Steps';
@@ -22,11 +23,14 @@ const SOUND = 'dlpath_sound';
 
 export function LessonPlayer() {
   const id = useSearchParams().get('id') ?? '';
-  const place = findLesson(id);
+  const level = levelOf(id);
+  const { road, failed } = useRoad(level);
   const { ready } = useGame();
   const { t } = useT();
-  if (!place) return <Message text={t('path.unknown')} href={pathHref(PATH_LEVELS[0])} />;
-  if (!ready) return <div className="lp-player" />;
+  if (failed) return <Message text={t('path.loadError')} href={pathHref(level)} onRetry={() => window.location.reload()} />;
+  if (!ready || (!road && PATH_LEVELS.includes(level))) return <div className="lp-player" />;
+  const place = road && findLesson(road, id);
+  if (!place) return <Message text={t('path.unknown')} href={pathHref(road ? level : PATH_LEVELS[0])} />;
   return <Lesson key={id} place={place} />;
 }
 
@@ -63,6 +67,7 @@ function Lesson({ place }: { place: LessonPlace }) {
   const [sound, setSound] = useState(() => localStorage.getItem(SOUND) !== 'off');
 
   useEffect(() => { warmUpVoices(); return () => stopAll(); }, []);
+  useEffect(() => { saveLevel(path.level); }, [path.level]);
   useEffect(() => {
     if (locked) return;
     let gone = false;
@@ -140,6 +145,7 @@ function Finished({ place, result, onRestart }: { place: LessonPlace; result: Re
   const { score, passed, right, total, missed } = result;
   // The next open lesson; a repeated lesson leads back to where the learner really is
   const next = currentLesson(path, state.path);
+  const after = next ? undefined : nextLevel(path.level);
   const chapterDone = passed && chapter.lessons.every(l => isDone(state.path, l.id)) && lesson.type === 'test';
 
   const icon = !passed ? '💪' : !next ? '🏆' : chapterDone ? '🎉' : score >= 80 ? '⭐' : '✅';
@@ -149,13 +155,13 @@ function Finished({ place, result, onRestart }: { place: LessonPlace; result: Re
         : t('path.end.lesson');
   // Same page, only the address changes: router.replace() does nothing here in the static
   // export, while Next follows the history call at once (and it works offline too)
-  const onward = () => { if (!next) router.push(pathHref(path.level)); else window.history.replaceState(null, '', lessonHref(next.id)); };
+  const onward = () => { if (!next) router.push(pathHref(after ?? path.level)); else window.history.replaceState(null, '', lessonHref(next.id)); };
 
   return (
     <Frame foot={
       <div className="lp-foot-col">
         {passed
-          ? <Next onNext={onward} label={next ? t('path.end.next', { title: next.title[lang] }) : t('path.toPath')} />
+          ? <Next onNext={onward} label={next ? t('path.end.next', { title: next.title[lang] }) : after ? t('path.end.nextLevel', { level: after }) : t('path.toPath')} />
           : <Next onNext={onRestart} label={t('path.end.tryAgain')} />}
         <div className="lp-foot-links">
           <Link href={pathHref(path.level)}>{t('path.toPath')}</Link>

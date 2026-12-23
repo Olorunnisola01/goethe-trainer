@@ -1,6 +1,6 @@
 'use client';
 
-import { useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { speakDE, stopAll } from '@/lib/cloudVoice';
@@ -17,6 +17,8 @@ interface Props {
   repeat: boolean;
   /** Text or recording that belongs to the question */
   above?: (part: number, answered: boolean) => ReactNode;
+  /** The next question is about another text or recording */
+  onLeave?: () => void;
   onProgress: (share: number) => void;
   onDone: (r: QuizResult) => void;
 }
@@ -24,7 +26,7 @@ interface Props {
 const say = (text: string) => { speakDE(text, getRate(text.includes(' ') ? 'deSentence' : 'deWord')); };
 const sentence = (it: OrderItem) => it.a.join(' ') + (it.end ?? '');
 
-export function QuizRunner({ items, repeat, above, onProgress, onDone }: Props) {
+export function QuizRunner({ items, repeat, above, onLeave, onProgress, onDone }: Props) {
   const { record } = useGame();
   const [queue, setQueue] = useState(() => items.map(item => ({ item, again: false })));
   const [pos, setPos] = useState(0);
@@ -32,6 +34,9 @@ export function QuizRunner({ items, repeat, above, onProgress, onDone }: Props) 
   const tally = useRef<QuizResult>({ right: 0, total: items.length, missed: [] });
 
   const { item, again } = queue[pos];
+  const part = item.k === 'choice' ? item.part ?? 0 : 0;
+  // More first questions about the same recording: it must not show its words yet
+  const more = !!above && queue.slice(pos + 1).some(x => !x.again && x.item.k === 'choice' && (x.item.part ?? 0) === part);
 
   const answer = (right: boolean) => {
     if (ok !== null) return;
@@ -47,14 +52,17 @@ export function QuizRunner({ items, repeat, above, onProgress, onDone }: Props) 
 
   const next = () => {
     if (ok === null) return;
-    stopAll();
+    if (!more || again) { onLeave?.(); stopAll(); }
     onProgress((pos + 1) / queue.length);
     if (pos + 1 < queue.length) { setPos(pos + 1); setOk(null); } else onDone(tally.current);
   };
 
-  const head = item.k === 'choice' && above ? above(item.part ?? 0, ok !== null) : null;
+  // The text above was read with the question before: go straight to this one
+  const before = queue[pos - 1];
+  const seen = !!above && !!before && before.item.k === 'choice' && (before.item.part ?? 0) === part;
+  const head = item.k === 'choice' && above ? above(part, ok !== null && !more) : null;
   const shared = { ok, again, onAnswer: answer, onNext: next, head };
-  if (item.k === 'choice') return <Choice key={pos} item={item} {...shared} />;
+  if (item.k === 'choice') return <Choice key={pos} item={item} seen={seen} {...shared} />;
   if (item.k === 'match') return <Match key={pos} item={item} {...shared} />;
   if (item.k === 'order') return <Order key={pos} item={item} {...shared} />;
   return <Typed key={pos} item={item} {...shared} />;
@@ -99,11 +107,20 @@ function Feedback({ ok, answer, note, onNext }: { ok: boolean; answer?: string; 
 }
 
 /* ── One right answer out of up to four ─────────────────────────────────── */
-function Choice({ item, ok, again, head, onAnswer, onNext }: ItemProps<ChoiceItem>) {
+function Choice({ item, ok, again, head, seen, onAnswer, onNext }: ItemProps<ChoiceItem> & { seen: boolean }) {
   const { t } = useT();
   const auto = useContext(AutoSound);
   const [pick, setPick] = useState<number | null>(null);
   const done = ok !== null;
+
+  // Before it is painted: scroll just far enough to show the whole question below its text
+  const ask = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const body = ask.current?.closest('.lp-body');
+    if (!seen || !ask.current || !body) return;
+    const q = ask.current.getBoundingClientRect(), view = body.getBoundingClientRect();
+    body.scrollTop += Math.max(0, Math.min(q.bottom - view.bottom + 14, q.top - view.top - 14));
+  }, [seen]);
 
   useEffect(() => {
     if (!item.hear || !(auto || item.hideText)) return;
@@ -133,6 +150,7 @@ function Choice({ item, ok, again, head, onAnswer, onNext }: ItemProps<ChoiceIte
       ? <Feedback ok={ok} answer={item.o[item.a]} note={item.hideText ? `${item.q}${item.e ? ` · ${item.e}` : ''}` : item.e} onNext={onNext} />
       : <p className="lp-hint">{t('path.pick')}</p>}>
       {head}
+      <div ref={ask}>
       <Task text={task} again={again} />
       {item.img && <Picture src={item.img} />}
       {item.sub && <p className="lp-sub">{item.sub}</p>}
@@ -151,6 +169,7 @@ function Choice({ item, ok, again, head, onAnswer, onNext }: ItemProps<ChoiceIte
             <span className="lp-key" aria-hidden="true">{i + 1}</span>{o}
           </button>
         ))}
+      </div>
       </div>
     </Frame>
   );
@@ -200,8 +219,8 @@ function Match({ item, ok, again, onAnswer, onNext }: ItemProps<MatchItem>) {
       : <p className="lp-hint">{found.length} / {item.pairs.length}</p>}>
       <Task text={t('path.task.match')} again={again} />
       <div className="lp-match">
-        <div>{item.pairs.map((p, i) => <button key={i} type="button" className={cls('de', i)} onClick={() => tap('de', i)} disabled={found.includes(i)}>{p.de}</button>)}</div>
-        <div>{right.map(i => <button key={i} type="button" className={cls('en', i)} onClick={() => tap('en', i)} disabled={found.includes(i)}>{item.pairs[i].en}</button>)}</div>
+        <div lang="de">{item.pairs.map((p, i) => <button key={i} type="button" className={cls('de', i)} onClick={() => tap('de', i)} disabled={found.includes(i)}>{p.de}</button>)}</div>
+        <div lang="en">{right.map(i => <button key={i} type="button" className={cls('en', i)} onClick={() => tap('en', i)} disabled={found.includes(i)}>{item.pairs[i].en}</button>)}</div>
       </div>
     </Frame>
   );

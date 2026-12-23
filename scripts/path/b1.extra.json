@@ -1,0 +1,185 @@
+{
+ "about": "Hand-made additions to the grammar quiz for the B1 learning path. Questions: section → [question, [right answer, wrong answers…], explanation].",
+ "strict": true,
+ "voices": {
+  "EXB1_1:2": "mmfmfmfmffmfmf",
+  "EXB1_2:2": "ffmfmfmfmfmm",
+  "EXB1_3:2": "mmffmffmfmfmfmf",
+  "EXB1_4:2": "ffmfmfmfmfmfm",
+  "EXB1_5:2": "mmfmffmfmfmff",
+  "EXB1_6:2": "ffmfmfmfmfm"
+ },
+ "skip": [],
+ "pick": [
+  ["\\| Interjections$","28.1"],
+  ["(Während|statt|innerhalb|außerhalb).*\\| Prep","17.1"],
+  ["Nachdem [^|]*___ hatte","11.1"],
+  ["worden[^|]*\\| (sind|war|ist)\\b","25.1"],
+  ["Wenn, dann","36.1"],
+  ["(Während|Innerhalb) ___.*\\| Articles$","17.1"],
+  ["\\| Articles$","13.1"],
+  ["\\| (dessen|deren) \\||Relativ(satz|pronomen)( im)? Genitiv","27.2"],
+  [", (in|an) ___ |\\| (in|an|auf|mit|bei|zu|für|über|nach) (dem|der|den|die|das|denen) \\||Relativsatz \\+ Präposition","5.2"],
+  ["\\| (wo|wohin|woher) \\| Sentence","14.1"],
+  [", ___ .*\\| (dem|denen) \\||\\b[Dd]ie \\p{L}+, ___ [^|]*\\| der \\||Relativsatz im Dativ","3.1"],
+  [", ___ [^|]*\\| (der|die|das|den) \\||Relativsatz Akkusativ","1.1"],
+  ["\\b(sein|mein|ihr|ein)(e|en|em|er|es)? \\p{L}+___","2.2"],
+  ["\\b(der|die|das|dem|den|des) \\p{L}+___ .*\\| Adjectives$",["1.2","35.2"]],
+  ["^[^|]*\\p{L}___ .*\\| Adjectives$",["5.1","35.2"]],
+  ["\\| (mehr|näher|lieber|größer|besser|stärker|schwächer|wärmer|länger|kälter) \\| Ad","7.1"],
+  ["\\| (besten|beste|(am )?schnellsten|am schnellsten|das höchste|liebsten|am liebsten|höchsten|wärmsten|meisten|stärksten|jüngsten|größte|der jüngste|die größte) \\| Ad","8.1"],
+  ["(stolz|interessiert|verliebt|böse|zufrieden|abhängig|verantwortlich|neidisch|traurig|Budget).*\\| Adjectives$","2.1"],
+  ["\\| \\p{Ll}+nd(e|er|es|en) \\| Adjectives$","26.1"],
+  ["\\| (ge\\p{Ll}+|bedrohtes) \\| Adjectives$","27.1"],
+  ["\\| (etwas|nichts|Das|das) \\p{Lu}\\p{L}+ \\| Adjectives$|Das (Wichtigste|Schöne|Neue) ___|Er besitzt nichts|von dem ___\\. \\| Geschehenen","31.1"],
+  ["\\| (der Beste|die Schönste|Deutsche[rn]?) \\||\\| (Schwachen|Jugendlichen|Einzelnen|Betroffenen|Überlebenden|Bedürftigen|Neuen|anderen|Verwundeten) \\| Nouns","23.1"],
+  ["\\| (Angeklagten|Verdächtigen|Regierenden|Vermissten|Unterdrückten|Benachteiligten|Verantwortlichen|Beschäftigten) \\| Nouns",["31.1","23.1"]],
+  ["\\| (Präsidenten|Helden|Kandidaten|Glaubens|Buchstabens) \\| Nouns","14.2"],
+  ["(Welchen Artikel hat|Was ist der Plural|Setz den Plural).*\\| Nouns","3.2"],
+  ["\\| (Sportlers|des Volkes|Gesetzes|Zeitalters|Forschers|Gebäudes|Unternehmens|Scheiterns|Rätsels|des|Individuums|Ministeriums|Untersuchungen|Kinder|Die Logik) \\| Nouns","22.1"],
+  ["\\| Wo\\p{L}+ \\| (Adverbs|Question)","4.2"],
+  ["\\| da(r|mit|v)\\p{L}* \\| Adverbs","29.1"],
+  ["Hätte ich mehr Zeit|(gewusst|gekommen ___, hätten|trainiert ___, wäre|Angebot angenommen\\.|diesen Fehler gemacht|helfen ___, wenn er gewollt|ins Konzert gegangen|aufgestanden ___, hätte|mehr geübt|früher Deutsch gelernt)","33.1"],
+  ["___ Sie mir bitte sagen|Sie ___ gern noch einen|Er ___ gern mehr schlafen|Wir könnten morgen","20.1"],
+  ["Modalverb|(muss|soll|kann) .*___ werden|erledigt werden\\.","10.1"],
+  ["\\| [^|]*(worden|, werden|abgerissen werden|abgeschlossen werden)\\.? \\|","25.1"],
+  ["Passiv Pr|Passiv-Wort|\\| (wird|wurde)( / geöffnet|, durch|, von|, gemacht|, gekocht|, veröffentlicht)? \\|","6.1"],
+  ["(Konjunktiv II|\\| (hätte|wäre|würde|wenn|Wenn|lernte|spräche|lebtest|würde, habe|Wenn, wäre) \\|)","32.1"],
+  ["\\| (Nachdem|Bevor|Während|Seitdem|Sobald|Solange) \\|","12.1"],
+  ["Plusquamperfekt|\\| (hatte|hatten|war|waren|gelesen|besucht|war, gegangen) \\|","11.1"],
+  ["[Jj]e … desto|je \\.\\.\\. desto|je … desto|Doppelkonnektor|[Zz]war|\\| (Je|desto|Einerseits|zwar)\\b","9.1"],
+  ["nicht nur|sowohl|weder|entweder|Entweder|Sowohl|Weder|Nicht nur","8.2"],
+  ["\\| (Trotz|trotz|Wegen|wegen|des Problems)\\b.*\\| Prep","13.1"],
+  ["\\| zu \\| Sentence","15.1"],
+  ["Wann benutzt man 'damit'|\\| damit \\|","30.1"],
+  ["\\| um, zu \\|",["16.1","30.1"]],
+  ["\\| (ohne|anstatt|Anstatt)(, zu)? \\|","16.1"],
+  ["\\| (ob|wann|warum|was|wie) \\| Sentence","18.1"],
+  ["Unterschied zwischen 'obwohl'|\\| (Obwohl|Da|obgleich|Wenngleich|Obschon) \\|","34.1"],
+  ["\\| (allerdings|deshalb|dennoch|trotzdem) \\|","21.1"],
+  ["\\| Particles$",["24.1","35.1"]],
+  ["TeKaMoLo|vorangestellten Nebensatz","36.1"]
+ ],
+ "questions": {
+  "4.3": [
+   ["Wir suchen einen neu___ Mitarbeiter für das Büro.",["en","er","e","em"],"Accusative masculine after ein: einen neuen."],
+   ["Sie arbeitet in einem klein___ Team.",["en","em","er","es"],"Dative after ein: always -en."],
+   ["Das ist kein gut___ Zeichen.",["es","e","en","er"],"das Zeichen: ein gutes, kein gutes Zeichen."],
+   ["Meine alt___ Nachbarn sind umgezogen.",["en","e","er","em"],"Plural after mein, dein, kein: always -en."]
+  ],
+  "5.13#2": [
+   ["Ich warte seit zehn Minuten ___ den Bus.",["auf","für","an","nach"],"warten auf + accusative."],
+   ["Denkst du manchmal ___ unsere Schulzeit?",["an","von","auf","zu"],"denken an + accusative."],
+   ["Wir freuen uns ___ die Ferien im nächsten Monat.",["auf","über","an","für"],"sich freuen auf = look forward to; über = be happy about something that is here."],
+   ["Sie kümmert sich ___ ihren kranken Vater.",["um","für","an","mit"],"sich kümmern um + accusative = to take care of."],
+   ["Interessierst du dich ___ Politik?",["für","an","in","über"],"sich interessieren für + accusative."],
+   ["Er hat gestern lange ___ seinem Chef gesprochen.",["mit","zu","an","für"],"sprechen mit + person, sprechen über + topic."],
+   ["Das hängt ___ Wetter ab.",["vom","am","auf das","beim"],"abhängen von + dative: It depends on the weather."],
+   ["Ich möchte mich ___ die Stelle als Koch bewerben.",["um","für das","an","nach"],"sich bewerben um + accusative (or auf)."],
+   ["Kannst du bitte ___ die Kinder aufpassen?",["auf","an","über","um"],"aufpassen auf + accusative = to look after."],
+   ["Wir haben uns ___ die laute Musik beschwert.",["über","von","auf","gegen"],"sich beschweren über + accusative = to complain about."],
+   ["Sie erinnert sich gern ___ ihre Reise nach Peru.",["an","auf","von","über"],"sich erinnern an + accusative = to remember."]
+  ],
+  "17:3": [
+   ["___ ich klein war, wohnten wir auf dem Land.",["Als","Wenn","Wann","Sobald"],"One period in the past: als."],
+   ["Immer ___ ich krank war, kochte meine Oma Suppe.",["wenn","als","wann","bevor"],"Repeated in the past: immer wenn."],
+   ["Ich warte hier, ___ du fertig bist.",["bis","seitdem","nachdem","als"],"bis = until."],
+   ["Wasch dir bitte die Hände, ___ du isst.",["bevor","nachdem","seitdem","bis"],"bevor = before."]
+  ],
+  "17:2": [
+   ["Das ist alles, ___ ich weiß.",["was","das","dass","wo"],"After alles, nichts, etwas the relative word is was."],
+   ["Köln ist die Stadt, ___ ich studiert habe.",["wo","wohin","woher","was"],"Where? wo (or in der)."]
+  ],
+  "1.5": [
+   ["Kennst du den ___ von nebenan? (Junge)",["Jungen","Junge","Junges","Jungens"],"der Junge takes -n in every form except the subject."],
+   ["Der Brief ist für Herrn Meier und seinen ___. (Nachbar)",["Nachbarn","Nachbar","Nachbars","Nachbaren"],"der Nachbar, den Nachbarn."],
+   ["Ich habe gestern mit einem ___ gesprochen. (Journalist)",["Journalisten","Journalist","Journalists","Journalistem"],"Masculine nouns in -ist are weak: dem Journalisten."],
+   ["Welches Nomen gehört zur n-Deklination?",["der Kunde","der Lehrer","der Tisch","der Freund"],"Masculine nouns in -e are weak: der Kunde, den Kunden."],
+   ["Wir müssen dem ___ helfen, er ist verletzt. (Tourist)",["Touristen","Tourist","Touristes","Touristem"],"der Tourist, dem Touristen."],
+   ["Wie ist der Name des ___? (Student)",["Studenten","Students","Studentes","Student"],"Weak nouns take -en in the genitive too, no -s."]
+  ],
+  "13.6": [
+   ["Können Sie mir sagen, ___ dieser Bus zum Bahnhof fährt?",["ob","dass","wenn","weil"],"A yes/no question inside a sentence starts with ob."],
+   ["Welche Frage ist richtig und höflich?",["Wissen Sie, wo die Post ist?","Wissen Sie, wo ist die Post?","Wissen Sie, die Post ist wo?","Wissen Sie, ob wo die Post ist?"],"Indirect question: the verb goes to the end."]
+  ],
+  "14:0": [
+   ["Wie spricht man das 'd' am Ende von 'Hund'?",["like t","like d","It is silent.","like s"],"At the end of a word d sounds like t: [hʊnt]."],
+   ["Wie spricht man das 'b' am Ende von 'Urlaub'?",["like p","like b","like w","It is silent."],"At the end b sounds like p."],
+   ["Wie spricht man das 'g' am Ende von 'Tag'?",["like k","like g","like ch","like sch"],"At the end g sounds like k in standard German: [taːk]."],
+   ["In welchem Wort hört man ein echtes 'd'?",["Hunde","Hund","Land","Rad"],"Hun-de: the d stands before a vowel, so it stays voiced."],
+   ["In welchem Wort klingt das 'g' wie 'k'?",["Zug","Züge","Tage","liegen"],"In Zug the g stands at the end."],
+   ["In welchem Wort hört man ein echtes 'b'?",["Diebe","Dieb","halb","gelb"],"Die-be: before a vowel b stays b."],
+   ["Which sounds change at the end of a word?",["b, d and g","p, t and k","m, n and l","all vowels"],"The voiced sounds b, d, g become p, t, k."],
+   ["Was ändert sich bei 'Kind' und 'Kinder'?",["the sound of the d","the spelling of the d","the vowel i","nothing"],"Kind ends in a t sound, Kinder has a real d. The spelling stays the same."],
+   ["Wie spricht man 'ab' in 'abfahren'?",["ap","ab","aw","a"],"ab is a syllable of its own, so the b stands at the end: ap-fahren."],
+   ["Welche zwei Buchstaben klingen in 'Abend' anders, als man sie schreibt?",["only the d (like t)","only the b (like p)","the b and the d","none"],"A-bend: b stands before a vowel and stays b; d stands at the end and sounds like t."]
+  ],
+  "14:7": [
+   ["Welche zwei Wörter klingen genau gleich?",["Rat und Rad","Rat und Räder","Rad und Rede","Rat und Raten"],"Both end in a t sound: [raːt]."],
+   ["Du hörst [toːt] und meinst das Adjektiv (dead). Wie schreibst du es?",["tot","Tod","tod","todt"],"tot (dead) with t, der Tod (death) with d. Test: tote, Todes."],
+   ["Wie findest du heraus, ob man ein Wort mit d oder t schreibt?",["Make it longer: Hund, Hunde","Say it louder","Look at the first letter","Say it in the past"],"With a vowel after it you hear the real sound."],
+   ["Wie schreibt man das Wort für 'mountain'? Du hörst [bɛɐ̯k], Plural [ˈbɛɐ̯ɡə].",["Berg","Berk","Bergk","Berch"],"The plural Berge shows the g."],
+   ["Wie spricht man '-ig' am Ende von 'wichtig'?",["-ich","-ik","-ig with a hard g","-isch"],"In standard German -ig at the end sounds like ich: wichtich."],
+   ["Wie spricht man das 'd' in 'Handbuch'?",["like t","like d","It is silent.","like n"],"Hand is the end of the first part, so d sounds like t."],
+   ["Wie spricht man das 'd' in 'Hundeleine'?",["like d","like t","It is silent.","like b"],"Hun-de-leine: a vowel follows, so d stays d."],
+   ["Wie spricht man das 'v' am Ende von 'brav'?",["like f","like w","like b","like p"],"brav ends in an f sound, but in brave you hear w."],
+   ["English 'bed' keeps a voiced d at the end. How does German 'Bad' end?",["with a t sound","with a voiced d","with a silent d","with an s sound"],"English speakers have to practise this: Bad ends in a t sound, Bäder has a real d."],
+   ["Wie klingt 'sie sagt'?",["sakt","saagt with a soft g","sacht","sat"],"Before t the g is hard too: sagt = [zaːkt]."]
+  ],
+  "13.9": [
+   ["___ Sie mir bitte sagen, wie spät es ist?",["Könnten","Konnten","Kannten","Könnte"],"Polite question: Könnten Sie …?"],
+   ["Ich ___ gern einen Termin bei Frau Doktor Weber.",["hätte","hatte","habe gehabt","hat"],"Ich hätte gern … = I would like to have …"],
+   ["___ es Ihnen am Dienstag passen?",["Würde","Wurde","Wird sein","Werde"],"Würde es Ihnen passen? = Would it suit you?"],
+   ["Welche Frage ist am höflichsten?",["Dürfte ich Sie kurz stören?","Störe ich?","Haben Sie Zeit?","Kann ich mal was fragen?"],"Dürfte ich …? is very polite."],
+   ["Du ___ mal zum Arzt gehen. Du hustest seit Wochen!",["solltest","solltet","sollst gern","solle"],"du solltest = you should (advice)."],
+   ["An deiner Stelle ___ ich noch einmal anrufen.",["würde","wurde","werde","wäre"],"An deiner Stelle würde ich … = If I were you I would …"],
+   ["Was ist höflicher als 'Mach das Fenster zu!'?",["Könntest du bitte das Fenster zumachen?","Du machst das Fenster zu!","Fenster zu!","Du sollst das Fenster zumachen!"],"A question with Könntest du … bitte …? sounds friendly."]
+  ],
+  "12.3": [
+   ["Jemand hat Geburtstag und bekommt ein tolles Geschenk. Was ruft er?",["Super! Vielen Dank!","Oje!","Pfui!","Schade!"],"Super! shows joy."],
+   ["Dein Freund hat die Prüfung nicht bestanden. Was sagst du?",["Ach, das tut mir leid!","Hurra!","Prost!","Igitt!"],"Ach shows sympathy here."],
+   ["Du hast den Zug knapp verpasst. Was sagst du?",["So ein Mist!","Zum Wohl!","Genau!","Jawohl!"],"Mist! is everyday language for being annoyed."],
+   ["Was drückt 'Na ja' aus?",["I'm not fully convinced.","I'm very happy.","I'm in pain.","I'm surprised by a gift."],"Na ja = well, so-so."],
+   ["Jemand erklärt dir einen Weg und du verstehst ihn jetzt. Was sagst du?",["Ach so!","Aua!","Pfui!","Psst!"],"Ach so! = Oh, I see!"]
+  ],
+  "9.2#2": [
+   ["Der Urlaub beginnt am Freitag. Ich freue mich schon ___!",["darauf","darüber","dafür","daran"],"sich freuen auf something to come: darauf."],
+   ["Hast du den Schlüssel? – Nein, ich habe nicht ___ gedacht.",["daran","darauf","damit","davon"],"denken an: daran."],
+   ["Womit ersetzt man eine Person? 'Ich warte auf Anna.'",["Ich warte auf sie.","Ich warte darauf.","Ich warte worauf.","Ich warte dafür."],"da-words are only for things. For people use preposition + pronoun."]
+  ],
+  "17:1": [
+   ["Ich spreche leise, ___ das Baby nicht aufwacht.",["damit","um","dass","weil"],"Two different subjects (ich, das Baby): damit."],
+   ["Sie macht einen Kurs, ___ besser schwimmen zu können.",["um","damit","dass","ohne dass"],"Same subject: um … zu."],
+   ["Welcher Satz ist richtig?",["Ich rufe an, damit du dir keine Sorgen machst.","Ich rufe an, um du dir keine Sorgen machst.","Ich rufe an, damit du machst dir keine Sorgen.","Ich rufe an, um dir keine Sorgen zu machst."],"damit + verb at the end."],
+   ["Er lernt neue Wörter, ___ er Karteikarten schreibt.",["indem","damit","sodass","um"],"indem says how somebody does something: by writing flashcards."],
+   ["Es war so laut, ___ ich nichts verstanden habe.",["dass","damit","um","indem"],"so … dass = so … that (a result)."]
+  ],
+  "13.8#2": [
+   ["Das Rad ___ bis Freitag repariert werden. Ich brauche es am Samstag!",["muss","ist","wird","hat"],"Modal verb + participle + werden."],
+   ["Hier darf nicht geraucht ___.",["werden","worden","wird","sein"],"Passive with a modal verb: participle + werden at the end."],
+   ["Was bedeutet 'Die Suppe kann warm oder kalt gegessen werden'?",["You can eat the soup warm or cold.","The soup is eating.","The soup was eaten.","You must eat the soup."],"kann gegessen werden = can be eaten."],
+   ["Bilde das Passiv: 'Man muss die Fenster putzen.'",["Die Fenster müssen geputzt werden.","Die Fenster müssen putzen werden.","Die Fenster werden geputzt müssen.","Die Fenster müssen geputzt worden."],"müssen + geputzt + werden."],
+   ["Früher ___ hier viele Häuser gebaut werden.",["mussten","müssten","gemusst","wurden"],"Past: mussten + gebaut + werden."],
+   ["Das Paket kann bei der Post ___ werden.",["abgeholt","abholen","abzuholen","holen ab"],"The participle: ab-ge-holt."]
+  ],
+  "17:0": [
+   ["___ es schon spät war, blieben wir noch eine Stunde.",["Obwohl","Weil","Trotzdem","Deshalb"],"obwohl = although, verb at the end."],
+   ["Ich komme nicht mit, ___ ich keine Zeit habe.",["weil","denn","deshalb","obwohl"],"weil sends the verb to the end; denn does not."]
+  ],
+  "1.3": [
+   ["Am Ende ___ Monats bekomme ich mein Gehalt.",["des","dem","der","den"],"der Monat, genitive: des Monats."],
+   ["Das ist das Auto ___ Schwester. (mein)",["meiner","meine","meines","meinen"],"Feminine genitive: meiner."],
+   ["Wie sagt man 'Anna's flat' auf Deutsch?",["Annas Wohnung","Anna's Wohnung","die Wohnung Annas ihre","der Anna Wohnung"],"Names take -s without an apostrophe."]
+  ],
+  "13.10": [
+   ["Welcher Satz ist richtig?",["Weil es geregnet hat, sind wir zu Hause geblieben.","Weil es geregnet hat, wir sind zu Hause geblieben.","Weil es hat geregnet, sind wir zu Hause geblieben.","Weil geregnet es hat, sind wir zu Hause geblieben."],"The clause comes first, so the main clause starts with its verb."],
+   ["Welcher Satz ist richtig?",["Ich habe keine Lust, heute Abend auszugehen.","Ich habe keine Lust, heute Abend ausgehen.","Ich habe keine Lust, auszugehen heute Abend.","Ich habe keine Lust, zu ausgehen heute Abend."],"zu goes between prefix and verb, at the very end."],
+   ["Wo steht das Verb im Nebensatz?",["at the end","in position 1","in position 2","after the subject"],"weil, dass, wenn, ob, obwohl … + verb at the end."],
+   ["Welcher Satz ist richtig?",["Am Samstag bin ich mit Freunden ins Kino gegangen.","Am Samstag ich bin mit Freunden ins Kino gegangen.","Am Samstag bin ich gegangen mit Freunden ins Kino.","Am Samstag mit Freunden bin ich ins Kino gegangen."],"Position 1, verb, subject; the participle at the end."],
+   ["Ich weiß, dass du recht ___.",["hast","du hast","hast du","haben"],"The verb stands at the end of the dass-clause."],
+   ["Welcher Satz ist richtig?",["Deshalb muss ich jetzt gehen.","Deshalb ich muss jetzt gehen.","Ich deshalb muss jetzt gehen.","Deshalb muss jetzt gehen ich."],"deshalb takes position 1, then comes the verb."],
+   ["Welcher Satz ist richtig?",["Er hat mir das Buch gestern gegeben.","Er hat gestern gegeben mir das Buch.","Er hat das Buch gegeben mir gestern.","Er mir hat gestern das Buch gegeben."],"Short pronouns come early, the participle at the end."],
+   ["Welcher Satz ist richtig?",["Ich rufe dich an, sobald ich zu Hause bin.","Ich rufe an dich, sobald ich zu Hause bin.","Ich rufe dich an, sobald ich bin zu Hause.","Ich dich rufe an, sobald ich zu Hause bin."],"Prefix at the end of the main clause, verb at the end of the other one."]
+  ]
+ }
+}

@@ -1,0 +1,1369 @@
+{
+ "level": "A2",
+ "title": {
+  "en": "Elementary A2",
+  "de": "Grundlagen A2"
+ },
+ "chapters": [
+  {
+   "title": {
+    "en": "People around me",
+    "de": "Menschen um mich herum"
+   },
+   "icon": "👋",
+   "words": [
+    {
+     "title": {
+      "en": "What are they like?",
+      "de": "Charakter"
+     },
+     "icon": "🙂",
+     "words": ["freundlich", "hilfsbereit", "fleißig", "faul", "geduldig", "intelligent", "witzig", "nett", "sympathisch", "klug", "streng"]
+    },
+    {
+     "title": {
+      "en": "What do they look like?",
+      "de": "Aussehen"
+     },
+     "icon": "👱",
+     "words": ["blond", "dick", "dünn", "hässlich", "das Gesicht", "der Körper", "schwanger", "sportlich", "stark", "schwach"]
+    },
+    {
+     "title": {
+      "en": "Neighbours and friends",
+      "de": "Nachbarn und Freunde"
+     },
+     "icon": "🤝",
+     "words": ["der Nachbar", "der Mitbewohner", "die Person", "das Paar", "der Rentner", "der Babysitter", "jemand", "niemand", "der Kontakt", "privat", "berühmt"]
+    },
+    {
+     "title": {
+      "en": "Talking and falling in love",
+      "de": "Reden und sich verlieben"
+     },
+     "icon": "❤️",
+     "words": ["sich verlieben", "romantisch", "der Ring", "die Rose", "sich unterhalten", "reden", "sich interessieren für", "das Interesse", "zuhören", "beliebt"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "What I did: the perfect tense",
+      "de": "Das Perfekt"
+     },
+     "sections": ["5.6"],
+     "order": ["Perfekt"]
+    },
+    {
+     "title": {
+      "en": "One, two, many: plurals",
+      "de": "Der Plural"
+     },
+     "sections": ["1.2", "1.1"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Persönliche Informationen", "Selbstpräsentation"],
+   "dialogues": ["CONV039", "CONV139", "CONV143", "CONV145", "CONV170"],
+   "stories": ["A2_008", "A2_015", "A2_033", "A2_060", "A2_026"],
+   "reading": ["R06", "A2_R11"],
+   "writing": ["W99"],
+   "speaking": "SPK_A2_1",
+   "verbs": ["zuhören", "sich unterhalten", "sich verlieben", "helfen", "treffen", "laufen", "stehen", "liegen", "sitzen", "beginnen", "verstehen", "schlagen", "werfen", "brechen", "steigen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "My everyday life",
+    "de": "Mein Alltag"
+   },
+   "icon": "🪥",
+   "words": [
+    {
+     "title": {
+      "en": "Getting going in the morning",
+      "de": "Der Morgen"
+     },
+     "icon": "⏰",
+     "words": ["wecken", "wach", "früh", "sich die Zähne putzen", "sich kämmen", "sich beeilen", "zur Arbeit fahren", "die Mittagspause", "nach Hause kommen", "schlafen gehen"]
+    },
+    {
+     "title": {
+      "en": "Housework",
+      "de": "Der Haushalt"
+     },
+     "icon": "🧹",
+     "words": ["der Haushalt", "die Hausarbeit", "putzen", "aufräumen", "bügeln", "das Geschirr spülen", "Wäsche waschen", "die Wäsche", "der Müll", "sauber", "schmutzig"]
+    },
+    {
+     "title": {
+      "en": "How often and when?",
+      "de": "Wie oft und wann?"
+     },
+     "icon": "🔁",
+     "words": ["manchmal", "meistens", "wieder", "mal / das Mal", "erst", "fast", "übermorgen", "vorgestern", "vorher", "vorbei"]
+    },
+    {
+     "title": {
+      "en": "Everyday actions",
+      "de": "Was man jeden Tag macht"
+     },
+     "icon": "🚪",
+     "words": ["aufmachen", "zumachen", "offen", "hängen", "zeigen", "versuchen", "lassen", "rufen", "fallen", "merken", "schaffen", "sich setzen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Myself, yourself: reflexive verbs",
+      "de": "Reflexive Verben"
+     },
+     "sections": ["3.3"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "Get up, tidy up: separable verbs",
+      "de": "Trennbare Verben"
+     },
+     "sections": ["5.5"],
+     "order": ["Trennbare Verben"]
+    },
+    {
+     "title": {
+      "en": "Yesterday, soon, often: time adverbs",
+      "de": "Temporaladverbien"
+     },
+     "sections": ["6.1"],
+     "order": ["TeKaMoLo"]
+    }
+   ],
+   "phrases": ["Tagesablauf beschreiben"],
+   "dialogues": ["CONV134", "CONV165", "CONV167", "CONV148", "CONV032"],
+   "stories": ["A2_018", "A2_034", "A2_023", "A2_027", "A2_089"],
+   "reading": ["A2_R07", "A2_R17", "A2_R49"],
+   "writing": ["W34", "W89"],
+   "speaking": null,
+   "verbs": ["zeigen", "setzen", "aufräumen", "sich beeilen", "bügeln", "sich kämmen", "merken", "schaffen", "versuchen", "wecken", "finden", "bieten", "ziehen", "laden", "empfangen"],
+   "listening": ["EXA2_1:1"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "A new home",
+    "de": "Eine neue Wohnung"
+   },
+   "icon": "🔑",
+   "words": [
+    {
+     "title": {
+      "en": "Reading housing adverts",
+      "de": "Wohnungsanzeigen"
+     },
+     "icon": "🏢",
+     "words": ["die Quadratmeter", "die Kaltmiete", "das Erdgeschoss", "das Stockwerk", "die Einbauküche", "der Keller", "die Garage", "die Besichtigung", "verfügbar", "ruhige Lage", "die Ruhe"]
+    },
+    {
+     "title": {
+      "en": "Moving house",
+      "de": "Der Umzug"
+     },
+     "icon": "🚚",
+     "words": ["der Umzug", "einziehen", "einpacken", "auspacken", "renovieren", "bauen", "der Vertrag", "kündigen", "eigen / eigene"]
+    },
+    {
+     "title": {
+      "en": "Rooms and furniture",
+      "de": "Zimmer und Möbel"
+     },
+     "icon": "🛋️",
+     "words": ["das Wohnzimmer", "das Schlafzimmer", "das Fenster", "die Tür", "die Lampe", "der Stuhl", "bequem", "dunkel", "eng", "modern", "praktisch"]
+    },
+    {
+     "title": {
+      "en": "Appliances",
+      "de": "Geräte im Haus"
+     },
+     "icon": "🔌",
+     "words": ["das Gerät", "der Apparat", "der Staubsauger", "der Geschirrspüler", "die Mikrowelle", "das Tiefkühlfach", "die Spüle", "die Heizung", "die Elektrizität", "abschließen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "On the wall or onto the wall?",
+      "de": "Wechselpräpositionen"
+     },
+     "sections": ["7.3"],
+     "order": ["Präpositionen"]
+    },
+    {
+     "title": {
+      "en": "Who, whom, to whom: the four cases",
+      "de": "Die vier Fälle"
+     },
+     "sections": ["1.3"],
+     "order": ["Dativ"]
+    }
+   ],
+   "phrases": ["Personen, Orte & Gegenstände beschreiben"],
+   "dialogues": ["CONV022", "CONV123", "CONV030", "CONV151", "CONV173"],
+   "stories": ["A2_005", "A2_053", "A2_068", "A2_001", "A2_074"],
+   "reading": ["A2_R44", "A2_R48"],
+   "writing": ["W40", "W72", "W87"],
+   "speaking": null,
+   "verbs": ["einziehen", "renovieren", "einpacken", "kündigen", "schließen", "fliehen", "leiden", "meiden", "kennen", "sagen", "fragen", "antworten", "warten", "glauben", "bezahlen"],
+   "listening": ["EXA2_2:1"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Clothes and shopping",
+    "de": "Kleidung und Einkaufen"
+   },
+   "icon": "👕",
+   "words": [
+    {
+     "title": {
+      "en": "Clothes",
+      "de": "Kleidung"
+     },
+     "icon": "👖",
+     "words": ["das Hemd", "die Bluse", "das T-Shirt", "der Pullover", "die Hose", "die Jeans", "der Rock", "das Kleid", "der Anzug", "die Mode", "passen"]
+    },
+    {
+     "title": {
+      "en": "Coats, boots and accessories",
+      "de": "Mäntel, Stiefel und Schmuck"
+     },
+     "icon": "🧥",
+     "words": ["der Mantel", "die Mütze", "der Stiefel", "die Kette", "das Parfüm", "die Kosmetik", "tragen", "bunt", "gefärbt", "probieren"]
+    },
+    {
+     "title": {
+      "en": "In the shops",
+      "de": "In den Geschäften"
+     },
+     "icon": "🛍️",
+     "words": ["einkaufen gehen", "das Kaufhaus", "das Einkaufszentrum", "der Supermarkt", "der Markt", "der Flohmarkt", "der Einkaufskorb", "die Qualität", "vergleichen", "der Schlussverkauf", "preiswert", "kostenlos"]
+    },
+    {
+     "title": {
+      "en": "Ordering and complaining",
+      "de": "Bestellen und reklamieren"
+     },
+     "icon": "📦",
+     "words": ["das Produkt", "der Service", "die Versandkosten", "liefern", "das Paket", "der Umschlag", "defekt", "sich beschweren über", "ausgeben", "sparen", "die Geldbörse"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The new coat: adjectives after der, die, das",
+      "de": "Adjektive nach dem bestimmten Artikel"
+     },
+     "sections": ["4.2"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "This one, which one?",
+      "de": "Dieser, welcher"
+     },
+     "sections": ["3.4", "3.5"],
+     "order": ["W-Fragen", "Grundsätze"]
+    }
+   ],
+   "phrases": ["Einkaufen & Bestellen"],
+   "dialogues": ["CONV142", "CONV026", "CONV112", "CONV127", "CONV114"],
+   "stories": ["A2_063", "A2_093", "A2_058", "A2_077", "A2_094"],
+   "reading": ["A2_R27", "A2_R29", "A2_R30"],
+   "writing": ["W32"],
+   "speaking": null,
+   "verbs": ["passen", "ausgeben", "liefern", "probieren", "kochen", "bringen", "erklären", "besuchen", "verkaufen", "bestellen", "mieten", "reisen", "erzählen", "rauchen", "lächeln"],
+   "listening": ["EXA2_1:2"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Food and cooking",
+    "de": "Essen und Kochen"
+   },
+   "icon": "🍝",
+   "words": [
+    {
+     "title": {
+      "en": "In the restaurant",
+      "de": "Im Restaurant"
+     },
+     "icon": "🍽️",
+     "words": ["die Vorspeise", "das Hauptgericht", "die Rechnung bitte", "die Bedienung", "reservieren", "der Tisch für … Personen", "die Portion", "das Mittagessen", "die Cafeteria", "die Allergie"]
+    },
+    {
+     "title": {
+      "en": "What's on the table?",
+      "de": "Lebensmittel"
+     },
+     "icon": "🧀",
+     "words": ["der Käse", "die Wurst", "die Nudel", "die Suppe", "die Pizza", "der Hamburger", "die Bohne", "die Zitrone", "die Orange", "das Mineralwasser", "frisch"]
+    },
+    {
+     "title": {
+      "en": "Sweet, sour, spicy",
+      "de": "Süß, sauer, scharf"
+     },
+     "icon": "🍰",
+     "words": ["das Eis", "die Schokolade", "die Torte", "die Süßigkeiten (Plural)", "süß", "sauer", "scharf", "backen", "braten", "schneiden"]
+    },
+    {
+     "title": {
+      "en": "Knife, fork and spoon",
+      "de": "Messer, Gabel, Löffel"
+     },
+     "icon": "🍴",
+     "words": ["die Gabel", "das Messer", "der Löffel", "der Teller", "die Tasse", "das Geschirr", "der Topf", "das Stück", "der Rest", "die Menge", "voll", "leer"]
+    },
+    {
+     "title": {
+      "en": "Food labels",
+      "de": "Was steht auf der Packung?"
+     },
+     "icon": "🏷️",
+     "words": ["glutenfrei", "das Zutatenverzeichnis", "der Nährwert", "die Kalorien", "das Fett", "der Zucker", "das Protein", "die Ballaststoffe", "der Zusatzstoff", "das Mindesthaltbarkeitsdatum"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "A good soup: adjectives after ein",
+      "de": "Adjektive nach dem unbestimmten Artikel"
+     },
+     "sections": ["4.3"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "Without, for, through: accusative prepositions",
+      "de": "Präpositionen mit Akkusativ"
+     },
+     "sections": ["7.1"],
+     "order": ["Präpositionen"]
+    },
+    {
+     "title": {
+      "en": "Kitchen + table: compound nouns",
+      "de": "Zusammengesetzte Nomen"
+     },
+     "sections": ["1.4"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Positive Rückmeldung & Informationen erfragen"],
+   "dialogues": ["CONV107", "CONV102", "CONV109", "CONV028", "CONV132", "CONV124"],
+   "stories": ["A2_021", "A2_047", "A2_035", "A2_070", "A2_082", "A2_092"],
+   "reading": ["A2_R16", "A2_R24", "A2_R31", "A2_R34"],
+   "writing": ["W84"],
+   "speaking": null,
+   "verbs": ["schneiden", "reservieren", "verdienen", "schauen", "tippen", "klingeln", "wandern", "tanken", "markieren", "funktionieren", "pflegen", "einschlafen", "abfahren", "umziehen", "ausschalten"],
+   "listening": ["EXA2_1:3"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Free time",
+    "de": "Freizeit"
+   },
+   "icon": "🎨",
+   "words": [
+    {
+     "title": {
+      "en": "Hobbies",
+      "de": "Hobbys"
+     },
+     "icon": "🖌️",
+     "words": ["singen", "malen", "zeichnen", "fotografieren", "basteln", "sammeln", "reiten", "Fahrrad fahren", "das Joggen", "spazieren gehen", "der Spaziergang"]
+    },
+    {
+     "title": {
+      "en": "Going out",
+      "de": "Ausgehen"
+     },
+     "icon": "🎭",
+     "words": ["ausgehen", "ins Kino gehen", "ins Theater gehen", "das Theater", "das Museum", "die Ausstellung", "das Festival", "das Musical", "die Veranstaltung", "der Zirkus", "der Zoo", "die Kultur"]
+    },
+    {
+     "title": {
+      "en": "Music",
+      "de": "Musik"
+     },
+     "icon": "🎸",
+     "words": ["die Musik", "Musik hören", "ein Instrument spielen", "das Instrument", "die Gitarre", "das Klavier", "das Konzert", "die Band", "der Star", "der Fan", "der Titel"]
+    },
+    {
+     "title": {
+      "en": "Games and fun",
+      "de": "Spiel und Spaß"
+     },
+     "icon": "🎲",
+     "words": ["das Spiel", "das Brettspiel", "das Quiz", "das Rätsel", "raten", "verlieren", "der Spaß", "der Witz", "die Lust", "spannend", "langweilig"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Fresh air, cold water: adjectives without an article",
+      "de": "Adjektive ohne Artikel"
+     },
+     "sections": ["4.4"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "I was, I had, I could: the simple past",
+      "de": "Das Präteritum"
+     },
+     "sections": ["5.7"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Hobbys & Freizeit"],
+   "dialogues": ["CONV122", "CONV147", "CONV130", "CONV161", "CONV149"],
+   "stories": ["A2_017", "A2_028", "A2_055", "A2_072", "A2_090"],
+   "reading": ["A2_R18", "A2_R28"],
+   "writing": ["W45"],
+   "speaking": null,
+   "verbs": ["reiten", "spazieren", "sammeln", "spazieren gehen", "einschalten", "abholen", "nachdenken", "aussehen", "anmelden", "abmelden", "vorlesen", "ausprobieren", "weggehen", "abgeben", "nachfragen"],
+   "listening": ["EXA2_2:2"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Sport and body",
+    "de": "Sport und Körper"
+   },
+   "icon": "⚽",
+   "words": [
+    {
+     "title": {
+      "en": "Sports",
+      "de": "Sportarten"
+     },
+     "icon": "🏀",
+     "words": ["Sport treiben", "der Ball", "der Basketball", "der Volleyball", "das Tennis", "der Ski", "der Sportplatz", "die Mannschaft", "das Training", "der Wettbewerb", "teilnehmen"]
+    },
+    {
+     "title": {
+      "en": "Keeping fit",
+      "de": "Fit bleiben"
+     },
+     "icon": "💪",
+     "words": ["trainieren", "sich aufwärmen", "dehnen", "fit bleiben", "fit sein", "der Muskelkater", "aktiv", "gesund", "das Team", "üben", "das Ziel"]
+    },
+    {
+     "title": {
+      "en": "Personal hygiene",
+      "de": "Körperpflege"
+     },
+     "icon": "🧼",
+     "words": ["die Zahnpasta", "das Shampoo", "das Deodorant", "das Handtuch", "die Seife", "die Creme", "die Rasur", "die Schere", "nass", "trocken"]
+    },
+    {
+     "title": {
+      "en": "Body and pain",
+      "de": "Körper und Schmerzen"
+     },
+     "icon": "🦵",
+     "words": ["der Hals", "das Ohr", "der Zahn", "der Magen", "der Rücken", "der Schmerz", "die Kopfschmerzen", "wehtun", "sich verletzen", "vorsichtig"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Fast, faster, fastest: comparison",
+      "de": "Komparativ und Superlativ"
+     },
+     "sections": ["4.5"],
+     "order": ["Komparativ"]
+    },
+    {
+     "title": {
+      "en": "Run! Stop! The imperative",
+      "de": "Der Imperativ"
+     },
+     "sections": ["5.8"],
+     "order": ["Imperativ"]
+    }
+   ],
+   "phrases": ["Vergangenheit erzählen (Wochenende, Ausflug)"],
+   "dialogues": ["CONV029", "CONV119", "CONV163", "CONV156", "CONV172"],
+   "stories": ["A2_020", "A2_031", "A2_036", "A2_071", "A2_081"],
+   "reading": ["A2_R14", "A2_R23", "A2_R41", "A2_R46", "A2_R47"],
+   "writing": ["W42"],
+   "speaking": null,
+   "verbs": ["sich aufwärmen", "trainieren", "sich verletzen", "wehtun", "üben", "zustimmen", "ablehnen", "aufbauen", "fertigmachen", "kennenlernen", "abschreiben", "vorstellen", "aufschreiben", "ausziehen", "ableiten"],
+   "listening": ["EXA2_2:3"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Health",
+    "de": "Gesundheit"
+   },
+   "icon": "🩺",
+   "words": [
+    {
+     "title": {
+      "en": "Feeling ill",
+      "de": "Krank sein"
+     },
+     "icon": "🤒",
+     "words": ["die Gesundheit", "die Krankheit", "der Husten", "die Grippe", "erkältet sein", "Fieber messen", "allergisch sein", "sich fühlen", "sich ausruhen", "schädlich", "der Unfall"]
+    },
+    {
+     "title": {
+      "en": "Seeing the doctor",
+      "de": "In der Arztpraxis"
+     },
+     "icon": "👩‍⚕️",
+     "words": ["der Hausarzt", "der Zahnarzt", "die Sprechstunde", "der Arzttermin", "das Wartezimmer", "untersuchen", "die Krankenkasse", "die Krankenkassenkarte", "die Krankenversicherung", "der Krankenschein"]
+    },
+    {
+     "title": {
+      "en": "At the pharmacy",
+      "de": "In der Apotheke"
+     },
+     "icon": "💊",
+     "words": ["die Apotheke", "der Apotheker", "das Rezept", "das Medikament", "das Mittel", "die Tablette", "die Pille", "das Antibiotikum", "die Nebenwirkung", "der Verband"]
+    },
+    {
+     "title": {
+      "en": "In hospital",
+      "de": "Im Krankenhaus"
+     },
+     "icon": "🏥",
+     "words": ["das Krankenhaus", "der Notarzt", "bewusstlos", "der Blutdruck", "das Blutbild", "das Röntgen", "die Bluttransfusion", "sterben", "hart", "tief"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "You must, you may, you should: modal verbs",
+      "de": "Modalverben"
+     },
+     "sections": ["5.4", "5.9"],
+     "order": ["Modalverben"]
+    },
+    {
+     "title": {
+      "en": "To help, to thank: verbs with the dative",
+      "de": "Verben mit Dativ"
+     },
+     "sections": ["5.12"],
+     "order": ["Dativ"]
+    }
+   ],
+   "phrases": ["Beschwerden ausdrücken", "Beim Arzt"],
+   "dialogues": ["CONV101", "CONV024", "CONV118", "CONV141", "CONV135"],
+   "stories": ["A2_012", "A2_042", "A2_056", "A2_091", "A2_049"],
+   "reading": ["A2_R38"],
+   "writing": ["W94", "W83"],
+   "speaking": null,
+   "verbs": ["fühlen", "untersuchen", "sich fühlen", "abraten", "abriegeln", "abschaffen", "abweichen", "abwägen", "addieren", "andeuten", "anfügen", "anknüpfen", "ankreuzen", "anzünden", "aufgehen"],
+   "listening": ["LST_A2_1", "EXA2_3:1"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Feelings",
+    "de": "Gefühle"
+   },
+   "icon": "😊",
+   "words": [
+    {
+     "title": {
+      "en": "Good feelings",
+      "de": "Gute Gefühle"
+     },
+     "icon": "😀",
+     "words": ["froh", "entspannt", "überrascht", "sich freuen über", "der Traum", "träumen", "toll", "super", "großartig", "fantastisch"]
+    },
+    {
+     "title": {
+      "en": "Sad, nervous, afraid",
+      "de": "Traurig, nervös, ängstlich"
+     },
+     "icon": "😢",
+     "words": ["traurig", "weinen", "Angst haben", "die Angst", "nervös", "aufgeregt", "unzufrieden", "neidisch", "sich schämen", "der Stress", "stressig"]
+    },
+    {
+     "title": {
+      "en": "Trouble and arguments",
+      "de": "Ärger und Streit"
+     },
+     "icon": "😠",
+     "words": ["sich ärgern über", "sich ärgern", "streiten", "schimpfen", "stören", "lügen", "die Lüge", "dumm", "blöd", "leidtun", "recht haben"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Because, that, if: verb at the end",
+      "de": "Nebensätze mit weil, dass, wenn"
+     },
+     "sections": ["8.2", "13.4"],
+     "order": ["Konnektoren"]
+    },
+    {
+     "title": {
+      "en": "And, but, so: joining sentences",
+      "de": "Hauptsätze verbinden"
+     },
+     "sections": ["8.1"],
+     "order": ["Konnektoren"]
+    }
+   ],
+   "phrases": ["Sich entschuldigen", "Zurückhaltung"],
+   "dialogues": ["CONV155", "CONV179", "CONV105", "CONV136", "CONV164"],
+   "stories": ["A2_004", "A2_016", "A2_022", "A2_043", "A2_061"],
+   "reading": ["A2_R42", "A2_R19"],
+   "writing": ["W27"],
+   "speaking": null,
+   "verbs": ["streiten", "stören", "leidtun", "lügen", "schimpfen", "sich schämen", "träumen", "sich ärgern", "aufkommen", "ausbremsen", "ausdrücken", "ausgleichen", "auslagern", "aussterben", "austauschen"],
+   "listening": ["EXA2_4:1"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Invitations and parties",
+    "de": "Einladungen und Feste"
+   },
+   "icon": "🎉",
+   "words": [
+    {
+     "title": {
+      "en": "Celebrations",
+      "de": "Feste"
+     },
+     "icon": "🎄",
+     "words": ["Weihnachten", "Ostern", "Silvester", "das Fest", "glückwünschen", "der Toast", "schenken", "wünschen", "der Wunsch", "stattfinden", "der Besuch"]
+    },
+    {
+     "title": {
+      "en": "Making appointments",
+      "de": "Termine"
+     },
+     "icon": "📅",
+     "words": ["der Kalender", "einen Termin vereinbaren", "einen Termin absagen", "sich verspäten", "vereinbaren", "planen", "organisieren", "vorbereiten", "fertig sein", "die Idee", "der Vorschlag"]
+    },
+    {
+     "title": {
+      "en": "Does that suit you?",
+      "de": "Passt es dir?"
+     },
+     "icon": "👍",
+     "words": ["wann passt es dir?", "das klappt gut", "klappen", "ich bin dabei", "dabei sein", "ich bin verhindert", "verabredet sein", "verschieben", "jemanden an etwas erinnern", "hoffentlich"]
+    },
+    {
+     "title": {
+      "en": "Advice and polite requests",
+      "de": "Rat und höfliche Bitten"
+     },
+     "icon": "💬",
+     "words": ["du solltest", "ich empfehle", "es wäre besser, wenn", "an deiner Stelle", "ich würde vorschlagen", "könntest du", "würdest du", "darf ich", "wäre es möglich", "auf keinen Fall", "auf jeden Fall"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Could you? I would like: polite forms",
+      "de": "Höflich mit dem Konjunktiv II"
+     },
+     "sections": ["13.9"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "To somebody or at somebody's? Dative prepositions",
+      "de": "Präpositionen mit Dativ"
+     },
+     "sections": ["7.2"],
+     "order": ["Dativ", "Präpositionen"]
+    }
+   ],
+   "phrases": ["Einladungen aussprechen & darauf reagieren", "Feiern, Geschenke und Einladungen (A2)"],
+   "dialogues": ["CONV129", "CONV108", "CONV036", "CONV034", "CONV175"],
+   "stories": ["A2_025", "A2_064", "A2_086", "A2_078", "A2_099"],
+   "reading": ["R07", "A2_R13", "A2_R33", "A2_R35"],
+   "writing": ["W26", "W38", "W41"],
+   "speaking": "SPK_A2_2",
+   "verbs": ["wünschen", "vorbereiten", "klappen", "stattfinden", "verschieben", "sich verspäten", "auswandern", "avancieren", "basieren", "bedecken", "begrenzen", "beibringen", "beitreten", "belegen", "beleuchten"],
+   "listening": ["EXA2_3:2"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "In the city",
+    "de": "In der Stadt"
+   },
+   "icon": "🧭",
+   "words": [
+    {
+     "title": {
+      "en": "Places in town",
+      "de": "Orte in der Stadt"
+     },
+     "icon": "🏙️",
+     "words": ["das Zentrum", "das Rathaus", "die Kirche", "das Schloss", "der Park", "die Brücke", "die Baustelle", "der Club / der Klub", "die Nähe", "der Rundgang", "die Tour"]
+    },
+    {
+     "title": {
+      "en": "Finding the way",
+      "de": "Den Weg finden"
+     },
+     "icon": "➡️",
+     "words": ["der Weg", "der Stadtplan", "die Ampel", "die Kreuzung", "um die Ecke", "gegenüber", "gegenüber von", "bis zur", "nördlich", "südlich", "östlich", "westlich"]
+    },
+    {
+     "title": {
+      "en": "In, out, next door",
+      "de": "Drinnen und draußen"
+     },
+     "icon": "📍",
+     "words": ["neben", "nebenan", "hinter", "vorn / vorne", "drinnen", "drüben", "außerhalb", "überall", "nirgends", "herum"]
+    },
+    {
+     "title": {
+      "en": "Traffic",
+      "de": "Im Verkehr"
+     },
+     "icon": "🚗",
+     "words": ["der Verkehr", "das Verkehrsmittel", "parken", "die Werkstatt", "der Führerschein", "der Motor", "der Motorroller", "gefährlich", "aufpassen", "verbieten / verboten sein", "vorwärts"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Where to? Where? Where from?",
+      "de": "Wohin, wo, woher"
+     },
+     "sections": ["7.7", "7.5"],
+     "order": ["Präpositionen"]
+    },
+    {
+     "title": {
+      "en": "Here, there, upstairs: place adverbs",
+      "de": "Lokaladverbien"
+     },
+     "sections": ["6.2"],
+     "order": ["TeKaMoLo"]
+    }
+   ],
+   "phrases": ["Nach dem Weg fragen & Wegbeschreibung geben"],
+   "dialogues": ["CONV111", "CONV027", "CONV158", "CONV177", "CONV180"],
+   "stories": ["A2_002", "A2_040", "A2_087", "A2_030", "A2_032"],
+   "reading": ["R08", "A2_R09", "A2_R21", "A2_R40"],
+   "writing": ["W37"],
+   "speaking": null,
+   "verbs": ["parken", "aufpassen", "bereuen", "berühren", "betonen", "betrachten", "betreiben", "betreten", "delegieren", "durchsuchen", "einbringen", "einfordern", "eingehen", "einleiten", "einlenken"],
+   "listening": ["EXA2_5:1"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Travelling",
+    "de": "Unterwegs"
+   },
+   "icon": "🧳",
+   "words": [
+    {
+     "title": {
+      "en": "By train",
+      "de": "Mit dem Zug"
+     },
+     "icon": "🚆",
+     "words": ["der Fahrschein", "der Fahrplan", "die Verspätung", "die Mitfahrgelegenheit", "verpassen", "umsteigen", "erreichen", "gültig sein", "die Ermäßigung", "direkt", "unterwegs sein"]
+    },
+    {
+     "title": {
+      "en": "A place to stay",
+      "de": "Die Unterkunft"
+     },
+     "icon": "🛎️",
+     "words": ["die Unterkunft", "ein Zimmer buchen", "buchen", "einzeln / Einzel- (zum Beispiel das Einzelzimmer)", "die Zimmernummer", "einchecken", "auschecken", "die Vollpension", "die Jugendherberge", "sich informieren über"]
+    },
+    {
+     "title": {
+      "en": "On holiday",
+      "de": "Im Urlaub"
+     },
+     "icon": "🏖️",
+     "words": ["die Ferien (Plural)", "verreisen", "packen", "der Rucksack", "der Strand", "die Insel", "das Schiff", "der Flug", "das Zelt", "der Tourist"]
+    },
+    {
+     "title": {
+      "en": "Countries and languages",
+      "de": "Länder und Sprachen"
+     },
+     "icon": "🌍",
+     "words": ["Deutschland", "Europa", "Frankreich", "England", "die Türkei", "China", "die USA", "Afrika", "Französisch", "Arabisch", "die Hauptstadt", "die Zeitzone", "das Inland"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "On Monday, in May, for a week",
+      "de": "Zeitpräpositionen"
+     },
+     "sections": ["7.6"],
+     "order": ["Präpositionen"]
+    },
+    {
+     "title": {
+      "en": "When, why, how, where: the order of details",
+      "de": "Die Wortstellung im Satz"
+     },
+     "sections": ["13.3", "6.5"],
+     "order": ["TeKaMoLo"]
+    }
+   ],
+   "phrases": ["Fahrkarten & Tickets kaufen", "Pläne machen und Vorschläge (A2)"],
+   "dialogues": ["CONV031", "CONV104", "CONV116", "CONV125", "CONV023"],
+   "stories": ["A2_006", "A2_029", "A2_044", "A2_052", "A2_065"],
+   "reading": ["A2_R06", "A2_R36", "A2_R45"],
+   "writing": ["W36", "W73"],
+   "speaking": null,
+   "verbs": ["packen", "auschecken", "einchecken", "verpassen", "verreisen", "einreichen", "einwandern", "empfinden", "entstammen", "erfolgen", "ergreifen", "ernennen", "erpressen", "errichten", "erstatten"],
+   "listening": ["EXA2_4:2"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Weather and nature",
+    "de": "Wetter und Natur"
+   },
+   "icon": "🌦️",
+   "words": [
+    {
+     "title": {
+      "en": "The weather",
+      "de": "Das Wetter"
+     },
+     "icon": "☀️",
+     "words": ["sonnig", "bewölkt", "regnerisch", "windig", "neblig", "das Gewitter", "der Schnee", "schneien", "die Wolke", "der Himmel", "der Regenschirm", "der Schirm"]
+    },
+    {
+     "title": {
+      "en": "Hot and cold",
+      "de": "Heiß und kalt"
+     },
+     "icon": "🌡️",
+     "words": ["heiß", "warm", "kühl", "kalt", "der Frost", "das Hochwasser", "die Trockenheit", "plötzlich", "damals", "heutzutage"]
+    },
+    {
+     "title": {
+      "en": "Out in nature",
+      "de": "In der Natur"
+     },
+     "icon": "🌳",
+     "words": ["die Natur", "die Landschaft", "der Wald", "der Berg", "der Fluss", "die Pflanze", "das Blatt", "der Dünger", "reifen", "kompostieren", "recyceln"]
+    },
+    {
+     "title": {
+      "en": "Animals",
+      "de": "Tiere"
+     },
+     "icon": "🐎",
+     "words": ["das Tier", "die Katze", "das Pferd", "das Rind", "das Schwein", "der Vogel", "das Insekt", "der Schwanz"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Therefore, nevertheless: connectors",
+      "de": "Deshalb, trotzdem"
+     },
+     "sections": ["8.4"],
+     "order": ["Konnektoren"]
+    },
+    {
+     "title": {
+      "en": "I will: the future",
+      "de": "Das Futur"
+     },
+     "sections": ["5.10"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Bild beschreiben — Sprechen Teil 1"],
+   "dialogues": ["CONV121", "CONV160", "CONV150", "CONV166", "CONV159"],
+   "stories": ["A2_014", "A2_019", "A2_037", "A2_038", "A2_083"],
+   "reading": ["A2_R20", "A2_R12", "A2_R26"],
+   "writing": ["W31"],
+   "speaking": null,
+   "verbs": ["recyceln", "kompostieren", "reifen", "schneien", "ertönen", "erwidern", "erwähnen", "erzwingen", "evakuieren", "exportieren", "gliedern", "grübeln", "heranführen", "hervorrufen", "hinnehmen"],
+   "listening": ["EXA2_5:2"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "School and learning",
+    "de": "Schule und Lernen"
+   },
+   "icon": "🏫",
+   "words": [
+    {
+     "title": {
+      "en": "Schools and subjects",
+      "de": "Schulen und Fächer"
+     },
+     "icon": "🎒",
+     "words": ["die Grundschule", "die Hauptschule", "das Gymnasium", "die Berufsschule", "die Universität", "das Fach", "Erdkunde", "Geschichte", "Kunst", "der Stundenplan", "das Lehrbuch"]
+    },
+    {
+     "title": {
+      "en": "Tests and marks",
+      "de": "Prüfungen und Noten"
+     },
+     "icon": "📝",
+     "words": ["bestehen", "durchfallen", "die Note", "das Zeugnis", "prüfen", "rechnen", "die Zahl", "schwierig", "nennen", "beschreiben", "begründen"]
+    },
+    {
+     "title": {
+      "en": "On my desk",
+      "de": "Auf dem Schreibtisch"
+     },
+     "icon": "✏️",
+     "words": ["das Heft", "der Stift", "die Brille", "die Tafel", "die Seite", "der Zettel", "die Notiz", "notieren", "das Plakat", "das Poster", "die Bibliothek"]
+    },
+    {
+     "title": {
+      "en": "Working with language",
+      "de": "Mit Sprache arbeiten"
+     },
+     "icon": "🗣️",
+     "words": ["aussprechen", "übersetzen", "die Übersetzung", "das Gegenteil", "der Unterschied", "deutlich", "genau", "berichten", "diskutieren", "der Tipp"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The boy, the boy's: n-declension",
+      "de": "Die n-Deklination"
+     },
+     "sections": ["1.5"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "Asking questions",
+      "de": "Fragen stellen"
+     },
+     "sections": ["9.1", "13.6"],
+     "order": ["W-Fragen", "Ja/Nein-Fragen"]
+    }
+   ],
+   "phrases": ["Klärung & Verständnis", "Zeit gewinnen"],
+   "dialogues": ["CONV131", "CONV033", "CONV117", "CONV144", "CONV126"],
+   "stories": ["A2_009", "A2_013", "A2_024", "A2_076", "A2_066"],
+   "reading": ["R10", "A2_R08", "A2_R25", "A2_R50"],
+   "writing": ["W29", "W39"],
+   "speaking": null,
+   "verbs": ["durchfallen", "aussprechen", "notieren", "prüfen", "hinzufügen", "hofieren", "initiieren", "jubeln", "konzipieren", "lindern", "mitbringen", "mobben", "moderieren", "nachgeben", "nachkommen"],
+   "listening": ["EXA2_3:3"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Studying and opinions",
+    "de": "Studium und Meinung"
+   },
+   "icon": "🎓",
+   "words": [
+    {
+     "title": {
+      "en": "At university",
+      "de": "An der Universität"
+     },
+     "icon": "🏛️",
+     "words": ["die Vorlesung", "der Vorlesungsplan", "die Mitschrift", "die Gruppenarbeit", "der Bachelor", "die Bachelorarbeit", "der Austausch", "das Stipendium", "abbrechen", "der Workshop"]
+    },
+    {
+     "title": {
+      "en": "University paperwork",
+      "de": "Papiere an der Uni"
+     },
+     "icon": "🗂️",
+     "words": ["die Prüfungsanmeldung", "der Semesterbeitrag", "das Transcript", "das Studienkolleg", "die Mensacard", "sich exmatrikulieren", "eintragen", "die Erlaubnis", "der Bescheid", "schriftlich"]
+    },
+    {
+     "title": {
+      "en": "Saying what you think",
+      "de": "Die Meinung sagen"
+     },
+     "icon": "💭",
+     "words": ["Ich finde, dass …", "Ich denke, dass …", "Ich glaube, dass …", "Ich bin der Meinung, dass …", "Das ist meine Meinung", "Ich bin einverstanden", "Das finde ich gut", "Das stimmt", "Wie findest du …?", "Das kommt darauf an."]
+    },
+    {
+     "title": {
+      "en": "For, against and why",
+      "de": "Dafür, dagegen und warum"
+     },
+     "icon": "⚖️",
+     "words": ["die Meinung", "meinen", "denken", "dafür sein / dagegen sein", "einverstanden sein", "dass", "weil", "wenn", "als", "wegen", "deshalb"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "To learn, to forget to learn: zu + infinitive",
+      "de": "Infinitiv mit zu"
+     },
+     "sections": ["13.11"],
+     "order": ["Infinitiv mit zu"]
+    },
+    {
+     "title": {
+      "en": "Not, no, never: saying no",
+      "de": "Verneinung"
+     },
+     "sections": ["13.7", "10.4"],
+     "order": ["Negation", "Grundsätze"]
+    }
+   ],
+   "phrases": ["Meinung & Überzeugung", "Einfache Meinungen und Begründungen (A2)"],
+   "dialogues": ["CONV035", "CONV162", "CONV137", "CONV153", "CONV140"],
+   "stories": ["A2_062", "A2_095", "A2_041", "A2_039", "A2_088"],
+   "reading": ["A2_R37", "A2_R43"],
+   "writing": ["W44"],
+   "speaking": "SPK_A2_3",
+   "verbs": ["denken", "meinen", "abbrechen", "sich exmatrikulieren", "optimieren", "publizieren", "reformieren", "regulieren", "reklamieren", "riskieren", "sanieren", "scherzen", "schildern", "schrumpfen", "sperren"],
+   "listening": ["EXA2_4:3"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Work",
+    "de": "Arbeit"
+   },
+   "icon": "💼",
+   "words": [
+    {
+     "title": {
+      "en": "Jobs",
+      "de": "Berufe"
+     },
+     "icon": "👷",
+     "words": ["der Elektriker", "der Klempner", "der Bäcker", "der Taxifahrer", "der Feuerwehrmann", "der Bibliothekar", "der Kaufmann", "selbständig", "die Selbständigkeit", "die Ausbildung"]
+    },
+    {
+     "title": {
+      "en": "At the office",
+      "de": "Im Büro"
+     },
+     "icon": "🏢",
+     "words": ["das Büro", "die Arbeitszeit", "die Überstunden", "das Gehalt", "die Sitzung", "das Protokoll", "der Mitarbeiter", "das Unternehmen", "das Projekt", "die Messe"]
+    },
+    {
+     "title": {
+      "en": "Applying for a job",
+      "de": "Die Bewerbung"
+     },
+     "icon": "📄",
+     "words": ["die Stellenausschreibung", "die Anforderungen", "die Berufserfahrung", "die Erfahrung", "die Kenntnisse", "die Teamarbeit", "selbständig arbeiten", "die Kontaktaufnahme", "die Probezeit", "sich bewerben", "berufsbegleitend", "der Berufseinstieg"]
+    },
+    {
+     "title": {
+      "en": "Getting things done",
+      "de": "Aufgaben erledigen"
+     },
+     "icon": "🛠️",
+     "words": ["ändern", "beenden", "kontrollieren", "herstellen", "beraten", "austragen", "dringend", "notwendig", "nützlich", "freiwillig"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Either … or, both … and",
+      "de": "Zweiteilige Konnektoren"
+     },
+     "sections": ["8.3"],
+     "order": ["Konnektoren"]
+    },
+    {
+     "title": {
+      "en": "Come on! Little words with feeling",
+      "de": "Modalpartikeln"
+     },
+     "sections": ["10.1"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Modalpartikeln mit Beispielen", "Bestätigen & Absagen"],
+   "dialogues": ["CONV021", "CONV178", "CONV146", "CONV128", "CONV169"],
+   "stories": ["A2_003", "A2_007", "A2_011", "A2_051", "A2_059"],
+   "reading": ["A2_R10", "R09"],
+   "writing": ["W28", "W30", "W97"],
+   "speaking": null,
+   "verbs": ["austragen", "beenden", "sich bewerben", "herstellen", "ändern", "steuern", "toben", "töpfern", "verankern", "verarbeiten", "verbleiben", "verbrennen", "verdoppeln", "verdrängen", "vereinen"],
+   "listening": ["EXA2_5:3"],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Phones and media",
+    "de": "Handy und Medien"
+   },
+   "icon": "📱",
+   "words": [
+    {
+     "title": {
+      "en": "Calls and letters",
+      "de": "Telefon und Briefe"
+     },
+     "icon": "☎️",
+     "words": ["das Mobiltelefon", "die Mailbox", "zurückrufen", "wählen", "beantworten", "weiterleiten", "bestätigen", "Sehr geehrte / Sehr geehrter", "die Grußformel", "die Postkarte", "sich bedanken", "tschüs / tschüss"]
+    },
+    {
+     "title": {
+      "en": "Messaging",
+      "de": "Chatten"
+     },
+     "icon": "💬",
+     "words": ["chatten", "die WhatsApp-Gruppe", "die Benachrichtigung", "muten", "blockieren", "der Videoanruf", "das Emoji", "zuletzt online", "der Speicher", "das WLAN-Passwort", "aktualisieren"]
+    },
+    {
+     "title": {
+      "en": "On the internet",
+      "de": "Im Internet"
+     },
+     "icon": "💻",
+     "words": ["online", "surfen", "die Webseite", "die Homepage", "das soziale Netzwerk", "der Link", "das Passwort", "das Programm", "die Datei", "herunterladen", "speichern", "teilen"]
+    },
+    {
+     "title": {
+      "en": "News and entertainment",
+      "de": "Nachrichten und Unterhaltung"
+     },
+     "icon": "📺",
+     "words": ["die Nachricht", "der Artikel", "die Zeitschrift", "das Radio", "der Rundfunk", "der Fernseher", "die Sendung", "das Interview", "der Krimi", "ansehen", "aktuell"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The man who …: relative clauses",
+      "de": "Relativsätze"
+     },
+     "sections": ["13.5"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "Gladly, well, together: how?",
+      "de": "Modaladverbien"
+     },
+     "sections": ["6.3", "6.4"],
+     "order": ["TeKaMoLo"]
+    }
+   ],
+   "phrases": ["Telefongespräche", "Einleitung von Nachrichten", "Abschluss von Nachrichten"],
+   "dialogues": ["CONV110", "CONV157", "CONV152", "CONV176", "CONV120"],
+   "stories": ["A2_084", "A2_045", "A2_050", "A2_079", "A2_054"],
+   "reading": ["A2_R15", "A2_R22"],
+   "writing": ["W76", "W33"],
+   "speaking": null,
+   "verbs": ["herunterladen", "blockieren", "zurückrufen", "aktualisieren", "sich bedanken", "bestätigen", "chatten", "speichern", "teilen", "weiterleiten", "wählen", "vererben", "verfügen", "vergehen", "vergießen"],
+   "listening": [],
+   "exams": ["EXA2_6"]
+  },
+  {
+   "title": {
+    "en": "Money and offices",
+    "de": "Geld und Ämter"
+   },
+   "icon": "🏦",
+   "words": [
+    {
+     "title": {
+      "en": "At the bank",
+      "de": "Auf der Bank"
+     },
+     "icon": "💶",
+     "words": ["der Kontostand", "der Kontoauszug", "Geld abheben", "Geld einzahlen", "der Kredit", "das Taschengeld", "der Dollar", "wechseln", "leihen", "reich", "pro"]
+    },
+    {
+     "title": {
+      "en": "Lost and found",
+      "de": "Das Fundbüro"
+     },
+     "icon": "🔎",
+     "words": ["die Fundsachen (Plural)", "die Sache", "das Ding", "das Ladekabel", "der Kopfhörer", "die Kamera", "der Fotoapparat", "das Tablet", "das E-Book", "die Öffnungszeit", "die Reinigung"]
+    },
+    {
+     "title": {
+      "en": "What is it like?",
+      "de": "Wie sieht es aus?"
+     },
+     "icon": "🔍",
+     "words": ["rund", "aus Holz", "aus Glas", "weich", "massiv", "transparent", "zerbrechlich", "die Reihe", "das Gericht"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Because of the weather: genitive prepositions",
+      "de": "Präpositionen mit Genitiv"
+     },
+     "sections": ["7.4"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "Adjective endings at a glance",
+      "de": "Adjektivendungen im Überblick"
+     },
+     "sections": ["21.B", "4.1"],
+     "order": ["Komparativ"]
+    },
+    {
+     "title": {
+      "en": "To the first, half past two: numbers and times",
+      "de": "Ordnungszahlen und Uhrzeit"
+     },
+     "sections": ["11.2", "11.4"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Danken & Bitten", "Verabredungen & Termine"],
+   "dialogues": ["CONV025", "CONV115", "CONV154", "CONV038", "CONV040"],
+   "stories": ["A2_069", "A2_080", "A2_085", "A2_010", "A2_096"],
+   "reading": ["A2_R32", "A2_R39"],
+   "writing": ["W35"],
+   "speaking": null,
+   "verbs": ["wechseln", "verhandeln", "verlagern", "vermehren", "vermessen", "vermitteln", "vernichten", "versagen", "verschärfen", "versinken", "verstärken", "vertiefen", "vorbeugen", "vorhersagen", "vorleben"],
+   "listening": [],
+   "exams": ["EXA2_7"]
+  },
+  {
+   "title": {
+    "en": "Telling stories",
+    "de": "Geschichten erzählen"
+   },
+   "icon": "📖",
+   "words": [
+    {
+     "title": {
+      "en": "What happened?",
+      "de": "Was ist passiert?"
+     },
+     "icon": "🕰️",
+     "words": ["passieren", "erinnern", "vergessen", "endlich", "am Anfang", "in Zukunft", "die Situation", "aufregend", "überraschend", "zuerst", "zuletzt"]
+    },
+    {
+     "title": {
+      "en": "What a day!",
+      "de": "Was für ein Tag!"
+     },
+     "icon": "😮",
+     "words": ["schlimm", "furchtbar", "schrecklich", "komisch", "schade", "egal", "echt", "wirklich", "total", "typisch", "besonders"]
+    },
+    {
+     "title": {
+      "en": "Little words, big help 1",
+      "de": "Kleine Wörter 1"
+     },
+     "icon": "🧩",
+     "words": ["etwas", "einige", "manche", "ganz", "genug", "mindestens", "wenigstens", "außer", "außerdem", "sonst"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Oh! Ouch! Great! Interjections",
+      "de": "Interjektionen"
+     },
+     "sections": ["12.1", "12.2", "12.4"],
+     "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "Even, only, very: small but strong",
+      "de": "Fokus- und Intensitätspartikeln"
+     },
+     "sections": ["10.2", "10.3"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Prüfung beginnen & reagieren"],
+   "dialogues": ["CONV168", "CONV171", "CONV138", "CONV106", "CONV113"],
+   "stories": ["A2_046", "A2_048", "A2_057", "A2_067", "A2_097"],
+   "reading": [],
+   "writing": ["W91", "W43"],
+   "speaking": null,
+   "verbs": ["vergessen", "wegwerfen", "widerlegen", "widerrufen", "wundern", "zerbrechen", "zerfallen", "zitieren", "zittern", "zuordnen", "zurückgeben", "zustellen", "zutrauen", "überfordern", "überlassen"],
+   "listening": [],
+   "exams": ["EXA2_8"]
+  },
+  {
+   "title": {
+    "en": "Ready for the exam",
+    "de": "Fit für die Prüfung"
+   },
+   "icon": "🏁",
+   "words": [
+    {
+     "title": {
+      "en": "Sure or not sure?",
+      "de": "Sicher oder nicht?"
+     },
+     "icon": "🎯",
+     "words": ["sicher", "wahr", "wahrscheinlich", "unbedingt", "Natürlich", "hoffen", "die Ahnung", "wagen", "eigentlich", "doch"]
+    },
+    {
+     "title": {
+      "en": "Comparing",
+      "de": "Vergleichen"
+     },
+     "icon": "⚖️",
+     "words": ["größer als", "genauso … wie", "so … wie", "am größten", "lieber … als", "am liebsten", "verschieden", "im Vergleich zu", "anders"]
+    },
+    {
+     "title": {
+      "en": "Little words, big help 2",
+      "de": "Kleine Wörter 2"
+     },
+     "icon": "🪄",
+     "words": ["selbst", "sogar", "namens", "hinzu", "zuvor", "her / her- (zum Beispiel herkommen)", "hin / hin- (zum Beispiel hingehen)", "herein", "heraus / raus", "pro Tag"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Sentence patterns at a glance",
+      "de": "Satzmuster im Überblick"
+     },
+     "sections": ["13.10", "13.1", "13.2"],
+     "order": ["Konnektoren", "Perfekt", "Modalverben"]
+    },
+    {
+     "title": {
+      "en": "How to study on",
+      "de": "So lernst du weiter"
+     },
+     "sections": ["21.E", "21.D"],
+     "order": ["Infinitiv mit zu", "Trennbare Verben"]
+    }
+   ],
+   "phrases": ["Anrede", "Einleitung", "Thema nennen", "Begründung", "Gliederung", "Hauptteil — Übergänge", "Auf Tabellen / Bilder verweisen", "Schluss & Dank"],
+   "dialogues": ["CONV037", "CONV174", "CONV103", "CONV133"],
+   "stories": ["A2_073", "A2_075", "A2_098", "A2_100"],
+   "reading": [],
+   "writing": ["W78"],
+   "speaking": null,
+   "verbs": ["hoffen", "wagen", "übersehen", "übertragen", "aufwachsen", "sich verabschieden", "gebären", "hinstellen", "einbiegen", "stricken", "aufessen", "austrinken", "flüstern"],
+   "listening": [],
+   "exams": []
+  }
+ ]
+}

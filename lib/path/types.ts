@@ -42,10 +42,10 @@ export interface Line { who: string; side: 'left' | 'right'; v: Voice; de: strin
 export interface Dialogue { title: string; about: string; lines: Line[] }
 export interface Story { title: string; titleEn: string; de: string[][]; en: string[]; vocab: { de: string; en: string }[] }
 export interface PhraseSet { en: string; de: string; phrases: { de: string; en: string }[] }
-export interface VerbCardData { verb: string; meaning: string; irregular: boolean; present: Record<string, string>; perfekt: string }
+export interface VerbCardData { verb: string; meaning: string; irregular: boolean; present: Record<string, string>; perfekt: string; praet?: string /* from B1 on */ }
 export interface Turn { who?: string; v: Voice; de: string }
 export interface WritingTask { title: string; type: string; scenario: string; template: string; answers: string[]; bank: string[]; tip?: string }
-export interface SpeakingTask { title: string; instructions: string; instructionsEn: string; examplePrompt: string }
+export interface SpeakingTask { title: string; instructions: string; instructionsEn: string; examplePrompt: string; duration: number }
 
 export type Step =
   | { k: 'words'; w: string[] }

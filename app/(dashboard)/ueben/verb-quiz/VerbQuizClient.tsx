@@ -258,7 +258,7 @@ export function VerbQuizClient() {
 
   /* Load */
   useEffect(() => {
-    fetch('/data/verbquiz.json?v=2')
+    fetch('/data/verbquiz.json?v=3')
       .then(r => r.json())
       .then((d: VerbQuestion[]) => { setAllItems(d); setLoading(false); })
       .catch(() => setLoading(false));

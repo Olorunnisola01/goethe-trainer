@@ -22,7 +22,7 @@ interface ConvoItem {
   lines: ConvoLine[];
 }
 
-const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed' };
+const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed', B2: '#b45309' };
 
 /** Rate per dialogue side — left speaker (female/Seraphina) vs right (male/Florian). */
 const LINE_RATE: Record<ConvoLine['side'], number> = { left: 0.88, right: 0.85 };
@@ -42,7 +42,7 @@ export function KonversationClient() {
   useEffect(() => { warmUpVoices(); }, []);
 
   useEffect(() => {
-    fetch('/data/convo.json')
+    fetch('/data/convo.json?v=2')
       .then(r => r.json())
       .then((d: ConvoItem[]) => { setItems(d); setLoading(false); })
       .catch(() => setLoading(false));
@@ -132,8 +132,8 @@ export function KonversationClient() {
             <p className="ub-empty">Keine Dialoge</p>
           ) : filtered.map(item => (
             <div
-              key={item.id}
-              className={`ub-item${selected?.id === item.id ? ' active' : ''}`}
+              key={`${item.level}-${item.id}`}  // some ids exist in two levels
+              className={`ub-item${selected === item ? ' active' : ''}`}
               onClick={() => { selectItem(item); close(); }}
             >
               <div className="ub-item-t">{item.title}</div>

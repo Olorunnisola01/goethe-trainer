@@ -2,21 +2,24 @@
    The learning path ("Lernpfad"): a level as one road of lessons.
    Everything here is plain logic; the pages are in app/(dashboard)/lernpfad.
 
+   No level data in here, because every page of the app loads this file: the
+   roadmaps come from roads.ts (pages built on the server) or useRoad.ts (browser).
+
    Progress is a map lesson id → best score in percent. -1 means the lesson was
    skipped by passing the chapter test. No entry: not done yet.
    ────────────────────────────────────────────────────────────────────────── */
 
-import a1 from './a1.json';
 import type { ChapterContent, ChapterInfo, LessonInfo, PathInfo } from './types';
 
-const PATHS: Record<string, PathInfo> = { A1: a1 as unknown as PathInfo };
-export const PATH_LEVELS = Object.keys(PATHS);
+export const PATH_LEVELS = ['A1', 'A2', 'B1', 'B2'];
 export const PASS_MARK = 70;       // percent needed in a chapter test
 export const SKIPPED = -1;
 
 export type PathProgress = Record<string, number>;
 
-export const getPath = (level: string): PathInfo | undefined => PATHS[level.toUpperCase()];
+/** "a2-03-w1" → "A2" */
+export const levelOf = (lessonId: string) => lessonId.split('-')[0].toUpperCase();
+export const nextLevel = (level: string): string | undefined => PATH_LEVELS[PATH_LEVELS.indexOf(level) + 1];
 export const pathHref = (level: string) => `/lernpfad/${level}`;
 export const lessonHref = (id: string) => `/lernpfad/lektion?id=${id}`;
 
@@ -25,9 +28,7 @@ export const isDone = (progress: PathProgress, id: string) => progress[id] !== u
 export interface LessonPlace { path: PathInfo; chapter: ChapterInfo; chapterNo: number; lesson: LessonInfo; next: LessonInfo | null }
 
 /** A lesson with its surroundings, or null for an unknown id */
-export function findLesson(id: string): LessonPlace | null {
-  const path = getPath(id.split('-')[0]);
-  if (!path) return null;
+export function findLesson(path: PathInfo, id: string): LessonPlace | null {
   const all = path.chapters.flatMap(c => c.lessons);
   const i = all.findIndex(l => l.id === id);
   if (i < 0) return null;
@@ -84,6 +85,20 @@ export function loadPath(uid: string, own: PathProgress | undefined): PathProgre
 export function savePath(uid: string, path: PathProgress) {
   const owner = uid === 'guest' ? readDevice()?.uid ?? 'guest' : uid;
   try { localStorage.setItem(DEVICE, JSON.stringify({ uid: owner, path })); } catch { /* ignore */ }
+}
+
+/* ── The level the learner is working on: the home page opens with it ─────── */
+const LEVEL = 'dlpath_level';
+export function saveLevel(level: string) {
+  try { localStorage.setItem(LEVEL, level); } catch { /* ignore */ }
+}
+/** The level used last on this device, else the highest one with a finished lesson */
+export function startLevel(progress: PathProgress): string {
+  let last: string | null = null;
+  try { last = localStorage.getItem(LEVEL); } catch { /* ignore */ }
+  if (last && PATH_LEVELS.includes(last)) return last;
+  const begun = new Set(Object.keys(progress).map(levelOf));
+  return [...PATH_LEVELS].reverse().find(l => begun.has(l)) ?? PATH_LEVELS[0];
 }
 
 /* ── Where a started lesson was left ─────────────────────────────────────── */

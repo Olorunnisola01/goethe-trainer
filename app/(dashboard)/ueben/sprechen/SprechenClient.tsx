@@ -20,7 +20,7 @@ interface SpeakItem {
   rubric: string;
 }
 
-const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed' };
+const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed', B2: '#b45309' };
 
 function speak(text: string, _lang = 'de-DE') {
   speakDE(text, 0.88);
@@ -64,7 +64,7 @@ export function SprechenClient() {
   useEffect(() => { warmUpVoices(); }, []);
 
   useEffect(() => {
-    fetch('/data/speak.json')
+    fetch('/data/speak.json?v=2')
       .then(r => r.json())
       .then((d: SpeakItem[]) => { setItems(d); setLoading(false); })
       .catch(() => setLoading(false));

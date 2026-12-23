@@ -24634,5 +24634,2933 @@
         "en": "Very good. And it continues."
       }
     ]
+  },
+  {
+    "id": "CONV301",
+    "level": "B2",
+    "title": "Ein Jahr in Lissabon?",
+    "description": "Nora überlegt, ob sie für ein Jahr ins Ausland gehen soll. Daniel hat das schon hinter sich.",
+    "speakers": [
+      {
+        "name": "Nora",
+        "voice": 1
+      },
+      {
+        "name": "Daniel",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Nora",
+        "side": "left",
+        "de": "Du hast doch zwei Jahre in Portugal gelebt. Hast du es eigentlich je bereut?",
+        "en": "You lived in Portugal for two years, didn't you? Did you ever actually regret it?"
+      },
+      {
+        "speaker": "Daniel",
+        "side": "right",
+        "de": "Nein, keine Sekunde. Aber am Anfang war es schwer. Ohne meine Nachbarn hätte ich mich nie so schnell eingelebt.",
+        "en": "No, not for a second. But it was hard at first. Without my neighbours I would never have settled in so quickly."
+      },
+      {
+        "speaker": "Nora",
+        "side": "left",
+        "de": "Mich packt gerade wieder das Fernweh. Meine Firma könnte mich für ein Jahr nach Lissabon schicken.",
+        "en": "I'm getting itchy feet again right now. My company could send me to Lisbon for a year."
+      },
+      {
+        "speaker": "Daniel",
+        "side": "right",
+        "de": "Das wäre doch eine tolle Chance! Worauf wartest du?",
+        "en": "That would be a great opportunity! What are you waiting for?"
+      },
+      {
+        "speaker": "Nora",
+        "side": "left",
+        "de": "Wenn es nur so einfach wäre! Ich müsste meine Wohnung aufgeben, und meine Eltern fänden das bestimmt nicht gut.",
+        "en": "If only it were that simple! I would have to give up my flat, and my parents certainly wouldn't like it."
+      },
+      {
+        "speaker": "Daniel",
+        "side": "right",
+        "de": "Du könntest die Wohnung doch untervermieten. Dann würdest du nichts riskieren.",
+        "en": "You could sublet the flat. Then you wouldn't be risking anything."
+      },
+      {
+        "speaker": "Nora",
+        "side": "left",
+        "de": "Stimmt, das ginge. Aber was ist mit der Sprache? Ich spreche kaum Portugiesisch.",
+        "en": "True, that would work. But what about the language? I hardly speak any Portuguese."
+      },
+      {
+        "speaker": "Daniel",
+        "side": "right",
+        "de": "Das lernst du vor Ort. Mir ist es leichtgefallen, weil ich jeden Tag mit Leuten reden musste.",
+        "en": "You'll learn it there. It came easily to me because I had to talk to people every day."
+      },
+      {
+        "speaker": "Nora",
+        "side": "left",
+        "de": "Und die Wohnungssuche? Die soll in Lissabon furchtbar sein.",
+        "en": "And the flat hunting? It's supposed to be terrible in Lisbon."
+      },
+      {
+        "speaker": "Daniel",
+        "side": "right",
+        "de": "Ist sie auch. Ich würde zuerst ein Zimmer in einer WG nehmen. Netterweise hat mir damals ein Kollege geholfen.",
+        "en": "It is. I would take a room in a shared flat first. Kindly, a colleague helped me back then."
+      },
+      {
+        "speaker": "Nora",
+        "side": "left",
+        "de": "Wenn ich dich so reden höre, würde ich am liebsten sofort den Koffer packen.",
+        "en": "Hearing you talk like that, I'd love to pack my suitcase right away."
+      },
+      {
+        "speaker": "Daniel",
+        "side": "right",
+        "de": "Dann tu es! So eine Auslandserfahrung erweitert den Horizont. Und im Sommer komme ich dich besuchen.",
+        "en": "Then do it! An experience abroad like that broadens your horizons. And in summer I'll come and visit you."
+      }
+    ]
+  },
+  {
+    "id": "CONV302",
+    "level": "B2",
+    "title": "Ein Missverständnis im Team",
+    "description": "Aiko versteht nicht, warum ein Kollege sie vor allen kritisiert hat. Jonas erklärt es ihr.",
+    "speakers": [
+      {
+        "name": "Aiko",
+        "voice": 1
+      },
+      {
+        "name": "Jonas",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Aiko",
+        "side": "left",
+        "de": "Jonas, darf ich dich etwas fragen? Obwohl ich schon ein Jahr hier arbeite, verstehe ich manche Reaktionen immer noch nicht.",
+        "en": "Jonas, may I ask you something? Although I've been working here for a year, I still don't understand some reactions."
+      },
+      {
+        "speaker": "Jonas",
+        "side": "right",
+        "de": "Klar. Was ist denn passiert?",
+        "en": "Sure. What happened?"
+      },
+      {
+        "speaker": "Aiko",
+        "side": "left",
+        "de": "Herr Brandt hat meinen Vorschlag in der Sitzung kritisiert, und zwar vor allen Kollegen. Ich dachte, er mag mich nicht.",
+        "en": "Mr Brandt criticised my suggestion in the meeting, and in front of all our colleagues. I thought he didn't like me."
+      },
+      {
+        "speaker": "Jonas",
+        "side": "right",
+        "de": "Das hast du bestimmt missverstanden. Bei uns übt man oft direkt Kritik, weil das als ehrlich gilt. Mit dir persönlich hat das nichts zu tun.",
+        "en": "I'm sure you misunderstood that. People here often criticise directly because it's considered honest. It has nothing to do with you personally."
+      },
+      {
+        "speaker": "Aiko",
+        "side": "left",
+        "de": "In Japan würde man so etwas unter vier Augen sagen, da sonst jemand das Gesicht verliert.",
+        "en": "In Japan you would say something like that in private, since otherwise someone loses face."
+      },
+      {
+        "speaker": "Jonas",
+        "side": "right",
+        "de": "Interessant! Trotz meiner vielen Reisen war mir das nicht bewusst.",
+        "en": "Interesting! Despite my many trips, I wasn't aware of that."
+      },
+      {
+        "speaker": "Aiko",
+        "side": "left",
+        "de": "Ich habe dann nichts mehr gesagt. Wegen meines Schweigens dachten wohl alle, ich wäre einverstanden.",
+        "en": "I didn't say anything after that. Because of my silence, everyone probably thought I agreed."
+      },
+      {
+        "speaker": "Jonas",
+        "side": "right",
+        "de": "Genau. Schweigen bedeutet hier meistens Zustimmung. Das ist wirklich missverständlich.",
+        "en": "Exactly. Silence usually means agreement here. That really is easily misunderstood."
+      },
+      {
+        "speaker": "Aiko",
+        "side": "left",
+        "de": "Dabei war an meiner Mimik doch deutlich zu sehen, dass ich anderer Meinung bin.",
+        "en": "And yet you could clearly see from my facial expression that I disagreed."
+      },
+      {
+        "speaker": "Jonas",
+        "side": "right",
+        "de": "Für dich schon. Uns entgehen solche Zeichen oft, obwohl nonverbale Signale wesentlich sind.",
+        "en": "For you, yes. We often miss signs like that, although non-verbal signals are essential."
+      },
+      {
+        "speaker": "Aiko",
+        "side": "left",
+        "de": "Was soll ich also tun? Ich möchte das nicht einfach hinnehmen.",
+        "en": "So what should I do? I don't want to simply accept it."
+      },
+      {
+        "speaker": "Jonas",
+        "side": "right",
+        "de": "Sprich mit Herrn Brandt. Er ist weltoffen und wird dir dankbar sein, denn auch er kann daraus etwas lernen.",
+        "en": "Talk to Mr Brandt. He is open-minded and will be grateful to you, because he can learn something from it too."
+      }
+    ]
+  },
+  {
+    "id": "CONV303",
+    "level": "B2",
+    "title": "Das Vorstellungsgespräch",
+    "description": "Herr Yilmaz hat sich um eine Stelle im Vertrieb beworben und wird von Frau Keller interviewt.",
+    "speakers": [
+      {
+        "name": "Frau Keller",
+        "voice": 1
+      },
+      {
+        "name": "Herr Yilmaz",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "Guten Tag, Herr Yilmaz. Ihr Bewerbungsschreiben wurde von unserem ganzen Team gelesen. Es ist sehr aussagekräftig.",
+        "en": "Good afternoon, Mr Yilmaz. Your application letter was read by our whole team. It is very informative."
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "Vielen Dank, das freut mich. Auf die Stellenanzeige bin ich auf Ihrer Website gestoßen.",
+        "en": "Thank you, I'm pleased to hear that. I came across the job advertisement on your website."
+      },
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "Erzählen Sie doch bitte kurz, was Sie bisher gemacht haben.",
+        "en": "Please tell me briefly what you have done so far."
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "Nach dem Schulabschluss habe ich eine Ausbildung absolviert. Danach wurde ich von meinem Betrieb übernommen und habe drei Jahre im Vertrieb gearbeitet.",
+        "en": "After finishing school I completed an apprenticeship. After that I was taken on by my company and worked in sales for three years."
+      },
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "In der Anzeige werden verhandlungssichere Englischkenntnisse verlangt. Wie sieht es damit aus?",
+        "en": "The advertisement asks for business-fluent English. How is yours?"
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "In meiner jetzigen Firma werden alle Kundengespräche auf Englisch geführt. Das ist für mich also Alltag.",
+        "en": "At my current company all client meetings are held in English. So that's everyday life for me."
+      },
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "Und wo sehen Sie Ihre Schwächen?",
+        "en": "And where do you see your weaknesses?"
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "Ich bin manchmal zu gründlich. Deshalb setze ich mir feste Termine, damit die Arbeit rechtzeitig abgeschlossen wird.",
+        "en": "I am sometimes too thorough. That's why I set myself fixed deadlines so that the work is finished on time."
+      },
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "Das klingt vernünftig. Haben Sie noch Fragen an uns?",
+        "en": "That sounds sensible. Do you have any questions for us?"
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "Ja. Wie werden neue Mitarbeiter bei Ihnen eingearbeitet? Und welche Entwicklungsperspektiven gibt es?",
+        "en": "Yes. How are new employees trained here? And what opportunities for development are there?"
+      },
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "Sie werden in den ersten drei Monaten von einer erfahrenen Kollegin begleitet. Danach kann das Aufgabengebiet erweitert werden.",
+        "en": "You will be accompanied by an experienced colleague for the first three months. After that, your area of responsibility can be extended."
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "Das gefällt mir. Wann darf ich mit einer Antwort rechnen?",
+        "en": "I like that. When can I expect an answer?"
+      },
+      {
+        "speaker": "Frau Keller",
+        "side": "left",
+        "de": "Alle Bewerber werden bis Ende nächster Woche informiert.",
+        "en": "All applicants will be informed by the end of next week."
+      },
+      {
+        "speaker": "Herr Yilmaz",
+        "side": "right",
+        "de": "Dann warte ich gespannt auf Ihre Nachricht. Herzlichen Dank für das angenehme Gespräch!",
+        "en": "Then I look forward to hearing from you. Thank you very much for the pleasant conversation!"
+      }
+    ]
+  },
+  {
+    "id": "CONV304",
+    "level": "B2",
+    "title": "Bleiben oder kündigen?",
+    "description": "Felix ist mit seiner Arbeit unzufrieden. Katrin hört ihm zu und gibt ihm einen Rat.",
+    "speakers": [
+      {
+        "name": "Katrin",
+        "voice": 1
+      },
+      {
+        "name": "Felix",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Katrin",
+        "side": "left",
+        "de": "Du siehst müde aus, Felix. Ist im Büro wieder so viel los?",
+        "en": "You look tired, Felix. Is it that busy at the office again?"
+      },
+      {
+        "speaker": "Felix",
+        "side": "right",
+        "de": "Es ist nicht nur viel los, sondern auch die Stimmung ist schlecht. Entweder ändert sich bald etwas, oder ich suche mir eine neue Stelle.",
+        "en": "It's not only busy, the mood is bad too. Either something changes soon or I'll look for a new job."
+      },
+      {
+        "speaker": "Katrin",
+        "side": "left",
+        "de": "Was stört dich denn am meisten? Die Arbeit selbst oder das Gehalt?",
+        "en": "What bothers you most? The work itself or the salary?"
+      },
+      {
+        "speaker": "Felix",
+        "side": "right",
+        "de": "Weder das eine noch das andere. Es ist mein Vorgesetzter. Er hört zwar immer freundlich zu, aber danach passiert nichts.",
+        "en": "Neither. It's my boss. He always listens kindly, but afterwards nothing happens."
+      },
+      {
+        "speaker": "Katrin",
+        "side": "left",
+        "de": "Und die Kollegen? Mit denen hast du dich doch immer gut verstanden.",
+        "en": "And your colleagues? You always got on well with them."
+      },
+      {
+        "speaker": "Felix",
+        "side": "right",
+        "de": "Ja, der Teamgeist ist super. Sowohl Sabine als auch Cem würde ich sehr vermissen.",
+        "en": "Yes, the team spirit is great. I would really miss both Sabine and Cem."
+      },
+      {
+        "speaker": "Katrin",
+        "side": "left",
+        "de": "Ein Stellenwechsel ist immer ein Risiko. Man weiß nie, was einen erwartet.",
+        "en": "Changing jobs is always a risk. You never know what awaits you."
+      },
+      {
+        "speaker": "Felix",
+        "side": "right",
+        "de": "Genau das ist mein Problem. Einerseits reizt mich etwas Neues, andererseits ist meine Stelle ziemlich sicher.",
+        "en": "That's exactly my problem. On the one hand I'm tempted by something new, on the other hand my job is fairly secure."
+      },
+      {
+        "speaker": "Katrin",
+        "side": "left",
+        "de": "Hast du schon mal offen mit deinem Chef darüber gesprochen?",
+        "en": "Have you ever talked openly to your boss about it?"
+      },
+      {
+        "speaker": "Felix",
+        "side": "right",
+        "de": "Mehrmals. Aber je öfter ich etwas sage, desto weniger passiert.",
+        "en": "Several times. But the more often I say something, the less happens."
+      },
+      {
+        "speaker": "Katrin",
+        "side": "left",
+        "de": "Dann schreib ihm doch auf, was sich ändern muss, und zwar mit einem klaren Termin.",
+        "en": "Then write down for him what has to change, and give a clear deadline."
+      },
+      {
+        "speaker": "Felix",
+        "side": "right",
+        "de": "Keine schlechte Idee. Wenn er darauf nicht reagiert, weiß ich wenigstens, woran ich bin.",
+        "en": "Not a bad idea. If he doesn't react to that, at least I'll know where I stand."
+      }
+    ]
+  },
+  {
+    "id": "CONV305",
+    "level": "B2",
+    "title": "Neid unter Schwestern",
+    "description": "Lena ist neidisch auf ihre Schwester und fragt Paul um Rat.",
+    "speakers": [
+      {
+        "name": "Lena",
+        "voice": 1
+      },
+      {
+        "name": "Paul",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Lena",
+        "side": "left",
+        "de": "Paul, hättest du kurz Zeit? Ich brauche deinen Rat.",
+        "en": "Paul, would you have a moment? I need your advice."
+      },
+      {
+        "speaker": "Paul",
+        "side": "right",
+        "de": "Natürlich. Was ist los? Du klingst ziemlich verzweifelt.",
+        "en": "Of course. What's the matter? You sound quite desperate."
+      },
+      {
+        "speaker": "Lena",
+        "side": "left",
+        "de": "Meine Schwester hat die Stelle bekommen, von der ich immer geträumt habe. Und statt mich zu freuen, spüre ich nur Neid.",
+        "en": "My sister got the job I have always dreamed of. And instead of being happy, all I feel is envy."
+      },
+      {
+        "speaker": "Paul",
+        "side": "right",
+        "de": "Das ist menschlich. An deiner Stelle würde ich mich deswegen nicht schämen.",
+        "en": "That's human. If I were you, I wouldn't be ashamed of that."
+      },
+      {
+        "speaker": "Lena",
+        "side": "left",
+        "de": "Aber sie merkt, dass etwas nicht stimmt. Sollte ich es ihr sagen?",
+        "en": "But she notices that something is wrong. Should I tell her?"
+      },
+      {
+        "speaker": "Paul",
+        "side": "right",
+        "de": "Ich würde es tun. Wenn sie es von jemand anderem erfahren würde, wäre sie bestimmt verletzt.",
+        "en": "I would. If she heard about it from someone else, she would certainly be hurt."
+      },
+      {
+        "speaker": "Lena",
+        "side": "left",
+        "de": "Und wenn sie wütend wird? Ich könnte es nicht ertragen, wenn wir uns streiten würden.",
+        "en": "And what if she gets angry? I couldn't bear it if we argued."
+      },
+      {
+        "speaker": "Paul",
+        "side": "right",
+        "de": "Glaubst du das wirklich? Wenn du ganz ehrlich wärst, wäre sie wahrscheinlich eher gerührt.",
+        "en": "Do you really believe that? If you were completely honest, she would probably be touched instead."
+      },
+      {
+        "speaker": "Lena",
+        "side": "left",
+        "de": "Vielleicht hast du recht. Ach, ich wünschte, ich wäre so gelassen wie du!",
+        "en": "Maybe you're right. Oh, I wish I were as calm as you!"
+      },
+      {
+        "speaker": "Paul",
+        "side": "right",
+        "de": "Gelassenheit kann man lernen. Du könntest zum Beispiel erst einmal eine Nacht darüber schlafen.",
+        "en": "You can learn to be calm. For example, you could sleep on it first."
+      },
+      {
+        "speaker": "Lena",
+        "side": "left",
+        "de": "Das mache ich. Würdest du mitkommen, wenn ich morgen zu ihr fahre?",
+        "en": "I'll do that. Would you come along if I drove to her place tomorrow?"
+      },
+      {
+        "speaker": "Paul",
+        "side": "right",
+        "de": "Ich könnte dich hinbringen. Aber reden solltet ihr lieber zu zweit.",
+        "en": "I could take you there. But it would be better if the two of you talked alone."
+      }
+    ]
+  },
+  {
+    "id": "CONV306",
+    "level": "B2",
+    "title": "Elternzeit für zwei",
+    "description": "Julia und Sven erwarten ein Kind und planen das erste Jahr.",
+    "speakers": [
+      {
+        "name": "Julia",
+        "voice": 1
+      },
+      {
+        "name": "Sven",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Julia",
+        "side": "left",
+        "de": "Sven, es gibt da ein Thema, über das ich schon lange mit dir reden will.",
+        "en": "Sven, there's a topic I have wanted to talk to you about for a long time."
+      },
+      {
+        "speaker": "Sven",
+        "side": "right",
+        "de": "Geht es um die Elternzeit? Das ist eine Frage, mit der ich mich auch schon beschäftigt habe.",
+        "en": "Is it about parental leave? That's a question I've been thinking about too."
+      },
+      {
+        "speaker": "Julia",
+        "side": "left",
+        "de": "Genau. Ich habe einen Beruf, an dem ich wirklich hänge. Ein ganzes Jahr Pause kann ich mir nicht vorstellen.",
+        "en": "Exactly. I have a job that I'm really attached to. I can't imagine taking a whole year off."
+      },
+      {
+        "speaker": "Sven",
+        "side": "right",
+        "de": "Dann teilen wir uns das Jahr eben. Die Firma, für die ich arbeite, hat damit bestimmt kein Problem.",
+        "en": "Then we'll simply share the year. I'm sure the company I work for won't have a problem with that."
+      },
+      {
+        "speaker": "Julia",
+        "side": "left",
+        "de": "Bist du sicher? Dein Chef ist doch ein Mann, für den Kindererziehung Frauensache ist.",
+        "en": "Are you sure? Your boss is a man who thinks bringing up children is a woman's job, isn't he?"
+      },
+      {
+        "speaker": "Sven",
+        "side": "right",
+        "de": "Das war der alte. Die neue Chefin, mit der ich gestern gesprochen habe, hat selbst drei Kinder.",
+        "en": "That was the old one. The new boss I talked to yesterday has three children herself."
+      },
+      {
+        "speaker": "Julia",
+        "side": "left",
+        "de": "Wirklich? Du hast schon gefragt?",
+        "en": "Really? You've already asked?"
+      },
+      {
+        "speaker": "Sven",
+        "side": "right",
+        "de": "Nur ganz allgemein. Die Kollegen, auf die ich mich verlassen kann, würden mich in der Zeit vertreten.",
+        "en": "Only in general. The colleagues I can rely on would cover for me during that time."
+      },
+      {
+        "speaker": "Julia",
+        "side": "left",
+        "de": "Und deine Mutter? Sie hat ein Familienbild, in dem der Vater arbeitet und die Mutter zu Hause bleibt.",
+        "en": "And your mother? She has an idea of family in which the father works and the mother stays at home."
+      },
+      {
+        "speaker": "Sven",
+        "side": "right",
+        "de": "Meine Mutter ist eine Frau, von der ich viel gelernt habe. Aber das entscheiden wir beide allein.",
+        "en": "My mother is a woman I have learnt a lot from. But that's for the two of us alone to decide."
+      },
+      {
+        "speaker": "Julia",
+        "side": "left",
+        "de": "Dann brauchen wir nur noch einen Platz in der Kita, um den wir uns rechtzeitig kümmern müssen.",
+        "en": "Then all we need is a place at a nursery, which we'll have to see about in good time."
+      },
+      {
+        "speaker": "Sven",
+        "side": "right",
+        "de": "Die Kita, von der Anna so schwärmt, sehen wir uns gleich am Montag an.",
+        "en": "We'll have a look at the nursery Anna raves about on Monday."
+      }
+    ]
+  },
+  {
+    "id": "CONV307",
+    "level": "B2",
+    "title": "Wer sagt die Wahrheit?",
+    "description": "Zwei Kollegen wundern sich über die widersprüchlichen Geschichten von Leon.",
+    "speakers": [
+      {
+        "name": "Mira",
+        "voice": 1
+      },
+      {
+        "name": "Tim",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Mira",
+        "side": "left",
+        "de": "Hast du gehört? Leon sagt, er sei gestern krank gewesen und habe den ganzen Tag im Bett gelegen.",
+        "en": "Have you heard? Leon says he was ill yesterday and spent the whole day in bed."
+      },
+      {
+        "speaker": "Tim",
+        "side": "right",
+        "de": "Komisch. Mir hat er erzählt, er müsse zu einer Fortbildung.",
+        "en": "Strange. He told me he had to go to a training course."
+      },
+      {
+        "speaker": "Mira",
+        "side": "left",
+        "de": "Und Sara behauptet, sie habe ihn am Nachmittag im Café gesehen.",
+        "en": "And Sara claims she saw him at the café in the afternoon."
+      },
+      {
+        "speaker": "Tim",
+        "side": "right",
+        "de": "Vielleicht hat sie sich geirrt? Leon wirkt auf mich eigentlich immer glaubwürdig.",
+        "en": "Maybe she was mistaken? Leon always seems credible to me."
+      },
+      {
+        "speaker": "Mira",
+        "side": "left",
+        "de": "Sie sagt, sie sei ganz sicher. Er habe ihr sogar zugewinkt!",
+        "en": "She says she is quite sure. He even waved to her!"
+      },
+      {
+        "speaker": "Tim",
+        "side": "right",
+        "de": "Dann hat er wohl geschwindelt. Aber warum? Die Chefin betont doch immer, man könne mit ihr über alles reden.",
+        "en": "Then he probably told a fib. But why? The boss always stresses that you can talk to her about anything."
+      },
+      {
+        "speaker": "Mira",
+        "side": "left",
+        "de": "Vielleicht hat er Angst. Er hat mal angedeutet, er komme mit dem Druck im Team nicht zurecht.",
+        "en": "Maybe he is afraid. He once hinted that he couldn't cope with the pressure in the team."
+      },
+      {
+        "speaker": "Tim",
+        "side": "right",
+        "de": "Das wäre ein Warnsignal, das wir nicht übersehen sollten.",
+        "en": "That would be a warning sign we shouldn't overlook."
+      },
+      {
+        "speaker": "Mira",
+        "side": "left",
+        "de": "Meinst du? Ich war bisher nur wütend über die Täuschung.",
+        "en": "Do you think so? So far I've only been angry about the deception."
+      },
+      {
+        "speaker": "Tim",
+        "side": "right",
+        "de": "Verstehe ich. Aber ich habe gelesen, die meisten Menschen würden lügen, um sich selbst zu schützen, und nicht, um anderen zu schaden.",
+        "en": "I understand. But I've read that most people lie to protect themselves, not to harm others."
+      },
+      {
+        "speaker": "Mira",
+        "side": "left",
+        "de": "Hm. Dann reden wir am besten in Ruhe mit ihm statt über ihn.",
+        "en": "Hm. Then we'd better have a quiet talk with him instead of about him."
+      },
+      {
+        "speaker": "Tim",
+        "side": "right",
+        "de": "Einverstanden. Ich frage ihn, ob er in der Mittagspause mit uns spazieren gehen möchte.",
+        "en": "Agreed. I'll ask him if he'd like to go for a walk with us at lunchtime."
+      }
+    ]
+  },
+  {
+    "id": "CONV308",
+    "level": "B2",
+    "title": "Endlich wieder schlafen",
+    "description": "Herr Neumann schläft schlecht und spricht mit seiner Ärztin.",
+    "speakers": [
+      {
+        "name": "Frau Dr. Weiß",
+        "voice": 1
+      },
+      {
+        "name": "Herr Neumann",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Guten Tag, Herr Neumann. Sie klagen über Schlafmangel, lese ich hier?",
+        "en": "Good morning, Mr Neumann. You are complaining of a lack of sleep, I read here?"
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Ja. Ich habe das Gefühl, kaum noch zu schlafen. Meistens liege ich stundenlang wach, ohne zur Ruhe zu kommen.",
+        "en": "Yes. I have the feeling that I hardly sleep any more. I usually lie awake for hours without being able to settle down."
+      },
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Was machen Sie denn abends, bevor Sie ins Bett gehen?",
+        "en": "What do you do in the evening before you go to bed?"
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Ehrlich gesagt versuche ich, noch schnell alle Mails zu beantworten. Sonst habe ich Angst, etwas zu vergessen.",
+        "en": "To be honest, I try to quickly answer all my emails. Otherwise I'm afraid of forgetting something."
+      },
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Da haben wir schon eine Ursache. Ich empfehle Ihnen, das Handy mindestens eine Stunde vorher auszuschalten.",
+        "en": "There we already have one cause. I recommend switching off your phone at least an hour before."
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Und was mache ich, anstatt auf den Bildschirm zu schauen?",
+        "en": "And what do I do instead of looking at the screen?"
+      },
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Sie könnten lesen oder spazieren gehen, um den Kopf frei zu bekommen. Wichtig ist, jeden Tag zur gleichen Zeit aufzustehen.",
+        "en": "You could read or go for a walk to clear your head. It's important to get up at the same time every day."
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Auch am Wochenende? Es fällt mir schwer, darauf zu verzichten, einmal richtig auszuschlafen.",
+        "en": "At the weekend too? I find it hard to give up having a proper lie-in once."
+      },
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Leider ja. Und wie sieht es mit dem Mittagsschlaf aus?",
+        "en": "I'm afraid so. And what about a midday nap?"
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Den brauche ich, um den Nachmittag zu überstehen.",
+        "en": "I need it to get through the afternoon."
+      },
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Dann höchstens zwanzig Minuten, ohne richtig tief einzuschlafen. Versuchen Sie, das drei Wochen lang durchzuhalten.",
+        "en": "Then twenty minutes at most, without falling into a deep sleep. Try to keep that up for three weeks."
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Gut, ich habe vor, gleich heute damit anzufangen. Und wenn es nicht hilft?",
+        "en": "All right, I intend to start today. And if it doesn't help?"
+      },
+      {
+        "speaker": "Frau Dr. Weiß",
+        "side": "left",
+        "de": "Dann haben wir immer noch die Möglichkeit, Sie in ein Schlaflabor zu überweisen.",
+        "en": "Then we still have the option of referring you to a sleep laboratory."
+      },
+      {
+        "speaker": "Herr Neumann",
+        "side": "right",
+        "de": "Danke, Frau Doktor. Allein die Aussicht, wieder durchzuschlafen, tut mir gut.",
+        "en": "Thank you, doctor. Just the prospect of sleeping through the night again does me good."
+      }
+    ]
+  },
+  {
+    "id": "CONV309",
+    "level": "B2",
+    "title": "Alle Termine sind vergeben",
+    "description": "Herr Otto braucht dringend einen Termin beim Facharzt und ruft in der Praxis an.",
+    "speakers": [
+      {
+        "name": "Frau Lang",
+        "voice": 1
+      },
+      {
+        "name": "Herr Otto",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Hautarztpraxis Dr. Sommer, Lang, guten Tag. Was kann ich für Sie tun?",
+        "en": "Dr Sommer's dermatology practice, Lang speaking, good morning. What can I do for you?"
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Guten Tag, mein Name ist Otto. Ich brauche dringend einen Termin. Ist die Praxis heute geöffnet?",
+        "en": "Good morning, my name is Otto. I urgently need an appointment. Is the practice open today?"
+      },
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Geöffnet sind wir bis achtzehn Uhr, aber für heute sind leider alle Termine vergeben.",
+        "en": "We are open until six, but I'm afraid all the appointments for today are taken."
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Und morgen?",
+        "en": "And tomorrow?"
+      },
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Auch morgen ist alles ausgebucht. Wie sind Sie denn versichert, gesetzlich oder privat?",
+        "en": "Tomorrow is fully booked too. How are you insured, with a statutory or a private scheme?"
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Gesetzlich. Macht das wirklich einen Unterschied? Dann stimmt ja, was man über die Zweiklassenmedizin sagt.",
+        "en": "Statutory. Does that really make a difference? Then it's true what they say about two-tier medicine."
+      },
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Bei uns nicht. Ich brauche die Angabe nur für die Akte. Worum geht es denn?",
+        "en": "Not here. I only need the information for your file. What is it about?"
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Ich habe mich am Arm verletzt, und seit gestern ist die Stelle geschwollen. Die Wunde ist zwar verbunden, aber es wird nicht besser.",
+        "en": "I injured my arm, and since yesterday the area has been swollen. The wound is bandaged, but it's not getting any better."
+      },
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Das sollte sich jemand ansehen. Haben Sie eine Überweisung vom Hausarzt?",
+        "en": "Someone should have a look at that. Do you have a referral from your GP?"
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Ja, die ist schon ausgestellt und auch unterschrieben.",
+        "en": "Yes, it has already been issued and signed too."
+      },
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Gut, dann kommen Sie bitte um zwölf in die offene Sprechstunde. Rechnen Sie aber mit einer langen Wartezeit.",
+        "en": "Good, then please come to the walk-in surgery at twelve. But expect a long wait."
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Kein Problem. Hauptsache, es kümmert sich jemand darum. Soll ich etwas mitbringen?",
+        "en": "No problem. The main thing is that someone takes care of it. Should I bring anything?"
+      },
+      {
+        "speaker": "Frau Lang",
+        "side": "left",
+        "de": "Nur Ihre Versichertenkarte und die Überweisung. Die Formulare sind schon vorbereitet, wenn Sie kommen.",
+        "en": "Just your insurance card and the referral. The forms will be ready when you arrive."
+      },
+      {
+        "speaker": "Herr Otto",
+        "side": "right",
+        "de": "Vielen Dank, Sie haben mir sehr geholfen!",
+        "en": "Thank you, you have been a great help!"
+      }
+    ]
+  },
+  {
+    "id": "CONV310",
+    "level": "B2",
+    "title": "Zwei Sprachen, ein Kind",
+    "description": "Elena und Marc sprechen darüber, wie Kinder mit zwei Sprachen aufwachsen.",
+    "speakers": [
+      {
+        "name": "Elena",
+        "voice": 1
+      },
+      {
+        "name": "Marc",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Elena",
+        "side": "left",
+        "de": "Sag mal, Marc, ihr erzieht eure Kinder doch auch zweisprachig. Wie macht ihr das eigentlich?",
+        "en": "Tell me, Marc, you are bringing up your children bilingually too, aren't you? How do you actually do that?"
+      },
+      {
+        "speaker": "Marc",
+        "side": "right",
+        "de": "Ganz einfach: Ich spreche Französisch mit ihnen, meine Frau Deutsch. Das klappt zwar nicht immer, aber meistens schon.",
+        "en": "It's quite simple: I speak French with them, my wife speaks German. It doesn't always work, but mostly it does."
+      },
+      {
+        "speaker": "Elena",
+        "side": "left",
+        "de": "Unsere Tochter antwortet mir neuerdings nur noch auf Deutsch. Das ist ja schon ein bisschen traurig.",
+        "en": "Lately our daughter only answers me in German. That really is a little sad."
+      },
+      {
+        "speaker": "Marc",
+        "side": "right",
+        "de": "Ach, das ist halt eine Phase. Die hatten wir auch.",
+        "en": "Oh, that's just a phase. We had that too."
+      },
+      {
+        "speaker": "Elena",
+        "side": "left",
+        "de": "Meine Schwiegermutter meint, wir würden das Kind überfordern. Stimmt das denn?",
+        "en": "My mother-in-law thinks we're asking too much of the child. Is that true?"
+      },
+      {
+        "speaker": "Marc",
+        "side": "right",
+        "de": "Quatsch. Es ist doch längst nachgewiesen, dass Mehrsprachigkeit Kindern nicht schadet.",
+        "en": "Nonsense. It was proved long ago that multilingualism doesn't harm children."
+      },
+      {
+        "speaker": "Elena",
+        "side": "left",
+        "de": "Das habe ich ihr ja auch gesagt! Aber sie glaubt mir einfach nicht.",
+        "en": "That's what I told her! But she simply doesn't believe me."
+      },
+      {
+        "speaker": "Marc",
+        "side": "right",
+        "de": "Dann lade sie doch mal ein, wenn ihr Spanisch sprecht. Sie wird wohl schnell merken, wie viel Spaß das macht.",
+        "en": "Then why don't you invite her round when you're speaking Spanish? She'll probably soon notice how much fun it is."
+      },
+      {
+        "speaker": "Elena",
+        "side": "left",
+        "de": "Gar keine schlechte Idee. Und was mache ich, wenn die Kleine wieder auf Deutsch antwortet?",
+        "en": "Not a bad idea at all. And what do I do when the little one answers in German again?"
+      },
+      {
+        "speaker": "Marc",
+        "side": "right",
+        "de": "Bleib ruhig bei deiner Sprache. Du darfst sie bloß nicht zwingen.",
+        "en": "Just stick to your language. But whatever you do, don't force her."
+      },
+      {
+        "speaker": "Elena",
+        "side": "left",
+        "de": "Meine Muttersprache gehört eben zu meiner Identität. Das möchte ich ihr weitergeben.",
+        "en": "My mother tongue is simply part of my identity. I want to pass that on to her."
+      },
+      {
+        "speaker": "Marc",
+        "side": "right",
+        "de": "Das tust du doch längst! Sie versteht ja jedes Wort.",
+        "en": "You've been doing that for ages! After all, she understands every word."
+      }
+    ]
+  },
+  {
+    "id": "CONV311",
+    "level": "B2",
+    "title": "Bist du lost, Mama?",
+    "description": "Ben erklärt seiner Mutter die Jugendsprache.",
+    "speakers": [
+      {
+        "name": "Renate",
+        "voice": 1
+      },
+      {
+        "name": "Ben",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Renate",
+        "side": "left",
+        "de": "Ben, was heißt eigentlich „lost“? Trotz meines Englischkurses verstehe ich dich manchmal nicht.",
+        "en": "Ben, what does \"lost\" actually mean? Despite my English course I sometimes don't understand you."
+      },
+      {
+        "speaker": "Ben",
+        "side": "right",
+        "de": "Das sagt man, wenn jemand keine Ahnung hat. Innerhalb unserer Klasse versteht das jeder.",
+        "en": "You say it when someone hasn't got a clue. Within our class everybody understands it."
+      },
+      {
+        "speaker": "Renate",
+        "side": "left",
+        "de": "Zu meiner Zeit hätte man „ratlos“ gesagt. Wegen der vielen Anglizismen geht die deutsche Sprache noch kaputt.",
+        "en": "In my day people would have said \"ratlos\". Because of all the anglicisms the German language will end up ruined."
+      },
+      {
+        "speaker": "Ben",
+        "side": "right",
+        "de": "Ach, Mama! Sprache verändert sich doch ständig. Anstelle alter Wörter kommen eben neue.",
+        "en": "Oh, Mum! Language is changing all the time. New words simply come in place of old ones."
+      },
+      {
+        "speaker": "Renate",
+        "side": "left",
+        "de": "Aber muss das denn so schnell gehen?",
+        "en": "But does it have to happen so fast?"
+      },
+      {
+        "speaker": "Ben",
+        "side": "right",
+        "de": "Das liegt am Internet. Während deiner Schulzeit gab es ja noch keine sozialen Medien.",
+        "en": "That's down to the internet. During your school days there weren't any social media yet."
+      },
+      {
+        "speaker": "Renate",
+        "side": "left",
+        "de": "Zum Glück! Wir hatten zwar auch unsere Jugendsprache, aber außerhalb des Schulhofs haben wir normal geredet.",
+        "en": "Luckily! We had our own youth slang too, but outside the school playground we talked normally."
+      },
+      {
+        "speaker": "Ben",
+        "side": "right",
+        "de": "Das mache ich doch auch. Im Vorstellungsgespräch sage ich bestimmt nicht „Digga“.",
+        "en": "So do I. I certainly won't say \"Digga\" in a job interview."
+      },
+      {
+        "speaker": "Renate",
+        "side": "left",
+        "de": "Das beruhigt mich. Oma hat sich übrigens beschwert, weil sie deine Nachrichten nicht versteht.",
+        "en": "That's reassuring. By the way, Grandma complained because she doesn't understand your messages."
+      },
+      {
+        "speaker": "Ben",
+        "side": "right",
+        "de": "Aufgrund der Abkürzungen? Okay, ich schreibe ihr ab jetzt in Standardsprache.",
+        "en": "Because of the abbreviations? Okay, from now on I'll write to her in standard German."
+      },
+      {
+        "speaker": "Renate",
+        "side": "left",
+        "de": "Siehst du, das nennt man Sprachregister: Man spricht je nach Situation anders.",
+        "en": "You see, that's called register: you speak differently depending on the situation."
+      },
+      {
+        "speaker": "Ben",
+        "side": "right",
+        "de": "Krass, Mama. Dank deines Vortrags bin ich jetzt überhaupt nicht mehr lost.",
+        "en": "Wow, Mum. Thanks to your lecture I'm not lost at all any more."
+      }
+    ]
+  },
+  {
+    "id": "CONV312",
+    "level": "B2",
+    "title": "Lernen mit Plan",
+    "description": "Sofie vergisst alles, was sie lernt. Karim verrät ihr seine Methode.",
+    "speakers": [
+      {
+        "name": "Sofie",
+        "voice": 1
+      },
+      {
+        "name": "Karim",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Karim, wie schaffst du das nur? Ich lerne jeden Abend, und trotzdem vergesse ich alles wieder.",
+        "en": "Karim, how on earth do you do it? I study every evening and still forget everything again."
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Wie lernst du denn?",
+        "en": "How do you study then?"
+      },
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Ich lese das Skript immer wieder, bis ich müde werde.",
+        "en": "I read the script again and again until I get tired."
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Das bringt wenig. Du behältst mehr, indem du dich selbst abfragst.",
+        "en": "That doesn't help much. You remember more by testing yourself."
+      },
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Du meinst mit Karteikarten?",
+        "en": "You mean with flash cards?"
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Zum Beispiel. Ich wiederhole sie nach einem Tag, nach einer Woche und nach einem Monat, damit alles im Langzeitgedächtnis bleibt.",
+        "en": "For example. I go over them after a day, after a week and after a month so that everything stays in my long-term memory."
+      },
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Das klingt aufwendig. Hast du dafür überhaupt Zeit?",
+        "en": "That sounds like a lot of work. Do you even have time for that?"
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Am Anfang war es mühsam. Aber jetzt lerne ich viel gezielter, sodass ich abends sogar frei habe.",
+        "en": "It was tedious at first. But now I study in a much more focused way, so I even have my evenings free."
+      },
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Und was machst du gegen Ablenkung? Mein Handy klingelt ständig.",
+        "en": "And what do you do about distractions? My phone rings all the time."
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Ich lege es in ein anderes Zimmer, damit ich gar nicht erst in Versuchung komme.",
+        "en": "I put it in another room so that I'm not tempted in the first place."
+      },
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Und wie merkst du dir Jahreszahlen und Listen?",
+        "en": "And how do you remember dates and lists?"
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Indem ich mir verrückte Eselsbrücken baue. Je alberner, desto besser.",
+        "en": "By making up crazy memory aids. The sillier, the better."
+      },
+      {
+        "speaker": "Sofie",
+        "side": "left",
+        "de": "Gut, ich probiere es aus. Fragst du mich morgen ab, damit ich nicht gleich wieder aufgebe?",
+        "en": "All right, I'll try it. Will you test me tomorrow so that I don't give up again straight away?"
+      },
+      {
+        "speaker": "Karim",
+        "side": "right",
+        "de": "Klar. Und schlaf genug, denn im Schlaf festigt das Gehirn das Gelernte.",
+        "en": "Sure. And get enough sleep, because the brain consolidates what you've learnt while you sleep."
+      }
+    ]
+  },
+  {
+    "id": "CONV313",
+    "level": "B2",
+    "title": "Wasser aus der Luft",
+    "description": "Die Journalistin Frau Arndt interviewt einen jungen Forscher.",
+    "speakers": [
+      {
+        "name": "Frau Arndt",
+        "voice": 1
+      },
+      {
+        "name": "Herr Lorenz",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Arndt",
+        "side": "left",
+        "de": "Herr Lorenz, nach dem Abschluss Ihrer Doktorarbeit haben Sie ein eigenes Forschungsteam aufgebaut. Woran arbeiten Sie?",
+        "en": "Mr Lorenz, after completing your doctoral thesis you built up your own research team. What are you working on?"
+      },
+      {
+        "speaker": "Herr Lorenz",
+        "side": "right",
+        "de": "An der Entwicklung eines Materials, das Wasser aus der Luft speichert. Für trockene Regionen wäre das überlebenswichtig.",
+        "en": "On the development of a material that stores water from the air. For dry regions that would be vital."
+      },
+      {
+        "speaker": "Frau Arndt",
+        "side": "left",
+        "de": "Wie kam es zur Entdeckung dieses Materials?",
+        "en": "How did the discovery of this material come about?"
+      },
+      {
+        "speaker": "Herr Lorenz",
+        "side": "right",
+        "de": "Durch einen Zufall. Bei der Durchführung eines anderen Experiments fiel uns auf, dass eine Probe plötzlich schwerer war.",
+        "en": "By chance. While carrying out another experiment we noticed that one sample was suddenly heavier."
+      },
+      {
+        "speaker": "Frau Arndt",
+        "side": "left",
+        "de": "Und dann haben Sie sofort die Initiative ergriffen?",
+        "en": "And then you took the initiative straight away?"
+      },
+      {
+        "speaker": "Herr Lorenz",
+        "side": "right",
+        "de": "Nicht sofort. Vor der Veröffentlichung mussten wir die Ergebnisse mehrmals überprüfen. Das hat fast zwei Jahre gedauert.",
+        "en": "Not straight away. Before publication we had to check the results several times. That took almost two years."
+      },
+      {
+        "speaker": "Frau Arndt",
+        "side": "left",
+        "de": "Viele junge Leute verlassen die Wissenschaft. Was ist der Grund dafür?",
+        "en": "Many young people leave science. What is the reason for that?"
+      },
+      {
+        "speaker": "Herr Lorenz",
+        "side": "right",
+        "de": "Vor allem die kurzen Verträge. Trotz guter Leistungen wissen viele nicht, ob sie im nächsten Jahr noch eine Stelle haben.",
+        "en": "Above all the short contracts. Despite good results, many don't know whether they will still have a job next year."
+      },
+      {
+        "speaker": "Frau Arndt",
+        "side": "left",
+        "de": "Was müsste man zur Förderung des Nachwuchses tun?",
+        "en": "What would have to be done to support young researchers?"
+      },
+      {
+        "speaker": "Herr Lorenz",
+        "side": "right",
+        "de": "Wir brauchen mehr feste Stellen. Außerdem sollte man Kinder schon früh ans Experimentieren heranführen.",
+        "en": "We need more permanent posts. Children should also be introduced to experimenting at an early age."
+      },
+      {
+        "speaker": "Frau Arndt",
+        "side": "left",
+        "de": "Wann rechnen Sie mit dem Einsatz Ihres Materials?",
+        "en": "When do you expect your material to be put to use?"
+      },
+      {
+        "speaker": "Herr Lorenz",
+        "side": "right",
+        "de": "Nach der Klärung der letzten Fragen könnte es in etwa fünf Jahren so weit sein.",
+        "en": "Once the last questions have been cleared up, it could be ready in about five years."
+      }
+    ]
+  },
+  {
+    "id": "CONV314",
+    "level": "B2",
+    "title": "Stimmt die Meldung?",
+    "description": "In der Redaktion prüfen Nina und Oliver ein Gerücht über die Stadtbibliothek.",
+    "speakers": [
+      {
+        "name": "Nina",
+        "voice": 1
+      },
+      {
+        "name": "Oliver",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Nina",
+        "side": "left",
+        "de": "Oliver, hast du die Meldung über die Stadtbibliothek gesehen? Angeblich soll sie geschlossen werden.",
+        "en": "Oliver, have you seen the report about the city library? It is allegedly going to be closed."
+      },
+      {
+        "speaker": "Oliver",
+        "side": "right",
+        "de": "Ja, sie geht gerade viral. Der Bürgermeister sagte heute Morgen allerdings, davon könne keine Rede sein.",
+        "en": "Yes, it's going viral right now. The mayor, however, said this morning that there was no question of that."
+      },
+      {
+        "speaker": "Nina",
+        "side": "left",
+        "de": "Und was sagt die Pressesprecherin?",
+        "en": "And what does the press spokeswoman say?"
+      },
+      {
+        "speaker": "Oliver",
+        "side": "right",
+        "de": "Sie erklärte, man habe nur über kürzere Öffnungszeiten gesprochen. Eine Entscheidung sei noch nicht gefallen.",
+        "en": "She explained that they had only talked about shorter opening hours. No decision had been made yet."
+      },
+      {
+        "speaker": "Nina",
+        "side": "left",
+        "de": "Woher stammt dann das Gerücht?",
+        "en": "So where does the rumour come from?"
+      },
+      {
+        "speaker": "Oliver",
+        "side": "right",
+        "de": "Von einem anonymen Konto. Dort heißt es, die Stadt habe kein Geld mehr und müsse alle Kultureinrichtungen schließen.",
+        "en": "From an anonymous account. It says there that the city has no money left and has to close all its cultural institutions."
+      },
+      {
+        "speaker": "Nina",
+        "side": "left",
+        "de": "Das klingt nach Desinformation. Haben wir eine zweite Quelle?",
+        "en": "That sounds like disinformation. Do we have a second source?"
+      },
+      {
+        "speaker": "Oliver",
+        "side": "right",
+        "de": "Ich habe die Leiterin der Bibliothek angerufen. Sie meinte, sie wisse nichts von einer Schließung und sei sehr verärgert.",
+        "en": "I called the head of the library. She said she knew nothing about a closure and was very annoyed."
+      },
+      {
+        "speaker": "Nina",
+        "side": "left",
+        "de": "Gut recherchiert. Dann schreiben wir, was wirklich gesagt wurde, und zitieren beide wörtlich.",
+        "en": "Well researched. Then we'll write what was really said and quote both of them word for word."
+      },
+      {
+        "speaker": "Oliver",
+        "side": "right",
+        "de": "Sollen wir das Gerücht überhaupt erwähnen? So bekommt es doch noch mehr Reichweite.",
+        "en": "Should we mention the rumour at all? That way it will reach even more people."
+      },
+      {
+        "speaker": "Nina",
+        "side": "left",
+        "de": "Ja, aber schon in der Überschrift muss klar sein, dass es nicht stimmt.",
+        "en": "Yes, but it must be clear from the headline that it isn't true."
+      },
+      {
+        "speaker": "Oliver",
+        "side": "right",
+        "de": "Einverstanden. Ich schicke dir den Text in einer halben Stunde, damit du ihn gegenlesen kannst.",
+        "en": "Agreed. I'll send you the text in half an hour so that you can proofread it."
+      }
+    ]
+  },
+  {
+    "id": "CONV315",
+    "level": "B2",
+    "title": "Das Schnäppchen",
+    "description": "Lukas hat im Internet etwas gekauft, ohne vorher mit Petra zu sprechen.",
+    "speakers": [
+      {
+        "name": "Petra",
+        "voice": 1
+      },
+      {
+        "name": "Lukas",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Petra",
+        "side": "left",
+        "de": "Lukas, was ist denn das für ein riesiger Karton im Flur?",
+        "en": "Lukas, what on earth is that huge box in the hall?"
+      },
+      {
+        "speaker": "Lukas",
+        "side": "right",
+        "de": "Da war ein Laufband drin. Es war um siebzig Prozent reduziert. Da hätte doch jeder zugegriffen!",
+        "en": "There was a treadmill in it. It was reduced by seventy per cent. Anyone would have snapped it up!"
+      },
+      {
+        "speaker": "Petra",
+        "side": "left",
+        "de": "Das war ein Impulskauf, oder? Du hättest mich wenigstens fragen können.",
+        "en": "That was an impulse buy, wasn't it? You could at least have asked me."
+      },
+      {
+        "speaker": "Lukas",
+        "side": "right",
+        "de": "Dann wäre das Angebot weg gewesen. Im Shop stand, es gebe nur noch zwei Stück.",
+        "en": "Then the offer would have been gone. The shop said there were only two left."
+      },
+      {
+        "speaker": "Petra",
+        "side": "left",
+        "de": "Das ist doch der älteste Trick der Welt. Damit erzeugen sie Kaufdruck.",
+        "en": "That's the oldest trick in the world. That's how they create pressure to buy."
+      },
+      {
+        "speaker": "Lukas",
+        "side": "right",
+        "de": "Stimmt. Wenn ich in Ruhe nachgedacht hätte, wäre mir das auch aufgefallen.",
+        "en": "True. If I had thought about it calmly, I would have noticed that too."
+      },
+      {
+        "speaker": "Petra",
+        "side": "left",
+        "de": "Und was hat es am Ende gekostet?",
+        "en": "And what did it cost in the end?"
+      },
+      {
+        "speaker": "Lukas",
+        "side": "right",
+        "de": "Fast sechshundert Euro. Hätte ich bloß das Kleingedruckte gelesen! Allein der Versand hat achtzig Euro gekostet.",
+        "en": "Almost six hundred euros. If only I had read the small print! The shipping alone cost eighty euros."
+      },
+      {
+        "speaker": "Petra",
+        "side": "left",
+        "de": "Von dem Geld hätten wir übers Wochenende wegfahren können.",
+        "en": "We could have gone away for the weekend with that money."
+      },
+      {
+        "speaker": "Lukas",
+        "side": "right",
+        "de": "Ich weiß. Aber zum Glück habe ich ein Rückgaberecht, vierzehn Tage lang.",
+        "en": "I know. But luckily I have the right to return it, for fourteen days."
+      },
+      {
+        "speaker": "Petra",
+        "side": "left",
+        "de": "Dann pack das Ding bitte gleich wieder ein.",
+        "en": "Then please pack the thing up again right away."
+      },
+      {
+        "speaker": "Lukas",
+        "side": "right",
+        "de": "Das hättest du mir eine Stunde früher sagen sollen. Ich habe es gerade fertig aufgebaut, und zwar im Schlafzimmer.",
+        "en": "You should have told me that an hour earlier. I've just finished setting it up, in the bedroom."
+      }
+    ]
+  },
+  {
+    "id": "CONV316",
+    "level": "B2",
+    "title": "Steigende Kosten",
+    "description": "Frau Roth hat eine Bäckerei und spricht bei der Bank über einen Kredit.",
+    "speakers": [
+      {
+        "name": "Frau Roth",
+        "voice": 1
+      },
+      {
+        "name": "Herr Engel",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Roth",
+        "side": "left",
+        "de": "Herr Engel, die steigenden Energiepreise machen mir große Sorgen. Meine Bäckerei zahlt doppelt so viel wie vor drei Jahren.",
+        "en": "Mr Engel, the rising energy prices worry me a lot. My bakery is paying twice as much as three years ago."
+      },
+      {
+        "speaker": "Herr Engel",
+        "side": "right",
+        "de": "Das höre ich gerade von vielen Betrieben. Haben Sie die gestiegenen Kosten an die Kunden weitergegeben?",
+        "en": "I'm hearing that from many businesses at the moment. Have you passed the increased costs on to your customers?"
+      },
+      {
+        "speaker": "Frau Roth",
+        "side": "left",
+        "de": "Nur zum Teil. Mit ständig wachsenden Preisen vertreibe ich meine Stammkunden.",
+        "en": "Only in part. With constantly growing prices I'll drive away my regular customers."
+      },
+      {
+        "speaker": "Herr Engel",
+        "side": "right",
+        "de": "Und wie hat sich der Umsatz entwickelt?",
+        "en": "And how have your sales developed?"
+      },
+      {
+        "speaker": "Frau Roth",
+        "side": "left",
+        "de": "Hier ist die aktualisierte Übersicht. Im Frühjahr gab es einen überraschenden Rückgang, seitdem ist die Lage stabil.",
+        "en": "Here is the updated overview. In spring there was a surprising drop, since then the situation has been stable."
+      },
+      {
+        "speaker": "Herr Engel",
+        "side": "right",
+        "de": "Das sieht doch gar nicht schlecht aus. Was genau planen Sie mit dem beantragten Kredit?",
+        "en": "That doesn't look bad at all. What exactly are you planning to do with the loan you've applied for?"
+      },
+      {
+        "speaker": "Frau Roth",
+        "side": "left",
+        "de": "Ich möchte zwei energiesparende Öfen kaufen. Die alten verbrauchen einfach zu viel Strom.",
+        "en": "I'd like to buy two energy-saving ovens. The old ones simply use too much electricity."
+      },
+      {
+        "speaker": "Herr Engel",
+        "side": "right",
+        "de": "Das ist eine gut durchdachte Investition. Dafür gibt es übrigens auch staatlich geförderte Kredite.",
+        "en": "That is a well thought-out investment. By the way, there are also government-funded loans for that."
+      },
+      {
+        "speaker": "Frau Roth",
+        "side": "left",
+        "de": "Wirklich? Davon hat mir bisher niemand erzählt.",
+        "en": "Really? Nobody has told me about that so far."
+      },
+      {
+        "speaker": "Herr Engel",
+        "side": "right",
+        "de": "Die Zinsen sind niedriger, und im ersten Jahr zahlen Sie nichts zurück. Sie brauchen nur einen überzeugenden Finanzplan.",
+        "en": "The interest rates are lower, and you don't pay anything back in the first year. You only need a convincing financial plan."
+      },
+      {
+        "speaker": "Frau Roth",
+        "side": "left",
+        "de": "Den habe ich schon. Ich bringe Ihnen die fehlenden Unterlagen morgen vorbei.",
+        "en": "I already have one. I'll drop off the missing documents tomorrow."
+      },
+      {
+        "speaker": "Herr Engel",
+        "side": "right",
+        "de": "Sehr gut. Und bei der erwarteten Erholung der Konjunktur bin ich recht zuversichtlich.",
+        "en": "Very good. And with the expected recovery of the economy I'm quite confident."
+      }
+    ]
+  },
+  {
+    "id": "CONV317",
+    "level": "B2",
+    "title": "Das verschwundene Bild",
+    "description": "Aus einem Museum wurde ein Gemälde gestohlen. Der Kommissar befragt die Mitarbeiterin.",
+    "speakers": [
+      {
+        "name": "Frau Winter",
+        "voice": 1
+      },
+      {
+        "name": "Kommissar Krüger",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Winter",
+        "side": "left",
+        "de": "Herr Kommissar, das Bild hing noch an der Wand, als ich gestern Abend das Museum verließ!",
+        "en": "Inspector, the painting was still hanging on the wall when I left the museum last night!"
+      },
+      {
+        "speaker": "Kommissar Krüger",
+        "side": "right",
+        "de": "Bitte erzählen Sie der Reihe nach. Was haben Sie getan, bevor Sie gegangen sind?",
+        "en": "Please tell me everything in order. What did you do before you left?"
+      },
+      {
+        "speaker": "Frau Winter",
+        "side": "left",
+        "de": "Ich habe alle Säle kontrolliert. Während ich die Fenster prüfte, hörte ich ein Geräusch im Keller.",
+        "en": "I checked all the rooms. While I was checking the windows, I heard a noise in the basement."
+      },
+      {
+        "speaker": "Kommissar Krüger",
+        "side": "right",
+        "de": "Und Sie haben nicht nachgesehen?",
+        "en": "And you didn't have a look?"
+      },
+      {
+        "speaker": "Frau Winter",
+        "side": "left",
+        "de": "Doch. Aber bis ich unten war, war alles wieder still. Ich dachte, es sei die Katze gewesen.",
+        "en": "I did. But by the time I got downstairs, everything was quiet again. I thought it had been the cat."
+      },
+      {
+        "speaker": "Kommissar Krüger",
+        "side": "right",
+        "de": "Warum hat niemand etwas bemerkt, als der Alarm losging?",
+        "en": "Why did nobody notice anything when the alarm went off?"
+      },
+      {
+        "speaker": "Frau Winter",
+        "side": "left",
+        "de": "Er ging gar nicht los. Solange die Renovierung dauert, ist die Anlage im Nordflügel ausgeschaltet.",
+        "en": "It didn't go off at all. As long as the renovation lasts, the system in the north wing is switched off."
+      },
+      {
+        "speaker": "Kommissar Krüger",
+        "side": "right",
+        "de": "Wer wusste davon?",
+        "en": "Who knew about that?"
+      },
+      {
+        "speaker": "Frau Winter",
+        "side": "left",
+        "de": "Nur die Direktion und die Handwerker. Moment! Nachdem einer von ihnen gekündigt hatte, haben wir seinen Schlüssel nie zurückbekommen.",
+        "en": "Only the management and the workmen. Wait! After one of them had quit, we never got his key back."
+      },
+      {
+        "speaker": "Kommissar Krüger",
+        "side": "right",
+        "de": "Interessant. Sie verdächtigen also einen Handwerker?",
+        "en": "Interesting. So you suspect a workman?"
+      },
+      {
+        "speaker": "Frau Winter",
+        "side": "left",
+        "de": "Ich möchte nur andeuten, dass er das Bild auffallend oft erwähnt hat, während er hier arbeitete.",
+        "en": "I only want to hint that he mentioned the painting remarkably often while he was working here."
+      },
+      {
+        "speaker": "Kommissar Krüger",
+        "side": "right",
+        "de": "Vielen Dank. Bitte lassen Sie alles so, wie es ist, bis meine Kollegen mit der Untersuchung fertig sind.",
+        "en": "Thank you. Please leave everything as it is until my colleagues have finished their investigation."
+      }
+    ]
+  },
+  {
+    "id": "CONV318",
+    "level": "B2",
+    "title": "Karten für die Premiere",
+    "description": "Clara lädt Moritz ins Theater ein.",
+    "speakers": [
+      {
+        "name": "Clara",
+        "voice": 1
+      },
+      {
+        "name": "Moritz",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Clara",
+        "side": "left",
+        "de": "Moritz, ich habe zwei Karten für die Premiere am Freitag. Kommst du mit?",
+        "en": "Moritz, I've got two tickets for the premiere on Friday. Will you come along?"
+      },
+      {
+        "speaker": "Moritz",
+        "side": "right",
+        "de": "Gern! Was wird denn gespielt?",
+        "en": "I'd love to! What's on?"
+      },
+      {
+        "speaker": "Clara",
+        "side": "left",
+        "de": "Ein neues Stück der Autorin, deren Roman wir letztes Jahr gelesen haben.",
+        "en": "A new play by the author whose novel we read last year."
+      },
+      {
+        "speaker": "Moritz",
+        "side": "right",
+        "de": "Meinst du die Geschichte über den Dirigenten, dessen Orchester plötzlich streikt? Die war großartig.",
+        "en": "Do you mean the story about the conductor whose orchestra suddenly goes on strike? That was brilliant."
+      },
+      {
+        "speaker": "Clara",
+        "side": "left",
+        "de": "Genau. Und Regie führt ein Mann, dessen Inszenierungen immer für Streit sorgen.",
+        "en": "Exactly. And it's directed by a man whose productions always cause arguments."
+      },
+      {
+        "speaker": "Moritz",
+        "side": "right",
+        "de": "Oje. In seinem letzten Stück standen die Schauspieler drei Stunden lang im Regen.",
+        "en": "Oh dear. In his last play the actors stood in the rain for three hours."
+      },
+      {
+        "speaker": "Clara",
+        "side": "left",
+        "de": "Dafür hat er sogar einen Preis bekommen. Die Hauptrolle spielt übrigens eine Frau, deren Stimme man nie wieder vergisst.",
+        "en": "He even got a prize for that. By the way, the leading role is played by a woman whose voice you never forget."
+      },
+      {
+        "speaker": "Moritz",
+        "side": "right",
+        "de": "Und wie sind die Rezensionen?",
+        "en": "And what are the reviews like?"
+      },
+      {
+        "speaker": "Clara",
+        "side": "left",
+        "de": "Es gibt noch keine, es ist ja die Premiere. Aber ein Kritiker, dessen Meinung mir wichtig ist, war bei der Probe begeistert.",
+        "en": "There aren't any yet, it's the premiere after all. But a critic whose opinion matters to me was thrilled at the rehearsal."
+      },
+      {
+        "speaker": "Moritz",
+        "side": "right",
+        "de": "Na gut, du hast mich überzeugt. Was kostet die Karte?",
+        "en": "All right, you've convinced me. How much is the ticket?"
+      },
+      {
+        "speaker": "Clara",
+        "side": "left",
+        "de": "Nichts. Ich habe eine Freundin, deren Bruder am Theater arbeitet. Das Bühnenbild ist von ihm.",
+        "en": "Nothing. I have a friend whose brother works at the theatre. The set design is his."
+      },
+      {
+        "speaker": "Moritz",
+        "side": "right",
+        "de": "Dann lade ich dich danach zum Essen ein. Ich kenne ein Lokal, dessen Küche bis Mitternacht geöffnet ist.",
+        "en": "Then I'll take you out for dinner afterwards. I know a place whose kitchen is open until midnight."
+      }
+    ]
+  },
+  {
+    "id": "CONV319",
+    "level": "B2",
+    "title": "Wir wehren uns!",
+    "description": "Hannah und Emre sollen nach einer Sanierung mehr Miete zahlen.",
+    "speakers": [
+      {
+        "name": "Hannah",
+        "voice": 1
+      },
+      {
+        "name": "Emre",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Hannah",
+        "side": "left",
+        "de": "Emre, hast du dich schon von dem Schreck erholt? Die Miete soll um zweihundert Euro steigen!",
+        "en": "Emre, have you recovered from the shock yet? The rent is supposed to go up by two hundred euros!"
+      },
+      {
+        "speaker": "Emre",
+        "side": "right",
+        "de": "Nein, ich ärgere mich immer noch über den Brief. Die Firma beruft sich auf die Sanierung.",
+        "en": "No, I'm still annoyed about the letter. The company is citing the renovation."
+      },
+      {
+        "speaker": "Hannah",
+        "side": "left",
+        "de": "Dabei haben wir wochenlang unter dem Baulärm gelitten.",
+        "en": "And yet we suffered from the construction noise for weeks."
+      },
+      {
+        "speaker": "Emre",
+        "side": "right",
+        "de": "Eben. Ich habe mich beim Mieterverein nach unseren Rechten erkundigt.",
+        "en": "Exactly. I asked the tenants' association about our rights."
+      },
+      {
+        "speaker": "Hannah",
+        "side": "left",
+        "de": "Und? Worauf müssen wir achten?",
+        "en": "And? What do we have to watch out for?"
+      },
+      {
+        "speaker": "Emre",
+        "side": "right",
+        "de": "Es hängt davon ab, was genau saniert wurde. Für normale Reparaturen dürfen sie die Miete nicht erhöhen.",
+        "en": "It depends on what exactly was renovated. They aren't allowed to raise the rent for normal repairs."
+      },
+      {
+        "speaker": "Hannah",
+        "side": "left",
+        "de": "Das Dach war doch einfach undicht! Das gehört bestimmt nicht zu einer Modernisierung.",
+        "en": "But the roof was simply leaking! That surely doesn't count as modernisation."
+      },
+      {
+        "speaker": "Emre",
+        "side": "right",
+        "de": "Das glaube ich auch. Wir sollten uns gemeinsam gegen die Erhöhung wehren. Hättest du Interesse an einem Treffen mit den anderen Mietern?",
+        "en": "I think so too. We should fight the increase together. Would you be interested in a meeting with the other tenants?"
+      },
+      {
+        "speaker": "Hannah",
+        "side": "left",
+        "de": "Auf jeden Fall. Frau Kurz im dritten Stock hat Angst davor, ausziehen zu müssen.",
+        "en": "Definitely. Mrs Kurz on the third floor is afraid of having to move out."
+      },
+      {
+        "speaker": "Emre",
+        "side": "right",
+        "de": "Dann kümmere ich mich um einen Raum, und du sprichst mit den Nachbarn.",
+        "en": "Then I'll see about a room, and you talk to the neighbours."
+      },
+      {
+        "speaker": "Hannah",
+        "side": "left",
+        "de": "Abgemacht. Ich hoffe sehr auf eine Einigung. Bei dem Wohnungsmangel findet man hier ja nichts mehr.",
+        "en": "Deal. I really hope for an agreement. With the housing shortage you can't find anything here any more."
+      },
+      {
+        "speaker": "Emre",
+        "side": "right",
+        "de": "Ich glaube fest daran, dass wir es schaffen. Zusammen verfügen wir über mehr Macht, als die denken.",
+        "en": "I firmly believe we'll manage it. Together we have more power than they think."
+      }
+    ]
+  },
+  {
+    "id": "CONV320",
+    "level": "B2",
+    "title": "Etwas Kleines, Graues",
+    "description": "Frau Adler hat im Wald ein Tier gefunden und ruft die Wildtierstation an.",
+    "speakers": [
+      {
+        "name": "Frau Adler",
+        "voice": 1
+      },
+      {
+        "name": "Herr Wolff",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Adler",
+        "side": "left",
+        "de": "Guten Tag, ist dort die Wildtierstation? Ich habe im Naturpark etwas Ungewöhnliches gefunden.",
+        "en": "Hello, is that the wildlife rescue centre? I've found something unusual in the nature park."
+      },
+      {
+        "speaker": "Herr Wolff",
+        "side": "right",
+        "de": "Guten Tag. Beschreiben Sie mir bitte, was Sie sehen.",
+        "en": "Hello. Please describe to me what you can see."
+      },
+      {
+        "speaker": "Frau Adler",
+        "side": "left",
+        "de": "Unter einem Busch sitzt etwas Kleines, Graues. Ich glaube, es ist eine junge Eule.",
+        "en": "There's something small and grey sitting under a bush. I think it's a young owl."
+      },
+      {
+        "speaker": "Herr Wolff",
+        "side": "right",
+        "de": "Bitte fassen Sie das Tier nicht an. Das Wichtigste ist, Abstand zu halten.",
+        "en": "Please don't touch the animal. The most important thing is to keep your distance."
+      },
+      {
+        "speaker": "Frau Adler",
+        "side": "left",
+        "de": "Aber es bewegt sich kaum. Ist das nicht etwas Ernstes?",
+        "en": "But it's hardly moving. Isn't that something serious?"
+      },
+      {
+        "speaker": "Herr Wolff",
+        "side": "right",
+        "de": "Meistens ist es nichts Schlimmes. Junge Eulen verlassen das Nest, bevor sie fliegen können. Die Alten füttern sie dann weiter.",
+        "en": "It's usually nothing bad. Young owls leave the nest before they can fly. The parents then go on feeding them."
+      },
+      {
+        "speaker": "Frau Adler",
+        "side": "left",
+        "de": "Ach so! Ein Bekannter wollte sie schon mit nach Hause nehmen.",
+        "en": "Oh, I see! A friend of mine already wanted to take it home."
+      },
+      {
+        "speaker": "Herr Wolff",
+        "side": "right",
+        "de": "Das wäre leider genau das Falsche. Viele Tiere sterben, weil Menschen es zu gut meinen.",
+        "en": "Unfortunately that would be exactly the wrong thing. Many animals die because people mean too well."
+      },
+      {
+        "speaker": "Frau Adler",
+        "side": "left",
+        "de": "Gut, dass ich angerufen habe. Und wenn sie doch verletzt ist?",
+        "en": "It's a good thing I called. And what if it is injured after all?"
+      },
+      {
+        "speaker": "Herr Wolff",
+        "side": "right",
+        "de": "Dann schicke ich Ihnen einen unserer Freiwilligen. Im Moment pflegen wir elf Patienten, darunter zwei Igel und einen Fuchs.",
+        "en": "Then I'll send you one of our volunteers. At the moment we're looking after eleven patients, including two hedgehogs and a fox."
+      },
+      {
+        "speaker": "Frau Adler",
+        "side": "left",
+        "de": "Sie tun wirklich viel Gutes. Kann man Ihre Arbeit unterstützen?",
+        "en": "You really do a lot of good. Is it possible to support your work?"
+      },
+      {
+        "speaker": "Herr Wolff",
+        "side": "right",
+        "de": "Sehr gern, wir leben von Spenden. Das Schönste für uns ist, wenn ein Tier gesund in die Wildnis zurückkehrt.",
+        "en": "Please do, we live on donations. The best thing for us is when an animal returns to the wild healthy."
+      }
+    ]
+  },
+  {
+    "id": "CONV321",
+    "level": "B2",
+    "title": "Weniger ist mehr",
+    "description": "Leonie und Anton wollen ihre Firma umweltfreundlicher machen.",
+    "speakers": [
+      {
+        "name": "Leonie",
+        "voice": 1
+      },
+      {
+        "name": "Anton",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Leonie",
+        "side": "left",
+        "de": "Anton, der Sommer war so heiß, dass sogar der Fluss fast ausgetrocknet ist. Wir müssen etwas tun.",
+        "en": "Anton, the summer was so hot that even the river almost dried up. We have to do something."
+      },
+      {
+        "speaker": "Anton",
+        "side": "right",
+        "de": "Das sagen alle. Aber was können wir beide schon erreichen?",
+        "en": "Everybody says that. But what can the two of us achieve?"
+      },
+      {
+        "speaker": "Leonie",
+        "side": "left",
+        "de": "Wir könnten in der Firma anfangen. Wir verbrauchen so viele Plastikbecher, dass jeden Abend drei Säcke voll sind.",
+        "en": "We could start at work. We use so many plastic cups that three bags are full every evening."
+      },
+      {
+        "speaker": "Anton",
+        "side": "right",
+        "de": "Stimmt. Das könnten wir leicht ändern, indem jeder seine eigene Tasse mitbringt.",
+        "en": "True. We could easily change that by everyone bringing their own mug."
+      },
+      {
+        "speaker": "Leonie",
+        "side": "left",
+        "de": "Genau! Und dadurch, dass wir weniger drucken, sparen wir Papier und Geld.",
+        "en": "Exactly! And by printing less we save paper and money."
+      },
+      {
+        "speaker": "Anton",
+        "side": "right",
+        "de": "Die Chefin überzeugst du am besten, indem du ihr Zahlen zeigst.",
+        "en": "The best way to convince the boss is by showing her figures."
+      },
+      {
+        "speaker": "Leonie",
+        "side": "left",
+        "de": "Die habe ich schon. Unsere Heizung ist so alt, dass sie doppelt so viel Energie verbraucht wie eine neue.",
+        "en": "I've already got them. Our heating is so old that it uses twice as much energy as a new one."
+      },
+      {
+        "speaker": "Anton",
+        "side": "right",
+        "de": "Das ist ja erschreckend. Wird sie abends denn nicht heruntergedreht?",
+        "en": "That's shocking. Isn't it turned down in the evening?"
+      },
+      {
+        "speaker": "Leonie",
+        "side": "left",
+        "de": "Nein, niemand fühlt sich verantwortlich. Dabei könnte man viel sparen, indem man sie automatisch steuert.",
+        "en": "No, nobody feels responsible. And yet you could save a lot by controlling it automatically."
+      },
+      {
+        "speaker": "Anton",
+        "side": "right",
+        "de": "Damit kenne ich mich ein bisschen aus. Das ist einfacher, als man denkt.",
+        "en": "I know a bit about that. It's easier than you think."
+      },
+      {
+        "speaker": "Leonie",
+        "side": "left",
+        "de": "Super! Dann stellen wir unsere Ideen am Montag zusammen vor.",
+        "en": "Great! Then we'll present our ideas together on Monday."
+      },
+      {
+        "speaker": "Anton",
+        "side": "right",
+        "de": "Aber bitte so kurz, dass keiner einschläft.",
+        "en": "But please keep it so short that nobody falls asleep."
+      }
+    ]
+  },
+  {
+    "id": "CONV322",
+    "level": "B2",
+    "title": "Ein Roboter im Pflegeheim",
+    "description": "Frau Seidel vom Lokalradio besucht ein Pflegeheim, in dem ein Roboter arbeitet.",
+    "speakers": [
+      {
+        "name": "Frau Seidel",
+        "voice": 1
+      },
+      {
+        "name": "Herr Kaya",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Seidel",
+        "side": "left",
+        "de": "Herr Kaya, in Ihrem Pflegeheim wird seit einem Jahr ein Roboter eingesetzt. Wie wurde er aufgenommen?",
+        "en": "Mr Kaya, a robot has been in use at your care home for a year. How was it received?"
+      },
+      {
+        "speaker": "Herr Kaya",
+        "side": "right",
+        "de": "Anfangs wurde er sehr skeptisch betrachtet. Inzwischen ist er von den meisten akzeptiert worden.",
+        "en": "At first it was viewed with great scepticism. By now it has been accepted by most people."
+      },
+      {
+        "speaker": "Frau Seidel",
+        "side": "left",
+        "de": "Welche Aufgaben werden von ihm übernommen?",
+        "en": "Which tasks does it take on?"
+      },
+      {
+        "speaker": "Herr Kaya",
+        "side": "right",
+        "de": "Er verteilt Getränke, und nachts werden die Flure von ihm kontrolliert. Außerdem erinnert er an Medikamente.",
+        "en": "It hands out drinks, and at night the corridors are checked by it. It also reminds people of their medication."
+      },
+      {
+        "speaker": "Frau Seidel",
+        "side": "left",
+        "de": "Ist deswegen jemand entlassen worden?",
+        "en": "Has anyone been laid off because of it?"
+      },
+      {
+        "speaker": "Herr Kaya",
+        "side": "right",
+        "de": "Nein, kein einziger Arbeitsplatz ist weggefallen. Die Pflegekräfte werden entlastet und haben mehr Zeit für Gespräche.",
+        "en": "No, not a single job has been lost. The nursing staff are relieved of work and have more time to talk to people."
+      },
+      {
+        "speaker": "Frau Seidel",
+        "side": "left",
+        "de": "Gab es auch Probleme?",
+        "en": "Were there any problems too?"
+      },
+      {
+        "speaker": "Herr Kaya",
+        "side": "right",
+        "de": "Natürlich. Einmal wurde er von einer Bewohnerin in den Schrank gesperrt, weil er ihr zu laut war!",
+        "en": "Of course. Once it was locked in the cupboard by a resident because it was too loud for her!"
+      },
+      {
+        "speaker": "Frau Seidel",
+        "side": "left",
+        "de": "Und was passiert mit den Daten, die gesammelt werden?",
+        "en": "And what happens to the data that are collected?"
+      },
+      {
+        "speaker": "Herr Kaya",
+        "side": "right",
+        "de": "Sie werden nur bei uns im Haus gespeichert. Darüber war lange diskutiert worden, bevor der Roboter angeschafft wurde.",
+        "en": "They are only stored here in the building. That had been discussed for a long time before the robot was bought."
+      },
+      {
+        "speaker": "Frau Seidel",
+        "side": "left",
+        "de": "Empathie kann er aber nicht zeigen, oder?",
+        "en": "But it can't show empathy, can it?"
+      },
+      {
+        "speaker": "Herr Kaya",
+        "side": "right",
+        "de": "Nein, und das soll auch so bleiben. Getröstet wird bei uns weiterhin von Menschen.",
+        "en": "No, and it should stay that way. Here, comforting is still done by people."
+      }
+    ]
+  },
+  {
+    "id": "CONV323",
+    "level": "B2",
+    "title": "Das Rad ist weg",
+    "description": "Herr Albers meldet bei der Polizei einen Diebstahl.",
+    "speakers": [
+      {
+        "name": "Frau Jung",
+        "voice": 1
+      },
+      {
+        "name": "Herr Albers",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Jung",
+        "side": "left",
+        "de": "Guten Tag. Sie möchten eine Anzeige erstatten?",
+        "en": "Good afternoon. You'd like to report a crime?"
+      },
+      {
+        "speaker": "Herr Albers",
+        "side": "right",
+        "de": "Ja, mein Fahrrad wurde gestohlen. Dabei war das Schloss angeblich nicht zu knacken!",
+        "en": "Yes, my bicycle was stolen. And yet the lock was supposedly impossible to break!"
+      },
+      {
+        "speaker": "Frau Jung",
+        "side": "left",
+        "de": "Leider lässt sich fast jedes Schloss öffnen. Wo stand das Rad denn?",
+        "en": "Unfortunately almost any lock can be opened. Where was the bike?"
+      },
+      {
+        "speaker": "Herr Albers",
+        "side": "right",
+        "de": "Vor dem Bahnhof. Dort gibt es doch Kameras. Der Täter müsste erkennbar sein.",
+        "en": "In front of the station. There are cameras there. The culprit should be recognisable."
+      },
+      {
+        "speaker": "Frau Jung",
+        "side": "left",
+        "de": "Die Aufnahmen müssen wir erst anfordern, aber das lässt sich machen.",
+        "en": "We have to request the recordings first, but that can be done."
+      },
+      {
+        "speaker": "Herr Albers",
+        "side": "right",
+        "de": "Und wie groß ist die Chance, dass ich es wiederbekomme?",
+        "en": "And what are the chances of my getting it back?"
+      },
+      {
+        "speaker": "Frau Jung",
+        "side": "left",
+        "de": "Das ist schwer zu sagen. Haben Sie die Rahmennummer notiert?",
+        "en": "That's hard to say. Did you make a note of the frame number?"
+      },
+      {
+        "speaker": "Herr Albers",
+        "side": "right",
+        "de": "Ja, sie steht auf der Rechnung. Allerdings ist sie kaum noch lesbar.",
+        "en": "Yes, it's on the receipt. But it's barely legible any more."
+      },
+      {
+        "speaker": "Frau Jung",
+        "side": "left",
+        "de": "Das bekommen wir schon hin. Dieses Formular ist bitte auszufüllen und unten zu unterschreiben.",
+        "en": "We'll manage that. This form has to be filled in and signed at the bottom, please."
+      },
+      {
+        "speaker": "Herr Albers",
+        "side": "right",
+        "de": "Zahlt die Versicherung den Schaden?",
+        "en": "Will the insurance pay for the damage?"
+      },
+      {
+        "speaker": "Frau Jung",
+        "side": "left",
+        "de": "Das hängt vom Vertrag ab. Melden Sie den Diebstahl sofort, denn die Fristen sind unbedingt einzuhalten.",
+        "en": "That depends on the contract. Report the theft immediately, because the deadlines must be met."
+      },
+      {
+        "speaker": "Herr Albers",
+        "side": "right",
+        "de": "Vielen Dank. Dann hoffe ich, dass sich der Fall bald aufklären lässt.",
+        "en": "Thank you. Then I hope the case can be solved soon."
+      }
+    ]
+  },
+  {
+    "id": "CONV324",
+    "level": "B2",
+    "title": "Gleiche Chancen für alle?",
+    "description": "Amira und Stefan diskutieren über Bildung und Chancengleichheit.",
+    "speakers": [
+      {
+        "name": "Amira",
+        "voice": 1
+      },
+      {
+        "name": "Stefan",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Amira",
+        "side": "left",
+        "de": "Stefan, hast du den Bericht über Bildungschancen gelesen? Kinder aus armen Familien machen immer noch viel seltener Abitur.",
+        "en": "Stefan, have you read the report about educational opportunities? Children from poor families still take the Abitur much less often."
+      },
+      {
+        "speaker": "Stefan",
+        "side": "right",
+        "de": "Ja, das ist erschreckend. Dennoch glaube ich, dass es jeder schaffen kann, der fleißig ist.",
+        "en": "Yes, that's shocking. Nevertheless, I believe that anyone who works hard can make it."
+      },
+      {
+        "speaker": "Amira",
+        "side": "left",
+        "de": "Fleiß ist wichtig, er reicht jedoch nicht aus. Nachhilfe kostet Geld, und das haben viele nicht.",
+        "en": "Hard work is important, but it's not enough. Private tuition costs money, and many people don't have that."
+      },
+      {
+        "speaker": "Stefan",
+        "side": "right",
+        "de": "Es gibt aber doch auch kostenlose Angebote.",
+        "en": "But there are free offers too."
+      },
+      {
+        "speaker": "Amira",
+        "side": "left",
+        "de": "Schon, allerdings kennen viele Eltern sie gar nicht. Folglich nutzt sie kaum jemand.",
+        "en": "Yes, but many parents don't know about them at all. Consequently, hardly anyone uses them."
+      },
+      {
+        "speaker": "Stefan",
+        "side": "right",
+        "de": "Da ist etwas dran. Mein Vater sprach kaum Deutsch, deshalb konnte er mir nie bei den Hausaufgaben helfen.",
+        "en": "There's something in that. My father hardly spoke any German, so he could never help me with my homework."
+      },
+      {
+        "speaker": "Amira",
+        "side": "left",
+        "de": "Und trotzdem hast du studiert. Wie hast du das geschafft?",
+        "en": "And still you went to university. How did you manage that?"
+      },
+      {
+        "speaker": "Stefan",
+        "side": "right",
+        "de": "Eine Lehrerin hat an mich geglaubt. Ohne sie wäre ich vermutlich gescheitert.",
+        "en": "A teacher believed in me. Without her I would probably have failed."
+      },
+      {
+        "speaker": "Amira",
+        "side": "left",
+        "de": "Siehst du, das war Glück! Chancengleichheit darf jedoch nicht vom Glück abhängen.",
+        "en": "You see, that was luck! But equal opportunity mustn't depend on luck."
+      },
+      {
+        "speaker": "Stefan",
+        "side": "right",
+        "de": "Du hast recht. Was schlägst du also vor?",
+        "en": "You're right. So what do you suggest?"
+      },
+      {
+        "speaker": "Amira",
+        "side": "left",
+        "de": "In unserem Viertel werden Mentoren gesucht. Man trifft sich nur einmal pro Woche, trotzdem bewirkt es viel.",
+        "en": "They're looking for mentors in our neighbourhood. You only meet once a week, but it still achieves a lot."
+      },
+      {
+        "speaker": "Stefan",
+        "side": "right",
+        "de": "Das klingt gut. Ich habe wenig Zeit, dennoch mache ich mit.",
+        "en": "That sounds good. I don't have much time, but I'll join in all the same."
+      }
+    ]
+  },
+  {
+    "id": "CONV325",
+    "level": "B2",
+    "title": "Gehst du wählen?",
+    "description": "Hendrik will nicht zur Wahl gehen. Paula versucht, ihn umzustimmen.",
+    "speakers": [
+      {
+        "name": "Paula",
+        "voice": 1
+      },
+      {
+        "name": "Hendrik",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Paula",
+        "side": "left",
+        "de": "Hendrik, am Sonntag ist Wahl. Hast du schon eine Entscheidung getroffen?",
+        "en": "Hendrik, there's an election on Sunday. Have you made a decision yet?"
+      },
+      {
+        "speaker": "Hendrik",
+        "side": "right",
+        "de": "Ehrlich gesagt gehe ich gar nicht hin. Auf die Politik kann man doch sowieso keinen Einfluss nehmen.",
+        "en": "To be honest, I'm not going at all. You can't have any influence on politics anyway."
+      },
+      {
+        "speaker": "Paula",
+        "side": "left",
+        "de": "Das stelle ich infrage. Wenn alle so denken, entscheiden eben andere für dich.",
+        "en": "I question that. If everybody thinks like that, others will simply decide for you."
+      },
+      {
+        "speaker": "Hendrik",
+        "side": "right",
+        "de": "Aber die Parteien geben Versprechen, die sie nach der Wahl nicht halten.",
+        "en": "But the parties make promises that they don't keep after the election."
+      },
+      {
+        "speaker": "Paula",
+        "side": "left",
+        "de": "Manchmal schon. Dann muss man eben Kritik üben, statt zu Hause zu bleiben.",
+        "en": "Sometimes they do. Then you simply have to criticise them instead of staying at home."
+      },
+      {
+        "speaker": "Hendrik",
+        "side": "right",
+        "de": "Und wie bitte? Ich kann ja schlecht im Bundestag eine Rede halten.",
+        "en": "And how, please? I can hardly give a speech in the Bundestag."
+      },
+      {
+        "speaker": "Paula",
+        "side": "left",
+        "de": "Du kannst eine Petition unterschreiben oder in der Bürgersprechstunde Fragen stellen.",
+        "en": "You can sign a petition or ask questions during the public consultation hour."
+      },
+      {
+        "speaker": "Hendrik",
+        "side": "right",
+        "de": "Stehen die Politiker wirklich für Gespräche zur Verfügung?",
+        "en": "Are the politicians really available for conversations?"
+      },
+      {
+        "speaker": "Paula",
+        "side": "left",
+        "de": "Ja, jeden Monat im Rathaus. Ich habe dort den kaputten Radweg zur Sprache gebracht, und drei Monate später war er repariert.",
+        "en": "Yes, every month at the town hall. I raised the issue of the broken cycle path there, and three months later it was repaired."
+      },
+      {
+        "speaker": "Hendrik",
+        "side": "right",
+        "de": "Echt? Das macht tatsächlich Eindruck auf mich.",
+        "en": "Really? That actually impresses me."
+      },
+      {
+        "speaker": "Paula",
+        "side": "left",
+        "de": "Siehst du! Jeder kann ein bisschen Verantwortung übernehmen.",
+        "en": "You see! Everyone can take on a little responsibility."
+      },
+      {
+        "speaker": "Hendrik",
+        "side": "right",
+        "de": "Na gut, ich ziehe es in Betracht. Nimmst du mich am Sonntag mit?",
+        "en": "All right, I'll consider it. Will you take me along on Sunday?"
+      }
+    ]
+  },
+  {
+    "id": "CONV326",
+    "level": "B2",
+    "title": "Als die Mauer fiel",
+    "description": "Hildegard erzählt ihrem Enkel Jannik von einer besonderen Nacht.",
+    "speakers": [
+      {
+        "name": "Hildegard",
+        "voice": 1
+      },
+      {
+        "name": "Jannik",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Hildegard",
+        "side": "left",
+        "de": "Siehst du das Foto, Jannik? Es ist vom 10. November 1989. Einen Tag vorher war in Berlin die Mauer gefallen.",
+        "en": "Do you see the photo, Jannik? It's from 10 November 1989. The Wall in Berlin had fallen the day before."
+      },
+      {
+        "speaker": "Jannik",
+        "side": "right",
+        "de": "Da siehst du ja noch so jung aus! Warst du auf der Straße, als es passierte?",
+        "en": "You look so young in it! Were you out in the street when it happened?"
+      },
+      {
+        "speaker": "Hildegard",
+        "side": "left",
+        "de": "Nein, ich war schon eingeschlafen. Nachdem meine Mutter angerufen hatte, habe ich sofort den Fernseher eingeschaltet.",
+        "en": "No, I had already fallen asleep. After my mother had phoned, I switched on the television immediately."
+      },
+      {
+        "speaker": "Jannik",
+        "side": "right",
+        "de": "Und hast du es geglaubt?",
+        "en": "And did you believe it?"
+      },
+      {
+        "speaker": "Hildegard",
+        "side": "left",
+        "de": "Kein Wort! Achtundzwanzig Jahre lang hatte die Mauer unsere Familie getrennt. Meine Cousine hatte ich ewig nicht gesehen.",
+        "en": "Not a word! For twenty-eight years the Wall had divided our family. I hadn't seen my cousin for ages."
+      },
+      {
+        "speaker": "Jannik",
+        "side": "right",
+        "de": "Und was habt ihr dann gemacht?",
+        "en": "And what did you do then?"
+      },
+      {
+        "speaker": "Hildegard",
+        "side": "left",
+        "de": "Nachdem wir uns angezogen hatten, sind wir zur Grenze gelaufen. Dort hatten sich schon Tausende versammelt.",
+        "en": "After we had got dressed, we ran to the border. Thousands had already gathered there."
+      },
+      {
+        "speaker": "Jannik",
+        "side": "right",
+        "de": "War das nicht gefährlich?",
+        "en": "Wasn't that dangerous?"
+      },
+      {
+        "speaker": "Hildegard",
+        "side": "left",
+        "de": "Wir hatten schon Angst. Aber alles blieb friedlich. Die Menschen weinten, lachten und umarmten sich.",
+        "en": "We were afraid, yes. But everything stayed peaceful. People cried, laughed and hugged each other."
+      },
+      {
+        "speaker": "Jannik",
+        "side": "right",
+        "de": "Hast du deine Cousine gefunden?",
+        "en": "Did you find your cousin?"
+      },
+      {
+        "speaker": "Hildegard",
+        "side": "left",
+        "de": "Erst am nächsten Morgen. Sie hatte die ganze Nacht an der Brücke auf uns gewartet.",
+        "en": "Not until the next morning. She had waited for us at the bridge all night."
+      },
+      {
+        "speaker": "Jannik",
+        "side": "right",
+        "de": "Das ist ja wie im Film. Das musst du unbedingt meiner Klasse erzählen, Oma!",
+        "en": "That's like in a film. You absolutely have to tell my class about it, Grandma!"
+      }
+    ]
+  },
+  {
+    "id": "CONV327",
+    "level": "B2",
+    "title": "Hilfe beim Ankommen",
+    "description": "Miriam sucht Freiwillige für ein Mentoringprogramm und spricht Tarek an.",
+    "speakers": [
+      {
+        "name": "Miriam",
+        "voice": 1
+      },
+      {
+        "name": "Tarek",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Miriam",
+        "side": "left",
+        "de": "Tarek, schön, dass du da bist! Wir suchen noch Leute für unser neu gegründetes Mentoringprogramm.",
+        "en": "Tarek, it's good that you're here! We're still looking for people for our newly founded mentoring programme."
+      },
+      {
+        "speaker": "Tarek",
+        "side": "right",
+        "de": "Worum geht es da genau?",
+        "en": "What exactly is it about?"
+      },
+      {
+        "speaker": "Miriam",
+        "side": "left",
+        "de": "Wir begleiten erst vor Kurzem angekommene Familien, zum Beispiel zu Behörden oder zum Arzt.",
+        "en": "We accompany families who have only recently arrived, for example to offices or to the doctor."
+      },
+      {
+        "speaker": "Tarek",
+        "side": "right",
+        "de": "Das hätte ich damals auch gebraucht. Die vom Amt verschickten Briefe habe ich nie verstanden.",
+        "en": "I could have done with that back then too. I never understood the letters sent by the authorities."
+      },
+      {
+        "speaker": "Miriam",
+        "side": "left",
+        "de": "Genau deshalb frage ich dich. Du kennst die mit dem Asylverfahren verbundenen Probleme aus eigener Erfahrung.",
+        "en": "That's exactly why I'm asking you. You know the problems connected with the asylum procedure from your own experience."
+      },
+      {
+        "speaker": "Tarek",
+        "side": "right",
+        "de": "Das stimmt. Am schlimmsten war das monatelange Warten auf die alles entscheidende Antwort.",
+        "en": "That's true. The worst thing was the months of waiting for the answer that would decide everything."
+      },
+      {
+        "speaker": "Miriam",
+        "side": "left",
+        "de": "Und was hat dir am meisten geholfen?",
+        "en": "And what helped you most?"
+      },
+      {
+        "speaker": "Tarek",
+        "side": "right",
+        "de": "Der Integrationskurs und eine ehrenamtlich arbeitende Lehrerin. Sie hat dafür gesorgt, dass mein in Syrien erworbener Abschluss anerkannt wurde.",
+        "en": "The integration course and a teacher who worked as a volunteer. She saw to it that the qualification I had gained in Syria was recognised."
+      },
+      {
+        "speaker": "Miriam",
+        "side": "left",
+        "de": "Siehst du, solche Menschen brauchen wir. Wie viel Zeit hättest du denn?",
+        "en": "You see, we need people like that. How much time would you have?"
+      },
+      {
+        "speaker": "Tarek",
+        "side": "right",
+        "de": "Zwei Abende pro Woche. Reicht das?",
+        "en": "Two evenings a week. Is that enough?"
+      },
+      {
+        "speaker": "Miriam",
+        "side": "left",
+        "de": "Das ist mehr als genug. Vorher gibt es einen von der Stadt bezahlten Kurs, in dem du alles Wichtige lernst.",
+        "en": "That's more than enough. Before you start there's a course paid for by the city in which you learn everything important."
+      },
+      {
+        "speaker": "Tarek",
+        "side": "right",
+        "de": "Dann bin ich dabei. Ich möchte etwas von der Hilfe zurückgeben, die ich bekommen habe.",
+        "en": "Then I'm in. I'd like to give back some of the help I received."
+      }
+    ]
+  },
+  {
+    "id": "CONV328",
+    "level": "B2",
+    "title": "Am Verhandlungstisch",
+    "description": "Rania und Viktor vertreten bei einem Planspiel an der Uni zwei Länder, die sich streiten.",
+    "speakers": [
+      {
+        "name": "Rania",
+        "voice": 1
+      },
+      {
+        "name": "Viktor",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Rania",
+        "side": "left",
+        "de": "Viktor, in zehn Minuten geht das Planspiel weiter. Wir müssen einen Kompromiss finden, um die Abstimmung zu gewinnen.",
+        "en": "Viktor, the simulation continues in ten minutes. We have to find a compromise in order to win the vote."
+      },
+      {
+        "speaker": "Viktor",
+        "side": "right",
+        "de": "Dein Land will das Abkommen unterzeichnen, ohne über die Grenze zu reden. So geht das nicht.",
+        "en": "Your country wants to sign the agreement without talking about the border. That won't do."
+      },
+      {
+        "speaker": "Rania",
+        "side": "left",
+        "de": "Und deins droht mit Sanktionen, anstatt einen Vorschlag zu machen.",
+        "en": "And yours is threatening sanctions instead of making a suggestion."
+      },
+      {
+        "speaker": "Viktor",
+        "side": "right",
+        "de": "Gut, dann mache ich jetzt einen: Beide Seiten ziehen ihre Truppen zurück, um Vertrauen zu schaffen.",
+        "en": "All right, then I'll make one now: both sides withdraw their troops in order to build trust."
+      },
+      {
+        "speaker": "Rania",
+        "side": "left",
+        "de": "Das können wir nicht akzeptieren, ohne Garantien zu bekommen.",
+        "en": "We can't accept that without getting guarantees."
+      },
+      {
+        "speaker": "Viktor",
+        "side": "right",
+        "de": "Und wenn neutrale Beobachter die Waffenruhe überwachen?",
+        "en": "And what if neutral observers monitor the ceasefire?"
+      },
+      {
+        "speaker": "Rania",
+        "side": "left",
+        "de": "Das wäre denkbar. Wer soll die Beobachter schicken?",
+        "en": "That would be conceivable. Who is supposed to send the observers?"
+      },
+      {
+        "speaker": "Viktor",
+        "side": "right",
+        "de": "Eine internationale Friedensmission. So verliert niemand das Gesicht.",
+        "en": "An international peace mission. That way nobody loses face."
+      },
+      {
+        "speaker": "Rania",
+        "side": "left",
+        "de": "Einverstanden. Aber wir sollten auch über Hilfe für die Flüchtlinge sprechen, statt sie wieder zu vergessen.",
+        "en": "Agreed. But we should also talk about help for the refugees instead of forgetting them again."
+      },
+      {
+        "speaker": "Viktor",
+        "side": "right",
+        "de": "Du hast recht. Um es kurz zu machen: Waffenruhe, Beobachter und humanitäre Hilfe.",
+        "en": "You're right. To cut it short: ceasefire, observers and humanitarian aid."
+      },
+      {
+        "speaker": "Rania",
+        "side": "left",
+        "de": "Das klingt nach einem echten Kompromiss. Weißt du, was mich an diesem Spiel überrascht?",
+        "en": "That sounds like a real compromise. Do you know what surprises me about this game?"
+      },
+      {
+        "speaker": "Viktor",
+        "side": "right",
+        "de": "Dass man stundenlang streiten kann, ohne sich zu hassen?",
+        "en": "That you can argue for hours without hating each other?"
+      }
+    ]
+  },
+  {
+    "id": "CONV329",
+    "level": "B2",
+    "title": "Der freie Wille und der Kuchen",
+    "description": "Eva und Konstantin philosophieren im Café.",
+    "speakers": [
+      {
+        "name": "Eva",
+        "voice": 1
+      },
+      {
+        "name": "Konstantin",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Eva",
+        "side": "left",
+        "de": "Konstantin, du siehst aus, als hättest du ein Gespenst gesehen. Was liest du da?",
+        "en": "Konstantin, you look as if you had seen a ghost. What are you reading?"
+      },
+      {
+        "speaker": "Konstantin",
+        "side": "right",
+        "de": "Ein Buch über den freien Willen. Der Autor tut so, als ob wir überhaupt nichts selbst entscheiden könnten.",
+        "en": "A book about free will. The author acts as if we couldn't decide anything at all for ourselves."
+      },
+      {
+        "speaker": "Eva",
+        "side": "left",
+        "de": "Dann hast du den Kuchen also gar nicht freiwillig bestellt?",
+        "en": "So you didn't order the cake of your own free will?"
+      },
+      {
+        "speaker": "Konstantin",
+        "side": "right",
+        "de": "Nach dieser Theorie nicht. Alles sei nur eine Folge früherer Ursachen.",
+        "en": "Not according to this theory. Everything is said to be merely a result of earlier causes."
+      },
+      {
+        "speaker": "Eva",
+        "side": "left",
+        "de": "Dann dürfte man ja niemanden mehr bestrafen. Es wäre so, als ob niemand für sein Handeln verantwortlich wäre.",
+        "en": "Then you couldn't punish anyone any more. It would be as if nobody were responsible for their actions."
+      },
+      {
+        "speaker": "Konstantin",
+        "side": "right",
+        "de": "Genau das ist der Haken. Wenn ich nur wüsste, was ich davon halten soll!",
+        "en": "That's exactly the catch. If only I knew what to think of it!"
+      },
+      {
+        "speaker": "Eva",
+        "side": "left",
+        "de": "Ich glaube, wir müssen so leben, als wären wir frei. Sonst funktioniert eine Gesellschaft nicht.",
+        "en": "I think we have to live as if we were free. Otherwise a society doesn't work."
+      },
+      {
+        "speaker": "Konstantin",
+        "side": "right",
+        "de": "Das klingt, als hättest du Philosophie studiert.",
+        "en": "That sounds as if you had studied philosophy."
+      },
+      {
+        "speaker": "Eva",
+        "side": "left",
+        "de": "Schön wär's! Ich hätte es gern getan, aber meine Eltern wollten, dass ich etwas Praktisches lerne.",
+        "en": "I wish! I would have liked to, but my parents wanted me to learn something practical."
+      },
+      {
+        "speaker": "Konstantin",
+        "side": "right",
+        "de": "Da hast du es: War das nun deine Entscheidung oder ihre?",
+        "en": "There you have it: was that your decision or theirs?"
+      },
+      {
+        "speaker": "Eva",
+        "side": "left",
+        "de": "Gute Frage. Manchmal kommt es mir so vor, als hätte ich nie wirklich gewählt.",
+        "en": "Good question. Sometimes it seems to me as if I had never really chosen."
+      },
+      {
+        "speaker": "Konstantin",
+        "side": "right",
+        "de": "Dann wähl jetzt: noch ein Stück Kuchen oder die Rechnung?",
+        "en": "Then choose now: another piece of cake or the bill?"
+      }
+    ]
+  },
+  {
+    "id": "CONV330",
+    "level": "B2",
+    "title": "Ein gutes Fazit",
+    "description": "Herr Novak bereitet sich auf die B2-Prüfung vor. Seine Lehrerin bespricht mit ihm einen Text.",
+    "speakers": [
+      {
+        "name": "Frau Lindner",
+        "voice": 1
+      },
+      {
+        "name": "Herr Novak",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Frau Lindner",
+        "side": "left",
+        "de": "Herr Novak, ich habe Ihren ersten langen Forumsbeitrag gelesen. Er hat mir gut gefallen.",
+        "en": "Mr Novak, I've read your first long forum post. I liked it."
+      },
+      {
+        "speaker": "Herr Novak",
+        "side": "right",
+        "de": "Wirklich? Ich hatte großes Herzklopfen, als ich ihn abgeschickt habe.",
+        "en": "Really? My heart was pounding when I sent it off."
+      },
+      {
+        "speaker": "Frau Lindner",
+        "side": "left",
+        "de": "Sie vertreten einen klaren Standpunkt und nennen überzeugende Beispiele. Allerdings fehlt ein richtiges Fazit.",
+        "en": "You take a clear position and give convincing examples. However, a proper conclusion is missing."
+      },
+      {
+        "speaker": "Herr Novak",
+        "side": "right",
+        "de": "Ich wusste nicht, wie ich aufhören soll. Reicht ein kurzer, einfacher Satz?",
+        "en": "I didn't know how to finish. Is one short, simple sentence enough?"
+      },
+      {
+        "speaker": "Frau Lindner",
+        "side": "left",
+        "de": "Das ist etwas knapp. Fassen Sie Ihre wichtigsten Argumente zusammen, und geben Sie einen kleinen Ausblick.",
+        "en": "That's a bit brief. Sum up your most important arguments and give a short outlook."
+      },
+      {
+        "speaker": "Herr Novak",
+        "side": "right",
+        "de": "Und wie ist es mit den Verbindungswörtern? Ich benutze immer nur „und“ und „aber“.",
+        "en": "And what about linking words? I only ever use \"und\" and \"aber\"."
+      },
+      {
+        "speaker": "Frau Lindner",
+        "side": "left",
+        "de": "Das ist ein häufiges Problem. Versuchen Sie es mit „zudem“, „vielmehr“ oder „angesichts“, aber bitte mit dem richtigen Fall.",
+        "en": "That's a common problem. Try \"zudem\", \"vielmehr\" or \"angesichts\", but with the right case, please."
+      },
+      {
+        "speaker": "Herr Novak",
+        "side": "right",
+        "de": "Zum Beispiel so: Angesichts der knappen Zeit braucht man in der Prüfung einen guten Plan?",
+        "en": "For example like this: In view of the limited time you need a good plan in the exam?"
+      },
+      {
+        "speaker": "Frau Lindner",
+        "side": "left",
+        "de": "Perfekt! Solche eleganten Ausdrücke machen einen guten Eindruck.",
+        "en": "Perfect! Elegant expressions like that make a good impression."
+      },
+      {
+        "speaker": "Herr Novak",
+        "side": "right",
+        "de": "Schöne Wörter allein reichen aber nicht, oder?",
+        "en": "But nice words alone aren't enough, are they?"
+      },
+      {
+        "speaker": "Frau Lindner",
+        "side": "left",
+        "de": "Nein. Am wichtigsten ist eine logische Gliederung mit einem roten Faden.",
+        "en": "No. The most important thing is a logical structure with a common thread."
+      },
+      {
+        "speaker": "Herr Novak",
+        "side": "right",
+        "de": "Vielen Dank für die hilfreichen Tipps. Ich schreibe heute Abend gleich eine neue Version.",
+        "en": "Thank you for the helpful tips. I'll write a new version this very evening."
+      }
+    ]
+  },
+  {
+    "id": "CONV331",
+    "level": "B2",
+    "title": "Je lauter, desto schneller",
+    "description": "Kai trainiert für seinen ersten Marathon. Sandra sieht das etwas kritisch.",
+    "speakers": [
+      {
+        "name": "Sandra",
+        "voice": 1
+      },
+      {
+        "name": "Kai",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Sandra",
+        "side": "left",
+        "de": "Kai, du trainierst ja fast jeden Tag! Willst du etwa Profi werden?",
+        "en": "Kai, you're training almost every day! You don't want to turn professional, do you?"
+      },
+      {
+        "speaker": "Kai",
+        "side": "right",
+        "de": "Nein, aber je näher der Marathon rückt, desto nervöser werde ich.",
+        "en": "No, but the closer the marathon gets, the more nervous I become."
+      },
+      {
+        "speaker": "Sandra",
+        "side": "left",
+        "de": "Ich finde, Sport sollte vor allem Spaß machen. Breitensport ist mir viel lieber als dieser ständige Leistungsdruck.",
+        "en": "I think sport should above all be fun. I much prefer sport for everyone to this constant pressure to perform."
+      },
+      {
+        "speaker": "Kai",
+        "side": "right",
+        "de": "Für mich gehört beides zusammen. Je härter ich trainiere, desto besser kann ich abends abschalten.",
+        "en": "For me the two go together. The harder I train, the better I can switch off in the evening."
+      },
+      {
+        "speaker": "Sandra",
+        "side": "left",
+        "de": "Und wenn du dich verletzt? Das wäre jetzt das Schlimmste, was dir passieren könnte.",
+        "en": "And what if you get injured? That would be the worst thing that could happen to you now."
+      },
+      {
+        "speaker": "Kai",
+        "side": "right",
+        "de": "Ich gehe auf Nummer sicher und mache mindestens einen Ruhetag pro Woche.",
+        "en": "I'm playing it safe and taking at least one rest day a week."
+      },
+      {
+        "speaker": "Sandra",
+        "side": "left",
+        "de": "Meines Erachtens wird im Profisport viel zu viel verdient. Ein Star bekommt mehr als hundert Krankenpfleger zusammen.",
+        "en": "In my opinion people earn far too much in professional sport. A star gets more than a hundred nurses put together."
+      },
+      {
+        "speaker": "Kai",
+        "side": "right",
+        "de": "Da stimme ich dir zu. Allerdings schauen bei großen Turnieren auch mehr Menschen zu als bei jeder anderen Veranstaltung.",
+        "en": "I agree with you there. But then more people watch big tournaments than any other event."
+      },
+      {
+        "speaker": "Sandra",
+        "side": "left",
+        "de": "Und je mehr Geld im Spiel ist, desto größer ist die Versuchung zu dopen.",
+        "en": "And the more money is involved, the greater the temptation to dope."
+      },
+      {
+        "speaker": "Kai",
+        "side": "right",
+        "de": "Leider wahr. Deshalb gefällt mir unser kleiner Verein besser als jedes Stadion.",
+        "en": "Sadly true. That's why I like our little club better than any stadium."
+      },
+      {
+        "speaker": "Sandra",
+        "side": "left",
+        "de": "Weißt du was? Ich komme zum Marathon und feuere dich an.",
+        "en": "You know what? I'll come to the marathon and cheer you on."
+      },
+      {
+        "speaker": "Kai",
+        "side": "right",
+        "de": "Super! Je lauter du rufst, desto schneller laufe ich.",
+        "en": "Great! The louder you shout, the faster I'll run."
+      }
+    ]
+  },
+  {
+    "id": "CONV332",
+    "level": "B2",
+    "title": "Wie leben wir in dreißig Jahren?",
+    "description": "Laura und Jakob sprechen über ihre Vorstellungen von der Zukunft.",
+    "speakers": [
+      {
+        "name": "Laura",
+        "voice": 1
+      },
+      {
+        "name": "Jakob",
+        "voice": 2
+      }
+    ],
+    "lines": [
+      {
+        "speaker": "Laura",
+        "side": "left",
+        "de": "Jakob, wie stellst du dir dein Leben in dreißig Jahren vor?",
+        "en": "Jakob, how do you imagine your life in thirty years?"
+      },
+      {
+        "speaker": "Jakob",
+        "side": "right",
+        "de": "Wenn die Technik sich weiter so schnell entwickelt, werde ich wahrscheinlich nur noch vier Tage pro Woche arbeiten.",
+        "en": "If technology keeps developing so fast, I'll probably only work four days a week."
+      },
+      {
+        "speaker": "Laura",
+        "side": "left",
+        "de": "Du siehst das ziemlich rosig. Ich mache mir eher Sorgen, dass viele Berufe ganz verschwinden.",
+        "en": "You have a pretty rosy view of it. I'm more worried that many jobs will disappear altogether."
+      },
+      {
+        "speaker": "Jakob",
+        "side": "right",
+        "de": "Das ist möglich. Dafür werden neue entstehen, von denen wir heute noch gar nichts wissen.",
+        "en": "That's possible. But new ones will come into being that we know nothing about today."
+      },
+      {
+        "speaker": "Laura",
+        "side": "left",
+        "de": "Und wer bezahlt die Renten, wenn immer weniger Menschen arbeiten?",
+        "en": "And who will pay the pensions if fewer and fewer people work?"
+      },
+      {
+        "speaker": "Jakob",
+        "side": "right",
+        "de": "Vielleicht gibt es bis dahin ein Grundeinkommen, sodass niemand mehr Angst um seine Existenz haben muss.",
+        "en": "Maybe there'll be a basic income by then, so that nobody has to fear for their livelihood any more."
+      },
+      {
+        "speaker": "Laura",
+        "side": "left",
+        "de": "Glaubst du denn, dass wir dann noch in der Großstadt wohnen?",
+        "en": "Do you think we'll still be living in the city then?"
+      },
+      {
+        "speaker": "Jakob",
+        "side": "right",
+        "de": "Ich nicht! Bis dahin werde ich längst aufs Land gezogen sein und von dort aus arbeiten.",
+        "en": "Not me! By then I'll have moved to the country long ago and I'll be working from there."
+      },
+      {
+        "speaker": "Laura",
+        "side": "left",
+        "de": "Dazu müsste aber erst einmal das Internet auf dem Land besser werden.",
+        "en": "But for that the internet in the country would first have to get better."
+      },
+      {
+        "speaker": "Jakob",
+        "side": "right",
+        "de": "Stimmt. Trotzdem bin ich optimistisch: Wer neugierig bleibt und weiterlernt, findet seinen Weg.",
+        "en": "True. Still, I'm optimistic: whoever stays curious and keeps learning will find their way."
+      },
+      {
+        "speaker": "Laura",
+        "side": "left",
+        "de": "Das hast du schön gesagt. Eigentlich haben wir ja auch schon viel geschafft.",
+        "en": "That's nicely put. Actually we've already achieved a lot, haven't we?"
+      },
+      {
+        "speaker": "Jakob",
+        "side": "right",
+        "de": "Allerdings! Vor ein paar Jahren konnten wir kaum einen Satz auf Deutsch sagen, und jetzt diskutieren wir über die Zukunft.",
+        "en": "We certainly have! A few years ago we could hardly say a sentence in German, and now we're discussing the future."
+      }
+    ]
   }
 ]

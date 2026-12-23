@@ -1,11 +1,14 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
-import { SKIPPED, countDone, currentLesson, getPath, isDone, lessonHref, pathPercent, type PathProgress } from '@/lib/path';
-import type { ChapterInfo, LessonInfo, LessonType } from '@/lib/path/types';
+import {
+  PATH_LEVELS, SKIPPED, countDone, currentLesson, isDone, lessonHref, nextLevel, pathHref, pathPercent, saveLevel, type PathProgress,
+} from '@/lib/path';
+import type { ChapterInfo, LessonInfo, LessonType, PathInfo } from '@/lib/path/types';
+import { loadRoad } from '@/lib/path/useRoad';
 
 export const LESSON_ICON: Record<LessonType, string> = {
   words: '📚', grammar: '🏗', verbs: '🔡', phrases: '💬', reading: '📖',
@@ -13,8 +16,7 @@ export const LESSON_ICON: Record<LessonType, string> = {
 };
 
 /** The level as one road: chapters under each other, lessons as stops */
-export function PathRoadmap({ level }: { level: string }) {
-  const path = getPath(level)!;
+export function PathRoadmap({ path }: { path: PathInfo }) {
   const { state, ready } = useGame();
   const { t, lang } = useT();
   // Until the saved progress is read, show the road without marks (same height, no jump)
@@ -24,9 +26,16 @@ export function PathRoadmap({ level }: { level: string }) {
   const percent = pathPercent(path, progress);
   const started = countDone(path.chapters[0].lessons, progress) > 0;
   const c = path.counts;
+  const after = nextLevel(path.level);
+
+  // The home page opens with this level, and its lessons open without waiting
+  useEffect(() => { saveLevel(path.level); loadRoad(path.level).catch(() => { /* the lesson tries again */ }); }, [path.level]);
 
   return (
     <div className="lp-map">
+      <nav className="lp-levels" aria-label={t('path.levels')}>
+        {PATH_LEVELS.map(l => <Link key={l} href={pathHref(l)} aria-current={l === path.level ? 'page' : undefined}>{l}</Link>)}
+      </nav>
       <header className="lp-map-head">
         <h2>{path.title[lang]}</h2>
         <div className="lp-map-bar"><div className="lp-bar"><span style={{ width: `${percent}%` }} /></div><b>{percent} %</b></div>
@@ -44,7 +53,7 @@ export function PathRoadmap({ level }: { level: string }) {
           <span className="lp-go-btn">{started ? t('path.continue') : t('path.start')}</span>
         </Link>
       ) : (
-        <div className="lp-go done"><span className="lp-go-text"><b>🏆 {t('path.end.level', { level: path.level })}</b><small>{t('path.end.levelText')}</small></span></div>
+        <div className="lp-go done"><span className="lp-go-text"><b>🏆 {t('path.end.level', { level: path.level })}</b><small>{t('path.end.levelText')}</small></span>{after && <Link className="lp-go-btn" href={pathHref(after)}>{t('path.end.nextLevel', { level: after })}</Link>}</div>
       ))}
 
       {path.chapters.map((ch, i) => <Chapter key={ch.id} chapter={ch} no={i + 1} now={now} progress={progress} current={i === nowChapter} />)}

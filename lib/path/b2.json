@@ -1,0 +1,5297 @@
+{
+ "level": "B2",
+ "title": {
+  "en": "Upper intermediate B2",
+  "de": "Obere Mittelstufe B2"
+ },
+ "v": "0e7b25ea3a",
+ "counts": {
+  "words": 2270,
+  "grammar": 32,
+  "dialogues": 32,
+  "stories": 3,
+  "lessons": 496
+ },
+ "chapters": [
+  {
+   "id": "b2-01",
+   "icon": "🧳",
+   "title": {
+    "en": "Leaving home",
+    "de": "Heimat und Aufbruch"
+   },
+   "lessons": [
+    {
+     "id": "b2-01-w1",
+     "type": "words",
+     "title": {
+      "en": "Home and moving away 1",
+      "de": "Heimat und Auswandern 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-g1",
+     "type": "grammar",
+     "title": {
+      "en": "If only I were …: forming Konjunktiv II",
+      "de": "Konjunktiv II: Bildung"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-01-w2",
+     "type": "words",
+     "title": {
+      "en": "Home and moving away 2",
+      "de": "Heimat und Auswandern 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-01-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: auswandern, riskieren, bereuen …",
+      "de": "Verben: auswandern, riskieren, bereuen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-01-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 4,
+     "steps": 1
+    },
+    {
+     "id": "b2-01-w3",
+     "type": "words",
+     "title": {
+      "en": "Belonging 1",
+      "de": "Zugehörigkeit 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Wenn der Tourismus zur Last wird",
+      "de": "Lesen: Wenn der Tourismus zur Last wird"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-01-w4",
+     "type": "words",
+     "title": {
+      "en": "Belonging 2",
+      "de": "Zugehörigkeit 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-w5",
+     "type": "words",
+     "title": {
+      "en": "Travel and tourism",
+      "de": "Reisen und Tourismus"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Der Brief",
+      "de": "Hören: Der Brief"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-01-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 4,
+     "steps": 1
+    },
+    {
+     "id": "b2-01-w6",
+     "type": "words",
+     "title": {
+      "en": "Culture trips 1",
+      "de": "Kulturreisen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-w7",
+     "type": "words",
+     "title": {
+      "en": "Culture trips 2",
+      "de": "Kulturreisen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-01-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 1 test",
+      "de": "Test Kapitel 1"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-02",
+   "icon": "🤝",
+   "title": {
+    "en": "Between cultures",
+    "de": "Zwischen den Kulturen"
+   },
+   "lessons": [
+    {
+     "id": "b2-02-w1",
+     "type": "words",
+     "title": {
+      "en": "Understanding each other",
+      "de": "Sich verstehen"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Although, because, despite: reasons and contrasts",
+      "de": "Kausale und konzessive Sätze"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-w2",
+     "type": "words",
+     "title": {
+      "en": "Intercultural conflicts",
+      "de": "Interkulturelle Konflikte"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "b2-02-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: hinnehmen, auslösen, berücksichtigen …",
+      "de": "Verben: hinnehmen, auslösen, berücksichtigen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-02-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-02-w3",
+     "type": "words",
+     "title": {
+      "en": "Customs and traditions",
+      "de": "Bräuche und Traditionen"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Brauchen wir noch Trinkgeld?",
+      "de": "Lesen: Brauchen wir noch Trinkgeld?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-02-w4",
+     "type": "words",
+     "title": {
+      "en": "Criticism and conflict 1",
+      "de": "Kritik und Konflikte 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Agreeing & disagreeing",
+      "de": "Redemittel: Zustimmen & widersprechen"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-02-w5",
+     "type": "words",
+     "title": {
+      "en": "Criticism and conflict 2",
+      "de": "Kritik und Konflikte 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Die unterschätzte Kunst des Zuhörens",
+      "de": "Hören: Die unterschätzte Kunst des Zuhörens"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-02-w6",
+     "type": "words",
+     "title": {
+      "en": "Debating",
+      "de": "Debattieren"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-02-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 2 test",
+      "de": "Test Kapitel 2"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-03",
+   "icon": "📄",
+   "title": {
+    "en": "Applying for a job",
+    "de": "Die Bewerbung"
+   },
+   "lessons": [
+    {
+     "id": "b2-03-w1",
+     "type": "words",
+     "title": {
+      "en": "Applying for a job 1",
+      "de": "Stellensuche und Bewerbung 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The letter is being written: the passive",
+      "de": "Das Vorgangspassiv"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-03-w2",
+     "type": "words",
+     "title": {
+      "en": "Applying for a job 2",
+      "de": "Stellensuche und Bewerbung 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-03-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: absolvieren, einbringen, begrenzen …",
+      "de": "Verben: absolvieren, einbringen, begrenzen …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-03-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-03-w3",
+     "type": "words",
+     "title": {
+      "en": "Internship and career 1",
+      "de": "Praktikum und Karriere 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Traumberuf Influencer?",
+      "de": "Lesen: Traumberuf Influencer?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-03-w4",
+     "type": "words",
+     "title": {
+      "en": "Internship and career 2",
+      "de": "Praktikum und Karriere 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Applications & formal communication",
+      "de": "Redemittel: Bewerbung & formelle Kommunikation"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-w5",
+     "type": "words",
+     "title": {
+      "en": "On the phone 1",
+      "de": "Am Telefon 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Eine Altenpflegerin über ihren Beruf",
+      "de": "Hören: Eine Altenpflegerin über ihren Beruf"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-03-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 5,
+     "steps": 1
+    },
+    {
+     "id": "b2-03-w6",
+     "type": "words",
+     "title": {
+      "en": "On the phone 2",
+      "de": "Am Telefon 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 7,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-w7",
+     "type": "words",
+     "title": {
+      "en": "Business communication",
+      "de": "Kommunikation im Beruf"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-03-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 3 test",
+      "de": "Test Kapitel 3"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-04",
+   "icon": "🏢",
+   "title": {
+    "en": "The world of work",
+    "de": "Die Arbeitswelt"
+   },
+   "lessons": [
+    {
+     "id": "b2-04-w1",
+     "type": "words",
+     "title": {
+      "en": "Working conditions 1",
+      "de": "Arbeitsumfeld 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Not only … but also: two-part connectors",
+      "de": "Zweiteilige Konnektoren"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-04-w2",
+     "type": "words",
+     "title": {
+      "en": "Working conditions 2",
+      "de": "Arbeitsumfeld 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-04-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: bewältigen, zusammenarbeiten, durchsetzen …",
+      "de": "Verben: bewältigen, zusammenarbeiten, durchsetzen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-04-w3",
+     "type": "words",
+     "title": {
+      "en": "Teamwork and events 1",
+      "de": "Teamarbeit und Veranstaltungen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Homeoffice: Chance oder Risiko?",
+      "de": "Lesen: Homeoffice: Chance oder Risiko?"
+     },
+     "min": 4,
+     "steps": 1
+    },
+    {
+     "id": "b2-04-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-04-w4",
+     "type": "words",
+     "title": {
+      "en": "Teamwork and events 2",
+      "de": "Teamarbeit und Veranstaltungen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-w5",
+     "type": "words",
+     "title": {
+      "en": "New work 1",
+      "de": "Neue Formen der Arbeit 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Negotiating & finding compromises",
+      "de": "Redemittel: Verhandeln & Kompromisse finden"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-04-w6",
+     "type": "words",
+     "title": {
+      "en": "New work 2",
+      "de": "Neue Formen der Arbeit 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Die Vier-Tage-Woche — ein Modell der Zukunft?",
+      "de": "Hören: Die Vier-Tage-Woche — ein Modell der Zukunft?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-04-w7",
+     "type": "words",
+     "title": {
+      "en": "Modern careers 1",
+      "de": "Moderne Berufswege 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-w8",
+     "type": "words",
+     "title": {
+      "en": "Modern careers 2",
+      "de": "Moderne Berufswege 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-04-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 4 test",
+      "de": "Test Kapitel 4"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-05",
+   "icon": "💞",
+   "title": {
+    "en": "Feelings and decisions",
+    "de": "Gefühle und Entscheidungen"
+   },
+   "lessons": [
+    {
+     "id": "b2-05-w1",
+     "type": "words",
+     "title": {
+      "en": "Music and memory 1",
+      "de": "Musik und Erinnerung 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-g1",
+     "type": "grammar",
+     "title": {
+      "en": "If I were you …: using Konjunktiv II",
+      "de": "Konjunktiv II: Verwendung"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-w2",
+     "type": "words",
+     "title": {
+      "en": "Music and memory 2",
+      "de": "Musik und Erinnerung 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-05-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: steuern, investieren, zittern …",
+      "de": "Verben: steuern, investieren, zittern …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-05-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-05-w3",
+     "type": "words",
+     "title": {
+      "en": "Strong feelings 1",
+      "de": "Starke Gefühle 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Der letzte Brief",
+      "de": "Lesen: Der letzte Brief"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-05-w4",
+     "type": "words",
+     "title": {
+      "en": "Strong feelings 2",
+      "de": "Starke Gefühle 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-w5",
+     "type": "words",
+     "title": {
+      "en": "Difficult decisions 1",
+      "de": "Schwierige Entscheidungen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Warum wir Dinge aufschieben",
+      "de": "Hören: Warum wir Dinge aufschieben"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-05-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-05-w6",
+     "type": "words",
+     "title": {
+      "en": "Difficult decisions 2",
+      "de": "Schwierige Entscheidungen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-05-w7",
+     "type": "words",
+     "title": {
+      "en": "How we see ourselves",
+      "de": "Wie wir uns sehen"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-05-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 5 test",
+      "de": "Test Kapitel 5"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-06",
+   "icon": "👨‍👩‍👧",
+   "title": {
+    "en": "Family and generations",
+    "de": "Familie und Generationen"
+   },
+   "lessons": [
+    {
+     "id": "b2-06-w1",
+     "type": "words",
+     "title": {
+      "en": "Family and roles 1",
+      "de": "Familie und Rollenbilder 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The woman I rely on: relative clauses with prepositions",
+      "de": "Relativsätze mit Präpositionen und wo-"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-w2",
+     "type": "words",
+     "title": {
+      "en": "Family and roles 2",
+      "de": "Familie und Rollenbilder 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-06-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: begleiten, erziehen, beibringen …",
+      "de": "Verben: begleiten, erziehen, beibringen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-06-w3",
+     "type": "words",
+     "title": {
+      "en": "Bringing up children 1",
+      "de": "Erziehung 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-06-w4",
+     "type": "words",
+     "title": {
+      "en": "Bringing up children 2",
+      "de": "Erziehung 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Wo Jung und Alt zusammenleben",
+      "de": "Lesen: Wo Jung und Alt zusammenleben"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-06-w5",
+     "type": "words",
+     "title": {
+      "en": "Gender and diversity 1",
+      "de": "Geschlecht und Vielfalt 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Keine Zeit!",
+      "de": "Hören: Keine Zeit!"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-06-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-06-w6",
+     "type": "words",
+     "title": {
+      "en": "Gender and diversity 2",
+      "de": "Geschlecht und Vielfalt 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-w7",
+     "type": "words",
+     "title": {
+      "en": "An ageing society 1",
+      "de": "Eine alternde Gesellschaft 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-w8",
+     "type": "words",
+     "title": {
+      "en": "An ageing society 2",
+      "de": "Eine alternde Gesellschaft 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-06-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 6 test",
+      "de": "Test Kapitel 6"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-07",
+   "icon": "🎭",
+   "title": {
+    "en": "Truth, lies and behaviour",
+    "de": "Wahrheit, Lüge und Verhalten"
+   },
+   "lessons": [
+    {
+     "id": "b2-07-w1",
+     "type": "words",
+     "title": {
+      "en": "Truth and lies 1",
+      "de": "Wahrheit und Lüge 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-g1",
+     "type": "grammar",
+     "title": {
+      "en": "He says he is ill: Konjunktiv I",
+      "de": "Konjunktiv I und indirekte Rede"
+     },
+     "min": 7,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-w2",
+     "type": "words",
+     "title": {
+      "en": "Truth and lies 2",
+      "de": "Wahrheit und Lüge 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-07-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: lügen, übersehen, ignorieren …",
+      "de": "Verben: lügen, übersehen, ignorieren …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-07-w3",
+     "type": "words",
+     "title": {
+      "en": "How groups behave 1",
+      "de": "Verhalten in Gruppen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Die Macht der Gewohnheit",
+      "de": "Lesen: Die Macht der Gewohnheit"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-07-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-07-w4",
+     "type": "words",
+     "title": {
+      "en": "How groups behave 2",
+      "de": "Verhalten in Gruppen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-w5",
+     "type": "words",
+     "title": {
+      "en": "Mental health 1",
+      "de": "Psychische Gesundheit 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Expressing & justifying opinions",
+      "de": "Redemittel: Meinung äußern & begründen"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-07-w6",
+     "type": "words",
+     "title": {
+      "en": "Mental health 2",
+      "de": "Psychische Gesundheit 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Ein Psychologe über Resilienz",
+      "de": "Hören: Ein Psychologe über Resilienz"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-07-w7",
+     "type": "words",
+     "title": {
+      "en": "Social structures 1",
+      "de": "Soziale Strukturen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-07-w8",
+     "type": "words",
+     "title": {
+      "en": "Social structures 2",
+      "de": "Soziale Strukturen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-07-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 7 test",
+      "de": "Test Kapitel 7"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-08",
+   "icon": "🥗",
+   "title": {
+    "en": "Healthy living",
+    "de": "Gesund leben"
+   },
+   "lessons": [
+    {
+     "id": "b2-08-w1",
+     "type": "words",
+     "title": {
+      "en": "Sleep and stress 1",
+      "de": "Schlaf und Stress 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-g1",
+     "type": "grammar",
+     "title": {
+      "en": "To begin with, without asking: infinitive constructions",
+      "de": "Infinitivkonstruktionen"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-w2",
+     "type": "words",
+     "title": {
+      "en": "Sleep and stress 2",
+      "de": "Schlaf und Stress 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-08-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: meiden, vorbeugen, abraten …",
+      "de": "Verben: meiden, vorbeugen, abraten …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-08-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-08-w3",
+     "type": "words",
+     "title": {
+      "en": "Food and lifestyle 1",
+      "de": "Ernährung und Lebensstil 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Die unterschätzte Bedeutung des Schlafs",
+      "de": "Lesen: Die unterschätzte Bedeutung des Schlafs"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-w4",
+     "type": "words",
+     "title": {
+      "en": "Food and lifestyle 2",
+      "de": "Ernährung und Lebensstil 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-w5",
+     "type": "words",
+     "title": {
+      "en": "Body and senses",
+      "de": "Körper und Sinne"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Achtsamkeit im Alltag",
+      "de": "Hören: Achtsamkeit im Alltag"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-08-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-08-w6",
+     "type": "words",
+     "title": {
+      "en": "Digital medicine",
+      "de": "Digitale Medizin"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-w7",
+     "type": "words",
+     "title": {
+      "en": "Therapies",
+      "de": "Therapieformen"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-08-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 8 test",
+      "de": "Test Kapitel 8"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-09",
+   "icon": "🏥",
+   "title": {
+    "en": "The health system",
+    "de": "Das Gesundheitssystem"
+   },
+   "lessons": [
+    {
+     "id": "b2-09-w1",
+     "type": "words",
+     "title": {
+      "en": "Medical care 1",
+      "de": "Medizinische Versorgung 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The door is closed: Zustandspassiv",
+      "de": "Das Zustandspassiv"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-w2",
+     "type": "words",
+     "title": {
+      "en": "Medical care 2",
+      "de": "Medizinische Versorgung 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-09-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: untersuchen, behandeln, impfen …",
+      "de": "Verben: untersuchen, behandeln, impfen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-09-w3",
+     "type": "words",
+     "title": {
+      "en": "Public health 1",
+      "de": "Öffentliche Gesundheit 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-09-w4",
+     "type": "words",
+     "title": {
+      "en": "Public health 2",
+      "de": "Öffentliche Gesundheit 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Das Rückgrat der Gesellschaft",
+      "de": "Lesen: Das Rückgrat der Gesellschaft"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-09-w5",
+     "type": "words",
+     "title": {
+      "en": "Medical research 1",
+      "de": "Medizinische Forschung 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Lärm — die unterschätzte Gefahr",
+      "de": "Hören: Lärm — die unterschätzte Gefahr"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-09-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-09-w6",
+     "type": "words",
+     "title": {
+      "en": "Medical research 2",
+      "de": "Medizinische Forschung 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-w7",
+     "type": "words",
+     "title": {
+      "en": "Medical ethics 1",
+      "de": "Medizinische Ethik 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-09-w8",
+     "type": "words",
+     "title": {
+      "en": "Medical ethics 2",
+      "de": "Medizinische Ethik 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-09-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 9 test",
+      "de": "Test Kapitel 9"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-10",
+   "icon": "🗣️",
+   "title": {
+    "en": "Language and identity",
+    "de": "Sprache und Identität"
+   },
+   "lessons": [
+    {
+     "id": "b2-10-w1",
+     "type": "words",
+     "title": {
+      "en": "Language and identity 1",
+      "de": "Sprache und Identität 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Ja, doch, eben, wohl: modal particles",
+      "de": "Modalpartikeln"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-w2",
+     "type": "words",
+     "title": {
+      "en": "Language and identity 2",
+      "de": "Sprache und Identität 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-10-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: voraussetzen, überfordern, ausgleichen …",
+      "de": "Verben: voraussetzen, überfordern, ausgleichen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-10-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-10-w3",
+     "type": "words",
+     "title": {
+      "en": "Growing up with languages 1",
+      "de": "Mehrsprachig aufwachsen 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Die Deutschen und ihre Sprache",
+      "de": "Lesen: Die Deutschen und ihre Sprache"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-10-w4",
+     "type": "words",
+     "title": {
+      "en": "Growing up with languages 2",
+      "de": "Mehrsprachig aufwachsen 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-w5",
+     "type": "words",
+     "title": {
+      "en": "Using language",
+      "de": "Sprachgebrauch"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Mehrsprachigkeit als Chance",
+      "de": "Hören: Mehrsprachigkeit als Chance"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-10-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-10-w6",
+     "type": "words",
+     "title": {
+      "en": "Dying languages 1",
+      "de": "Sprachensterben 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-w7",
+     "type": "words",
+     "title": {
+      "en": "Dying languages 2",
+      "de": "Sprachensterben 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-10-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 10 test",
+      "de": "Test Kapitel 10"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-11",
+   "icon": "🔤",
+   "title": {
+    "en": "How languages change",
+    "de": "Sprachwandel"
+   },
+   "lessons": [
+    {
+     "id": "b2-11-w1",
+     "type": "words",
+     "title": {
+      "en": "Varieties of German 1",
+      "de": "Varietäten des Deutschen 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Despite, within, because of: the genitive again",
+      "de": "Präpositionen mit Genitiv: Wiederholung"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-w2",
+     "type": "words",
+     "title": {
+      "en": "Varieties of German 2",
+      "de": "Varietäten des Deutschen 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-11-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: übertragen, aussprechen, übersetzen …",
+      "de": "Verben: übertragen, aussprechen, übersetzen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-11-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-11-w3",
+     "type": "words",
+     "title": {
+      "en": "How we learn languages 1",
+      "de": "Wie wir Sprachen lernen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Denglisch — Bereicherung oder Verfall?",
+      "de": "Lesen: Denglisch — Bereicherung oder Verfall?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-11-w4",
+     "type": "words",
+     "title": {
+      "en": "How we learn languages 2",
+      "de": "Wie wir Sprachen lernen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-w5",
+     "type": "words",
+     "title": {
+      "en": "Language learning methods",
+      "de": "Methoden zum Sprachenlernen"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Streit um die gerechte Sprache",
+      "de": "Hören: Streit um die gerechte Sprache"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-11-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-11-w6",
+     "type": "words",
+     "title": {
+      "en": "Language and power 1",
+      "de": "Sprache und Macht 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-11-w7",
+     "type": "words",
+     "title": {
+      "en": "Language and power 2",
+      "de": "Sprache und Macht 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-11-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 11 test",
+      "de": "Test Kapitel 11"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-12",
+   "icon": "🎒",
+   "title": {
+    "en": "School and learning",
+    "de": "Schule und Lernen"
+   },
+   "lessons": [
+    {
+     "id": "b2-12-w1",
+     "type": "words",
+     "title": {
+      "en": "Learning strategies 1",
+      "de": "Lernstrategien 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-g1",
+     "type": "grammar",
+     "title": {
+      "en": "So that, by doing: purpose and result",
+      "de": "Finale, konsekutive und modale Sätze"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-w2",
+     "type": "words",
+     "title": {
+      "en": "Learning strategies 2",
+      "de": "Lernstrategien 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-12-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: zuordnen, korrigieren, durchfallen …",
+      "de": "Verben: zuordnen, korrigieren, durchfallen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-12-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-12-w3",
+     "type": "words",
+     "title": {
+      "en": "The school system",
+      "de": "Das Schulsystem"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Sollte man Hausaufgaben abschaffen?",
+      "de": "Lesen: Sollte man Hausaufgaben abschaffen?"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-w4",
+     "type": "words",
+     "title": {
+      "en": "Teaching and learning 1",
+      "de": "Lehren und Lernen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-w5",
+     "type": "words",
+     "title": {
+      "en": "Teaching and learning 2",
+      "de": "Lehren und Lernen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Sollte Sport benotet werden?",
+      "de": "Hören: Sollte Sport benotet werden?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-12-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-12-w6",
+     "type": "words",
+     "title": {
+      "en": "Learning online 1",
+      "de": "Digital lernen 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-w7",
+     "type": "words",
+     "title": {
+      "en": "Learning online 2",
+      "de": "Digital lernen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-12-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 12 test",
+      "de": "Test Kapitel 12"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-13",
+   "icon": "🔬",
+   "title": {
+    "en": "Science and research",
+    "de": "Wissenschaft und Forschung"
+   },
+   "lessons": [
+    {
+     "id": "b2-13-w1",
+     "type": "words",
+     "title": {
+      "en": "Science and education 1",
+      "de": "Wissenschaft und Bildung 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-g1",
+     "type": "grammar",
+     "title": {
+      "en": "After the arrival: nominal style",
+      "de": "Nominalstil"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-w2",
+     "type": "words",
+     "title": {
+      "en": "Science and education 2",
+      "de": "Wissenschaft und Bildung 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-13-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: konzipieren, heranführen, qualifizieren …",
+      "de": "Verben: konzipieren, heranführen, qualifizieren …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-13-w3",
+     "type": "words",
+     "title": {
+      "en": "Universities 1",
+      "de": "Hochschulen 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-13-w4",
+     "type": "words",
+     "title": {
+      "en": "Universities 2",
+      "de": "Hochschulen 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Bibliotheken im digitalen Zeitalter",
+      "de": "Lesen: Bibliotheken im digitalen Zeitalter"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-13-w5",
+     "type": "words",
+     "title": {
+      "en": "Research methods 1",
+      "de": "Forschungsmethoden 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-w6",
+     "type": "words",
+     "title": {
+      "en": "Research methods 2",
+      "de": "Forschungsmethoden 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Summarising texts & reporting",
+      "de": "Redemittel: Texte zusammenfassen & referieren"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-13-w7",
+     "type": "words",
+     "title": {
+      "en": "Science and society 1",
+      "de": "Wissenschaft und Gesellschaft 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-w8",
+     "type": "words",
+     "title": {
+      "en": "Science and society 2",
+      "de": "Wissenschaft und Gesellschaft 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-13-w9",
+     "type": "words",
+     "title": {
+      "en": "Research ethics",
+      "de": "Forschungsethik"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-13-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 13 test",
+      "de": "Test Kapitel 13"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-14",
+   "icon": "📰",
+   "title": {
+    "en": "Media and the internet",
+    "de": "Medien und Internet"
+   },
+   "lessons": [
+    {
+     "id": "b2-14-w1",
+     "type": "words",
+     "title": {
+      "en": "Journalism",
+      "de": "Journalismus"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The minister said …: reported speech in the news",
+      "de": "Indirekte Rede in den Nachrichten"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-w2",
+     "type": "words",
+     "title": {
+      "en": "Using media",
+      "de": "Medienkonsum"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "b2-14-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: ableiten, abweichen, ergreifen …",
+      "de": "Verben: ableiten, abweichen, ergreifen …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-14-w3",
+     "type": "words",
+     "title": {
+      "en": "Social media 1",
+      "de": "Soziale Medien 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-14-w4",
+     "type": "words",
+     "title": {
+      "en": "Social media 2",
+      "de": "Soziale Medien 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Wie Falschmeldungen entstehen",
+      "de": "Lesen: Wie Falschmeldungen entstehen"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-14-w5",
+     "type": "words",
+     "title": {
+      "en": "Online safety 1",
+      "de": "Sicher im Netz 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Eine Altersgrenze für soziale Medien?",
+      "de": "Hören: Eine Altersgrenze für soziale Medien?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-14-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-14-w6",
+     "type": "words",
+     "title": {
+      "en": "Online safety 2",
+      "de": "Sicher im Netz 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-w7",
+     "type": "words",
+     "title": {
+      "en": "Addiction and digital life 1",
+      "de": "Sucht und digitales Leben 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-w8",
+     "type": "words",
+     "title": {
+      "en": "Addiction and digital life 2",
+      "de": "Sucht und digitales Leben 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-14-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 14 test",
+      "de": "Test Kapitel 14"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-15",
+   "icon": "🛒",
+   "title": {
+    "en": "Money and consumption",
+    "de": "Geld und Konsum"
+   },
+   "lessons": [
+    {
+     "id": "b2-15-w1",
+     "type": "words",
+     "title": {
+      "en": "Advertising and consumers 1",
+      "de": "Werbung und Verbraucher 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-g1",
+     "type": "grammar",
+     "title": {
+      "en": "If I had known …: Konjunktiv II of the past",
+      "de": "Konjunktiv II der Vergangenheit"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-w2",
+     "type": "words",
+     "title": {
+      "en": "Advertising and consumers 2",
+      "de": "Werbung und Verbraucher 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-15-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: zutrauen, anknüpfen, eingehen …",
+      "de": "Verben: zutrauen, anknüpfen, eingehen …"
+     },
+     "min": 7,
+     "steps": 4
+    },
+    {
+     "id": "b2-15-w3",
+     "type": "words",
+     "title": {
+      "en": "Companies 1",
+      "de": "Unternehmen 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-15-w4",
+     "type": "words",
+     "title": {
+      "en": "Companies 2",
+      "de": "Unternehmen 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Wie Werbung unser Verhalten steuert",
+      "de": "Lesen: Wie Werbung unser Verhalten steuert"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-w5",
+     "type": "words",
+     "title": {
+      "en": "Money and finance",
+      "de": "Geld und Finanzen"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-w6",
+     "type": "words",
+     "title": {
+      "en": "Investing 1",
+      "de": "Geldanlage 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Reparieren statt wegwerfen",
+      "de": "Hören: Reparieren statt wegwerfen"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-15-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-15-w7",
+     "type": "words",
+     "title": {
+      "en": "Investing 2",
+      "de": "Geldanlage 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-w8",
+     "type": "words",
+     "title": {
+      "en": "Advanced verbs 1 1",
+      "de": "Verben für Fortgeschrittene 1 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-15-w9",
+     "type": "words",
+     "title": {
+      "en": "Advanced verbs 1 2",
+      "de": "Verben für Fortgeschrittene 1 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-15-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 15 test",
+      "de": "Test Kapitel 15"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-16",
+   "icon": "💹",
+   "title": {
+    "en": "The economy",
+    "de": "Die Wirtschaft"
+   },
+   "lessons": [
+    {
+     "id": "b2-16-w1",
+     "type": "words",
+     "title": {
+      "en": "Economic policy",
+      "de": "Wirtschaftspolitik"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The rising prices: participles as adjectives",
+      "de": "Partizip I und II als Adjektive"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-w2",
+     "type": "words",
+     "title": {
+      "en": "World trade 1",
+      "de": "Welthandel 1"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-16-w3",
+     "type": "words",
+     "title": {
+      "en": "World trade 2",
+      "de": "Welthandel 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: exportieren, initiieren, finanzieren …",
+      "de": "Verben: exportieren, initiieren, finanzieren …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-16-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-16-w4",
+     "type": "words",
+     "title": {
+      "en": "Globalisation 1",
+      "de": "Globalisierung 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-w5",
+     "type": "words",
+     "title": {
+      "en": "Globalisation 2",
+      "de": "Globalisierung 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Das bedingungslose Grundeinkommen",
+      "de": "Lesen: Das bedingungslose Grundeinkommen"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-16-w6",
+     "type": "words",
+     "title": {
+      "en": "Start-ups 1",
+      "de": "Start-ups 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-16-w7",
+     "type": "words",
+     "title": {
+      "en": "Start-ups 2",
+      "de": "Start-ups 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-w8",
+     "type": "words",
+     "title": {
+      "en": "Taxes 1",
+      "de": "Steuern 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-w9",
+     "type": "words",
+     "title": {
+      "en": "Taxes 2",
+      "de": "Steuern 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-16-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 16 test",
+      "de": "Test Kapitel 16"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-17",
+   "icon": "🎨",
+   "title": {
+    "en": "Art and culture",
+    "de": "Kunst und Kultur"
+   },
+   "lessons": [
+    {
+     "id": "b2-17-w1",
+     "type": "words",
+     "title": {
+      "en": "World heritage 1",
+      "de": "Welterbe 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Before, while, until, as long as: time clauses",
+      "de": "Temporale Nebensätze"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-w2",
+     "type": "words",
+     "title": {
+      "en": "World heritage 2",
+      "de": "Welterbe 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-17-w3",
+     "type": "words",
+     "title": {
+      "en": "Creativity",
+      "de": "Kreativität"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: andeuten, erwähnen, erpressen …",
+      "de": "Verben: andeuten, erwähnen, erpressen …"
+     },
+     "min": 7,
+     "steps": 4
+    },
+    {
+     "id": "b2-17-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-17-w4",
+     "type": "words",
+     "title": {
+      "en": "Art movements 1",
+      "de": "Kunstepochen 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-w5",
+     "type": "words",
+     "title": {
+      "en": "Art movements 2",
+      "de": "Kunstepochen 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-w6",
+     "type": "words",
+     "title": {
+      "en": "Culture and support",
+      "de": "Kultur und Förderung"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Die Rückkehr der Schallplatte",
+      "de": "Lesen: Die Rückkehr der Schallplatte"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-17-w7",
+     "type": "words",
+     "title": {
+      "en": "German culture 1",
+      "de": "Deutsche Kultur 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-17-w8",
+     "type": "words",
+     "title": {
+      "en": "German culture 2",
+      "de": "Deutsche Kultur 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-17-w9",
+     "type": "words",
+     "title": {
+      "en": "Advanced verbs 2 1",
+      "de": "Verben für Fortgeschrittene 2 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-w10",
+     "type": "words",
+     "title": {
+      "en": "Advanced verbs 2 2",
+      "de": "Verben für Fortgeschrittene 2 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-17-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 17 test",
+      "de": "Test Kapitel 17"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-18",
+   "icon": "🎬",
+   "title": {
+    "en": "Stage, music and books",
+    "de": "Bühne, Musik und Bücher"
+   },
+   "lessons": [
+    {
+     "id": "b2-18-w1",
+     "type": "words",
+     "title": {
+      "en": "Theatre and film 1",
+      "de": "Theater und Film 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The author whose book …: dessen and deren",
+      "de": "Relativsätze mit dessen und deren: Wiederholung"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-w2",
+     "type": "words",
+     "title": {
+      "en": "Theatre and film 2",
+      "de": "Theater und Film 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-18-w3",
+     "type": "words",
+     "title": {
+      "en": "Music 1",
+      "de": "Musik 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: aufführen, auftreten, darstellen …",
+      "de": "Verben: aufführen, auftreten, darstellen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-18-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-18-w4",
+     "type": "words",
+     "title": {
+      "en": "Music 2",
+      "de": "Musik 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-w5",
+     "type": "words",
+     "title": {
+      "en": "Books and films 1",
+      "de": "Lektüre und Film 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Ein Vormittag bei der Tafel",
+      "de": "Hören: Ein Vormittag bei der Tafel"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-18-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-18-w6",
+     "type": "words",
+     "title": {
+      "en": "Books and films 2",
+      "de": "Lektüre und Film 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-w7",
+     "type": "words",
+     "title": {
+      "en": "Types of literature 1",
+      "de": "Literarische Gattungen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-w8",
+     "type": "words",
+     "title": {
+      "en": "Types of literature 2",
+      "de": "Literarische Gattungen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-18-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 18 test",
+      "de": "Test Kapitel 18"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-19",
+   "icon": "🏙️",
+   "title": {
+    "en": "Cities and housing",
+    "de": "Stadt und Wohnen"
+   },
+   "lessons": [
+    {
+     "id": "b2-19-w1",
+     "type": "words",
+     "title": {
+      "en": "Housing",
+      "de": "Wohnen"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Depend on, worry about: verbs with prepositions",
+      "de": "Verben mit Präpositionen: Wiederholung"
+     },
+     "min": 11,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-w2",
+     "type": "words",
+     "title": {
+      "en": "City life",
+      "de": "Stadtleben"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "b2-19-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: einziehen, renovieren, einrichten …",
+      "de": "Verben: einziehen, renovieren, einrichten …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-19-w3",
+     "type": "words",
+     "title": {
+      "en": "Planning the city 1",
+      "de": "Stadtentwicklung 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Nachhaltig leben in der Stadt",
+      "de": "Lesen: Nachhaltig leben in der Stadt"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-19-w4",
+     "type": "words",
+     "title": {
+      "en": "Planning the city 2",
+      "de": "Stadtentwicklung 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-w5",
+     "type": "words",
+     "title": {
+      "en": "Architecture 1",
+      "de": "Architektur 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Describing problems & suggesting solutions",
+      "de": "Redemittel: Probleme beschreiben & Lösungen vorschlagen"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-19-w6",
+     "type": "words",
+     "title": {
+      "en": "Architecture 2",
+      "de": "Architektur 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Leserbrief: Mehr Platz für Radfahrer",
+      "de": "Hören: Leserbrief: Mehr Platz für Radfahrer"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-19-w7",
+     "type": "words",
+     "title": {
+      "en": "Design 1",
+      "de": "Design 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-19-w8",
+     "type": "words",
+     "title": {
+      "en": "Design 2",
+      "de": "Design 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-19-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 19 test",
+      "de": "Test Kapitel 19"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-20",
+   "icon": "🦉",
+   "title": {
+    "en": "Nature and animals",
+    "de": "Natur und Tiere"
+   },
+   "lessons": [
+    {
+     "id": "b2-20-w1",
+     "type": "words",
+     "title": {
+      "en": "Wildlife 1",
+      "de": "Tierwelt 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The injured, something new: adjectives as nouns",
+      "de": "Nominalisierte Adjektive und n-Deklination: Wiederholung"
+     },
+     "min": 11,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-w2",
+     "type": "words",
+     "title": {
+      "en": "Wildlife 2",
+      "de": "Tierwelt 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-20-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: überleben, vermehren, versinken …",
+      "de": "Verben: überleben, vermehren, versinken …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-20-w3",
+     "type": "words",
+     "title": {
+      "en": "Nature and science 1",
+      "de": "Natur und Wissenschaft 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-20-w4",
+     "type": "words",
+     "title": {
+      "en": "Nature and science 2",
+      "de": "Natur und Wissenschaft 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Warum das Bienensterben uns alle angeht",
+      "de": "Lesen: Warum das Bienensterben uns alle angeht"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-w5",
+     "type": "words",
+     "title": {
+      "en": "Animal welfare 1",
+      "de": "Tierschutz 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Ein Tag im Tierheim",
+      "de": "Hören: Ein Tag im Tierheim"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-20-w6",
+     "type": "words",
+     "title": {
+      "en": "Animal welfare 2",
+      "de": "Tierschutz 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-20-w7",
+     "type": "words",
+     "title": {
+      "en": "Farming 1",
+      "de": "Landwirtschaft 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-w8",
+     "type": "words",
+     "title": {
+      "en": "Farming 2",
+      "de": "Landwirtschaft 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-rd2",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Der Wald — mehr als nur Bäume",
+      "de": "Lesen: Der Wald — mehr als nur Bäume"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-20-w9",
+     "type": "words",
+     "title": {
+      "en": "Forces of nature",
+      "de": "Naturgewalten"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-20-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 20 test",
+      "de": "Test Kapitel 20"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-21",
+   "icon": "🌡️",
+   "title": {
+    "en": "Climate and environment",
+    "de": "Klima und Umwelt"
+   },
+   "lessons": [
+    {
+     "id": "b2-21-w1",
+     "type": "words",
+     "title": {
+      "en": "Climate change",
+      "de": "Klimawandel"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-g1",
+     "type": "grammar",
+     "title": {
+      "en": "So … that, by …: result and means",
+      "de": "Sodass, indem, ohne dass"
+     },
+     "min": 7,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-w2",
+     "type": "words",
+     "title": {
+      "en": "Energy",
+      "de": "Energie"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "b2-21-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: wegwerfen, verbrennen, vermeiden …",
+      "de": "Verben: wegwerfen, verbrennen, vermeiden …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-21-w3",
+     "type": "words",
+     "title": {
+      "en": "Sustainability 1",
+      "de": "Nachhaltigkeit 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-21-w4",
+     "type": "words",
+     "title": {
+      "en": "Sustainability 2",
+      "de": "Nachhaltigkeit 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Zu gut für die Tonne",
+      "de": "Lesen: Zu gut für die Tonne"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-w5",
+     "type": "words",
+     "title": {
+      "en": "Environmental law 1",
+      "de": "Umweltrecht 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Interview mit einer Klimaforscherin",
+      "de": "Hören: Interview mit einer Klimaforscherin"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-21-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-21-w6",
+     "type": "words",
+     "title": {
+      "en": "Environmental law 2",
+      "de": "Umweltrecht 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-w7",
+     "type": "words",
+     "title": {
+      "en": "Adapting to the climate 1",
+      "de": "Anpassung an das Klima 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-21-w8",
+     "type": "words",
+     "title": {
+      "en": "Adapting to the climate 2",
+      "de": "Anpassung an das Klima 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-21-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 21 test",
+      "de": "Test Kapitel 21"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-22",
+   "icon": "🤖",
+   "title": {
+    "en": "Technology",
+    "de": "Technik"
+   },
+   "lessons": [
+    {
+     "id": "b2-22-w1",
+     "type": "words",
+     "title": {
+      "en": "Robots 1",
+      "de": "Roboter 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-g1",
+     "type": "grammar",
+     "title": {
+      "en": "It is being developed, it was developed: the passive in every tense",
+      "de": "Das Passiv in allen Zeiten: Wiederholung"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-w2",
+     "type": "words",
+     "title": {
+      "en": "Robots 2",
+      "de": "Roboter 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-22-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: diagnostizieren, optimieren, lindern …",
+      "de": "Verben: diagnostizieren, optimieren, lindern …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-22-w3",
+     "type": "words",
+     "title": {
+      "en": "Innovation 1",
+      "de": "Innovation 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Künstliche Intelligenz im Alltag",
+      "de": "Lesen: Künstliche Intelligenz im Alltag"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-22-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-22-w4",
+     "type": "words",
+     "title": {
+      "en": "Innovation 2",
+      "de": "Innovation 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-w5",
+     "type": "words",
+     "title": {
+      "en": "Digital industry 1",
+      "de": "Digitale Industrie 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Weighing up advantages and disadvantages",
+      "de": "Redemittel: Vor- und Nachteile abwägen"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 5,
+     "steps": 1
+    },
+    {
+     "id": "b2-22-w6",
+     "type": "words",
+     "title": {
+      "en": "Digital industry 2",
+      "de": "Digitale Industrie 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Künstliche Intelligenz und die Arbeitswelt",
+      "de": "Hören: Künstliche Intelligenz und die Arbeitswelt"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-22-w7",
+     "type": "words",
+     "title": {
+      "en": "Technology and ethics 1",
+      "de": "Technik und Ethik 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-w8",
+     "type": "words",
+     "title": {
+      "en": "Technology and ethics 2",
+      "de": "Technik und Ethik 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-22-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 22 test",
+      "de": "Test Kapitel 22"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-23",
+   "icon": "⚖️",
+   "title": {
+    "en": "Law and crime",
+    "de": "Recht und Kriminalität"
+   },
+   "lessons": [
+    {
+     "id": "b2-23-w1",
+     "type": "words",
+     "title": {
+      "en": "Law",
+      "de": "Recht und Gesetz"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-g1",
+     "type": "grammar",
+     "title": {
+      "en": "That can be done: sein … zu, sich lassen, -bar",
+      "de": "Alternativen zum Passiv"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-w2",
+     "type": "words",
+     "title": {
+      "en": "Criminal law",
+      "de": "Strafrecht"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "b2-23-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: verhaften, festnehmen, beweisen …",
+      "de": "Verben: verhaften, festnehmen, beweisen …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-23-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-23-w3",
+     "type": "words",
+     "title": {
+      "en": "In court",
+      "de": "Vor Gericht"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-w4",
+     "type": "words",
+     "title": {
+      "en": "Crime 1",
+      "de": "Kriminalität 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Tempolimit — ja oder nein?",
+      "de": "Lesen: Tempolimit — ja oder nein?"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-23-w5",
+     "type": "words",
+     "title": {
+      "en": "Crime 2",
+      "de": "Kriminalität 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 5,
+     "steps": 1
+    },
+    {
+     "id": "b2-23-w6",
+     "type": "words",
+     "title": {
+      "en": "Digital rights 1",
+      "de": "Recht im digitalen Raum 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-23-w7",
+     "type": "words",
+     "title": {
+      "en": "Digital rights 2",
+      "de": "Recht im digitalen Raum 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-23-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 23 test",
+      "de": "Test Kapitel 23"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-24",
+   "icon": "🫂",
+   "title": {
+    "en": "Society and justice",
+    "de": "Gesellschaft und Gerechtigkeit"
+   },
+   "lessons": [
+    {
+     "id": "b2-24-w1",
+     "type": "words",
+     "title": {
+      "en": "Equal opportunities 1",
+      "de": "Chancengleichheit 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-g1",
+     "type": "grammar",
+     "title": {
+      "en": "However, therefore, nevertheless: linking arguments",
+      "de": "Argumente verbinden: Wiederholung"
+     },
+     "min": 11,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-w2",
+     "type": "words",
+     "title": {
+      "en": "Equal opportunities 2",
+      "de": "Chancengleichheit 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-24-w3",
+     "type": "words",
+     "title": {
+      "en": "Poverty 1",
+      "de": "Armut 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: ermöglichen, scheitern, verankern …",
+      "de": "Verben: ermöglichen, scheitern, verankern …"
+     },
+     "min": 7,
+     "steps": 4
+    },
+    {
+     "id": "b2-24-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-24-w4",
+     "type": "words",
+     "title": {
+      "en": "Poverty 2",
+      "de": "Armut 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-w5",
+     "type": "words",
+     "title": {
+      "en": "The welfare state 1",
+      "de": "Der Sozialstaat 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-h",
+     "type": "listening",
+     "title": {
+      "en": "Listening: Eine Architektin über nachhaltiges Bauen",
+      "de": "Hören: Eine Architektin über nachhaltiges Bauen"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-24-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-24-w6",
+     "type": "words",
+     "title": {
+      "en": "The welfare state 2",
+      "de": "Der Sozialstaat 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-w7",
+     "type": "words",
+     "title": {
+      "en": "Social policy",
+      "de": "Sozialpolitik"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-w8",
+     "type": "words",
+     "title": {
+      "en": "Social values",
+      "de": "Werte der Gesellschaft"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-24-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 24 test",
+      "de": "Test Kapitel 24"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-25",
+   "icon": "🗳️",
+   "title": {
+    "en": "Politics",
+    "de": "Politik"
+   },
+   "lessons": [
+    {
+     "id": "b2-25-w1",
+     "type": "words",
+     "title": {
+      "en": "Parliament and elections 1",
+      "de": "Parlament und Wahlen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-g1",
+     "type": "grammar",
+     "title": {
+      "en": "To make a decision: fixed verb phrases",
+      "de": "Funktionsverbgefüge"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-w2",
+     "type": "words",
+     "title": {
+      "en": "Parliament and elections 2",
+      "de": "Parlament und Wahlen 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-25-w3",
+     "type": "words",
+     "title": {
+      "en": "Democracy 1",
+      "de": "Demokratie 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: ernennen, beitreten, abstimmen …",
+      "de": "Verben: ernennen, beitreten, abstimmen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-25-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-25-w4",
+     "type": "words",
+     "title": {
+      "en": "Democracy 2",
+      "de": "Demokratie 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-w5",
+     "type": "words",
+     "title": {
+      "en": "Taking part 1",
+      "de": "Politische Teilhabe 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Mehr Mitsprache für die Bürger",
+      "de": "Lesen: Mehr Mitsprache für die Bürger"
+     },
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b2-25-w6",
+     "type": "words",
+     "title": {
+      "en": "Taking part 2",
+      "de": "Politische Teilhabe 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-25-w7",
+     "type": "words",
+     "title": {
+      "en": "Digital administration 1",
+      "de": "Digitale Verwaltung 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-25-w8",
+     "type": "words",
+     "title": {
+      "en": "Digital administration 2",
+      "de": "Digitale Verwaltung 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-w9",
+     "type": "words",
+     "title": {
+      "en": "Values and norms",
+      "de": "Werte und Normen"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-25-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 25 test",
+      "de": "Test Kapitel 25"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-26",
+   "icon": "🏺",
+   "title": {
+    "en": "History",
+    "de": "Geschichte"
+   },
+   "lessons": [
+    {
+     "id": "b2-26-w1",
+     "type": "words",
+     "title": {
+      "en": "Long ago 1",
+      "de": "Vor langer Zeit 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-g1",
+     "type": "grammar",
+     "title": {
+      "en": "After it had happened: past perfect and time clauses",
+      "de": "Plusquamperfekt und Zeit: Wiederholung"
+     },
+     "min": 11,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-w2",
+     "type": "words",
+     "title": {
+      "en": "Long ago 2",
+      "de": "Vor langer Zeit 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-26-w3",
+     "type": "words",
+     "title": {
+      "en": "The Berlin Wall 1",
+      "de": "DDR und Mauerfall 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: abriegeln, errichten, erzwingen …",
+      "de": "Verben: abriegeln, errichten, erzwingen …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
+     "id": "b2-26-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-26-w4",
+     "type": "words",
+     "title": {
+      "en": "The Berlin Wall 2",
+      "de": "DDR und Mauerfall 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-w5",
+     "type": "words",
+     "title": {
+      "en": "The twentieth century 1",
+      "de": "Das zwanzigste Jahrhundert 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-26-w6",
+     "type": "words",
+     "title": {
+      "en": "The twentieth century 2",
+      "de": "Das zwanzigste Jahrhundert 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-w7",
+     "type": "words",
+     "title": {
+      "en": "Remembering 1",
+      "de": "Erinnerung 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-w8",
+     "type": "words",
+     "title": {
+      "en": "Remembering 2",
+      "de": "Erinnerung 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-26-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 26 test",
+      "de": "Test Kapitel 26"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-27",
+   "icon": "🌍",
+   "title": {
+    "en": "Migration and human rights",
+    "de": "Migration und Menschenrechte"
+   },
+   "lessons": [
+    {
+     "id": "b2-27-w1",
+     "type": "words",
+     "title": {
+      "en": "Asylum and integration 1",
+      "de": "Asyl und Integration 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-g1",
+     "type": "grammar",
+     "title": {
+      "en": "People seeking help: long participle phrases",
+      "de": "Erweiterte Partizipialattribute"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-w2",
+     "type": "words",
+     "title": {
+      "en": "Asylum and integration 2",
+      "de": "Asyl und Integration 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-27-w3",
+     "type": "words",
+     "title": {
+      "en": "Living together 1",
+      "de": "Zusammenhalt 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-27-w4",
+     "type": "words",
+     "title": {
+      "en": "Living together 2",
+      "de": "Zusammenhalt 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: einwandern, aufnehmen, anerkennen …",
+      "de": "Verben: einwandern, aufnehmen, anerkennen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-27-w5",
+     "type": "words",
+     "title": {
+      "en": "Global justice",
+      "de": "Globale Gerechtigkeit"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-w6",
+     "type": "words",
+     "title": {
+      "en": "Global challenges 1",
+      "de": "Globale Herausforderungen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-27-w7",
+     "type": "words",
+     "title": {
+      "en": "Global challenges 2",
+      "de": "Globale Herausforderungen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-27-w8",
+     "type": "words",
+     "title": {
+      "en": "Human rights 1",
+      "de": "Menschenrechte 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-w9",
+     "type": "words",
+     "title": {
+      "en": "Human rights 2",
+      "de": "Menschenrechte 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-27-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 27 test",
+      "de": "Test Kapitel 27"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-28",
+   "icon": "🕊️",
+   "title": {
+    "en": "Peace and diplomacy",
+    "de": "Frieden und Diplomatie"
+   },
+   "lessons": [
+    {
+     "id": "b2-28-w1",
+     "type": "words",
+     "title": {
+      "en": "International relations 1",
+      "de": "Internationale Beziehungen 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Instead of talking, in order to help: um, ohne, anstatt",
+      "de": "Um … zu, ohne … zu, anstatt … zu: Wiederholung"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-w2",
+     "type": "words",
+     "title": {
+      "en": "International relations 2",
+      "de": "Internationale Beziehungen 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-28-w3",
+     "type": "words",
+     "title": {
+      "en": "War and peace 1",
+      "de": "Krieg und Frieden 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: erwidern, hinzufügen, betreiben …",
+      "de": "Verben: erwidern, hinzufügen, betreiben …"
+     },
+     "min": 7,
+     "steps": 4
+    },
+    {
+     "id": "b2-28-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-28-w4",
+     "type": "words",
+     "title": {
+      "en": "War and peace 2",
+      "de": "Krieg und Frieden 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-w5",
+     "type": "words",
+     "title": {
+      "en": "Diplomacy 1",
+      "de": "Diplomatie 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-28-w6",
+     "type": "words",
+     "title": {
+      "en": "Diplomacy 2",
+      "de": "Diplomatie 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-w7",
+     "type": "words",
+     "title": {
+      "en": "World politics",
+      "de": "Weltpolitik"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-w8",
+     "type": "words",
+     "title": {
+      "en": "Advanced verbs 3",
+      "de": "Verben für Fortgeschrittene 3"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-28-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 28 test",
+      "de": "Test Kapitel 28"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-29",
+   "icon": "💭",
+   "title": {
+    "en": "Philosophy",
+    "de": "Philosophie"
+   },
+   "lessons": [
+    {
+     "id": "b2-29-w1",
+     "type": "words",
+     "title": {
+      "en": "Ethics 1",
+      "de": "Ethik 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-g1",
+     "type": "grammar",
+     "title": {
+      "en": "As if he knew everything: wishes and unreal comparisons",
+      "de": "Als ob, wenn doch: irreale Vergleiche und Wünsche"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-w2",
+     "type": "words",
+     "title": {
+      "en": "Ethics 2",
+      "de": "Ethik 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-29-w3",
+     "type": "words",
+     "title": {
+      "en": "Utopias 1",
+      "de": "Utopien 1"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: aufrechterhalten, betrachten, überdenken …",
+      "de": "Verben: aufrechterhalten, betrachten, überdenken …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-29-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-29-w4",
+     "type": "words",
+     "title": {
+      "en": "Utopias 2",
+      "de": "Utopien 2"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-w5",
+     "type": "words",
+     "title": {
+      "en": "Abstract nouns 1",
+      "de": "Abstrakte Nomen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Expressing hypotheses & conditions",
+      "de": "Redemittel: Hypothesen & Bedingungen ausdrücken"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-29-w6",
+     "type": "words",
+     "title": {
+      "en": "Abstract nouns 2",
+      "de": "Abstrakte Nomen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-w7",
+     "type": "words",
+     "title": {
+      "en": "Important words 1",
+      "de": "Wichtige Wörter 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "b2-29-w8",
+     "type": "words",
+     "title": {
+      "en": "Important words 2",
+      "de": "Wichtige Wörter 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-29-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 29 test",
+      "de": "Test Kapitel 29"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-30",
+   "icon": "✍️",
+   "title": {
+    "en": "Writing well",
+    "de": "Gut schreiben"
+   },
+   "lessons": [
+    {
+     "id": "b2-30-w1",
+     "type": "words",
+     "title": {
+      "en": "Connectors",
+      "de": "Konnektoren"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-g1",
+     "type": "grammar",
+     "title": {
+      "en": "All the adjective endings",
+      "de": "Adjektivendungen: Wiederholung"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-w2",
+     "type": "words",
+     "title": {
+      "en": "Writing and reporting 1",
+      "de": "Schreiben und berichten 1"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-30-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-30-w3",
+     "type": "words",
+     "title": {
+      "en": "Writing and reporting 2",
+      "de": "Schreiben und berichten 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: schildern, kommentieren, beleuchten …",
+      "de": "Verben: schildern, kommentieren, beleuchten …"
+     },
+     "min": 7,
+     "steps": 4
+    },
+    {
+     "id": "b2-30-w4",
+     "type": "words",
+     "title": {
+      "en": "Grammar terms 1",
+      "de": "Grammatische Begriffe 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-w5",
+     "type": "words",
+     "title": {
+      "en": "Grammar terms 2",
+      "de": "Grammatische Begriffe 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-30-w6",
+     "type": "words",
+     "title": {
+      "en": "Konjunktiv and passive terms 1",
+      "de": "Begriffe zu Konjunktiv und Passiv 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-w7",
+     "type": "words",
+     "title": {
+      "en": "Konjunktiv and passive terms 2",
+      "de": "Begriffe zu Konjunktiv und Passiv 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-30-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 30 test",
+      "de": "Test Kapitel 30"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-31",
+   "icon": "🏅",
+   "title": {
+    "en": "Sport and expressions",
+    "de": "Sport und Redewendungen"
+   },
+   "lessons": [
+    {
+     "id": "b2-31-w1",
+     "type": "words",
+     "title": {
+      "en": "Sport and society 1",
+      "de": "Sport und Gesellschaft 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The longer, the better: comparing",
+      "de": "Vergleichen: Wiederholung"
+     },
+     "min": 11,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-w2",
+     "type": "words",
+     "title": {
+      "en": "Sport and society 2",
+      "de": "Sport und Gesellschaft 2"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "b2-31-w3",
+     "type": "words",
+     "title": {
+      "en": "Sport and society 3",
+      "de": "Sport und Gesellschaft 3"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: gewinnen, verlieren, siegen …",
+      "de": "Verben: gewinnen, verlieren, siegen …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-31-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-31-w4",
+     "type": "words",
+     "title": {
+      "en": "Fixed expressions 1",
+      "de": "Feste Ausdrücke 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-w5",
+     "type": "words",
+     "title": {
+      "en": "Fixed expressions 2",
+      "de": "Feste Ausdrücke 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-31-w6",
+     "type": "words",
+     "title": {
+      "en": "Advanced adjectives 1",
+      "de": "Adjektive für Fortgeschrittene 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "b2-31-w7",
+     "type": "words",
+     "title": {
+      "en": "Advanced adjectives 2",
+      "de": "Adjektive für Fortgeschrittene 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-w8",
+     "type": "words",
+     "title": {
+      "en": "Advanced adjectives 3",
+      "de": "Adjektive für Fortgeschrittene 3"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-31-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 31 test",
+      "de": "Test Kapitel 31"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "b2-32",
+   "icon": "🚀",
+   "title": {
+    "en": "The future",
+    "de": "Die Zukunft"
+   },
+   "lessons": [
+    {
+     "id": "b2-32-w1",
+     "type": "words",
+     "title": {
+      "en": "Visions of the future 1",
+      "de": "Zukunftsvisionen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Sentence patterns at a glance",
+      "de": "Satzmuster im Überblick"
+     },
+     "min": 11,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-w2",
+     "type": "words",
+     "title": {
+      "en": "Visions of the future 2",
+      "de": "Zukunftsvisionen 2"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "b2-32-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-32-w3",
+     "type": "words",
+     "title": {
+      "en": "How work is changing",
+      "de": "Wandel der Arbeitswelt"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: vorhersagen, hervorrufen, sperren …",
+      "de": "Verben: vorhersagen, hervorrufen, sperren …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b2-32-w4",
+     "type": "words",
+     "title": {
+      "en": "Regions in change 1",
+      "de": "Regionen im Wandel 1"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-w5",
+     "type": "words",
+     "title": {
+      "en": "Regions in change 2",
+      "de": "Regionen im Wandel 2"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "b2-32-w6",
+     "type": "words",
+     "title": {
+      "en": "Idioms 1",
+      "de": "Redewendungen 1"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-w7",
+     "type": "words",
+     "title": {
+      "en": "Idioms 2",
+      "de": "Redewendungen 2"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
+     "id": "b2-32-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 32 test",
+      "de": "Test Kapitel 32"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  }
+ ]
+}

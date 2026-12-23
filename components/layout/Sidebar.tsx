@@ -21,10 +21,18 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
     labelKey: 'nav.group.overview',
     items: [
       { href: '/home',        labelKey: 'nav.home',       icon: '🏠' },
-      { href: '/lernpfad/A1', labelKey: 'nav.path', suffix: ' A1', icon: '🗺️' },  // open without sign-in; progress is kept on the device
       { href: '/fortschritt', labelKey: 'nav.progress',   icon: '📊' },
       { href: '/favoriten',   labelKey: 'nav.favourites', icon: '⭐', protected: true },
       { href: '/notizen',     labelKey: 'nav.notes',      icon: '📓' },
+    ],
+  },
+  {
+    labelKey: 'nav.path',
+    items: [   // open without sign-in; progress is kept on the device
+      { href: '/lernpfad/A1', labelKey: 'nav.path', suffix: ' A1', icon: '🗺️' },
+      { href: '/lernpfad/A2', labelKey: 'nav.path', suffix: ' A2', icon: '🗺️' },
+      { href: '/lernpfad/B1', labelKey: 'nav.path', suffix: ' B1', icon: '🗺️' },
+      { href: '/lernpfad/B2', labelKey: 'nav.path', suffix: ' B2', icon: '🗺️' },
     ],
   },
   {
@@ -64,7 +72,7 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
       { href: '/ueben/quiz',             labelKey: 'nav.vocabQuiz',     icon: '🎯' },  // open without sign-in; progress is kept on the device
       { href: '/ueben/redemittel-quiz', labelKey: 'nav.redemittelQuiz', icon: '💬', protected: true },
       { href: '/ueben/grammatik-quiz',  labelKey: 'nav.grammarQuiz',   icon: '🏗', protected: true },
-      { href: '/ueben/schreiben',       labelKey: 'nav.writing',       icon: '✍️', protected: true, badge: '200' },
+      { href: '/ueben/schreiben',       labelKey: 'nav.writing',       icon: '✍️', protected: true, badge: String(DATA_COUNTS.writing) },
       { href: '/ueben/lesen',           labelKey: 'nav.reading',       icon: '📖', protected: true, badge: '12' },
       { href: '/ueben/sprechen',        labelKey: 'nav.speaking',      icon: '🎙', protected: true },
       { href: '/ueben/hoeren',          labelKey: 'nav.listening',     icon: '🎧', protected: true },

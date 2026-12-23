@@ -1,0 +1,2953 @@
+{
+ "level": "B2",
+ "title": {
+  "en": "Upper intermediate B2",
+  "de": "Obere Mittelstufe B2"
+ },
+ "chapters": [
+  {
+   "title": {
+    "en": "Leaving home",
+    "de": "Heimat und Aufbruch"
+   },
+   "icon": "🧳",
+   "words": [
+    {
+     "title": {
+      "en": "Home and moving away 1",
+      "de": "Heimat und Auswandern 1"
+     },
+     "icon": "🏡",
+     "words": ["das Fernweh", "sich einleben", "riskieren", "bereuen", "spontan", "abenteuerlich", "sehnsüchtig", "die Wohnungssuche"]
+    },
+    {
+     "title": {
+      "en": "Home and moving away 2",
+      "de": "Heimat und Auswandern 2"
+     },
+     "icon": "🏡",
+     "words": ["die Auslandserfahrung", "den Horizont erweitern", "die Erfahrung machen", "der Blog", "netterweise", "zwischendurch", "leichtfallen"]
+    },
+    {
+     "title": {
+      "en": "Belonging 1",
+      "de": "Zugehörigkeit 1"
+     },
+     "icon": "💭",
+     "words": ["empfinden", "sich beziehen auf", "prägen", "entstammen", "sich einig sein", "veranstalten", "anfügen"]
+    },
+    {
+     "title": {
+      "en": "Belonging 2",
+      "de": "Zugehörigkeit 2"
+     },
+     "icon": "💭",
+     "words": ["ausbremsen", "weitergehen", "verbergen", "leuchten", "zusammenbinden", "zerrissen", "flechten"]
+    },
+    {
+     "title": {
+      "en": "Travel and tourism",
+      "de": "Reisen und Tourismus"
+     },
+     "icon": "✈️",
+     "words": ["der Massentourismus", "nachhaltiger Tourismus", "der Auslandsaufenthalt", "die Reisekrankenversicherung", "die Reisewarnung", "der Kulturaustausch", "das Hostel", "der Rucksacktourismus", "die Pauschalreise", "die Selbstverpflegung", "der Jetlag", "kontrovers"]
+    },
+    {
+     "title": {
+      "en": "Culture trips 1",
+      "de": "Kulturreisen 1"
+     },
+     "icon": "🏛️",
+     "words": ["der Kulturtourismus", "die UNESCO-Welterbestätte", "die Studienreise", "die Stadtführung", "das Kulturerlebnis", "das Folkloremuseum", "die Museumslandschaft", "das Kulturangebot", "die Kulturdiplomatie"]
+    },
+    {
+     "title": {
+      "en": "Culture trips 2",
+      "de": "Kulturreisen 2"
+     },
+     "icon": "🏛️",
+     "words": ["die interkulturelle Begegnung", "das Kulturfestival", "der Kulturvermittler", "die ethnologische Ausstellung", "der Kulturbotschafter", "das immaterielle Kulturerbe", "das Kulturmanagement", "die Kulturnation"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "If only I were …: forming Konjunktiv II",
+      "de": "Konjunktiv II: Bildung"
+     },
+     "sections": ["15:0"],
+     "order": ["Konjunktiv II"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV301"],
+   "stories": ["B2_002"],
+   "reading": ["B2_R19"],
+   "heard": ["B2_R18"],
+   "writing": [],
+   "speaking": "SPK_B2_1",
+   "verbs": ["auswandern", "riskieren", "bereuen", "empfinden", "verlassen", "ausbremsen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Between cultures",
+    "de": "Zwischen den Kulturen"
+   },
+   "icon": "🤝",
+   "words": [
+    {
+     "title": {
+      "en": "Understanding each other",
+      "de": "Sich verstehen"
+     },
+     "icon": "👋",
+     "words": ["missverständlich", "missverstehen", "der Abstand", "die Geste", "die Freundlichkeit", "äußerst", "die Mimik", "die Emotion", "wesentlich", "die Spielregel", "instinktiv", "nonverbal"]
+    },
+    {
+     "title": {
+      "en": "Intercultural conflicts",
+      "de": "Interkulturelle Konflikte"
+     },
+     "icon": "🌐",
+     "words": ["der Ethnozentrismus", "die Kommunikationsbarriere", "das Tabu", "der Blickkontakt", "die Hierarchie", "der Individualismus", "der Kollektivismus", "der Zeitbegriff", "die Anpassung", "die Akzeptanz", "die interkulturelle Kompetenz", "die Akkulturation", "die Verständigung"]
+    },
+    {
+     "title": {
+      "en": "Customs and traditions",
+      "de": "Bräuche und Traditionen"
+     },
+     "icon": "🎎",
+     "words": ["die Bräuche", "das Hofzeremoniell", "das Alltagsprodukt", "die Auffassung", "geteilter Meinung sein", "hilfreich", "entscheidend", "die Sicht", "weltoffen"]
+    },
+    {
+     "title": {
+      "en": "Criticism and conflict 1",
+      "de": "Kritik und Konflikte 1"
+     },
+     "icon": "🗯️",
+     "words": ["Kritik austeilen", "Kritik einstecken", "Kritik üben", "die Konfliktlösung", "destruktiv", "die Unstimmigkeit", "hitzig", "hinnehmen"]
+    },
+    {
+     "title": {
+      "en": "Criticism and conflict 2",
+      "de": "Kritik und Konflikte 2"
+     },
+     "icon": "🗯️",
+     "words": ["der Spielraum", "ein Resümee ziehen", "auslösen", "die Ich-Botschaft", "berücksichtigen", "der Konsens", "bei der Sache bleiben", "die Verbesserung"]
+    },
+    {
+     "title": {
+      "en": "Debating",
+      "de": "Debattieren"
+     },
+     "icon": "🎙️",
+     "words": ["die Redekunst", "die Debatte", "das Argument", "das Gegenargument", "die Beweisführung", "die Schlüssigkeit", "gegenüberstellen", "differenzieren", "die Gesprächsführung", "moderieren", "die Verhandlungsstrategie", "überzeugend darlegen", "auf den Punkt bringen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Although, because, despite: reasons and contrasts",
+      "de": "Kausale und konzessive Sätze"
+     },
+     "sections": ["17:0"],
+     "order": ["weil-Satz", "Konnektoren"]
+    }
+   ],
+   "phrases": ["Zustimmen & widersprechen"],
+   "dialogues": ["CONV302"],
+   "stories": [],
+   "reading": ["B2_R33"],
+   "heard": ["B2_R50"],
+   "writing": ["W201"],
+   "speaking": null,
+   "verbs": ["hinnehmen", "auslösen", "berücksichtigen", "gegenüberstellen", "moderieren", "betonen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Applying for a job",
+    "de": "Die Bewerbung"
+   },
+   "icon": "📄",
+   "words": [
+    {
+     "title": {
+      "en": "Applying for a job 1",
+      "de": "Stellensuche und Bewerbung 1"
+     },
+     "icon": "🔍",
+     "words": ["die Stellenanzeige", "das Bewerbungsschreiben", "die Absage", "frustriert", "die Anforderung", "genügend", "die Aufzählung", "die Einschränkung", "aussagekräftig"]
+    },
+    {
+     "title": {
+      "en": "Applying for a job 2",
+      "de": "Stellensuche und Bewerbung 2"
+     },
+     "icon": "🔍",
+     "words": ["zielorientiert", "verhandlungssicher", "teamfähig", "seriös", "die Selbstdarstellung", "das Anschreiben", "einbringen", "begrenzen"]
+    },
+    {
+     "title": {
+      "en": "Internship and career 1",
+      "de": "Praktikum und Karriere 1"
+     },
+     "icon": "🎯",
+     "words": ["absolvieren", "der Schulabschluss", "die Karriereplanung", "die Praktikumszeit", "die Entwicklungsperspektive", "das Aufgabengebiet", "die Arbeitsweise", "die Atmosphäre", "sich erhoffen"]
+    },
+    {
+     "title": {
+      "en": "Internship and career 2",
+      "de": "Praktikum und Karriere 2"
+     },
+     "icon": "🎯",
+     "words": ["bisherig", "vertiefen", "die Anschrift", "die Betreffzeile", "die Schlussformel", "arrogant", "selbstbewusst", "die Checkliste", "die Bewältigung"]
+    },
+    {
+     "title": {
+      "en": "On the phone 1",
+      "de": "Am Telefon 1"
+     },
+     "icon": "☎️",
+     "words": ["die Durchwahl", "die Rückversicherung", "verbleiben", "sich vergewissern", "der Zeitraum", "die Visabestimmungen", "sich verwählen", "die Stellungnahme"]
+    },
+    {
+     "title": {
+      "en": "On the phone 2",
+      "de": "Am Telefon 2"
+     },
+     "icon": "☎️",
+     "words": ["die Wertschätzung", "entgegenbringen", "mitbestimmen", "würdigen", "bewirken", "der Umgangston", "der Vorzug"]
+    },
+    {
+     "title": {
+      "en": "Business communication",
+      "de": "Kommunikation im Beruf"
+     },
+     "icon": "🗒️",
+     "words": ["die Geschäftskorrespondenz", "die Tagesordnung", "das Protokoll führen", "der Vermerk", "die Agenda", "das Feedback geben", "das Brainstorming", "delegieren", "priorisieren", "das Konzept erarbeiten", "die Deadline einhalten", "die Zielsetzung", "die Ergebnissicherung"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The letter is being written: the passive",
+      "de": "Das Vorgangspassiv"
+     },
+     "sections": ["16:0"],
+     "order": ["Passiv"]
+    }
+   ],
+   "phrases": ["Bewerbung & formelle Kommunikation"],
+   "dialogues": ["CONV303"],
+   "stories": ["B2_003"],
+   "reading": ["B2_R30"],
+   "heard": ["B2_R45"],
+   "writing": [],
+   "speaking": "SPK_B2_2",
+   "verbs": ["absolvieren", "einbringen", "begrenzen", "vertiefen", "bewirken", "delegieren", "einreichen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "The world of work",
+    "de": "Die Arbeitswelt"
+   },
+   "icon": "🏢",
+   "words": [
+    {
+     "title": {
+      "en": "Working conditions 1",
+      "de": "Arbeitsumfeld 1"
+     },
+     "icon": "🧑‍💼",
+     "words": ["das Arbeitsumfeld", "die Firmenkultur", "anspruchsvoll", "die Zufriedenheit", "unverzichtbar", "der Vorgesetzte", "die Strukturierung", "verlässlich", "wirtschaftlich", "stattdessen"]
+    },
+    {
+     "title": {
+      "en": "Working conditions 2",
+      "de": "Arbeitsumfeld 2"
+     },
+     "icon": "🧑‍💼",
+     "words": ["der Stellenwechsel", "lukrativ", "kooperativ", "hauptsächlich", "der Misserfolg", "mangelnd", "der Ausweg", "fachlich", "bewältigen", "benachteiligen"]
+    },
+    {
+     "title": {
+      "en": "Teamwork and events 1",
+      "de": "Teamarbeit und Veranstaltungen 1"
+     },
+     "icon": "🙌",
+     "words": ["der Teamgeist", "zusammenarbeiten", "die Teambildung", "das Eventmanagement", "die Koordination", "die Projektleitung", "die Kalkulation", "die Konzeption", "die Durchführung"]
+    },
+    {
+     "title": {
+      "en": "Teamwork and events 2",
+      "de": "Teamarbeit und Veranstaltungen 2"
+     },
+     "icon": "🙌",
+     "words": ["übersichtlich", "wirkungsvoll", "das Start-up", "das Highlight", "informativ", "die Absprache", "budgetverantwortlich", "umfangreich", "durchsetzen"]
+    },
+    {
+     "title": {
+      "en": "New work 1",
+      "de": "Neue Formen der Arbeit 1"
+     },
+     "icon": "💻",
+     "words": ["das Homeoffice", "das hybride Arbeiten", "die Flexibilität", "das agile Arbeiten", "das Projektmanagement", "die Deadline", "das Meeting", "die Videokonferenz", "das Freelancing"]
+    },
+    {
+     "title": {
+      "en": "New work 2",
+      "de": "Neue Formen der Arbeit 2"
+     },
+     "icon": "💻",
+     "words": ["der Freiberufler", "die Arbeitszeitflexibilisierung", "das digitale Nomadentum", "die Gehaltsverhandlung", "die Kündigung einreichen", "das Jobsharing", "die Weiterqualifizierung", "die Beschäftigungsfähigkeit"]
+    },
+    {
+     "title": {
+      "en": "Modern careers 1",
+      "de": "Moderne Berufswege 1"
+     },
+     "icon": "🪜",
+     "words": ["die New Work", "die agile Arbeitsweise", "die Projektarbeit", "die Jobrotation", "die Leistungskultur", "die Diversity-Strategie", "die Workation", "die Führungskultur", "die Mitarbeiterbindung", "das Change-Management"]
+    },
+    {
+     "title": {
+      "en": "Modern careers 2",
+      "de": "Moderne Berufswege 2"
+     },
+     "icon": "🪜",
+     "words": ["die interne Kommunikation", "die Feedbackkultur", "die Talententwicklung", "die Burnout-Gefahr", "die Remote-Arbeit", "die Karriereleiter", "die Zeitarbeit", "die Selbstständigkeit", "die Tarifverhandlung", "die Unternehmensethik"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Not only … but also: two-part connectors",
+      "de": "Zweiteilige Konnektoren"
+     },
+     "sections": ["19:0"],
+     "order": ["Doppelkonnektoren"]
+    }
+   ],
+   "phrases": ["Verhandeln & Kompromisse finden"],
+   "dialogues": ["CONV304"],
+   "stories": ["B2_001"],
+   "reading": ["R_B2_001"],
+   "heard": ["B2_R15"],
+   "writing": ["W202"],
+   "speaking": null,
+   "verbs": ["bewältigen", "zusammenarbeiten", "durchsetzen", "verhandeln", "nachgeben", "auslagern"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Feelings and decisions",
+    "de": "Gefühle und Entscheidungen"
+   },
+   "icon": "💞",
+   "words": [
+    {
+     "title": {
+      "en": "Music and memory 1",
+      "de": "Musik und Erinnerung 1"
+     },
+     "icon": "🎵",
+     "words": ["die Demenz", "das Gedächtnis", "beruhigend", "schmerzlindernd", "gesundheitsfördernd", "der Pulsschlag", "steuern", "reaktivieren", "der Takt", "sozusagen"]
+    },
+    {
+     "title": {
+      "en": "Music and memory 2",
+      "de": "Musik und Erinnerung 2"
+     },
+     "icon": "🎵",
+     "words": ["vorhanden", "vielfach", "wohltuend", "zunehmend", "der Schlaganfall", "die Sprachstörung", "der Lerneffekt", "die Gehirnaktivität", "der Ton", "verwirklichen"]
+    },
+    {
+     "title": {
+      "en": "Strong feelings 1",
+      "de": "Starke Gefühle 1"
+     },
+     "icon": "😢",
+     "words": ["sich sehnen", "die Verzweiflung", "die Trauer", "zugleich", "zurückkehren", "die Gunst", "die Last", "die Macht", "das Schicksal", "gezeichnet sein", "smart", "der Neid"]
+    },
+    {
+     "title": {
+      "en": "Strong feelings 2",
+      "de": "Starke Gefühle 2"
+     },
+     "icon": "😢",
+     "words": ["die Eifersucht", "die Wut", "die Scham", "das Schuldbewusstsein", "das Mitgefühl", "die Selbstwahrnehmung", "das Selbstwertgefühl", "die Frustration", "die Begeisterung", "die Gelassenheit", "der Optimismus", "der Pessimismus"]
+    },
+    {
+     "title": {
+      "en": "Difficult decisions 1",
+      "de": "Schwierige Entscheidungen 1"
+     },
+     "icon": "⚖️",
+     "words": ["das Dilemma", "das Urteilsvermögen", "selbstsicher", "investieren", "limitiert", "melancholisch", "pessimistisch", "die Reue", "die Treue"]
+    },
+    {
+     "title": {
+      "en": "Difficult decisions 2",
+      "de": "Schwierige Entscheidungen 2"
+     },
+     "icon": "⚖️",
+     "words": ["schwören", "unsterblich", "das Endorphin", "die Angstreaktion", "vorausdenken", "der Verstand", "eine Entscheidung fällen", "Gefahr laufen", "die Fehlentscheidung"]
+    },
+    {
+     "title": {
+      "en": "How we see ourselves",
+      "de": "Wie wir uns sehen"
+     },
+     "icon": "🪞",
+     "words": ["die Wahrnehmung", "die Kognition", "das Unterbewusstsein", "das Selbstbild", "die Überforderung", "der Therapeut", "die soziale Erwünschtheit", "die Vorurteilsforschung", "die Identitätskrise", "die soziale Wahrnehmung"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "If I were you …: using Konjunktiv II",
+      "de": "Konjunktiv II: Verwendung"
+     },
+     "sections": ["15:1"],
+     "order": ["Konjunktiv II", "wenn-Satz"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV305"],
+   "stories": [],
+   "reading": ["R_B2_005"],
+   "heard": ["B2_R39"],
+   "writing": [],
+   "speaking": "SPK_B2_3",
+   "verbs": ["steuern", "investieren", "zittern", "versagen", "enttäuschen", "zögern"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Family and generations",
+    "de": "Familie und Generationen"
+   },
+   "icon": "👨‍👩‍👧",
+   "words": [
+    {
+     "title": {
+      "en": "Family and roles 1",
+      "de": "Familie und Rollenbilder 1"
+     },
+     "icon": "👪",
+     "words": ["die Erwerbstätigkeit", "die Familiengründung", "die Vereinbarkeit", "der Kinderwunsch", "die Kindererziehung", "insbesondere", "unverändert", "mehrheitlich", "der Lebensentwurf", "unbezahlt"]
+    },
+    {
+     "title": {
+      "en": "Family and roles 2",
+      "de": "Familie und Rollenbilder 2"
+     },
+     "icon": "👪",
+     "words": ["unentschlossen", "der Wertewandel", "zurückhaltend", "zuversichtlich", "hinauszögern", "der Rückzug", "auf eigenen Beinen stehen", "zeitintensiv", "gefährdet", "die Sozialwissenschaft"]
+    },
+    {
+     "title": {
+      "en": "Bringing up children 1",
+      "de": "Erziehung 1"
+     },
+     "icon": "🧒",
+     "words": ["die Erziehungsmethode", "das Erziehungsrecht", "die Autoritätserziehung", "die antiautoritäre Erziehung", "der Generationenkonflikt", "die Elternpflicht", "die Familienpolitik", "der Erziehungsstil", "die Geschwisterbeziehung"]
+    },
+    {
+     "title": {
+      "en": "Bringing up children 2",
+      "de": "Erziehung 2"
+     },
+     "icon": "🧒",
+     "words": ["die Großfamilie", "die Patchworkfamilie", "die Alleinerziehende", "die Millennials", "die Altenpflege", "die Kinderbetreuung", "die Jugendfürsorge", "der Peer Pressure"]
+    },
+    {
+     "title": {
+      "en": "Gender and diversity 1",
+      "de": "Geschlecht und Vielfalt 1"
+     },
+     "icon": "♀️",
+     "words": ["die Geschlechterrolle", "die Gleichstellung", "der Gender Pay Gap", "das Transgender", "die non-binär", "die sexuelle Orientierung", "die Homophobie"]
+    },
+    {
+     "title": {
+      "en": "Gender and diversity 2",
+      "de": "Geschlecht und Vielfalt 2"
+     },
+     "icon": "♀️",
+     "words": ["das Coming-out", "der Sexismus", "die Emanzipation", "die Frauenquote", "das Mansplaining", "die gendergerechte Sprache", "die Machtstruktur"]
+    },
+    {
+     "title": {
+      "en": "An ageing society 1",
+      "de": "Eine alternde Gesellschaft 1"
+     },
+     "icon": "👵",
+     "words": ["der demografische Wandel", "der Generationenvertrag", "die Altersarmut", "das Rentensystem", "die Pflegebedürftigkeit", "ehrenamtlich", "die Zivilgesellschaft", "die Teilhabe", "der Zuzug"]
+    },
+    {
+     "title": {
+      "en": "An ageing society 2",
+      "de": "Eine alternde Gesellschaft 2"
+     },
+     "icon": "👵",
+     "words": ["die Abwanderung", "die Urbanisierung", "die Landflucht", "die Armutsbekämpfung", "die soziale Ausgrenzung", "die Mindestsicherung", "die soziale Durchlässigkeit", "die Bildungschancen", "die soziale Verantwortung"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The woman I rely on: relative clauses with prepositions",
+      "de": "Relativsätze mit Präpositionen und wo-"
+     },
+     "sections": ["17:2"],
+     "order": ["Relativsatz"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV306"],
+   "stories": [],
+   "reading": ["B2_R12"],
+   "heard": ["B2_R35"],
+   "writing": ["W203"],
+   "speaking": null,
+   "verbs": ["begleiten", "erziehen", "beibringen", "betreuen", "streiten", "hinauszögern"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Truth, lies and behaviour",
+    "de": "Wahrheit, Lüge und Verhalten"
+   },
+   "icon": "🎭",
+   "words": [
+    {
+     "title": {
+      "en": "Truth and lies 1",
+      "de": "Wahrheit und Lüge 1"
+     },
+     "icon": "🤥",
+     "words": ["schwindeln", "die Täuschung", "die Lügengeschichte", "glaubwürdig", "ignorieren", "die Sympathie", "die Nervenzelle", "regulieren", "verarbeiten", "verfügen"]
+    },
+    {
+     "title": {
+      "en": "Truth and lies 2",
+      "de": "Wahrheit und Lüge 2"
+     },
+     "icon": "🤥",
+     "words": ["die Tendenz", "kontinuierlich", "kurzfristig", "längerfristig", "wünschenswert", "übersehen", "die Versuchsgruppe", "die Versuchsperson", "das Warnsignal"]
+    },
+    {
+     "title": {
+      "en": "How groups behave 1",
+      "de": "Verhalten in Gruppen 1"
+     },
+     "icon": "👥",
+     "words": ["das Gruppendenken", "die Konformität", "der Gehorsam", "die Autorität", "das Stereotyp", "die kognitive Dissonanz", "das Selbstkonzept", "die Attribution"]
+    },
+    {
+     "title": {
+      "en": "How groups behave 2",
+      "de": "Verhalten in Gruppen 2"
+     },
+     "icon": "👥",
+     "words": ["der soziale Vergleich", "die Aggression", "das prosoziale Verhalten", "der Altruismus", "der Egoismus", "die Kohäsion", "die Gruppendynamik", "der Führungsstil"]
+    },
+    {
+     "title": {
+      "en": "Mental health 1",
+      "de": "Psychische Gesundheit 1"
+     },
+     "icon": "🧠",
+     "words": ["die Angststörung", "die psychische Krise", "die kognitive Verhaltenstherapie", "die Meditation", "die Selbstfürsorge", "das Trauma", "die posttraumatische Belastungsstörung", "die Stigmatisierung psychischer Erkrankungen", "die Prävention psychischer Erkrankungen", "die Psychotherapie"]
+    },
+    {
+     "title": {
+      "en": "Mental health 2",
+      "de": "Psychische Gesundheit 2"
+     },
+     "icon": "🧠",
+     "words": ["die soziale Unterstützung", "die Einsamkeit", "die Selbstwirksamkeit", "die Work-Life-Integration", "die psychische Belastung", "die Burnout-Prävention", "die Suchterkrankung", "die Stressbewältigung", "die psychosomatische Erkrankung", "die Gesundheitsförderung"]
+    },
+    {
+     "title": {
+      "en": "Social structures 1",
+      "de": "Soziale Strukturen 1"
+     },
+     "icon": "🧱",
+     "words": ["die Schicht", "die soziale Mobilität", "die Marginalisierung", "die Stigmatisierung", "der Rollenwandel", "das Patriarchat", "das Matriarchat", "der Feminismus", "die Intersektionalität"]
+    },
+    {
+     "title": {
+      "en": "Social structures 2",
+      "de": "Soziale Strukturen 2"
+     },
+     "icon": "🧱",
+     "words": ["die Soziologie", "der Konformismus", "die Devianz", "die Sozialisation", "der Habitus", "das soziale Kapital", "die Peer Group", "die Rollenerwartung", "der soziale Aufstieg"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "He says he is ill: Konjunktiv I",
+      "de": "Konjunktiv I und indirekte Rede"
+     },
+     "sections": ["20:0"],
+     "order": ["dass-Satz", "ob-Satz"]
+    }
+   ],
+   "phrases": ["Meinung äußern & begründen"],
+   "dialogues": ["CONV307"],
+   "stories": [],
+   "reading": ["B2_R31"],
+   "heard": ["B2_R24"],
+   "writing": [],
+   "speaking": "SPK_B2_4",
+   "verbs": ["lügen", "übersehen", "ignorieren", "regulieren", "verarbeiten", "verfügen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Healthy living",
+    "de": "Gesund leben"
+   },
+   "icon": "🥗",
+   "words": [
+    {
+     "title": {
+      "en": "Sleep and stress 1",
+      "de": "Schlaf und Stress 1"
+     },
+     "icon": "😴",
+     "words": ["der Schlafmangel", "der Mittagsschlaf", "dauerhaft", "das Hirn", "gleichermaßen", "ohnehin", "vorbildlich", "solide"]
+    },
+    {
+     "title": {
+      "en": "Sleep and stress 2",
+      "de": "Schlaf und Stress 2"
+     },
+     "icon": "😴",
+     "words": ["die Nervosität", "verunsichern", "der Schlafexperte", "das Fazit ziehen", "das Schlaflabor", "abwägen", "der Kulturwandel", "die Konsequenz"]
+    },
+    {
+     "title": {
+      "en": "Food and lifestyle 1",
+      "de": "Ernährung und Lebensstil 1"
+     },
+     "icon": "🍎",
+     "words": ["die ausgewogene Ernährung", "der Nährstoff", "das Übergewicht", "der Kaloriengehalt", "die Lebensmittelkennzeichnung", "biologisch angebaut", "die Ernährungsweise", "der Lebensmittelskandal", "die Lebensmittelverschwendung", "die Nahrungsergänzung", "der Veganismus"]
+    },
+    {
+     "title": {
+      "en": "Food and lifestyle 2",
+      "de": "Ernährung und Lebensstil 2"
+     },
+     "icon": "🍎",
+     "words": ["der Vegetarismus", "die Fastfoodkultur", "saisonal", "die Essgewohnheit", "der Konservierungsstoff", "laktoseintolerant", "das Sandwich", "das Lieblingsessen", "die Tomatensauce", "das Basilikum", "das Kochbuch"]
+    },
+    {
+     "title": {
+      "en": "Body and senses",
+      "de": "Körper und Sinne"
+     },
+     "icon": "🫀",
+     "words": ["der Herzinfarkt", "der Bluthochdruck", "das Organ", "die Atmung", "der Sauerstoffverbrauch", "das Schmerzempfinden", "rehabilitieren", "die Gelenkschmerzen", "der Stoffwechsel", "erträglich", "der Schoß"]
+    },
+    {
+     "title": {
+      "en": "Digital medicine",
+      "de": "Digitale Medizin"
+     },
+     "icon": "📟",
+     "words": ["die Körpertemperatur", "der Puls", "die Körpergröße", "der Sauerstoff", "die Kontaktlinse", "die Krankenakte", "simpel", "sich sträuben", "die Neuerung", "aufkommen"]
+    },
+    {
+     "title": {
+      "en": "Therapies",
+      "de": "Therapieformen"
+     },
+     "icon": "💊",
+     "words": ["die Behandlungsmethode", "die klinische Studie", "chronisch krank", "die Schmerztherapie", "die Suchtbehandlung", "die psychosomatisch", "medikamentös", "stationär", "ambulant", "die Diagnose stellen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "To begin with, without asking: infinitive constructions",
+      "de": "Infinitivkonstruktionen"
+     },
+     "sections": ["18:1"],
+     "order": ["Finalsätze", "Infinitiv mit zu"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV308"],
+   "stories": [],
+   "reading": ["B2_R10", "B2_R49"],
+   "heard": ["B2_R47"],
+   "writing": ["W204"],
+   "speaking": null,
+   "verbs": ["meiden", "vorbeugen", "abraten", "aufkommen", "einschlafen", "sich ernähren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "The health system",
+    "de": "Das Gesundheitssystem"
+   },
+   "icon": "🏥",
+   "words": [
+    {
+     "title": {
+      "en": "Medical care 1",
+      "de": "Medizinische Versorgung 1"
+     },
+     "icon": "🩺",
+     "words": ["die Zweiklassenmedizin", "der Privatarzt", "die Wartezeit", "der Fachspezialist", "die Krankmeldung", "der Pflegegrad", "die Gesundheitsvorsorge", "die Arztpraxis"]
+    },
+    {
+     "title": {
+      "en": "Medical care 2",
+      "de": "Medizinische Versorgung 2"
+     },
+     "icon": "🩺",
+     "words": ["die Pharmaindustrie", "die Impfung", "das Gesundheitsamt", "die Gesundheitsversorgung", "die Pflegekrise", "die Palliativmedizin", "die Gesundheitsökonomie"]
+    },
+    {
+     "title": {
+      "en": "Public health 1",
+      "de": "Öffentliche Gesundheit 1"
+     },
+     "icon": "🦠",
+     "words": ["die Gesundheitspolitik", "das öffentliche Gesundheitswesen", "die Krankenversicherungspflicht", "die Priorisierung von Ressourcen", "die Impfpflicht", "die Impfquote", "die Herdenimmunität", "die epidemiologische Kurve", "der Lockdown"]
+    },
+    {
+     "title": {
+      "en": "Public health 2",
+      "de": "Öffentliche Gesundheit 2"
+     },
+     "icon": "🦠",
+     "words": ["die Kontaktverfolgung", "die Intensivstation", "das Pflegepersonal", "das Medizinprodukt", "der Gesundheitsminister", "die Aufklärungskampagne", "der Pflegenotstand", "die Digitalisierung des Gesundheitswesens"]
+    },
+    {
+     "title": {
+      "en": "Medical research 1",
+      "de": "Medizinische Forschung 1"
+     },
+     "icon": "🧬",
+     "words": ["die Genomforschung", "die Immunologie", "der Antikörper", "die Impfstoffentwicklung", "die CRISPR-Technologie", "die Stammzelltherapie", "die Pharmakologie", "die Onkologie", "die Neurologie", "die Psychiatrie"]
+    },
+    {
+     "title": {
+      "en": "Medical research 2",
+      "de": "Medizinische Forschung 2"
+     },
+     "icon": "🧬",
+     "words": ["die Virologie", "die Epidemiologie", "die klinische Forschung", "der Wirkstoff", "die Zulassung", "der Biomarker", "die personalisierte Medizin", "die telemedizinische Betreuung", "die Gesundheitsdaten", "das Placebo"]
+    },
+    {
+     "title": {
+      "en": "Medical ethics 1",
+      "de": "Medizinische Ethik 1"
+     },
+     "icon": "⚖️",
+     "words": ["die Bioethik", "die Sterbehilfe", "die Patientenautonomie", "die Einwilligung", "das Klonen", "die Stammzellenforschung", "die genetische Manipulation", "die Organspende", "die Priorisierung", "das Arzt-Patienten-Verhältnis"]
+    },
+    {
+     "title": {
+      "en": "Medical ethics 2",
+      "de": "Medizinische Ethik 2"
+     },
+     "icon": "⚖️",
+     "words": ["das Schweigegebot", "die Behandlungspflicht", "die künstliche Befruchtung", "das Recht auf Leben", "das Recht auf Selbstbestimmung", "die Triage", "der Placebo-Effekt", "die Experimental-Studie", "die klinische Prüfung"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The door is closed: Zustandspassiv",
+      "de": "Das Zustandspassiv"
+     },
+     "sections": ["16:1"],
+     "order": ["Passiv"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV309"],
+   "stories": [],
+   "reading": ["B2_R07"],
+   "heard": ["B2_R34"],
+   "writing": [],
+   "speaking": "SPK_B2_5",
+   "verbs": ["untersuchen", "behandeln", "impfen", "operieren", "verschreiben", "leiden"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Language and identity",
+    "de": "Sprache und Identität"
+   },
+   "icon": "🗣️",
+   "words": [
+    {
+     "title": {
+      "en": "Language and identity 1",
+      "de": "Sprache und Identität 1"
+     },
+     "icon": "🪪",
+     "words": ["die Identität", "die Landessprache", "die Amtssprache", "die Verwaltungssprache", "die Vielsprachigkeit", "vielsprachig", "multikulturell", "komplex", "die Elite"]
+    },
+    {
+     "title": {
+      "en": "Language and identity 2",
+      "de": "Sprache und Identität 2"
+     },
+     "icon": "🪪",
+     "words": ["konfrontieren", "trösten", "die Vertrautheit", "das Sachverhalt", "das Parlament", "die Sprachenvielfalt", "voraussetzen", "abschaffen"]
+    },
+    {
+     "title": {
+      "en": "Growing up with languages 1",
+      "de": "Mehrsprachig aufwachsen 1"
+     },
+     "icon": "👶",
+     "words": ["bilingual", "monolingual", "einsprachig", "die Mehrsprachigkeit", "das Gehirn", "die Sprachentwicklung", "die Kompetenz", "die Sprachenpolitik", "die Startchance", "überfordern"]
+    },
+    {
+     "title": {
+      "en": "Growing up with languages 2",
+      "de": "Mehrsprachig aufwachsen 2"
+     },
+     "icon": "👶",
+     "words": ["unterfordern", "der Sprachschatz", "nachweisen", "die Verhandlung", "die Konzentrationsleistung", "mit etwas vertraut machen", "schwerfallen", "das Defizit", "das Prinzip", "ausgleichen"]
+    },
+    {
+     "title": {
+      "en": "Using language",
+      "de": "Sprachgebrauch"
+     },
+     "icon": "📖",
+     "words": ["lexikalisch", "bilingual aufwachsen", "die Alltagssprache", "die Wissenschaftssprache", "die Sprachpolitik", "mehrsprachig", "die Interferenz", "der Wortschatz", "nichtssagend", "verwunderlich", "ratsam", "die Gleichberechtigung"]
+    },
+    {
+     "title": {
+      "en": "Dying languages 1",
+      "de": "Sprachensterben 1"
+     },
+     "icon": "🦤",
+     "words": ["der Muttersprachler", "das Sprachensterben", "die Menschheit", "lebendig", "vererben", "verdrängen", "übersetzbar", "der Einzelfall", "erfolgen"]
+    },
+    {
+     "title": {
+      "en": "Dying languages 2",
+      "de": "Sprachensterben 2"
+     },
+     "icon": "🦤",
+     "words": ["der Organismus", "wiedererkennen", "überwiegend", "der Vormarsch", "die Übertragung", "die Verbreitung", "der Lebensraum", "die Bedeutungsnuance"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Ja, doch, eben, wohl: modal particles",
+      "de": "Modalpartikeln"
+     },
+     "sections": ["19:1"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV310"],
+   "stories": [],
+   "reading": ["R_B2_003"],
+   "heard": ["B2_R36"],
+   "writing": ["W205"],
+   "speaking": null,
+   "verbs": ["voraussetzen", "überfordern", "ausgleichen", "vererben", "verdrängen", "abschaffen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "How languages change",
+    "de": "Sprachwandel"
+   },
+   "icon": "🔤",
+   "words": [
+    {
+     "title": {
+      "en": "Varieties of German 1",
+      "de": "Varietäten des Deutschen 1"
+     },
+     "icon": "🌀",
+     "words": ["der Sprachwandel", "der Soziolekt", "der Idiolekt", "die Standardsprache", "der Anglizismus", "der Neologismus", "das Lehnwort", "die Entlehnung", "der Euphemismus", "die Tabuisierung"]
+    },
+    {
+     "title": {
+      "en": "Varieties of German 2",
+      "de": "Varietäten des Deutschen 2"
+     },
+     "icon": "🌀",
+     "words": ["die Umgangssprache", "die Jugendsprache", "die Fachsprache", "das Sprachregister", "die Pragmatik", "die Semantik", "die Syntax", "die Phonologie", "die Morphologie"]
+    },
+    {
+     "title": {
+      "en": "How we learn languages 1",
+      "de": "Wie wir Sprachen lernen 1"
+     },
+     "icon": "🧠",
+     "words": ["der Spracherwerb", "die Erstsprache", "die Fremdsprachendidaktik", "das implizite Lernen", "das explizite Lernen", "die Transferstrategie", "die kognitive Belastung", "die Sprachbewusstheit", "das Arbeitsgedächtnis"]
+    },
+    {
+     "title": {
+      "en": "How we learn languages 2",
+      "de": "Wie wir Sprachen lernen 2"
+     },
+     "icon": "🧠",
+     "words": ["der Transfer", "die Lernstrategie", "das Sprachbad", "die kommunikative Kompetenz", "die interlinguistik", "der Sprachkontakt", "der Code-Switching", "die Fossilisierung"]
+    },
+    {
+     "title": {
+      "en": "Language learning methods",
+      "de": "Methoden zum Sprachenlernen"
+     },
+     "icon": "🧰",
+     "words": ["die Sprachkompetenz", "die Lerntechnik", "der Referenzrahmen", "die Immersion", "das Sprachlabor", "das Leseverstehen", "das Hörverstehen", "die Sprachbarriere", "mehrsprachig aufwachsen", "der Sprachaustausch", "das Sprachzertifikat"]
+    },
+    {
+     "title": {
+      "en": "Language and power 1",
+      "de": "Sprache und Macht 1"
+     },
+     "icon": "📢",
+     "words": ["die Machtsprache", "die politische Sprache", "die Propaganda", "die Sprachmanipulation", "der Framing-Effekt", "die Rhetorik", "das Narrativ", "die Gegendarstellung", "der Spin", "die Sprachregelung"]
+    },
+    {
+     "title": {
+      "en": "Language and power 2",
+      "de": "Sprache und Macht 2"
+     },
+     "icon": "📢",
+     "words": ["das Codewort", "die Zensur", "die Selbstzensur", "das Sprachbild", "der Diskurs", "die Diskursanalyse", "die Sprachnorm", "der Sprachpurismus", "die Kommunikationsstrategie"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Despite, within, because of: the genitive again",
+      "de": "Präpositionen mit Genitiv: Wiederholung"
+     },
+     "sections": ["7.4"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV311"],
+   "stories": [],
+   "reading": ["B2_R13"],
+   "heard": ["B2_R22"],
+   "writing": [],
+   "speaking": "SPK_B2_6",
+   "verbs": ["übertragen", "aussprechen", "übersetzen", "bezeichnen", "verbreiten", "beeinflussen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "School and learning",
+    "de": "Schule und Lernen"
+   },
+   "icon": "🎒",
+   "words": [
+    {
+     "title": {
+      "en": "Learning strategies 1",
+      "de": "Lernstrategien 1"
+     },
+     "icon": "🗂️",
+     "words": ["die Eselsbrücke", "das Spaced Repetition", "die Karteikarte", "das Mindmap", "die Loci-Methode", "das aktive Lernen", "das Chunking", "die Elaboration", "die Selbstkontrolle", "das Retrieval Practice"]
+    },
+    {
+     "title": {
+      "en": "Learning strategies 2",
+      "de": "Lernstrategien 2"
+     },
+     "icon": "🗂️",
+     "words": ["die Schlafkonsolidierung", "das Vorwissen aktivieren", "die Lernblockade", "die Konzentrationstechnik", "das Multitasking", "die Lernumgebung", "das selbstregulierte Lernen", "die Metakognition", "der Lernstil"]
+    },
+    {
+     "title": {
+      "en": "The school system",
+      "de": "Das Schulsystem"
+     },
+     "icon": "🏫",
+     "words": ["die Pädagogik", "die Lehrmethode", "die Schulpflicht", "der Bildungsabschluss", "die Hochschulzulassung", "die Klausur", "die Bildungsreform", "die Alphabetisierung", "der Bildungserfolg", "das Bachelor-Studium", "der Schultag"]
+    },
+    {
+     "title": {
+      "en": "Teaching and learning 1",
+      "de": "Lehren und Lernen 1"
+     },
+     "icon": "👩‍🏫",
+     "words": ["die Differenzierung", "die Kompetenzorientierung", "das projektbasierte Lernen", "die Lernkompetenz", "die Feedback-Kultur", "die Lehrerausbildung", "das Klassenklima", "die Freiarbeit", "die Nachmittagsbetreuung"]
+    },
+    {
+     "title": {
+      "en": "Teaching and learning 2",
+      "de": "Lehren und Lernen 2"
+     },
+     "icon": "👩‍🏫",
+     "words": ["die Ganztagsschule", "der Elternabend", "die Schulordnung", "die Klassenfahrt", "der Lehrplan", "die Benotung", "die Schulleistung", "die Lernmotivation", "die soziale Kompetenz"]
+    },
+    {
+     "title": {
+      "en": "Learning online 1",
+      "de": "Digital lernen 1"
+     },
+     "icon": "🖥️",
+     "words": ["die Lernplattform", "das Blended Learning", "der Flipped Classroom", "die Gamification", "die adaptive Lernumgebung", "der Algorithmus im Bildungsbereich", "der digitale Lernassistent", "die Medienpädagogik", "die Computerkenntnisse", "das digitale Lernmaterial"]
+    },
+    {
+     "title": {
+      "en": "Learning online 2",
+      "de": "Digital lernen 2"
+     },
+     "icon": "🖥️",
+     "words": ["die Online-Lerngemeinschaft", "die Selbstlernkompetenz", "die Tablet-Nutzung im Unterricht", "die Schulcloud", "der digitale Nachholbedarf", "die Barrierefreiheit im E-Learning", "das MOOC", "die digitale Lernkompetenz", "das Lernmanagement-System"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "So that, by doing: purpose and result",
+      "de": "Finale, konsekutive und modale Sätze"
+     },
+     "sections": ["17:1"],
+     "order": ["Finalsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV312"],
+   "stories": [],
+   "reading": ["B2_R27", "B2_R06"],
+   "heard": ["B2_R37"],
+   "writing": ["W206"],
+   "speaking": null,
+   "verbs": ["zuordnen", "korrigieren", "durchfallen", "beurteilen", "unterrichten", "sich konzentrieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Science and research",
+    "de": "Wissenschaft und Forschung"
+   },
+   "icon": "🔬",
+   "words": [
+    {
+     "title": {
+      "en": "Science and education 1",
+      "de": "Wissenschaft und Bildung 1"
+     },
+     "icon": "🧪",
+     "words": ["die Naturwissenschaft", "naturwissenschaftlich", "experimentieren", "die Forschungseinrichtung", "die Ingenieurwissenschaft", "die Nachwuchskraft", "heranführen", "konzipieren", "qualifizieren", "überlebenswichtig"]
+    },
+    {
+     "title": {
+      "en": "Science and education 2",
+      "de": "Wissenschaft und Bildung 2"
+     },
+     "icon": "🧪",
+     "words": ["außergewöhnlich", "die Initiative", "sanft", "schrumpfen", "analytisch", "verschärfen", "die Initiative ergreifen", "zurückfallen", "die Nachwuchskraft fördern"]
+    },
+    {
+     "title": {
+      "en": "Universities 1",
+      "de": "Hochschulen 1"
+     },
+     "icon": "🎓",
+     "words": ["die Hochschulreform", "die Bologna-Reform", "die Bildungsgerechtigkeit", "das duale Studium", "die Lehrerbildung", "die Digitalisierung im Bildungswesen", "die Studiengebühren"]
+    },
+    {
+     "title": {
+      "en": "Universities 2",
+      "de": "Hochschulen 2"
+     },
+     "icon": "🎓",
+     "words": ["die Akademisierung", "die Bildungsstandards", "die Inklusion im Bildungssystem", "die frühkindliche Bildung", "die Wissenschaftsfreiheit", "die Doktorarbeit", "die Habilitation"]
+    },
+    {
+     "title": {
+      "en": "Research methods 1",
+      "de": "Forschungsmethoden 1"
+     },
+     "icon": "📊",
+     "words": ["empirisch", "die Methodik", "das Labor", "reproduzierbar", "signifikant", "widerlegen", "die Grundlagenforschung", "die angewandte Forschung", "zitieren"]
+    },
+    {
+     "title": {
+      "en": "Research methods 2",
+      "de": "Forschungsmethoden 2"
+     },
+     "icon": "📊",
+     "words": ["die Forschungsethik", "die Drittmittel", "die Open-Access-Publikation", "die Reproduzierbarkeit", "die Innovationskraft", "die interdisziplinäre Forschung", "die wissenschaftliche Unabhängigkeit", "die Patentierung", "die Citizen Science"]
+    },
+    {
+     "title": {
+      "en": "Science and society 1",
+      "de": "Wissenschaft und Gesellschaft 1"
+     },
+     "icon": "🌍",
+     "words": ["die Wissenschaftskommunikation", "die Peer-Review", "die Replikationskrise", "der Wissenstransfer", "die Ethikkommission", "die Pseudowissenschaft", "die Langzeitstudie"]
+    },
+    {
+     "title": {
+      "en": "Science and society 2",
+      "de": "Wissenschaft und Gesellschaft 2"
+     },
+     "icon": "🌍",
+     "words": ["die Metaanalyse", "die angewandte Wissenschaft", "das Forschungsdesiderat", "die wissenschaftliche Integrität", "das Plagiat", "die Forschungsförderung", "das Forschungsprojekt"]
+    },
+    {
+     "title": {
+      "en": "Research ethics",
+      "de": "Forschungsethik"
+     },
+     "icon": "🧭",
+     "words": ["die Gentechnik", "die Klimaforschung", "die Tierversuche", "die wissenschaftliche Redlichkeit", "die Genmanipulation", "die evidenzbasierte Medizin", "die wissenschaftliche Publikation", "die Künstliche Intelligenz in der Medizin", "die Verantwortung der Wissenschaft", "die Reproduktionsmedizin", "die wissenschaftliche Ethik"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "After the arrival: nominal style",
+      "de": "Nominalstil"
+     },
+     "sections": ["19:2"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Texte zusammenfassen & referieren"],
+   "dialogues": ["CONV313"],
+   "stories": [],
+   "reading": ["B2_R21"],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_7",
+   "verbs": ["konzipieren", "heranführen", "qualifizieren", "schrumpfen", "verschärfen", "widerlegen", "zitieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Media and the internet",
+    "de": "Medien und Internet"
+   },
+   "icon": "📰",
+   "words": [
+    {
+     "title": {
+      "en": "Journalism",
+      "de": "Journalismus"
+     },
+     "icon": "🎤",
+     "words": ["die Pressekonferenz", "die Berichterstattung", "der Pressesprecher", "recherchieren", "das Radiofeature", "der Feuilleton", "die Informationsfreiheit", "der Leitartikel", "der Sachtext", "die Medienkompetenz", "die Nachrichtenredaktion"]
+    },
+    {
+     "title": {
+      "en": "Using media",
+      "de": "Medienkonsum"
+     },
+     "icon": "📺",
+     "words": ["das Streaming", "die Medienkritik", "die Echokammer", "die Filterblase", "der Clickbait", "die Hassrede", "die Desinformation", "die Nutzungsdauer", "die Reichweite", "das Urheberrecht", "interaktiv", "die Aufmerksamkeitsökonomie"]
+    },
+    {
+     "title": {
+      "en": "Social media 1",
+      "de": "Soziale Medien 1"
+     },
+     "icon": "#️⃣",
+     "words": ["der Hashtag", "viral", "der Troll", "die digitale Identität", "der Datenmissbrauch", "das Nutzerkonto", "der digitale Fußabdruck", "anonym", "die Netiquette", "der Content Creator", "die Influencer-Marketing"]
+    },
+    {
+     "title": {
+      "en": "Social media 2",
+      "de": "Soziale Medien 2"
+     },
+     "icon": "#️⃣",
+     "words": ["der Feed", "die Story", "die digitale Ethik", "der Faktenchecker", "das Doomscrolling", "das Digital Detox", "die Onlinepräsenz", "die Markenidentität", "die Content-Strategie", "die Deepfake-Technologie", "die Social-Media-Sucht"]
+    },
+    {
+     "title": {
+      "en": "Online safety 1",
+      "de": "Sicher im Netz 1"
+     },
+     "icon": "🔐",
+     "words": ["die Verschlüsselung", "die Suchmaschine", "der Browser", "das Onlinebanking", "der Kreditkartenbetrug", "die Lieferzeit", "die Reklamation", "widerrufen"]
+    },
+    {
+     "title": {
+      "en": "Online safety 2",
+      "de": "Sicher im Netz 2"
+     },
+     "icon": "🔐",
+     "words": ["der Kaufvertrag", "ausverkauft", "die Firewall", "das Virenschutzprogramm", "der Doppelklick", "der Rechnungsbetrag", "verantworten"]
+    },
+    {
+     "title": {
+      "en": "Addiction and digital life 1",
+      "de": "Sucht und digitales Leben 1"
+     },
+     "icon": "🎮",
+     "words": ["die Suchtkrankheit", "die Onlinesucht", "die Parallelwelt", "in Betracht kommen", "enorm", "unter Druck stehen", "ableiten", "jemanden in Aufregung versetzen", "ergreifen"]
+    },
+    {
+     "title": {
+      "en": "Addiction and digital life 2",
+      "de": "Sucht und digitales Leben 2"
+     },
+     "icon": "🎮",
+     "words": ["in Mode kommen", "pauschalisieren", "verallgemeinern", "das Klischee", "etwas in Frage stellen", "prinzipiell", "abweichen", "bemerkenswert"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The minister said …: reported speech in the news",
+      "de": "Indirekte Rede in den Nachrichten"
+     },
+     "sections": ["20:0"],
+     "order": ["dass-Satz", "ob-Satz"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV314"],
+   "stories": [],
+   "reading": ["B2_R42"],
+   "heard": ["B2_R11"],
+   "writing": ["W207"],
+   "speaking": null,
+   "verbs": ["ableiten", "abweichen", "ergreifen", "verantworten", "veröffentlichen", "widerrufen", "publizieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Money and consumption",
+    "de": "Geld und Konsum"
+   },
+   "icon": "🛒",
+   "words": [
+    {
+     "title": {
+      "en": "Advertising and consumers 1",
+      "de": "Werbung und Verbraucher 1"
+     },
+     "icon": "📣",
+     "words": ["der Konsumismus", "die Wegwerfgesellschaft", "der Verbraucherschutz", "die Produkthaftung", "das Rückgaberecht", "das Kleingedruckte", "die Verbraucherzentrale", "die Marketingstrategie", "die Werbebotschaft", "der Kaufdruck"]
+    },
+    {
+     "title": {
+      "en": "Advertising and consumers 2",
+      "de": "Werbung und Verbraucher 2"
+     },
+     "icon": "📣",
+     "words": ["der Impulskauf", "die Preistransparenz", "die Kundenzufriedenheit", "die Produktpiraterie", "das Qualitätsmerkmal", "die Zertifizierung", "die Nachhaltigkeit im Konsum", "der ethische Konsum", "die Sparsamkeit"]
+    },
+    {
+     "title": {
+      "en": "Companies 1",
+      "de": "Unternehmen 1"
+     },
+     "icon": "🏭",
+     "words": ["hierzulande", "importieren", "die Manufaktur", "zutrauen", "hofieren", "der Gerechtigkeitssinn", "verzweifelt"]
+    },
+    {
+     "title": {
+      "en": "Companies 2",
+      "de": "Unternehmen 2"
+     },
+     "icon": "🏭",
+     "words": ["respektvoll", "gefragt sein", "das Lob", "avancieren", "der Langzeitarbeitslose", "überschüssig", "verderblich"]
+    },
+    {
+     "title": {
+      "en": "Money and finance",
+      "de": "Geld und Finanzen"
+     },
+     "icon": "🏦",
+     "words": ["die Deflation", "der Leitzins", "die Zentralbank", "das Haushaltsdefizit", "die Staatsschulden", "die Steuererhöhung", "das Tarifgehalt", "die Insolvenz", "die Fusion", "das Kapital", "die Aktie", "das Investment"]
+    },
+    {
+     "title": {
+      "en": "Investing 1",
+      "de": "Geldanlage 1"
+     },
+     "icon": "📈",
+     "words": ["der Aktienmarkt", "die Anleihe", "der Fonds", "das Portfolio", "die Rendite", "das Risikomanagement", "die Spekulation", "der Crash", "die Finanzkrise", "die Regulierungsbehörde"]
+    },
+    {
+     "title": {
+      "en": "Investing 2",
+      "de": "Geldanlage 2"
+     },
+     "icon": "📈",
+     "words": ["der Zentralbankzins", "der Hedgefonds", "die Kapitalanlage", "der Immobilienmarkt", "die Kryptowährung", "das Fintech", "der Vermögensaufbau", "die Inflationsrate", "die Zinspolitik"]
+    },
+    {
+     "title": {
+      "en": "Advanced verbs 1 1",
+      "de": "Verben für Fortgeschrittene 1 1"
+     },
+     "icon": "✍️",
+     "words": ["anknüpfen", "basieren", "bündeln", "eingehen", "sich einprägen", "grübeln", "hemmen", "initiieren"]
+    },
+    {
+     "title": {
+      "en": "Advanced verbs 1 2",
+      "de": "Verben für Fortgeschrittene 1 2"
+     },
+     "icon": "✍️",
+     "words": ["sicherstellen", "übereinstimmen", "vereinen", "verlagern", "widmen", "vielfältig", "verstärken"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "If I had known …: Konjunktiv II of the past",
+      "de": "Konjunktiv II der Vergangenheit"
+     },
+     "sections": ["15:2"],
+     "order": ["Konjunktiv II"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV315"],
+   "stories": [],
+   "reading": ["B2_R28", "B2_R08"],
+   "heard": ["B2_R48"],
+   "writing": [],
+   "speaking": "SPK_B2_8",
+   "verbs": ["zutrauen", "anknüpfen", "eingehen", "grübeln", "vereinen", "verlagern", "verstärken", "widmen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "The economy",
+    "de": "Die Wirtschaft"
+   },
+   "icon": "💹",
+   "words": [
+    {
+     "title": {
+      "en": "Economic policy",
+      "de": "Wirtschaftspolitik"
+     },
+     "icon": "🏛️",
+     "words": ["die Fiskalpolitik", "die Geldpolitik", "das Wachstum", "die Deregulierung", "die Regulierung", "das Wirtschaftswunder", "die Staatsverschuldung", "die Wirtschaftspolitik", "die Standortpolitik", "das Wirtschaftswachstum", "der Binnenmarkt", "die Exportwirtschaft"]
+    },
+    {
+     "title": {
+      "en": "World trade 1",
+      "de": "Welthandel 1"
+     },
+     "icon": "🚢",
+     "words": ["die Exportstrategie", "die Importabhängigkeit", "der Außenhandel", "die Handelsbilanz", "das Handelsdefizit", "der Handelsüberschuss", "das bilaterale Abkommen", "das multilaterale Abkommen"]
+    },
+    {
+     "title": {
+      "en": "World trade 2",
+      "de": "Welthandel 2"
+     },
+     "icon": "🚢",
+     "words": ["die Währungsabwertung", "die Wirtschaftszone", "das Joint Venture", "die Direktinvestition", "die Wertschöpfung", "das Monopol", "das Oligopol", "die Marktmacht"]
+    },
+    {
+     "title": {
+      "en": "Globalisation 1",
+      "de": "Globalisierung 1"
+     },
+     "icon": "🌐",
+     "words": ["die Freihandelszone", "das Handelsabkommen", "der Wechselkurs", "die Auslandsinvestition", "die Bilanz", "die Konjunktur", "der Aufschwung", "die Wettbewerbsfähigkeit"]
+    },
+    {
+     "title": {
+      "en": "Globalisation 2",
+      "de": "Globalisierung 2"
+     },
+     "icon": "🌐",
+     "words": ["der Wohlstand", "das Schwellenland", "die Rohstoffe", "die Maßnahme", "die Wirtschaftskrise", "die Deindustrialisierung", "die Exportorientierung", "die Schattenwirtschaft"]
+    },
+    {
+     "title": {
+      "en": "Start-ups 1",
+      "de": "Start-ups 1"
+     },
+     "icon": "🚀",
+     "words": ["das Unternehmertum", "die Gründungsphase", "das Geschäftsmodell entwickeln", "der Pitch", "die Seed-Finanzierung", "das Wagniskapital", "der Business Angel", "das Minimum Viable Product", "die Iteration"]
+    },
+    {
+     "title": {
+      "en": "Start-ups 2",
+      "de": "Start-ups 2"
+     },
+     "icon": "🚀",
+     "words": ["das Pivot", "der Marktanteil", "die Konkurrenzanalyse", "das Alleinstellungsmerkmal", "die Nischenstrategie", "das Ökosystem für Gründer", "der Inkubator", "der Accelerator", "die Gründermentalität"]
+    },
+    {
+     "title": {
+      "en": "Taxes 1",
+      "de": "Steuern 1"
+     },
+     "icon": "🧾",
+     "words": ["das Steuersystem", "die Einkommensteuer", "die Körperschaftsteuer", "die Erbschaftsteuer", "die Vermögensteuer", "die Steuerreform", "die Steuerlast", "die Steueroase"]
+    },
+    {
+     "title": {
+      "en": "Taxes 2",
+      "de": "Steuern 2"
+     },
+     "icon": "🧾",
+     "words": ["die Steuervermeidung", "die Steuererklärung", "der Steuerfreibetrag", "der Staatshaushalt", "die öffentliche Investition", "der Bürokratieabbau", "die Ausgabenpolitik", "die Effizienz des Staates"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The rising prices: participles as adjectives",
+      "de": "Partizip I und II als Adjektive"
+     },
+     "sections": ["18:0"],
+     "order": ["Partizipialkonstruktionen"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV316"],
+   "stories": [],
+   "reading": ["B2_R43"],
+   "heard": [],
+   "writing": ["W208"],
+   "speaking": null,
+   "verbs": ["exportieren", "initiieren", "finanzieren", "verdoppeln", "sinken", "zunehmen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Art and culture",
+    "de": "Kunst und Kultur"
+   },
+   "icon": "🎨",
+   "words": [
+    {
+     "title": {
+      "en": "World heritage 1",
+      "de": "Welterbe 1"
+     },
+     "icon": "🏺",
+     "words": ["das Weltkulturerbe", "das Kulturdenkmal", "das Welterbe", "schützenswert", "imposant", "prominent", "reformieren", "expressionistisch", "der Kunstraub"]
+    },
+    {
+     "title": {
+      "en": "World heritage 2",
+      "de": "Welterbe 2"
+     },
+     "icon": "🏺",
+     "words": ["gestehen", "erpressen", "das Lösegeld", "verdächtigen", "der Verdächtige", "andeuten", "erwähnen", "vermitteln", "aufsehenerregend"]
+    },
+    {
+     "title": {
+      "en": "Creativity",
+      "de": "Kreativität"
+     },
+     "icon": "🖌️",
+     "words": ["die Kreativität", "das Motiv", "die Avantgarde", "abstrakt", "expressiv", "das Selbstporträt", "die Vernissage", "der Kunstmarkt", "töpfern", "die Kunstausstellung"]
+    },
+    {
+     "title": {
+      "en": "Art movements 1",
+      "de": "Kunstepochen 1"
+     },
+     "icon": "🖼️",
+     "words": ["die Renaissance", "die Klassik", "der Realismus", "der Impressionismus", "der Surrealismus", "die abstrakte Kunst", "die Moderne"]
+    },
+    {
+     "title": {
+      "en": "Art movements 2",
+      "de": "Kunstepochen 2"
+     },
+     "icon": "🖼️",
+     "words": ["die Postmoderne", "das Gesamtkunstwerk", "der Kunststil", "das Kunstmanifest", "die Bildsprache", "die zeitgenössische Kunst", "die Kunstkritik"]
+    },
+    {
+     "title": {
+      "en": "Culture and support",
+      "de": "Kultur und Förderung"
+     },
+     "icon": "🎭",
+     "words": ["die kulturelle Identität", "die kulturelle Aneignung", "die Förderung der Künste", "die Filmförderung", "die Digitalisierung von Kulturgütern", "die Meinungsmache", "der Qualitätsjournalismus", "die Streaming-Plattform", "die kulturelle Vielfalt"]
+    },
+    {
+     "title": {
+      "en": "German culture 1",
+      "de": "Deutsche Kultur 1"
+     },
+     "icon": "🇩🇪",
+     "words": ["die Aufklärung", "die Romantik", "der Expressionismus", "das Bauhaus", "die Kabarettkultur", "die Bierkultur", "die Soziale Marktwirtschaft"]
+    },
+    {
+     "title": {
+      "en": "German culture 2",
+      "de": "Deutsche Kultur 2"
+     },
+     "icon": "🇩🇪",
+     "words": ["die Deutsche Einheit", "die Vergangenheitsbewältigung", "der Kulturraum", "das Goethe-Institut", "die Volksschule", "die Dichter und Denker", "das Kulturgut"]
+    },
+    {
+     "title": {
+      "en": "Advanced verbs 2 1",
+      "de": "Verben für Fortgeschrittene 2 1"
+     },
+     "icon": "✍️",
+     "words": ["nicken", "wischen", "kauen", "kneifen", "sich weiten", "sich hinsetzen", "stöhnen", "grinsen"]
+    },
+    {
+     "title": {
+      "en": "Advanced verbs 2 2",
+      "de": "Verben für Fortgeschrittene 2 2"
+     },
+     "icon": "✍️",
+     "words": ["bedecken", "starren", "schaukeln", "fegen", "zappeln", "wiederkommen", "jubeln"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Before, while, until, as long as: time clauses",
+      "de": "Temporale Nebensätze"
+     },
+     "sections": ["17:3"],
+     "order": ["Temporalsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV317"],
+   "stories": [],
+   "reading": ["B2_R40"],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_9",
+   "verbs": ["andeuten", "erwähnen", "erpressen", "vermitteln", "töpfern", "bedecken", "reformieren", "jubeln"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Stage, music and books",
+    "de": "Bühne, Musik und Bücher"
+   },
+   "icon": "🎬",
+   "words": [
+    {
+     "title": {
+      "en": "Theatre and film 1",
+      "de": "Theater und Film 1"
+     },
+     "icon": "🎟️",
+     "words": ["die Aufführung", "der Regisseur", "die Hauptrolle", "die Nebenrolle", "das Drehbuch", "die Inszenierung", "das Bühnenbild", "Regie führen", "der Filmpreis"]
+    },
+    {
+     "title": {
+      "en": "Theatre and film 2",
+      "de": "Theater und Film 2"
+     },
+     "icon": "🎟️",
+     "words": ["der Kinofilm", "die Dokumentation", "die Premiere", "die Rezension", "authentisch", "fesselnd", "der Soundtrack", "die Filmkritik", "der Tänzer"]
+    },
+    {
+     "title": {
+      "en": "Music 1",
+      "de": "Musik 1"
+     },
+     "icon": "🎼",
+     "words": ["die Komposition", "der Komponist", "der Dirigent", "die Probe", "der Rhythmus", "die Melodie", "die Harmonie", "improvisieren"]
+    },
+    {
+     "title": {
+      "en": "Music 2",
+      "de": "Musik 2"
+     },
+     "icon": "🎼",
+     "words": ["das Genre", "die Plattenindustrie", "das Album", "der Hit", "die Tournee", "das Musikfestival", "die Livemusik", "musikalisch begabt"]
+    },
+    {
+     "title": {
+      "en": "Books and films 1",
+      "de": "Lektüre und Film 1"
+     },
+     "icon": "📽️",
+     "words": ["die Lektüre", "klischeehaft", "die Melancholie", "philosophisch", "gelungen", "skeptisch", "die Skepsis", "die Resignation", "die Mischung", "wundervoll"]
+    },
+    {
+     "title": {
+      "en": "Books and films 2",
+      "de": "Lektüre und Film 2"
+     },
+     "icon": "📽️",
+     "words": ["fraglich", "unglaubwürdig", "vorausgehen", "angelehnt", "die Empfindung", "die Buchbesprechung", "der Unterhaltungswert", "charakteristisch", "die Nachhaltigkeit"]
+    },
+    {
+     "title": {
+      "en": "Types of literature 1",
+      "de": "Literarische Gattungen 1"
+     },
+     "icon": "📚",
+     "words": ["die Lyrik", "das Drama", "die Erzählperspektive", "der Protagonist", "der Antagonist", "der Erzähler", "der Handlungsstrang", "der Höhepunkt"]
+    },
+    {
+     "title": {
+      "en": "Types of literature 2",
+      "de": "Literarische Gattungen 2"
+     },
+     "icon": "📚",
+     "words": ["die Metapher", "der Kontext", "interpretieren", "die Biografie", "zeitgenössisch", "die Satire", "die Ironie", "der Einband"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The author whose book …: dessen and deren",
+      "de": "Relativsätze mit dessen und deren: Wiederholung"
+     },
+     "sections": ["13.5"],
+     "order": ["Relativsatz"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV318"],
+   "stories": [],
+   "reading": [],
+   "heard": ["B2_R26"],
+   "writing": ["W209"],
+   "speaking": null,
+   "verbs": ["aufführen", "auftreten", "darstellen", "beschreiben", "kritisieren", "übertreiben"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Cities and housing",
+    "de": "Stadt und Wohnen"
+   },
+   "icon": "🏙️",
+   "words": [
+    {
+     "title": {
+      "en": "Housing",
+      "de": "Wohnen"
+     },
+     "icon": "🏘️",
+     "words": ["der Wohnungsmangel", "die Mietpreise", "das Gewerbegebiet", "die Barrierefreiheit", "das Generationenwohnprojekt", "die Eigentumswohnung", "sanieren", "der Baulärm", "das Stadtbild", "die Aufwertung", "nachhaltig bauen", "das Mietshaus"]
+    },
+    {
+     "title": {
+      "en": "City life",
+      "de": "Stadtleben"
+     },
+     "icon": "🎪",
+     "words": ["die Großstadt", "das Straßenfest", "der öffentliche Raum", "die Subkultur", "die Kreativwirtschaft", "das Coworking Space", "das Kulturzentrum", "der Marktplatz", "die Stadtbibliothek", "das Freizeitangebot", "die Veranstaltungshalle", "das Grünflächenprogramm", "die Verkehrsberuhigung"]
+    },
+    {
+     "title": {
+      "en": "Planning the city 1",
+      "de": "Stadtentwicklung 1"
+     },
+     "icon": "🗺️",
+     "words": ["die Stadtentwicklung", "die Raumplanung", "die Bodennutzung", "der Flächenverbrauch", "die Verdichtung", "die Zersiedelung", "das Quartier", "der Stadtumbau", "die Smart City", "die Infrastrukturplanung"]
+    },
+    {
+     "title": {
+      "en": "Planning the city 2",
+      "de": "Stadtentwicklung 2"
+     },
+     "icon": "🗺️",
+     "words": ["der Nahverkehrsausbau", "die Luftverschmutzung", "die Stadtbegrünung", "das Stadtgrün", "die Sanierungsmaßnahme", "die Stadtkultur", "die Elektroautoförderung", "die nachhaltige Mobilität", "der autonome Verkehr"]
+    },
+    {
+     "title": {
+      "en": "Architecture 1",
+      "de": "Architektur 1"
+     },
+     "icon": "🏰",
+     "words": ["das Baudenkmal", "die Restaurierung", "der Grundriss", "der Baustil", "das Mittelalter", "die Gotik", "der Barock"]
+    },
+    {
+     "title": {
+      "en": "Architecture 2",
+      "de": "Architektur 2"
+     },
+     "icon": "🏰",
+     "words": ["die Denkmalpflege", "rekonstruieren", "der Stadtplaner", "die Sanierung", "der Abriss", "das Ensemble", "der Entwurf"]
+    },
+    {
+     "title": {
+      "en": "Design 1",
+      "de": "Design 1"
+     },
+     "icon": "🛋️",
+     "words": ["das Industriedesign", "das Grafikdesign", "das Modedesign", "die Ergonomie", "die Baukultur", "die Raumgestaltung", "das nachhaltige Bauen", "die Ingenieurskunst", "die Stadtmöblierung"]
+    },
+    {
+     "title": {
+      "en": "Design 2",
+      "de": "Design 2"
+     },
+     "icon": "🛋️",
+     "words": ["der Klimabau", "der Denkmalschutz", "die Restauration", "die Raumakustik", "die Lichtplanung", "der Wohnraum", "die Altbausanierung", "das Neubauprojekt"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Depend on, worry about: verbs with prepositions",
+      "de": "Verben mit Präpositionen: Wiederholung"
+     },
+     "sections": ["5.13", "9.2"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": ["Probleme beschreiben & Lösungen vorschlagen"],
+   "dialogues": ["CONV319"],
+   "stories": [],
+   "reading": ["R_B2_004", "B2_R09"],
+   "heard": ["B2_R29"],
+   "writing": [],
+   "speaking": "SPK_B2_10",
+   "verbs": ["einziehen", "renovieren", "einrichten", "umgeben", "blockieren", "heizen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Nature and animals",
+    "de": "Natur und Tiere"
+   },
+   "icon": "🦉",
+   "words": [
+    {
+     "title": {
+      "en": "Wildlife 1",
+      "de": "Tierwelt 1"
+     },
+     "icon": "🐾",
+     "words": ["die Artenvielfalt", "das Raubtier", "die Tierart", "der Naturpark", "das Schutzgebiet", "die Wildnis", "das Waldsterben", "die Bodenerosion", "die Wasserverschmutzung", "die Luftqualität", "das Naturerlebnis", "die Forstwirtschaft"]
+    },
+    {
+     "title": {
+      "en": "Wildlife 2",
+      "de": "Tierwelt 2"
+     },
+     "icon": "🐾",
+     "words": ["die Meereserwärmung", "das Korallenriff", "der Artenschutz", "die Krabbe", "die Muschel", "die Giraffe", "das Gehege", "der Regentropfen", "die Pfote", "der Schneefall", "die Flocke"]
+    },
+    {
+     "title": {
+      "en": "Nature and science 1",
+      "de": "Natur und Wissenschaft 1"
+     },
+     "icon": "🧫",
+     "words": ["die Spezies", "überleben", "radioaktiv", "das Grundwasser", "der Planet", "zerfallen", "bedroht", "langlebig"]
+    },
+    {
+     "title": {
+      "en": "Nature and science 2",
+      "de": "Natur und Wissenschaft 2"
+     },
+     "icon": "🧫",
+     "words": ["vergehen", "zurückerobern", "vermehren", "versinken", "die Vision", "die Struktur", "intakt", "der Überrest"]
+    },
+    {
+     "title": {
+      "en": "Animal welfare 1",
+      "de": "Tierschutz 1"
+     },
+     "icon": "🐄",
+     "words": ["die Tierrechte", "der Tierversuch", "die artgerechte Haltung", "das Tierwohl", "die vegane Ernährung", "die vegetarische Ernährung", "die Wilderei", "der Handel mit bedrohten Arten"]
+    },
+    {
+     "title": {
+      "en": "Animal welfare 2",
+      "de": "Tierschutz 2"
+     },
+     "icon": "🐄",
+     "words": ["das Jagdrecht", "die Reintegration von Wildtieren", "die Zooethik", "der Pelzhandel", "das Dolphin-Schutzprogramm", "der Wildtierschmuggel", "das Tierschutzgesetz", "die Ethologin"]
+    },
+    {
+     "title": {
+      "en": "Farming 1",
+      "de": "Landwirtschaft 1"
+     },
+     "icon": "🌾",
+     "words": ["die Agrarwirtschaft", "der Ökolandbau", "die Massentierhaltung", "der Tierschutz", "die Nahrungsmittelproduktion", "das Düngemittel", "das Pestizid", "die Bewässerung", "die Saatgutvielfalt"]
+    },
+    {
+     "title": {
+      "en": "Farming 2",
+      "de": "Landwirtschaft 2"
+     },
+     "icon": "🌾",
+     "words": ["die Agrarsubvention", "die Lebensmittelsicherheit", "die Ernährungssouveränität", "das Fair Trade", "die Agrarreform", "der Kleinbauer", "die Lebensmittelindustrie", "das Regionalprodukt"]
+    },
+    {
+     "title": {
+      "en": "Forces of nature",
+      "de": "Naturgewalten"
+     },
+     "icon": "🌋",
+     "words": ["der Vulkanausbruch", "das Erdbeben", "der Tsunami", "die Meeresströmung", "der Jetstream", "die Luftmasse", "das Sonnensystem", "die Gravitation", "die Kernfusion", "die Quantenmechanik", "die Relativitätstheorie", "der Kohlenstoffkreislauf"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The injured, something new: adjectives as nouns",
+      "de": "Nominalisierte Adjektive und n-Deklination: Wiederholung"
+     },
+     "sections": ["4.6", "1.5"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV320"],
+   "stories": [],
+   "reading": ["B2_R25", "B2_R46", "B2_R44"],
+   "heard": ["B2_R41"],
+   "writing": ["W210"],
+   "speaking": null,
+   "verbs": ["überleben", "vermehren", "versinken", "zerfallen", "aussterben", "fressen", "schützen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Climate and environment",
+    "de": "Klima und Umwelt"
+   },
+   "icon": "🌡️",
+   "words": [
+    {
+     "title": {
+      "en": "Climate change",
+      "de": "Klimawandel"
+     },
+     "icon": "🔥",
+     "words": ["die Klimaerwärmung", "die CO2-Emissionen", "die Klimaneutralität", "erneuerbare Energien", "die Energiewende", "die Entwaldung", "der Meeresspiegel", "die Hitzewelle", "das Extremwetter", "der Klimaflüchtling", "der Klimavertrag", "die Klimakonferenz", "die Fossilenergie"]
+    },
+    {
+     "title": {
+      "en": "Energy",
+      "de": "Energie"
+     },
+     "icon": "⚛️",
+     "words": ["das Atomkraftwerk", "die Atomenergie", "der Damm", "das Plutonium", "die Erderwärmung", "die Plastiktüte", "das Artensterben", "die Emissionen", "die Sonnenenergie", "der Ressourcenverbrauch", "die Klimazone", "wegwerfen"]
+    },
+    {
+     "title": {
+      "en": "Sustainability 1",
+      "de": "Nachhaltigkeit 1"
+     },
+     "icon": "♻️",
+     "words": ["die Klimakrise", "der CO2-Ausstoß", "das Recycling", "die Ressourcenknappheit", "die Nachhaltigkeitsstrategie", "die Plastikverschmutzung", "die grüne Technologie", "die Ressourcenschonung"]
+    },
+    {
+     "title": {
+      "en": "Sustainability 2",
+      "de": "Nachhaltigkeit 2"
+     },
+     "icon": "♻️",
+     "words": ["die Emissionsminderung", "die Nachhaltigkeitsziele", "die Umweltverträglichkeitsprüfung", "die CO2-Bepreisung", "die Renaturierung von Flächen", "die grüne Transformation", "die Klimaklage"]
+    },
+    {
+     "title": {
+      "en": "Environmental law 1",
+      "de": "Umweltrecht 1"
+     },
+     "icon": "📜",
+     "words": ["das Umweltrecht", "das Klimaschutzgesetz", "der Emissionshandel", "das Verursacherprinzip", "die Umweltverträglichkeit", "das Kreislaufwirtschaftsgesetz", "die Biodiversitätsstrategie", "das Naturschutzgebiet", "die Renaturierung"]
+    },
+    {
+     "title": {
+      "en": "Environmental law 2",
+      "de": "Umweltrecht 2"
+     },
+     "icon": "📜",
+     "words": ["die CO2-Steuer", "die Energieeffizienz", "die Windkraftanlage", "der Umweltschutzverein", "das Meeresschutzgebiet", "die Rohstoffgewinnung", "die Klimagerechtigkeit", "das Greenwashing"]
+    },
+    {
+     "title": {
+      "en": "Adapting to the climate 1",
+      "de": "Anpassung an das Klima 1"
+     },
+     "icon": "🌊",
+     "words": ["die Klimaanpassung", "der Hochwasserschutz", "die Hitzeschutzmaßnahme", "die Dürreresistenz", "das Starkregenmanagement", "die Küstenverteidigung", "der Evakuierungsplan", "das Frühwarnsystem"]
+    },
+    {
+     "title": {
+      "en": "Adapting to the climate 2",
+      "de": "Anpassung an das Klima 2"
+     },
+     "icon": "🌊",
+     "words": ["die Versicherung gegen Klimaschäden", "das Schwamm-Stadt-Konzept", "die Begrünung der Städte", "die klimafreundliche Mobilität", "die Klimabildung", "das Carbon Capture", "die erneuerbare Energie ausbauen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "So … that, by …: result and means",
+      "de": "Sodass, indem, ohne dass"
+     },
+     "sections": ["17:1"],
+     "order": ["Finalsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV321"],
+   "stories": [],
+   "reading": ["B2_R14", "B2_R32"],
+   "heard": ["B2_R17"],
+   "writing": [],
+   "speaking": "SPK_B2_11",
+   "verbs": ["wegwerfen", "verbrennen", "vermeiden", "verschmutzen", "reduzieren", "entsorgen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Technology",
+    "de": "Technik"
+   },
+   "icon": "🤖",
+   "words": [
+    {
+     "title": {
+      "en": "Robots 1",
+      "de": "Roboter 1"
+     },
+     "icon": "🦾",
+     "words": ["interagieren", "die Empathie", "die Überzeugungskraft", "das Verhandlungsgeschick", "wegfallen", "die Reaktionszeit", "einleuchtend", "eigenständig", "der Defekt", "diagnostizieren"]
+    },
+    {
+     "title": {
+      "en": "Robots 2",
+      "de": "Roboter 2"
+     },
+     "icon": "🦾",
+     "words": ["optimieren", "die Körperdaten", "die Telemedizin", "rasant", "umstritten", "lindern", "hinterherhinken", "vermessen", "der Ärztemangel", "für die Kosten aufkommen"]
+    },
+    {
+     "title": {
+      "en": "Innovation 1",
+      "de": "Innovation 1"
+     },
+     "icon": "💡",
+     "words": ["die Vernetzung", "der Quantencomputer", "die Start-up-Szene", "das Patent", "disruptiv", "der Prototyp", "skalierbar", "der Einsatz"]
+    },
+    {
+     "title": {
+      "en": "Innovation 2",
+      "de": "Innovation 2"
+     },
+     "icon": "💡",
+     "words": ["die Forschung und Entwicklung", "zukunftsweisend", "verantwortungsvoll", "die digitale Transformation", "die Blockchain-Technologie", "die Nanotechnologie", "die ethische KI", "die digitale Kluft"]
+    },
+    {
+     "title": {
+      "en": "Digital industry 1",
+      "de": "Digitale Industrie 1"
+     },
+     "icon": "🏭",
+     "words": ["die Industrie 4.0", "der digitale Zwilling", "die additive Fertigung", "die Automatisierungswelle", "das Plattformmodell", "die datengesteuerte Entscheidung", "die Cloud-Technologie", "die Plattformwirtschaft", "die Disruption"]
+    },
+    {
+     "title": {
+      "en": "Digital industry 2",
+      "de": "Digitale Industrie 2"
+     },
+     "icon": "🏭",
+     "words": ["der digitale Wandel", "die Skalierbarkeit", "das digitale Ökosystem", "die Wertschöpfungskette", "die Agilität", "das Start-up-Ökosystem", "das Venture Capital", "das Unicorn-Unternehmen", "das Geschäftsmodell"]
+    },
+    {
+     "title": {
+      "en": "Technology and ethics 1",
+      "de": "Technik und Ethik 1"
+     },
+     "icon": "🧭",
+     "words": ["die Technikethik", "die algorithmische Fairness", "die Superintelligenz", "die Singularität", "der Transhumanismus", "das Biohacking", "die Maschinenethik", "das Trolley-Problem", "die digitale Überwachung", "die KI-Regulierung"]
+    },
+    {
+     "title": {
+      "en": "Technology and ethics 2",
+      "de": "Technik und Ethik 2"
+     },
+     "icon": "🧭",
+     "words": ["das Deepfake", "die Roboterrechte", "die Mensch-Maschine-Interaktion", "die digitale Spaltung", "die Datensouveränität", "die Plattformverantwortung", "das Recht auf Reparierbarkeit", "die Technologiefolgenabschätzung", "die posthumane Gesellschaft"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "It is being developed, it was developed: the passive in every tense",
+      "de": "Das Passiv in allen Zeiten: Wiederholung"
+     },
+     "sections": ["16:0", "13.8"],
+     "order": ["Passiv"]
+    }
+   ],
+   "phrases": ["Vor- und Nachteile abwägen"],
+   "dialogues": ["CONV322"],
+   "stories": [],
+   "reading": ["R_B2_002"],
+   "heard": ["B2_R16"],
+   "writing": ["W211"],
+   "speaking": null,
+   "verbs": ["diagnostizieren", "optimieren", "lindern", "vermessen", "ersetzen", "entwickeln", "aktualisieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Law and crime",
+    "de": "Recht und Kriminalität"
+   },
+   "icon": "⚖️",
+   "words": [
+    {
+     "title": {
+      "en": "Law",
+      "de": "Recht und Gesetz"
+     },
+     "icon": "📕",
+     "words": ["die Gesetzgebung", "die Verordnung", "das Strafrecht", "das Zivilrecht", "die Klage", "der Schadensersatz", "die Haftung", "rechtskräftig", "der Paragraph", "die Rechtsprechung", "die Grundrechte", "die Rechtsstaatlichkeit"]
+    },
+    {
+     "title": {
+      "en": "Criminal law",
+      "de": "Strafrecht"
+     },
+     "icon": "👩‍⚖️",
+     "words": ["die Straftat", "die Anzeige erstatten", "die Bewährung", "die Untersuchungshaft", "der Freispruch", "die Zeugenaussage", "die Staatsanwaltschaft", "die Rechtshilfe", "das Gerichtsverfahren", "Berufung einlegen", "das Gesetz verletzen", "die Rechtsordnung", "die Strafverfolgung"]
+    },
+    {
+     "title": {
+      "en": "In court",
+      "de": "Vor Gericht"
+     },
+     "icon": "🏛️",
+     "words": ["die Verfassungsbeschwerde", "die Unschuldsvermutung", "die Rechtsberatung", "die Strafzumessung", "die Rechtsmittel", "die Justizreform", "das Asylrecht"]
+    },
+    {
+     "title": {
+      "en": "Crime 1",
+      "de": "Kriminalität 1"
+     },
+     "icon": "🕵️",
+     "words": ["die organisierte Kriminalität", "der Menschenhandel", "die Geldwäsche", "die Steuerhinterziehung", "der Diebstahl", "der Raub", "die Sachbeschädigung", "die Gewalttat", "das Strafmaß"]
+    },
+    {
+     "title": {
+      "en": "Crime 2",
+      "de": "Kriminalität 2"
+     },
+     "icon": "🕵️",
+     "words": ["die Bewährungsstrafe", "die Freiheitsstrafe", "die Resozialisierung", "die Kriminalprävention", "der Polizeieinsatz", "die Fahndung", "die forensische Untersuchung", "das Zeugenprogramm", "die Kronzeugenregelung"]
+    },
+    {
+     "title": {
+      "en": "Digital rights 1",
+      "de": "Recht im digitalen Raum 1"
+     },
+     "icon": "💾",
+     "words": ["die Datenschutzgrundverordnung", "das Recht auf Vergessenwerden", "die algorithmische Diskriminierung", "die Plattformregulierung", "die Netzneutralität", "die Regulierung künstlicher Intelligenz", "das digitale Eigentumsrecht", "die Überwachungstechnologie", "das Gesichtserkennungssystem", "die KI-Transparenz"]
+    },
+    {
+     "title": {
+      "en": "Digital rights 2",
+      "de": "Recht im digitalen Raum 2"
+     },
+     "icon": "💾",
+     "words": ["der digitale Binnenmarkt", "die Informationssicherheit", "der Cyberangriff", "die Desinformationskampagne", "die digitale Souveränität", "das Open-Source-Prinzip", "die Plattformökonomie", "die digitale Kompetenz", "das Recht auf digitale Teilhabe", "die algorithmische Entscheidung"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "That can be done: sein … zu, sich lassen, -bar",
+      "de": "Alternativen zum Passiv"
+     },
+     "sections": ["16:1"],
+     "order": ["Passiv"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV323"],
+   "stories": [],
+   "reading": ["B2_R23"],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_12",
+   "verbs": ["verhaften", "festnehmen", "beweisen", "verurteilen", "bestrafen", "betrügen", "einbrechen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Society and justice",
+    "de": "Gesellschaft und Gerechtigkeit"
+   },
+   "icon": "🫂",
+   "words": [
+    {
+     "title": {
+      "en": "Equal opportunities 1",
+      "de": "Chancengleichheit 1"
+     },
+     "icon": "🌈",
+     "words": ["die Chancengleichheit", "der Migrationshintergrund", "die Bildungschance", "die Ausgrenzung", "die Auswirkung", "ermöglichen", "die Lehrkraft", "der Zugewanderte", "die Migrantenfamilie"]
+    },
+    {
+     "title": {
+      "en": "Equal opportunities 2",
+      "de": "Chancengleichheit 2"
+     },
+     "icon": "🌈",
+     "words": ["infrage kommen", "scheitern", "die Grundvoraussetzung", "konkurrenzfähig", "verankern", "benachteiligt", "bundesweit", "einwandfrei"]
+    },
+    {
+     "title": {
+      "en": "Poverty 1",
+      "de": "Armut 1"
+     },
+     "icon": "🥫",
+     "words": ["die Notlage", "bedürftig", "die Grundlage", "langfristig", "die Strategie", "folglich", "definieren", "thematisieren", "das Bevölkerungswachstum"]
+    },
+    {
+     "title": {
+      "en": "Poverty 2",
+      "de": "Armut 2"
+     },
+     "icon": "🥫",
+     "words": ["die Lebenslage", "erstrebenswert", "vorleben", "die Weltbank", "überlassen", "vernichten", "die Spendenbereitschaft", "steigern"]
+    },
+    {
+     "title": {
+      "en": "The welfare state 1",
+      "de": "Der Sozialstaat 1"
+     },
+     "icon": "🛟",
+     "words": ["der Sozialstaat", "die Sozialversicherung", "das Arbeitslosengeld", "das Jobcenter", "die Grundsicherung", "der Mindestunterhalt", "die Pflegeleistung", "der Kindergeldanspruch", "das Elterngeld"]
+    },
+    {
+     "title": {
+      "en": "The welfare state 2",
+      "de": "Der Sozialstaat 2"
+     },
+     "icon": "🛟",
+     "words": ["die Eingliederungshilfe", "der Sozialdienst", "die Bedürftigkeit", "die Altersvorsorge", "das Existenzminimum", "der Sozialabbau", "die Umverteilung", "die Chancengerechtigkeit", "die soziale Absicherung"]
+    },
+    {
+     "title": {
+      "en": "Social policy",
+      "de": "Sozialpolitik"
+     },
+     "icon": "🧮",
+     "words": ["die Armutsgrenze", "die relative Armut", "die absolute Armut", "das Bürgergeld", "die Grundrente", "die Sozialpolitik", "das Sozialleistungssystem", "die soziale Gerechtigkeit", "die Verteilungsgerechtigkeit", "das Sozialstaatsprinzip", "die Lohnungleichheit", "die Kinderarmut", "das bedingungslose Grundeinkommen"]
+    },
+    {
+     "title": {
+      "en": "Social values",
+      "de": "Werte der Gesellschaft"
+     },
+     "icon": "🧡",
+     "words": ["die soziale Ungleichheit", "die Ehrenamtlichkeit", "die Generationengerechtigkeit", "die Identitätspolitik", "die soziale Exklusion", "die Wertegemeinschaft"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "However, therefore, nevertheless: linking arguments",
+      "de": "Argumente verbinden: Wiederholung"
+     },
+     "sections": ["8.4", "17:0"],
+     "order": ["Konnektoren"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV324"],
+   "stories": [],
+   "reading": [],
+   "heard": ["B2_R38"],
+   "writing": ["W212"],
+   "speaking": null,
+   "verbs": ["ermöglichen", "scheitern", "verankern", "definieren", "vorleben", "überlassen", "vernichten", "steigern"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Politics",
+    "de": "Politik"
+   },
+   "icon": "🗳️",
+   "words": [
+    {
+     "title": {
+      "en": "Parliament and elections 1",
+      "de": "Parlament und Wahlen 1"
+     },
+     "icon": "🏛️",
+     "words": ["die Bundestagsfraktion", "die Bundestagswahl", "der Nationalfeiertag", "die Neutralität", "die Protestaktion", "die Gründung", "der Machtwechsel", "die Hilfsorganisation", "gesetzlich"]
+    },
+    {
+     "title": {
+      "en": "Parliament and elections 2",
+      "de": "Parlament und Wahlen 2"
+     },
+     "icon": "🏛️",
+     "words": ["sich distanzieren", "die Beteiligung", "der Orden", "ernennen", "die Laufbahn", "promovieren", "die Entscheidung treffen", "beitreten"]
+    },
+    {
+     "title": {
+      "en": "Democracy 1",
+      "de": "Demokratie 1"
+     },
+     "icon": "✅",
+     "words": ["die Abstimmung", "die Volksabstimmung", "der Gesetzesentwurf", "die Wahlbeteiligung", "die Legislaturperiode", "die Versammlungsfreiheit", "die Pressefreiheit"]
+    },
+    {
+     "title": {
+      "en": "Democracy 2",
+      "de": "Demokratie 2"
+     },
+     "icon": "✅",
+     "words": ["die Gewaltenteilung", "der Rechtsstaat", "der Bundesrat", "die Regierungskoalition", "die Polarisierung", "die Europäische Union", "die Demokratieverdrossenheit"]
+    },
+    {
+     "title": {
+      "en": "Taking part 1",
+      "de": "Politische Teilhabe 1"
+     },
+     "icon": "📣",
+     "words": ["das Volksbegehren", "der Bürgerentscheid", "die Petition", "die Demonstration", "die Lobbyarbeit", "die Rechenschaftspflicht", "die Gemeinderatswahl", "der Stadtrat"]
+    },
+    {
+     "title": {
+      "en": "Taking part 2",
+      "de": "Politische Teilhabe 2"
+     },
+     "icon": "📣",
+     "words": ["die kommunale Selbstverwaltung", "der Wählerauftrag", "die Politikverdrossenheit", "die Parteizugehörigkeit", "die außerparlamentarische Opposition", "der Populismus", "die Postdemokratie", "die direkte Demokratie"]
+    },
+    {
+     "title": {
+      "en": "Digital administration 1",
+      "de": "Digitale Verwaltung 1"
+     },
+     "icon": "🖱️",
+     "words": ["das E-Government", "das Online-Portal", "die digitale Signatur", "die Bürgerakte", "die Datenübertragung", "die Authentifizierung", "der elektronische Personalausweis", "die Verwaltungsdigitalisierung", "der Datensatz"]
+    },
+    {
+     "title": {
+      "en": "Digital administration 2",
+      "de": "Digitale Verwaltung 2"
+     },
+     "icon": "🖱️",
+     "words": ["die Interoperabilität", "das Open Data", "das Onlinezugangsgesetz", "das Glasfasernetz", "der Breitbandausbau", "die IT-Infrastruktur", "das Datenleck", "die Cyberkriminalität", "die IT-Sicherheit"]
+    },
+    {
+     "title": {
+      "en": "Values and norms",
+      "de": "Werte und Normen"
+     },
+     "icon": "🧭",
+     "words": ["die Norm", "die Konvention", "die Zivilcourage", "die Menschenwürde", "der Gemeinsinn", "die Verantwortung übernehmen", "der soziale Zusammenhalt", "der Pluralismus", "die demokratische Kultur"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "To make a decision: fixed verb phrases",
+      "de": "Funktionsverbgefüge"
+     },
+     "sections": ["19:2"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV325"],
+   "stories": [],
+   "reading": ["B2_R20"],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_13",
+   "verbs": ["ernennen", "beitreten", "abstimmen", "beschließen", "vertreten", "fordern"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "History",
+    "de": "Geschichte"
+   },
+   "icon": "🏺",
+   "words": [
+    {
+     "title": {
+      "en": "Long ago 1",
+      "de": "Vor langer Zeit 1"
+     },
+     "icon": "🏰",
+     "words": ["die Antike", "die Zeitreise", "das Turnier", "der Rollentausch", "schlüpfen", "der Schauplatz", "vergießen", "die Versorgung", "wachhalten"]
+    },
+    {
+     "title": {
+      "en": "Long ago 2",
+      "de": "Vor langer Zeit 2"
+     },
+     "icon": "🏰",
+     "words": ["kennzeichnen", "die Faszination", "die Unfreiheit", "der Buchdruck", "die Pest", "schnitzen", "die Handelsbeziehung", "zusammensetzen"]
+    },
+    {
+     "title": {
+      "en": "The Berlin Wall 1",
+      "de": "DDR und Mauerfall 1"
+     },
+     "icon": "🧱",
+     "words": ["die Teilung", "abriegeln", "errichten", "überwachen", "überwinden", "ungehindert", "die Lebensbedingung", "perfektionieren", "rücksichtslos"]
+    },
+    {
+     "title": {
+      "en": "The Berlin Wall 2",
+      "de": "DDR und Mauerfall 2"
+     },
+     "icon": "🧱",
+     "words": ["die Schließung", "der Zusammenbruch", "die Öffnung", "beitragen", "friedlich", "die Massenproteste", "erzwingen", "einlenken"]
+    },
+    {
+     "title": {
+      "en": "The twentieth century 1",
+      "de": "Das zwanzigste Jahrhundert 1"
+     },
+     "icon": "📜",
+     "words": ["die Weimarer Republik", "der Nationalsozialismus", "der Holocaust", "die Besatzungszone", "die Gründung der Bundesrepublik", "der Kalte Krieg", "der Kolonialismus"]
+    },
+    {
+     "title": {
+      "en": "The twentieth century 2",
+      "de": "Das zwanzigste Jahrhundert 2"
+     },
+     "icon": "📜",
+     "words": ["die Dekolonisierung", "die Bürgerrechtsbewegung", "der Imperialismus", "der Totalitarismus", "die Epoche", "der Epochenschnitt", "die Geschichtsschreibung"]
+    },
+    {
+     "title": {
+      "en": "Remembering 1",
+      "de": "Erinnerung 1"
+     },
+     "icon": "🕯️",
+     "words": ["das kollektive Gedächtnis", "die Gedenkstätte", "die Geschichtsaufarbeitung", "die Verdrängung", "die historische Verantwortung", "die Wiedergutmachung", "der Zeitzeuge", "die historische Aufklärung", "die Opferperspektive"]
+    },
+    {
+     "title": {
+      "en": "Remembering 2",
+      "de": "Erinnerung 2"
+     },
+     "icon": "🕯️",
+     "words": ["die Täterperspektive", "das historische Bewusstsein", "die postkoloniale Aufarbeitung", "die Archivforschung", "die mündliche Überlieferung", "die Geschichtsdidaktik", "die Kontroverse", "die Relativierung", "das Mahnmal"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "After it had happened: past perfect and time clauses",
+      "de": "Plusquamperfekt und Zeit: Wiederholung"
+     },
+     "sections": ["5.11", "17:3"],
+     "order": ["Temporalsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV326"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": ["W213"],
+   "speaking": null,
+   "verbs": ["abriegeln", "errichten", "erzwingen", "einlenken", "beitragen", "fliehen", "vergießen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Migration and human rights",
+    "de": "Migration und Menschenrechte"
+   },
+   "icon": "🌍",
+   "words": [
+    {
+     "title": {
+      "en": "Asylum and integration 1",
+      "de": "Asyl und Integration 1"
+     },
+     "icon": "🛂",
+     "words": ["das Asylverfahren", "der Asylbewerber", "der Schutzstatus", "die Einbürgerung", "die Abschiebung", "die Fluchtursache", "der Integrationsplan", "die Willkommenskultur"]
+    },
+    {
+     "title": {
+      "en": "Asylum and integration 2",
+      "de": "Asyl und Integration 2"
+     },
+     "icon": "🛂",
+     "words": ["die Segregation", "die Parallelgesellschaft", "der Integrationskurs", "die Bleibeperspektive", "das Ankerzentrum", "der Migrationsvertrag", "die Diversität", "die Sprachförderung"]
+    },
+    {
+     "title": {
+      "en": "Living together 1",
+      "de": "Zusammenhalt 1"
+     },
+     "icon": "🤲",
+     "words": ["die Anerkennung von Abschlüssen", "der Aufenthaltstitel", "das Integrationsprogramm", "die kulturelle Brücke", "das interkulturelle Lernen", "die ehrenamtliche Unterstützung", "das Mentoring", "der Diskriminierungsschutz", "das Allgemeine Gleichbehandlungsgesetz", "die Mehrebenenpolitik"]
+    },
+    {
+     "title": {
+      "en": "Living together 2",
+      "de": "Zusammenhalt 2"
+     },
+     "icon": "🤲",
+     "words": ["die Identitätsbildung", "die Doppelidentität", "das Zugehörigkeitsgefühl", "die interkulturelle Öffnung", "die Mehrsprachigkeit als Ressource", "der strukturelle Rassismus", "die Gleichwertigkeit der Kulturen", "die Aufstiegschance", "das Diversitätsmanagement"]
+    },
+    {
+     "title": {
+      "en": "Global justice",
+      "de": "Globale Gerechtigkeit"
+     },
+     "icon": "🌱",
+     "words": ["die Entwicklungsländer", "die Korruption", "die Dürreperiode", "die Fördermaßnahme", "die Bekämpfung", "die Grundversorgung", "die Ernährungssicherheit", "die Migrationsbewegung", "die humanitäre Hilfe", "die Weltgesundheitsorganisation", "effektiv"]
+    },
+    {
+     "title": {
+      "en": "Global challenges 1",
+      "de": "Globale Herausforderungen 1"
+     },
+     "icon": "🌪️",
+     "words": ["die globale Erwärmung", "der Klimanotstand", "die Wasserknappheit", "die Nahrungsmittelkrise", "der Ressourcenkonflikt", "die Überbevölkerung", "die Pandemie", "die internationale Zusammenarbeit"]
+    },
+    {
+     "title": {
+      "en": "Global challenges 2",
+      "de": "Globale Herausforderungen 2"
+     },
+     "icon": "🌪️",
+     "words": ["die nachhaltige Entwicklung", "die Entwicklungsziele", "das Kyoto-Protokoll", "das Pariser Abkommen", "die CO2-Neutralität", "das Extremwetterereignis", "die Energiesicherheit", "die Dekarbonisierung"]
+    },
+    {
+     "title": {
+      "en": "Human rights 1",
+      "de": "Menschenrechte 1"
+     },
+     "icon": "📜",
+     "words": ["die Redefreiheit", "die Religionsfreiheit", "das Recht auf Bildung", "das Recht auf Gesundheit", "das Recht auf Wohnen", "das Recht auf Arbeit", "das Folterverbot", "das Non-Refoulement"]
+    },
+    {
+     "title": {
+      "en": "Human rights 2",
+      "de": "Menschenrechte 2"
+     },
+     "icon": "📜",
+     "words": ["der Internationale Strafgerichtshof", "der Menschenrechtsgerichtshof", "die Kinderrechte", "die Frauenrechte", "das Diskriminierungsverbot", "die Wahlfreiheit", "der Menschenrechtsaktivist", "die Allgemeine Erklärung der Menschenrechte"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "People seeking help: long participle phrases",
+      "de": "Erweiterte Partizipialattribute"
+     },
+     "sections": ["18:0"],
+     "order": ["Partizipialkonstruktionen"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV327"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_14",
+   "verbs": ["einwandern", "aufnehmen", "anerkennen", "integrieren", "unterstützen", "evakuieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Peace and diplomacy",
+    "de": "Frieden und Diplomatie"
+   },
+   "icon": "🕊️",
+   "words": [
+    {
+     "title": {
+      "en": "International relations 1",
+      "de": "Internationale Beziehungen 1"
+     },
+     "icon": "🌐",
+     "words": ["die Geopolitik", "die Diplomatie", "das Völkerrecht", "der Multilateralismus", "der Unilateralismus", "das Bündnis", "der Waffenstillstand", "der Friedensvertrag", "die Souveränität", "der Territorialanspruch"]
+    },
+    {
+     "title": {
+      "en": "International relations 2",
+      "de": "Internationale Beziehungen 2"
+     },
+     "icon": "🌐",
+     "words": ["die humanitäre Intervention", "der Sicherheitsrat", "die Nichtregierungsorganisation", "die Entwicklungszusammenarbeit", "die Außenpolitik", "der Handelskonflikt", "die Abrüstung", "der Nuklearsperrvertrag", "die regionale Integration"]
+    },
+    {
+     "title": {
+      "en": "War and peace 1",
+      "de": "Krieg und Frieden 1"
+     },
+     "icon": "🪖",
+     "words": ["der bewaffnete Konflikt", "die Waffenruhe", "der Friedensprozess", "der Mediator", "die Konfliktprävention", "die Deeskalation", "die Rüstungsspirale", "das Kriegsrecht", "die Nachkriegsgesellschaft"]
+    },
+    {
+     "title": {
+      "en": "War and peace 2",
+      "de": "Krieg und Frieden 2"
+     },
+     "icon": "🪖",
+     "words": ["die Versöhnung", "das Kriegsverbrechen", "der Kriegsflüchtling", "die Friedensmission", "die kollektive Sicherheit", "der Terrorismus", "die Radikalisierung", "die Deradikalisierung"]
+    },
+    {
+     "title": {
+      "en": "Diplomacy 1",
+      "de": "Diplomatie 1"
+     },
+     "icon": "🤝",
+     "words": ["die internationale Mediation", "der Vermittler", "die Waffenstillstandsvereinbarung", "die diplomatische Immunität", "die Sanktionen verhängen", "der Botschafter", "die Verhandlungsrunde", "das Abkommen unterzeichnen", "einen Kompromiss finden"]
+    },
+    {
+     "title": {
+      "en": "Diplomacy 2",
+      "de": "Diplomatie 2"
+     },
+     "icon": "🤝",
+     "words": ["die Sicherheitsratsresolution", "das humanitäre Völkerrecht", "die Genfer Konventionen", "die Neutralitätspolitik", "die Entspannungspolitik", "die Rüstungskontrolle", "die nukleare Abschreckung", "die Regionalmacht", "das multilaterale Forum"]
+    },
+    {
+     "title": {
+      "en": "World politics",
+      "de": "Weltpolitik"
+     },
+     "icon": "🗺️",
+     "words": ["die Handelsbeziehungen", "die geopolitischen Spannungen", "die internationale Sicherheit", "die Klimadiplomatie", "die multinationalen Unternehmen", "die weltweiten Lieferketten", "die internationale Organisation", "die kulturelle Globalisierung", "die Nord-Süd-Beziehungen", "die globale Gerechtigkeit", "die internationale Solidarität"]
+    },
+    {
+     "title": {
+      "en": "Advanced verbs 3",
+      "de": "Verben für Fortgeschrittene 3"
+     },
+     "icon": "✍️",
+     "words": ["ertönen", "durchsuchen", "erwidern", "klatschen", "hinzufügen", "betreiben", "scherzen", "seufzen", "berühren", "reinlegen", "anzünden", "toben", "stillstehen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Instead of talking, in order to help: um, ohne, anstatt",
+      "de": "Um … zu, ohne … zu, anstatt … zu: Wiederholung"
+     },
+     "sections": ["18:1"],
+     "order": ["Finalsätze", "Infinitiv mit zu"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV328"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": ["W214"],
+   "speaking": null,
+   "verbs": ["erwidern", "hinzufügen", "betreiben", "durchsuchen", "berühren", "anzünden", "toben", "scherzen"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Philosophy",
+    "de": "Philosophie"
+   },
+   "icon": "💭",
+   "words": [
+    {
+     "title": {
+      "en": "Ethics 1",
+      "de": "Ethik 1"
+     },
+     "icon": "🧐",
+     "words": ["der Grundsatz", "utilitaristisch", "das Menschenbild", "der freie Wille", "das Weltbild", "der Sinn des Lebens", "der Relativismus", "die Objektivität"]
+    },
+    {
+     "title": {
+      "en": "Ethics 2",
+      "de": "Ethik 2"
+     },
+     "icon": "🧐",
+     "words": ["die Subjektivität", "die Verantwortungsethik", "die Gesinnungsethik", "die Autonomie", "die Gerechtigkeitstheorie", "der Utilitarismus", "die Pflichtethik"]
+    },
+    {
+     "title": {
+      "en": "Utopias 1",
+      "de": "Utopien 1"
+     },
+     "icon": "🏝️",
+     "words": ["die Utopie", "die Dystopie", "der Gesellschaftsvertrag", "die politische Philosophie", "der Liberalismus", "der Konservatismus", "der Sozialismus", "der Kommunismus", "der Kapitalismus", "der Anarchismus"]
+    },
+    {
+     "title": {
+      "en": "Utopias 2",
+      "de": "Utopien 2"
+     },
+     "icon": "🏝️",
+     "words": ["die normative Theorie", "die deskriptive Theorie", "der Pragmatismus", "der Kosmopolitismus", "die Ideologie", "die politische Agenda", "die Zivilisation", "das Gemeinwesen", "der Gesellschaftsumbau", "die politische Kultur"]
+    },
+    {
+     "title": {
+      "en": "Abstract nouns 1",
+      "de": "Abstrakte Nomen 1"
+     },
+     "icon": "🧩",
+     "words": ["die Abhängigkeit", "die Bekanntschaft", "die Entstehung", "die Inspiration", "der Lebensweg", "die Notwendigkeit", "die Prognose", "die Regelung", "der Überblick"]
+    },
+    {
+     "title": {
+      "en": "Abstract nouns 2",
+      "de": "Abstrakte Nomen 2"
+     },
+     "icon": "🧩",
+     "words": ["aufrechterhalten", "der Luftballon", "die Parkbank", "das Halsband", "die Nettigkeit", "die Geburtstagsfeier", "die Schaufel", "der Karton", "die Türschwelle"]
+    },
+    {
+     "title": {
+      "en": "Important words 1",
+      "de": "Wichtige Wörter 1"
+     },
+     "icon": "🔖",
+     "words": ["die Dringlichkeit", "die Abstammung", "die Hochschulreife", "die Informatik", "die Betriebswirtschaft", "der Durchbruch", "der Einwanderer", "das Milieu", "das Vorbild"]
+    },
+    {
+     "title": {
+      "en": "Important words 2",
+      "de": "Wichtige Wörter 2"
+     },
+     "icon": "🔖",
+     "words": ["passioniert", "kommerziell", "visuell", "gläubig", "geprägt", "jemandem", "begehrt", "bürgerlich"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "As if he knew everything: wishes and unreal comparisons",
+      "de": "Als ob, wenn doch: irreale Vergleiche und Wünsche"
+     },
+     "sections": ["15:1"],
+     "order": ["Konjunktiv II", "wenn-Satz"]
+    }
+   ],
+   "phrases": ["Hypothesen & Bedingungen ausdrücken"],
+   "dialogues": ["CONV329"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_15",
+   "verbs": ["aufrechterhalten", "betrachten", "überdenken", "wahrnehmen", "zweifeln", "reflektieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Writing well",
+    "de": "Gut schreiben"
+   },
+   "icon": "✍️",
+   "words": [
+    {
+     "title": {
+      "en": "Connectors",
+      "de": "Konnektoren"
+     },
+     "icon": "🔗",
+     "words": ["abgesehen", "angesichts", "vielmehr", "überdies", "zudem", "demzufolge", "obgleich", "gleichwohl", "nicht zuletzt", "umgehen mit", "herüber"]
+    },
+    {
+     "title": {
+      "en": "Writing and reporting 1",
+      "de": "Schreiben und berichten 1"
+     },
+     "icon": "📝",
+     "words": ["eine Meinung vertreten", "die Erkenntnis", "die Überlegung", "schildern", "kommentieren", "das Fazit", "einen Standpunkt vertreten", "einen Beitrag leisten"]
+    },
+    {
+     "title": {
+      "en": "Writing and reporting 2",
+      "de": "Schreiben und berichten 2"
+     },
+     "icon": "📝",
+     "words": ["beleuchten", "die Rubrik", "die Chronik", "inhaltlich", "gliedern", "der Inhaltspunkt", "einfordern"]
+    },
+    {
+     "title": {
+      "en": "Grammar terms 1",
+      "de": "Grammatische Begriffe 1"
+     },
+     "icon": "🧱",
+     "words": ["der Relativsatz", "der Infinitivsatz", "die Präposition", "das Partizip", "der Konjunktiv", "der Genitiv", "die Wortstellung", "die Verneinung"]
+    },
+    {
+     "title": {
+      "en": "Grammar terms 2",
+      "de": "Grammatische Begriffe 2"
+     },
+     "icon": "🧱",
+     "words": ["das Adjektiv", "das Adverb", "die Steigerung", "die Kongruenz", "die Deklination", "die Konjugation", "die Wortbildung"]
+    },
+    {
+     "title": {
+      "en": "Konjunktiv and passive terms 1",
+      "de": "Begriffe zu Konjunktiv und Passiv 1"
+     },
+     "icon": "🔁",
+     "words": ["der Konjunktiv I", "der Konjunktiv II", "das Vorgangspassiv", "das Zustandspassiv", "der Infinitiv", "das Partizip II", "der Konzessivsatz", "der Konditionalsatz", "der Finalsatz"]
+    },
+    {
+     "title": {
+      "en": "Konjunktiv and passive terms 2",
+      "de": "Begriffe zu Konjunktiv und Passiv 2"
+     },
+     "icon": "🔁",
+     "words": ["der Kausalsatz", "der Konsekutivsatz", "der Temporalsatz", "die Nominalisierung", "der Genitivus", "das Präpositionalobjekt", "die Inversion", "die Topikalisierung"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "All the adjective endings",
+      "de": "Adjektivendungen: Wiederholung"
+     },
+     "sections": ["21.B"],
+     "order": ["Grundsätze"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV330"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": ["W215"],
+   "speaking": null,
+   "verbs": ["schildern", "kommentieren", "beleuchten", "gliedern", "einfordern", "formulieren", "zusammenfassen", "hervorheben"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "Sport and expressions",
+    "de": "Sport und Redewendungen"
+   },
+   "icon": "🏅",
+   "words": [
+    {
+     "title": {
+      "en": "Sport and society 1",
+      "de": "Sport und Gesellschaft 1"
+     },
+     "icon": "⚽",
+     "words": ["der Leistungssport", "der Breitensport", "die Fitness", "die Mitgliedschaft", "die Olympischen Spiele", "das Sportgericht", "der Amateursport", "das Fußballspiel", "der Profisport"]
+    },
+    {
+     "title": {
+      "en": "Sport and society 2",
+      "de": "Sport und Gesellschaft 2"
+     },
+     "icon": "⚽",
+     "words": ["das Sportereignis", "die olympischen Werte", "der Nationalismus im Sport", "die Sportpolitik", "das Sponsoring", "die Kommerzialisierung des Sports", "die Fankultur", "der Hooliganismus", "die Integration durch Sport"]
+    },
+    {
+     "title": {
+      "en": "Sport and society 3",
+      "de": "Sport und Gesellschaft 3"
+     },
+     "icon": "⚽",
+     "words": ["der Behindertensport", "die Sportförderung", "die Trainingsphilosophie", "der Leistungsdruck", "die sportliche Karriere", "das Trainer-Spieler-Verhältnis", "der Fair Play Preis", "die Sportethik", "die Dopingkontrolle"]
+    },
+    {
+     "title": {
+      "en": "Fixed expressions 1",
+      "de": "Feste Ausdrücke 1"
+     },
+     "icon": "🗨️",
+     "words": ["auf Nummer sicher gehen", "in der Lage sein", "auf die lange Bank schieben", "in Frage stellen", "auf dem Vormarsch sein", "in Windeseile", "meines Erachtens"]
+    },
+    {
+     "title": {
+      "en": "Fixed expressions 2",
+      "de": "Feste Ausdrücke 2"
+     },
+     "icon": "🗨️",
+     "words": ["auf den richtigen Weg bringen", "aus heiterem Himmel", "ins Leben rufen", "in Aufregung versetzen", "auf einen Schlag", "unter Wasser stehen", "im Rahmen"]
+    },
+    {
+     "title": {
+      "en": "Advanced adjectives 1",
+      "de": "Adjektive für Fortgeschrittene 1"
+     },
+     "icon": "✨",
+     "words": ["auffällig", "ausgesprochen", "bestechend", "deprimierend", "dramatisch", "erfolglos", "erstaunlich", "filmreif", "globalentscheidend"]
+    },
+    {
+     "title": {
+      "en": "Advanced adjectives 2",
+      "de": "Adjektive für Fortgeschrittene 2"
+     },
+     "icon": "✨",
+     "words": ["hervorragend", "komfortabel", "langwierig", "maßgeblich", "rastlos", "stets", "überaus", "herausfordern", "unordentlich"]
+    },
+    {
+     "title": {
+      "en": "Advanced adjectives 3",
+      "de": "Adjektive für Fortgeschrittene 3"
+     },
+     "icon": "✨",
+     "words": ["belebt", "unerwartet", "ausgefallen", "verängstigt", "verspielt", "beängstigend", "verriegelt", "dunkelblau", "zerbrochen"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "The longer, the better: comparing",
+      "de": "Vergleichen: Wiederholung"
+     },
+     "sections": ["4.5", "8.3"],
+     "order": ["Vergleichssätze", "Doppelkonnektoren"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV331"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": [],
+   "speaking": "SPK_B2_16",
+   "verbs": ["gewinnen", "verlieren", "siegen", "kämpfen", "aufgeben", "trainieren"],
+   "listening": [],
+   "exams": []
+  },
+  {
+   "title": {
+    "en": "The future",
+    "de": "Die Zukunft"
+   },
+   "icon": "🚀",
+   "words": [
+    {
+     "title": {
+      "en": "Visions of the future 1",
+      "de": "Zukunftsvisionen 1"
+     },
+     "icon": "🔮",
+     "words": ["vorhersagen", "rosig", "die Zukunftsvision", "die Anonymität", "energiesparend", "kostengünstig", "die Wohnform", "infolge", "die Wissensbeschaffung"]
+    },
+    {
+     "title": {
+      "en": "Visions of the future 2",
+      "de": "Zukunftsvisionen 2"
+     },
+     "icon": "🔮",
+     "words": ["zukunftssicher", "das Arbeitsgebiet", "die Informationsbeschaffung", "die Belastung", "sperren", "die Dienstleistung", "andernfalls", "hervorrufen"]
+    },
+    {
+     "title": {
+      "en": "How work is changing",
+      "de": "Wandel der Arbeitswelt"
+     },
+     "icon": "🔄",
+     "words": ["die Digitalisierung der Arbeit", "das lebenslange Lernen", "der Quereinsteiger", "die Plattformarbeit", "die Gig Economy", "das Grundeinkommen", "die Viertagewoche", "die Arbeitnehmerrechte", "der Berufsausstieg", "die Arbeitszeitregelung", "das Modell der Arbeitsteilung", "die Qualifizierung", "die Rentenlücke"]
+    },
+    {
+     "title": {
+      "en": "Regions in change 1",
+      "de": "Regionen im Wandel 1"
+     },
+     "icon": "🏞️",
+     "words": ["der ländliche Raum", "das Ballungsgebiet", "der Strukturwandel", "das Ruhrgebiet", "der Entwicklungsunterschied", "die Industrieregion", "die Agglomeration"]
+    },
+    {
+     "title": {
+      "en": "Regions in change 2",
+      "de": "Regionen im Wandel 2"
+     },
+     "icon": "🏞️",
+     "words": ["der Klimagürtel", "das Kontinentalklima", "das Seeklima", "die Bodenschätze", "die geografische Lage", "der Exporthafen", "das Einzugsgebiet"]
+    },
+    {
+     "title": {
+      "en": "Idioms 1",
+      "de": "Redewendungen 1"
+     },
+     "icon": "🐘",
+     "words": ["die Stirn bieten", "ins Schwarze treffen", "den Mut aufbringen", "in die Quere kommen", "einen Schritt zurücktreten", "auf Kosten gehen", "an die Öffentlichkeit gehen", "unter die Lupe nehmen", "den Faden verlieren"]
+    },
+    {
+     "title": {
+      "en": "Idioms 2",
+      "de": "Redewendungen 2"
+     },
+     "icon": "🐘",
+     "words": ["auf eigene Faust handeln", "jemanden hängen lassen", "den Weg ebnen", "auf der Kippe stehen", "ins Rollen bringen", "einen Bogen machen um", "auf Anhieb", "von Grund auf", "mit Blick auf"]
+    }
+   ],
+   "grammar": [
+    {
+     "title": {
+      "en": "Sentence patterns at a glance",
+      "de": "Satzmuster im Überblick"
+     },
+     "sections": ["13.10", "21.E"],
+     "order": ["Konnektoren", "Temporalsätze", "Konjunktiv II"]
+    }
+   ],
+   "phrases": [],
+   "dialogues": ["CONV332"],
+   "stories": [],
+   "reading": [],
+   "heard": [],
+   "writing": ["W216"],
+   "speaking": null,
+   "verbs": ["vorhersagen", "hervorrufen", "sperren", "fortsetzen", "vorantreiben", "sich verändern"],
+   "listening": [],
+   "exams": []
+  }
+ ]
+}

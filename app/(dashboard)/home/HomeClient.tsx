@@ -8,6 +8,7 @@ import { HomeStats } from '@/components/gamification/HomeStats';
 import { QuickReview } from '@/components/gamification/QuickReview';
 import { PathCard } from '@/components/path/PathCard';
 import { VOCAB_COUNTS } from '@/lib/vocabCounts';
+import { DATA_COUNTS } from '@/lib/dataCounts';
 
 // Word counts come from vocab.json (see lib/vocabCounts.ts)
 const levelCards = [
@@ -26,7 +27,7 @@ const levelDesc: Record<string, string> = {
 const featureCards = [
   { href: '/ueben/karteikarten', icon: '🃏', titleKey: 'home.feat.flashcards', descKey: 'home.feat.flashcards.d', protected: true },
   { href: '/ueben/quiz',         icon: '🎯', titleKey: 'home.feat.quiz', descKey: 'home.feat.quiz.d' },
-  { href: '/ueben/schreiben',    icon: '✍️', titleKey: 'home.feat.writing', descKey: 'home.feat.writing.d', protected: true, badge: '200' },
+  { href: '/ueben/schreiben',    icon: '✍️', titleKey: 'home.feat.writing', descKey: 'home.feat.writing.d', protected: true, badge: String(DATA_COUNTS.writing) },
   { href: '/ueben/lesen',        icon: '📖', titleKey: 'home.feat.reading', descKey: 'home.feat.reading.d', protected: true, badge: '12' },
   { href: '/pruefungsinfo',      icon: '📋', titleKey: 'home.feat.exam', descKey: 'home.feat.exam.d' },
   { href: '/favoriten',          icon: '⭐', titleKey: 'home.feat.fav', descKey: 'home.feat.fav.d', protected: true },
@@ -59,7 +60,7 @@ export function HomeClient() {
         </div>
 
         {/* Learning path: always the next step */}
-        <PathCard level="A1" />
+        <PathCard />
 
         {/* Gamification: streak · XP · daily goal (signed-in only) */}
         {user && <HomeStats />}

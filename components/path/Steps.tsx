@@ -1,12 +1,12 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { VocabCard } from '@/components/vocab/VocabCard';
 import { GrammarBody } from '@/components/grammar/GrammarBody';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { topWeakWords } from '@/lib/gamification';
-import { grammarQuiz, phraseQuiz, reviewQuiz, shuffle, textQuiz, wordQuiz } from '@/lib/path/quiz';
+import { grammarQuiz, phraseQuiz, reviewQuiz, shuffle, textQuiz, wordQuiz, type QuizItem } from '@/lib/path/quiz';
 import type { ChapterContent, Dialogue, Line, PathWord, Step, Story, Turn, VerbCardData, WritingTask } from '@/lib/path/types';
 import { Frame, Next, PlayButton, useAutoPlay, useReader } from './Frame';
 import { QuizRunner, type QuizResult } from './QuizRunner';
@@ -57,20 +57,39 @@ function Quiz({ step, content, onProgress, onDone }: P & { step: Of<'wquiz' | 'p
       <h3 className="lp-h3">{step.title}</h3>
       <p className="lp-text">{step.text}</p>
     </section>
-  ) : step.k === 'listen' ? (part: number, answered: boolean) => (
-    <Recording key={part} title={step.title} turns={step.items[part].turns} plays={step.plays} open={answered} />
   ) : undefined;
-  return <QuizRunner items={items} repeat={!(step.k === 'review' && step.test) && !(step.k === 'listen' && step.plays)} above={above} onProgress={onProgress} onDone={onDone} />;
+  if (step.k === 'listen') return <Listening step={step} items={items} onProgress={onProgress} onDone={onDone} />;
+  return <QuizRunner items={items} repeat={!(step.k === 'review' && step.test)} above={above} onProgress={onProgress} onDone={onDone} />;
 }
 
-/** The recording of a listening question; the words appear once it is answered */
-function Recording({ title, turns, plays, open }: { title: string; turns: Turn[]; plays?: number; open: boolean }) {
-  const { t } = useT();
+/** Questions about recordings. The player lives here, not in the question: a longer recording
+    goes on, and its plays keep counting, while its questions follow one another. */
+function Listening({ step, items, onProgress, onDone }: P & { step: Of<'listen'>; items: QuizItem[] }) {
   const { at, play, stop } = useReader();
-  const [used, setUsed] = useState(0);
+  const [used, setUsed] = useState<Record<number, number>>({});
+  const current = useRef(-1);     // the recording these questions are about, once it was started
+  const start = (part: number) => {
+    current.current = part;
+    setUsed(u => ({ ...u, [part]: (u[part] ?? 0) + 1 }));
+    play(step.items[part].turns);
+  };
+  return (
+    <QuizRunner items={items} repeat={!step.plays} onLeave={() => { current.current = -1; stop(); }} onProgress={onProgress} onDone={onDone}
+      above={(part, answered) => (
+        <Recording key={part} title={step.title} turns={step.items[part].turns} plays={step.plays} open={answered}
+          at={at} used={used[part] ?? 0} onStart={() => start(part)} onAuto={() => { if (current.current !== part) start(part); }} stop={stop} />
+      )} />
+  );
+}
+
+/** One recording; the words appear once all its questions are answered */
+function Recording({ title, turns, plays, open, at, used, onStart, onAuto, stop }: {
+  title: string; turns: Turn[]; plays?: number; open: boolean; at: number; used: number; onStart: () => void; onAuto: () => void; stop: () => void;
+}) {
+  const { t } = useT();
   const left = plays ? plays - used : 1;
-  const start = () => { if (left > 0 || open) { setUsed(u => u + 1); play(turns); } };
-  useAutoPlay(start);
+  const start = () => { if (left > 0 || open) onStart(); };
+  useAutoPlay(onAuto);
   return (
     <section className="lp-card center">
       <p className="lp-eyebrow">🎧 {title}</p>
@@ -145,7 +164,7 @@ function VerbCard({ v }: { v: VerbCardData }) {
           <button key={p} type="button" className={at === i ? 'on' : ''} onClick={() => say(lines, i)}><span>{p}</span><b>{v.present[p]}</b></button>
         ))}
       </div>
-      <p className="lp-sub">{t('path.past')}: <strong>er {v.perfekt}</strong></p>
+      <p className="lp-sub">{t('path.past')}: <strong>{v.praet ? `er ${v.praet} · er ${v.perfekt}` : `er ${v.perfekt}`}</strong></p>
     </section>
   );
 }
@@ -356,6 +375,7 @@ function Write({ x, again, onDone }: P & { x: WritingTask; again: boolean }) {
 function Speak({ step: { x }, onDone }: P & { step: Of<'speak'> }) {
   const { t } = useT();
   const { at, play, stop } = useReader();
+  const minutes = Math.ceil(x.duration / 60);
   return (
     <Frame foot={<Next onNext={() => onDone()} label={t('path.speak.done')} />}>
       <p className="lp-task">{t('path.task.speak')}</p>
@@ -365,7 +385,7 @@ function Speak({ step: { x }, onDone }: P & { step: Of<'speak'> }) {
         <p className="lp-sub">{x.instructionsEn}</p>
       </section>
       <div className="lp-tools"><PlayButton playing={at >= 0} onPlay={() => play([{ de: x.examplePrompt }])} onStop={stop} label={x.examplePrompt} /></div>
-      <p className="lp-sub">{t('path.speak.how')}</p>
+      <p className="lp-sub">{minutes > 3 ? t('path.speak.howLong', { n: minutes }) : t('path.speak.how')}</p>
     </Frame>
   );
 }
