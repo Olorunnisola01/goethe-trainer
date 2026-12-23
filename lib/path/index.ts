@@ -1,0 +1,113 @@
+/* ──────────────────────────────────────────────────────────────────────────
+   The learning path ("Lernpfad"): a level as one road of lessons.
+   Everything here is plain logic; the pages are in app/(dashboard)/lernpfad.
+
+   Progress is a map lesson id → best score in percent. -1 means the lesson was
+   skipped by passing the chapter test. No entry: not done yet.
+   ────────────────────────────────────────────────────────────────────────── */
+
+import a1 from './a1.json';
+import type { ChapterContent, ChapterInfo, LessonInfo, PathInfo } from './types';
+
+const PATHS: Record<string, PathInfo> = { A1: a1 as unknown as PathInfo };
+export const PATH_LEVELS = Object.keys(PATHS);
+export const PASS_MARK = 70;       // percent needed in a chapter test
+export const SKIPPED = -1;
+
+export type PathProgress = Record<string, number>;
+
+export const getPath = (level: string): PathInfo | undefined => PATHS[level.toUpperCase()];
+export const pathHref = (level: string) => `/lernpfad/${level}`;
+export const lessonHref = (id: string) => `/lernpfad/lektion?id=${id}`;
+
+export const isDone = (progress: PathProgress, id: string) => progress[id] !== undefined;
+
+export interface LessonPlace { path: PathInfo; chapter: ChapterInfo; chapterNo: number; lesson: LessonInfo; next: LessonInfo | null }
+
+/** A lesson with its surroundings, or null for an unknown id */
+export function findLesson(id: string): LessonPlace | null {
+  const path = getPath(id.split('-')[0]);
+  if (!path) return null;
+  const all = path.chapters.flatMap(c => c.lessons);
+  const i = all.findIndex(l => l.id === id);
+  if (i < 0) return null;
+  const chapterNo = path.chapters.findIndex(c => c.lessons.includes(all[i]));
+  return { path, chapter: path.chapters[chapterNo], chapterNo: chapterNo + 1, lesson: all[i], next: all[i + 1] ?? null };
+}
+
+/** The first lesson that is not done: where the learner is now (null = level finished) */
+export function currentLesson(path: PathInfo, progress: PathProgress): LessonInfo | null {
+  for (const c of path.chapters) for (const l of c.lessons) if (!isDone(progress, l.id)) return l;
+  return null;
+}
+
+/** Done lessons stay open, the next one is open, and so is the test of the current chapter */
+export function isOpen(place: LessonPlace, progress: PathProgress): boolean {
+  if (isDone(progress, place.lesson.id)) return true;
+  const now = currentLesson(place.path, progress);
+  return now?.id === place.lesson.id || (place.lesson.type === 'test' && !!now && place.chapter.lessons.includes(now));
+}
+
+export const countDone = (lessons: LessonInfo[], progress: PathProgress) => lessons.filter(l => isDone(progress, l.id)).length;
+
+export function pathPercent(path: PathInfo, progress: PathProgress): number {
+  const all = path.chapters.flatMap(c => c.lessons);
+  const done = countDone(all, progress);
+  return done === all.length ? 100 : Math.min(99, Math.round((done / all.length) * 100));
+}
+
+/** Both copies together: what is done anywhere is done, and the better score counts */
+export function mergePath(a: PathProgress | undefined, b: PathProgress | undefined): PathProgress {
+  const out: PathProgress = { ...a };
+  for (const [id, score] of Object.entries(b ?? {})) out[id] = Math.max(out[id] ?? SKIPPED, score);
+  return out;
+}
+
+/* ── Progress on this device ──────────────────────────────────────────────
+   The path goes on when the learner signs out, so the device keeps its own copy.
+   It remembers whose it is: another account on the same device starts fresh. */
+const DEVICE = 'dlpath_device';
+interface DevicePath { uid: string; path: PathProgress }
+
+function readDevice(): DevicePath | null {
+  try {
+    const d = JSON.parse(localStorage.getItem(DEVICE) || 'null') as DevicePath | null;
+    return d && typeof d.uid === 'string' && d.path ? d : null;
+  } catch { return null; }
+}
+/** Progress to continue with: signed out → the device's; signed in → own, plus what was done here signed out */
+export function loadPath(uid: string, own: PathProgress | undefined): PathProgress {
+  const d = readDevice();
+  if (uid === 'guest') return d?.path ?? {};
+  return mergePath(own, d && (d.uid === uid || d.uid === 'guest') ? d.path : undefined);
+}
+export function savePath(uid: string, path: PathProgress) {
+  const owner = uid === 'guest' ? readDevice()?.uid ?? 'guest' : uid;
+  try { localStorage.setItem(DEVICE, JSON.stringify({ uid: owner, path })); } catch { /* ignore */ }
+}
+
+/* ── Where a started lesson was left ─────────────────────────────────────── */
+const STEP = 'dlpath_step';
+export interface OpenStep { id: string; step: number; right: number; total: number }
+export function readStep(id: string): OpenStep | null {
+  try {
+    const s = JSON.parse(localStorage.getItem(STEP) || 'null') as OpenStep | null;
+    return s?.id === id && s.step > 0 ? s : null;
+  } catch { return null; }
+}
+export function saveStep(s: OpenStep | null) {
+  try { if (s) localStorage.setItem(STEP, JSON.stringify(s)); else localStorage.removeItem(STEP); } catch { /* ignore */ }
+}
+
+/* ── Lesson content, one file per chapter ─────────────────────────────────── */
+const loaded = new Map<string, Promise<ChapterContent>>();
+export function loadChapter(path: PathInfo, chapterId: string): Promise<ChapterContent> {
+  const url = `/data/path/${chapterId}.json?v=${path.v}`;
+  let p = loaded.get(url);
+  if (!p) {
+    p = fetch(url).then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json() as Promise<ChapterContent>; });
+    p.catch(() => loaded.delete(url));   // a failed load may be tried again
+    loaded.set(url, p);
+  }
+  return p;
+}

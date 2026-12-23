@@ -10,7 +10,7 @@ import { useRouter } from 'next/navigation';
 import { VOCAB_URL } from '@/lib/dataUrls';
 
 const ROUTES = [
-  '/home', '/fortschritt', '/favoriten', '/notizen',
+  '/home', '/lernpfad/A1', '/lernpfad/lektion', '/fortschritt', '/favoriten', '/notizen',
   '/vocab/A1', '/vocab/A2', '/vocab/B1',
   '/ueben/karteikarten', '/ueben/quiz', '/ueben/satzstellung', '/ueben/verb-quiz',
   '/grammatik', '/konjugation', '/redemittel/A1',

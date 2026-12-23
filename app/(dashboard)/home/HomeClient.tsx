@@ -6,6 +6,7 @@ import { useT } from '@/context/LanguageContext';
 import { Topbar } from '@/components/layout/Topbar';
 import { HomeStats } from '@/components/gamification/HomeStats';
 import { QuickReview } from '@/components/gamification/QuickReview';
+import { PathCard } from '@/components/path/PathCard';
 import { VOCAB_COUNTS } from '@/lib/vocabCounts';
 
 // Word counts come from vocab.json (see lib/vocabCounts.ts)
@@ -56,6 +57,9 @@ export function HomeClient() {
             {t('home.subtitle')}
           </p>
         </div>
+
+        {/* Learning path: always the next step */}
+        <PathCard level="A1" />
 
         {/* Gamification: streak · XP · daily goal (signed-in only) */}
         {user && <HomeStats />}

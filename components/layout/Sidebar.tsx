@@ -21,6 +21,7 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
     labelKey: 'nav.group.overview',
     items: [
       { href: '/home',        labelKey: 'nav.home',       icon: '🏠' },
+      { href: '/lernpfad/A1', labelKey: 'nav.path', suffix: ' A1', icon: '🗺️' },  // open without sign-in; progress is kept on the device
       { href: '/fortschritt', labelKey: 'nav.progress',   icon: '📊' },
       { href: '/favoriten',   labelKey: 'nav.favourites', icon: '⭐', protected: true },
       { href: '/notizen',     labelKey: 'nav.notes',      icon: '📓' },

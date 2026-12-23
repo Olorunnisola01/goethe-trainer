@@ -1,0 +1,3042 @@
+{
+ "level": "A1",
+ "title": {
+  "en": "Beginner A1",
+  "de": "Anfänger A1"
+ },
+ "v": "b841fd90ec",
+ "counts": {
+  "words": 888,
+  "grammar": 54,
+  "dialogues": 100,
+  "stories": 100,
+  "lessons": 272
+ },
+ "chapters": [
+  {
+   "id": "a1-01",
+   "icon": "👋",
+   "title": {
+    "en": "Hello!",
+    "de": "Hallo!"
+   },
+   "lessons": [
+    {
+     "id": "a1-01-w1",
+     "type": "words",
+     "title": {
+      "en": "Saying hello",
+      "de": "Begrüßen"
+     },
+     "min": 5,
+     "img": "/img/vocab/a1/a1-0001-hallo.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-01-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The alphabet",
+      "de": "Das Alphabet"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-01-w2",
+     "type": "words",
+     "title": {
+      "en": "Saying goodbye",
+      "de": "Verabschieden"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0005-gute-nacht.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-01-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-01-w3",
+     "type": "words",
+     "title": {
+      "en": "Please, thank you and sorry",
+      "de": "Bitte, danke, Entschuldigung"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0012-bitte.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-01-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Ä, ö, ü and ß",
+      "de": "Umlaute und ß"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-01-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Greetings and Farewells",
+      "de": "Redemittel"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "a1-01-w4",
+     "type": "words",
+     "title": {
+      "en": "How are you?",
+      "de": "Wie geht es dir?"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0022-wie-bitte.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-01-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Kurze E-Mail von Maria · Brief von einem Brieffreund",
+     "steps": 3
+    },
+    {
+     "id": "a1-01-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "a1-01-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 1 test",
+      "de": "Test Kapitel 1"
+     },
+     "min": 4,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-02",
+   "icon": "🪪",
+   "title": {
+    "en": "About me",
+    "de": "Das bin ich"
+   },
+   "lessons": [
+    {
+     "id": "a1-02-w1",
+     "type": "words",
+     "title": {
+      "en": "My name",
+      "de": "Mein Name"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0030-der-name.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-02-g1",
+     "type": "grammar",
+     "title": {
+      "en": "I, you, he, she: pronouns",
+      "de": "Personalpronomen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-02-w2",
+     "type": "words",
+     "title": {
+      "en": "Where I come from",
+      "de": "Woher ich komme"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0039-das-land.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-02-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: sein, haben, heißen …",
+      "de": "Verben: sein, haben, heißen …"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-02-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "a1-02-w3",
+     "type": "words",
+     "title": {
+      "en": "Address and phone number",
+      "de": "Adresse und Telefonnummer"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0036-die-adresse.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-02-g2",
+     "type": "grammar",
+     "title": {
+      "en": "To be and to have",
+      "de": "sein und haben"
+     },
+     "min": 12,
+     "steps": 3
+    },
+    {
+     "id": "a1-02-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Introducing Yourself",
+      "de": "Redemittel"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "a1-02-w4",
+     "type": "words",
+     "title": {
+      "en": "Age and marital status",
+      "de": "Alter und Familienstand"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0034-das-alter.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-02-g3",
+     "type": "grammar",
+     "title": {
+      "en": "The present tense",
+      "de": "Das Präsens"
+     },
+     "min": 11,
+     "steps": 3
+    },
+    {
+     "id": "a1-02-w5",
+     "type": "words",
+     "title": {
+      "en": "Filling in a form",
+      "de": "Ein Formular ausfüllen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0049-das-formular.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-02-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Deutschkurs – Anzeige · Sprachpartner gesucht",
+     "steps": 3
+    },
+    {
+     "id": "a1-02-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 13,
+     "steps": 5
+    },
+    {
+     "id": "a1-02-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 2 test",
+      "de": "Test Kapitel 2"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-03",
+   "icon": "🏫",
+   "title": {
+    "en": "In the classroom",
+    "de": "Im Deutschkurs"
+   },
+   "lessons": [
+    {
+     "id": "a1-03-w1",
+     "type": "words",
+     "title": {
+      "en": "People at school",
+      "de": "Menschen in der Schule"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0425-die-schule.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-03-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Der, die or das? Noun gender",
+      "de": "Das Genus: der, die, das"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-03-w2",
+     "type": "words",
+     "title": {
+      "en": "Things in the classroom",
+      "de": "Im Klassenzimmer"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0427-das-klassenzimmer.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-03-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: lernen, lesen, schreiben …",
+      "de": "Verben: lernen, lesen, schreiben …"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-03-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-03-w3",
+     "type": "words",
+     "title": {
+      "en": "Learning a language",
+      "de": "Eine Sprache lernen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0439-lernen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-03-g2",
+     "type": "grammar",
+     "title": {
+      "en": "The definite article",
+      "de": "Der bestimmte Artikel"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-03-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: In the Classroom",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-03-w4",
+     "type": "words",
+     "title": {
+      "en": "Homework and tests",
+      "de": "Hausaufgaben und Tests"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0436-die-hausaufgaben.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-03-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Spelling and capital letters",
+      "de": "Rechtschreibung"
+     },
+     "min": 12,
+     "steps": 3
+    },
+    {
+     "id": "a1-03-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 10,
+     "sub": "Wochenplan im Deutschkurs · Regeln im Computerraum · Danke an die Lehrerin",
+     "steps": 4
+    },
+    {
+     "id": "a1-03-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "a1-03-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 3 test",
+      "de": "Test Kapitel 3"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-04",
+   "icon": "❓",
+   "title": {
+    "en": "Asking questions",
+    "de": "Fragen stellen"
+   },
+   "lessons": [
+    {
+     "id": "a1-04-w1",
+     "type": "words",
+     "title": {
+      "en": "Question words",
+      "de": "Fragewörter"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0365-wer.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-04-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Questions with who, what, where",
+      "de": "W-Fragen"
+     },
+     "min": 13,
+     "steps": 3
+    },
+    {
+     "id": "a1-04-w2",
+     "type": "words",
+     "title": {
+      "en": "Ask and answer",
+      "de": "Fragen und antworten"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0594-die-frage.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-04-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: gehen, hören, reden …",
+      "de": "Verben: gehen, hören, reden …"
+     },
+     "min": 9,
+     "steps": 4
+    },
+    {
+     "id": "a1-04-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-04-w3",
+     "type": "words",
+     "title": {
+      "en": "Small words you need all the time",
+      "de": "Kleine Wörter"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0393-auch.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-04-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Yes or no questions",
+      "de": "Ja/Nein-Fragen"
+     },
+     "min": 13,
+     "steps": 3
+    },
+    {
+     "id": "a1-04-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Small Talk A1",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-04-w4",
+     "type": "words",
+     "title": {
+      "en": "This, that and everyone",
+      "de": "Dieser, andere, alle"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0801-andere-anderer-oder-anderes.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-04-g3",
+     "type": "grammar",
+     "title": {
+      "en": "The verb comes second",
+      "de": "Das Verb auf Position 2"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-04-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Öffnungszeiten der Bibliothek · Eine Verabredung",
+     "steps": 3
+    },
+    {
+     "id": "a1-04-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
+     "id": "a1-04-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-04-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 4 test",
+      "de": "Test Kapitel 4"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-05",
+   "icon": "🔢",
+   "title": {
+    "en": "Numbers",
+    "de": "Zahlen"
+   },
+   "lessons": [
+    {
+     "id": "a1-05-w1",
+     "type": "words",
+     "title": {
+      "en": "Numbers 0 to 10",
+      "de": "Zahlen 0 bis 10"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0083-null.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-05-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Counting to a million",
+      "de": "Kardinalzahlen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-05-w2",
+     "type": "words",
+     "title": {
+      "en": "Numbers 11 to 20",
+      "de": "Zahlen 11 bis 20"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0094-elf.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-05-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: zählen, kosten, zahlen …",
+      "de": "Verben: zählen, kosten, zahlen …"
+     },
+     "min": 8,
+     "steps": 4
+    },
+    {
+     "id": "a1-05-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-05-w3",
+     "type": "words",
+     "title": {
+      "en": "Big numbers",
+      "de": "Große Zahlen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0104-dreissig.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-05-g2",
+     "type": "grammar",
+     "title": {
+      "en": "First, second, half, quarter",
+      "de": "Ordnungszahlen und Brüche"
+     },
+     "min": 13,
+     "steps": 3
+    },
+    {
+     "id": "a1-05-w4",
+     "type": "words",
+     "title": {
+      "en": "How much, how many?",
+      "de": "Viel oder wenig?"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0116-viele.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-05-w5",
+     "type": "words",
+     "title": {
+      "en": "Weights, measures and order",
+      "de": "Maße und Reihenfolge"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0440-das-kilogramm.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-05-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "In der Bäckerei · In der Eisdiele",
+     "steps": 3
+    },
+    {
+     "id": "a1-05-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "a1-05-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-05-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 5 test",
+      "de": "Test Kapitel 5"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-06",
+   "icon": "⏰",
+   "title": {
+    "en": "Time and dates",
+    "de": "Zeit und Datum"
+   },
+   "lessons": [
+    {
+     "id": "a1-06-w1",
+     "type": "words",
+     "title": {
+      "en": "Telling the time",
+      "de": "Die Uhrzeit"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0123-die-uhr.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-06-g1",
+     "type": "grammar",
+     "title": {
+      "en": "What time is it?",
+      "de": "Die Uhrzeit sagen"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-06-w2",
+     "type": "words",
+     "title": {
+      "en": "Days of the week",
+      "de": "Wochentage"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0128-der-tag.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-06-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: dauern, anfangen, aufhören …",
+      "de": "Verben: dauern, anfangen, aufhören …"
+     },
+     "min": 8,
+     "steps": 4
+    },
+    {
+     "id": "a1-06-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-06-w3",
+     "type": "words",
+     "title": {
+      "en": "The twelve months",
+      "de": "Die Monate"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0151-januar.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-06-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Am, im, um: prepositions of time",
+      "de": "Zeitpräpositionen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-06-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Date and Time",
+      "de": "Redemittel"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "a1-06-w4",
+     "type": "words",
+     "title": {
+      "en": "Seasons and dates",
+      "de": "Jahreszeiten und Datum"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0131-der-monat.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-06-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Today, often, never: time adverbs",
+      "de": "Temporaladverbien"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-06-w5",
+     "type": "words",
+     "title": {
+      "en": "When and how often?",
+      "de": "Wann und wie oft?"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0133-heute.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-06-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 10,
+     "sub": "SMS – Treffen planen · Ich komme zu spät · Öffnungszeiten",
+     "steps": 4
+    },
+    {
+     "id": "a1-06-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "a1-06-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-06-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 6 test",
+      "de": "Test Kapitel 6"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-07",
+   "icon": "👨‍👩‍👧",
+   "title": {
+    "en": "Family and friends",
+    "de": "Familie und Freunde"
+   },
+   "lessons": [
+    {
+     "id": "a1-07-w1",
+     "type": "words",
+     "title": {
+      "en": "Parents and children",
+      "de": "Eltern und Kinder"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0057-die-familie.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-07-g1",
+     "type": "grammar",
+     "title": {
+      "en": "My, your, his: possessives",
+      "de": "Possessivpronomen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-07-w2",
+     "type": "words",
+     "title": {
+      "en": "The wider family",
+      "de": "Die große Familie"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0067-die-grossmutter.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-07-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: lieben, heiraten, sich kümmern …",
+      "de": "Verben: lieben, heiraten, sich kümmern …"
+     },
+     "min": 9,
+     "steps": 4
+    },
+    {
+     "id": "a1-07-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-07-w3",
+     "type": "words",
+     "title": {
+      "en": "People around me",
+      "de": "Menschen um mich herum"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0071-der-mann.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-07-g2",
+     "type": "grammar",
+     "title": {
+      "en": "One child, two children: plurals",
+      "de": "Pluralbildung"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-07-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Family and Friends",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-07-w4",
+     "type": "words",
+     "title": {
+      "en": "Mine, yours, ours",
+      "de": "Mein, dein, unser"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0748-gehoeren.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-07-g3",
+     "type": "grammar",
+     "title": {
+      "en": "A and an: ein, eine",
+      "de": "Der unbestimmte Artikel"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-07-w5",
+     "type": "words",
+     "title": {
+      "en": "Friends and partners",
+      "de": "Freunde und Partner"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0555-der-bekannte-oder-die-bekannte.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-07-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Eine Hochzeitseinladung · Babysitter gesucht",
+     "steps": 3
+    },
+    {
+     "id": "a1-07-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "a1-07-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-07-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 7 test",
+      "de": "Test Kapitel 7"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-08",
+   "icon": "🍽️",
+   "title": {
+    "en": "Food and drink",
+    "de": "Essen und Trinken"
+   },
+   "lessons": [
+    {
+     "id": "a1-08-w1",
+     "type": "words",
+     "title": {
+      "en": "Breakfast",
+      "de": "Das Frühstück"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0190-das-fruehstueck.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-08-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The four cases",
+      "de": "Die vier Fälle"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-08-w2",
+     "type": "words",
+     "title": {
+      "en": "Fruit, vegetables and meat",
+      "de": "Obst, Gemüse und Fleisch"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0197-das-fleisch.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-08-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: essen, trinken, schmecken …",
+      "de": "Verben: essen, trinken, schmecken …"
+     },
+     "min": 8,
+     "steps": 4
+    },
+    {
+     "id": "a1-08-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-08-w3",
+     "type": "words",
+     "title": {
+      "en": "Drinks",
+      "de": "Getränke"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0208-das-wasser.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-08-g2",
+     "type": "grammar",
+     "title": {
+      "en": "I eat, you eat: stem changes",
+      "de": "Verben mit Vokalwechsel"
+     },
+     "min": 12,
+     "steps": 3
+    },
+    {
+     "id": "a1-08-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: In the Cafe and Restaurant",
+      "de": "Redemittel"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "a1-08-w4",
+     "type": "words",
+     "title": {
+      "en": "Cooking and eating",
+      "de": "Kochen und essen"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0216-essen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-08-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Not and no: nicht and kein",
+      "de": "nicht und kein"
+     },
+     "min": 12,
+     "steps": 3
+    },
+    {
+     "id": "a1-08-w5",
+     "type": "words",
+     "title": {
+      "en": "In the restaurant",
+      "de": "Im Restaurant"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0221-die-speisekarte.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-08-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 10,
+     "sub": "Im Café Sonnenschein · Speiseplan der Mensa · Rezept für Tomatensuppe",
+     "steps": 4
+    },
+    {
+     "id": "a1-08-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "a1-08-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-08-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 8 test",
+      "de": "Test Kapitel 8"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-09",
+   "icon": "🛒",
+   "title": {
+    "en": "Shopping",
+    "de": "Einkaufen"
+   },
+   "lessons": [
+    {
+     "id": "a1-09-w1",
+     "type": "words",
+     "title": {
+      "en": "At the shop",
+      "de": "Im Geschäft"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0223-kaufen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-09-g1",
+     "type": "grammar",
+     "title": {
+      "en": "When there is no article",
+      "de": "Nullartikel"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-09-w2",
+     "type": "words",
+     "title": {
+      "en": "Prices and money",
+      "de": "Preise und Geld"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0225-bezahlen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-09-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: kaufen, einkaufen, tragen …",
+      "de": "Verben: kaufen, einkaufen, tragen …"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-09-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-09-w3",
+     "type": "words",
+     "title": {
+      "en": "Paying and the bank",
+      "de": "Bezahlen und Bank"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0237-die-rechnung.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-09-g2",
+     "type": "grammar",
+     "title": {
+      "en": "This one, that one",
+      "de": "Demonstrativpronomen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-09-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Shopping and Prices",
+      "de": "Redemittel"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "a1-09-w4",
+     "type": "words",
+     "title": {
+      "en": "Colours",
+      "de": "Farben"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0288-rot.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-09-g3",
+     "type": "grammar",
+     "title": {
+      "en": "For, without, through: accusative",
+      "de": "Präpositionen mit Akkusativ"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-09-w5",
+     "type": "words",
+     "title": {
+      "en": "Clothes",
+      "de": "Kleidung"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0278-die-kleidung.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-09-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 10,
+     "sub": "Im Kleidungsgeschäft · Angebote im Supermarkt · Ein großer Flohmarkt",
+     "steps": 4
+    },
+    {
+     "id": "a1-09-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "a1-09-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 14,
+     "steps": 5
+    },
+    {
+     "id": "a1-09-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 9 test",
+      "de": "Test Kapitel 9"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-10",
+   "icon": "🌅",
+   "title": {
+    "en": "My day",
+    "de": "Mein Tag"
+   },
+   "lessons": [
+    {
+     "id": "a1-10-w1",
+     "type": "words",
+     "title": {
+      "en": "Everyday verbs",
+      "de": "Verben im Alltag"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0304-machen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-10-g1",
+     "type": "grammar",
+     "title": {
+      "en": "I get up: separable verbs",
+      "de": "Trennbare Verben"
+     },
+     "min": 11,
+     "steps": 3
+    },
+    {
+     "id": "a1-10-w2",
+     "type": "words",
+     "title": {
+      "en": "My daily routine",
+      "de": "Mein Tagesablauf"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0717-aufstehen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-10-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: aufstehen, aufwachen, sich waschen …",
+      "de": "Verben: aufstehen, aufwachen, sich waschen …"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-10-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-10-w3",
+     "type": "words",
+     "title": {
+      "en": "Beginning and end",
+      "de": "Anfang und Ende"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0701-die-zeit.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-10-g2",
+     "type": "grammar",
+     "title": {
+      "en": "The sentence bracket",
+      "de": "Die Satzklammer"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-10-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Simple Requests and Reactions (Daily Life)",
+      "de": "Redemittel"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "a1-10-w4",
+     "type": "words",
+     "title": {
+      "en": "Useful verbs",
+      "de": "Nützliche Verben"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0337-stellen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-10-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Myself, yourself: reflexive verbs",
+      "de": "Reflexivpronomen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-10-w5",
+     "type": "words",
+     "title": {
+      "en": "On, off, open, closed",
+      "de": "An, aus, auf, zu"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0330-oeffnen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-10-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Bitte die Pflanzen gießen · Regeln im Schwimmbad",
+     "steps": 3
+    },
+    {
+     "id": "a1-10-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-10-x1",
+     "type": "exam",
+     "title": {
+      "en": "Listening exam: set 7",
+      "de": "Hörprüfung: Prüfungssatz 7"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-10-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 10 test",
+      "de": "Test Kapitel 10"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-11",
+   "icon": "🏠",
+   "title": {
+    "en": "My home",
+    "de": "Mein Zuhause"
+   },
+   "lessons": [
+    {
+     "id": "a1-11-w1",
+     "type": "words",
+     "title": {
+      "en": "Rooms",
+      "de": "Zimmer"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0169-das-haus.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-11-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Where is it? Where to? Two-way prepositions",
+      "de": "Wechselpräpositionen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-11-w2",
+     "type": "words",
+     "title": {
+      "en": "Furniture and appliances",
+      "de": "Möbel und Geräte"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0179-das-bett.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-11-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: vermieten, bauen, hängen …",
+      "de": "Verben: vermieten, bauen, hängen …"
+     },
+     "min": 9,
+     "steps": 4
+    },
+    {
+     "id": "a1-11-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-11-w3",
+     "type": "words",
+     "title": {
+      "en": "In, on, under, next to",
+      "de": "In, auf, unter, neben"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0376-in.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-11-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Am, im, zum: short forms",
+      "de": "Verschmelzungen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-11-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Living and Home",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-11-w4",
+     "type": "words",
+     "title": {
+      "en": "Renting a flat",
+      "de": "Eine Wohnung mieten"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0644-die-miete.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-11-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Here, there, upstairs: place adverbs",
+      "de": "Lokaladverbien"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-11-w5",
+     "type": "words",
+     "title": {
+      "en": "Inside and outside",
+      "de": "Drinnen und draußen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0498-oben.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-11-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Wohnung zu vermieten · Eine Notiz von der Mitbewohnerin",
+     "steps": 3
+    },
+    {
+     "id": "a1-11-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-11-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-11-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 11 test",
+      "de": "Test Kapitel 11"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-12",
+   "icon": "⚽",
+   "title": {
+    "en": "Free time",
+    "de": "Freizeit"
+   },
+   "lessons": [
+    {
+     "id": "a1-12-w1",
+     "type": "words",
+     "title": {
+      "en": "Hobbies and sport",
+      "de": "Hobbys und Sport"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0618-das-hobby.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-12-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Can, must, want: modal verbs",
+      "de": "Modalverben"
+     },
+     "min": 11,
+     "steps": 3
+    },
+    {
+     "id": "a1-12-w2",
+     "type": "words",
+     "title": {
+      "en": "Going out",
+      "de": "Ausgehen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0409-das-kino.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-12-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: können, müssen, wollen …",
+      "de": "Verben: können, müssen, wollen …"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-12-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-12-w3",
+     "type": "words",
+     "title": {
+      "en": "I can, I want, I must",
+      "de": "Ich kann, ich will, ich muss"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0324-moechten.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-12-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Two verbs in one sentence",
+      "de": "Infinitiv ohne zu"
+     },
+     "min": 13,
+     "steps": 3
+    },
+    {
+     "id": "a1-12-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Hobbies and Free Time",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-12-w4",
+     "type": "words",
+     "title": {
+      "en": "Soon, maybe, unfortunately",
+      "de": "Bald, vielleicht, leider"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0460-sehr.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-12-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Kinoprogramm · Neues Fitnessstudio",
+     "steps": 3
+    },
+    {
+     "id": "a1-12-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "a1-12-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-12-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 12 test",
+      "de": "Test Kapitel 12"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-13",
+   "icon": "✨",
+   "title": {
+    "en": "Describing things",
+    "de": "Beschreiben"
+   },
+   "lessons": [
+    {
+     "id": "a1-13-w1",
+     "type": "words",
+     "title": {
+      "en": "Big and small",
+      "de": "Groß und klein"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0341-gross.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-13-g1",
+     "type": "grammar",
+     "title": {
+      "en": "The house is big: adjectives",
+      "de": "Adjektive im Satz"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-13-w2",
+     "type": "words",
+     "title": {
+      "en": "Good and bad",
+      "de": "Gut und schlecht"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0349-alt.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-13-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: turnen, joggen, klettern …",
+      "de": "Verben: turnen, joggen, klettern …"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-13-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-13-w3",
+     "type": "words",
+     "title": {
+      "en": "Fast, quiet, easy",
+      "de": "Schnell, leise, einfach"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0357-schnell.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-13-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Big, bigger, biggest",
+      "de": "Komparation"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-13-w4",
+     "type": "words",
+     "title": {
+      "en": "How people feel",
+      "de": "Wie Menschen sich fühlen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0364-gluecklich.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-13-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Very, quite, too",
+      "de": "Gradadverbien"
+     },
+     "min": 12,
+     "steps": 3
+    },
+    {
+     "id": "a1-13-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Katze vermisst · Fahrrad zu verkaufen",
+     "steps": 3
+    },
+    {
+     "id": "a1-13-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-13-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-13-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 13 test",
+      "de": "Test Kapitel 13"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-14",
+   "icon": "🏙️",
+   "title": {
+    "en": "In town",
+    "de": "In der Stadt"
+   },
+   "lessons": [
+    {
+     "id": "a1-14-w1",
+     "type": "words",
+     "title": {
+      "en": "Places in town",
+      "de": "Orte in der Stadt"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0397-die-stadt.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-14-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Where to, where, where from",
+      "de": "Wohin, wo, woher"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-14-w2",
+     "type": "words",
+     "title": {
+      "en": "Finding the way",
+      "de": "Den Weg finden"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0252-die-strasse.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-14-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: rufen, rennen, treten …",
+      "de": "Verben: rufen, rennen, treten …"
+     },
+     "min": 9,
+     "steps": 4
+    },
+    {
+     "id": "a1-14-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-14-w3",
+     "type": "words",
+     "title": {
+      "en": "To, from, with, without",
+      "de": "Zu, von, mit, ohne"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0379-aus.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-14-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Go! Wait! The imperative",
+      "de": "Der Imperativ"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-14-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Asking for Directions",
+      "de": "Redemittel"
+     },
+     "min": 5,
+     "steps": 3
+    },
+    {
+     "id": "a1-14-w4",
+     "type": "words",
+     "title": {
+      "en": "Signs and safety",
+      "de": "Schilder und Sicherheit"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0674-das-schild.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-14-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Information im Stadtmuseum · Regeln im Stadtpark",
+     "steps": 3
+    },
+    {
+     "id": "a1-14-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "a1-14-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-14-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 14 test",
+      "de": "Test Kapitel 14"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-15",
+   "icon": "🚆",
+   "title": {
+    "en": "Getting around",
+    "de": "Unterwegs"
+   },
+   "lessons": [
+    {
+     "id": "a1-15-w1",
+     "type": "words",
+     "title": {
+      "en": "Cars, buses and trains",
+      "de": "Verkehrsmittel"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0241-das-auto.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-15-g1",
+     "type": "grammar",
+     "title": {
+      "en": "By train, to the doctor: dative",
+      "de": "Präpositionen mit Dativ"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-15-w2",
+     "type": "words",
+     "title": {
+      "en": "At the station",
+      "de": "Am Bahnhof"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0249-der-bahnhof.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-15-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: fahren, fliegen, ankommen …",
+      "de": "Verben: fahren, fliegen, ankommen …"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-15-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-15-w3",
+     "type": "words",
+     "title": {
+      "en": "Getting on and off",
+      "de": "Ein- und aussteigen"
+     },
+     "min": 7,
+     "img": "/img/vocab/a1/a1-0705-abfahren.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-15-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Word order in a sentence",
+      "de": "Wortstellung im Hauptsatz"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-15-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Travel and Means of Transport",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-15-w4",
+     "type": "words",
+     "title": {
+      "en": "At the airport",
+      "de": "Am Flughafen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0250-der-flughafen.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-15-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 10,
+     "sub": "Eine Zugfahrkarte · Durchsage am Bahnhof · Busfahrplan der Linie 8",
+     "steps": 4
+    },
+    {
+     "id": "a1-15-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "a1-15-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-15-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 15 test",
+      "de": "Test Kapitel 15"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-16",
+   "icon": "⛅",
+   "title": {
+    "en": "Weather and nature",
+    "de": "Wetter und Natur"
+   },
+   "lessons": [
+    {
+     "id": "a1-16-w1",
+     "type": "words",
+     "title": {
+      "en": "Sunny and warm",
+      "de": "Sonnig und warm"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0422-das-wetter.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-16-g1",
+     "type": "grammar",
+     "title": {
+      "en": "It rains, there is: es",
+      "de": "Das Pronomen es"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-16-w2",
+     "type": "words",
+     "title": {
+      "en": "Rain and temperature",
+      "de": "Regen und Temperatur"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0476-es-ist-kuehl.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-16-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: regnen, scheinen, frieren …",
+      "de": "Verben: regnen, scheinen, frieren …"
+     },
+     "min": 8,
+     "steps": 4
+    },
+    {
+     "id": "a1-16-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-16-w3",
+     "type": "words",
+     "title": {
+      "en": "Wind, snow and storms",
+      "de": "Wind, Schnee und Sturm"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0424-der-wind.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-16-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Time, manner, place",
+      "de": "Die TMP-Regel"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-16-w4",
+     "type": "words",
+     "title": {
+      "en": "Animals and the outdoors",
+      "de": "Tiere und Natur"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0412-der-hund.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-16-g3",
+     "type": "grammar",
+     "title": {
+      "en": "Two words in one: compound nouns",
+      "de": "Zusammengesetzte Nomen"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-16-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Das Wetter heute · Das Wetter am Wochenende",
+     "steps": 3
+    },
+    {
+     "id": "a1-16-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "a1-16-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-16-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 16 test",
+      "de": "Test Kapitel 16"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-17",
+   "icon": "🏥",
+   "title": {
+    "en": "Health",
+    "de": "Gesundheit"
+   },
+   "lessons": [
+    {
+     "id": "a1-17-w1",
+     "type": "words",
+     "title": {
+      "en": "The body",
+      "de": "Der Körper"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0264-der-kopf.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-17-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Joining sentences: und, aber, denn",
+      "de": "Nebenordnende Konjunktionen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-17-w2",
+     "type": "words",
+     "title": {
+      "en": "Feeling ill",
+      "de": "Krank sein"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0272-krank.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-17-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: schmerzen, spüren, stoßen …",
+      "de": "Verben: schmerzen, spüren, stoßen …"
+     },
+     "min": 9,
+     "steps": 4
+    },
+    {
+     "id": "a1-17-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-17-w3",
+     "type": "words",
+     "title": {
+      "en": "And, but, because: linking words",
+      "de": "Und, aber, weil"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0452-und.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-17-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Because: weil sends the verb to the end",
+      "de": "Nebensätze mit weil"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-17-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: At the Doctor and Pharmacy",
+      "de": "Redemittel"
+     },
+     "min": 4,
+     "steps": 3
+    },
+    {
+     "id": "a1-17-g3",
+     "type": "grammar",
+     "title": {
+      "en": "It hurts me, it helps you: dative verbs",
+      "de": "Verben mit Dativ"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-17-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 10,
+     "sub": "Bestätigung eines Arzttermins · Anweisung für die Medizin · Eine Absage per SMS",
+     "steps": 4
+    },
+    {
+     "id": "a1-17-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-17-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 11,
+     "steps": 4
+    },
+    {
+     "id": "a1-17-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 17 test",
+      "de": "Test Kapitel 17"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-18",
+   "icon": "💼",
+   "title": {
+    "en": "Work and messages",
+    "de": "Arbeit und Nachrichten"
+   },
+   "lessons": [
+    {
+     "id": "a1-18-w1",
+     "type": "words",
+     "title": {
+      "en": "Jobs and colleagues",
+      "de": "Beruf und Kollegen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0054-der-beruf.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-18-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Someone, nobody, something",
+      "de": "Indefinitpronomen"
+     },
+     "min": 10,
+     "steps": 3
+    },
+    {
+     "id": "a1-18-w2",
+     "type": "words",
+     "title": {
+      "en": "Looking for work",
+      "de": "Arbeit suchen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0678-die-stelle.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-18-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: arbeiten, telefonieren, anrufen …",
+      "de": "Verben: arbeiten, telefonieren, anrufen …"
+     },
+     "min": 10,
+     "steps": 4
+    },
+    {
+     "id": "a1-18-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 9,
+     "steps": 2
+    },
+    {
+     "id": "a1-18-w3",
+     "type": "words",
+     "title": {
+      "en": "Phone and internet",
+      "de": "Telefon und Internet"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0530-der-anruf.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-18-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Doch, mal, ja: little words",
+      "de": "Kleine Partikeln"
+     },
+     "min": 13,
+     "steps": 3
+    },
+    {
+     "id": "a1-18-w4",
+     "type": "words",
+     "title": {
+      "en": "Letters and newspapers",
+      "de": "Briefe und Zeitungen"
+     },
+     "min": 5,
+     "img": "/img/vocab/a1/a1-0559-der-brief.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-18-w5",
+     "type": "words",
+     "title": {
+      "en": "Machines and repairs",
+      "de": "Maschinen und Reparaturen"
+     },
+     "min": 5,
+     "img": "/img/vocab/a1/a1-0642-die-maschine.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-18-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 8,
+     "sub": "Eine Paketbenachrichtigung · Einen Tisch reservieren",
+     "steps": 3
+    },
+    {
+     "id": "a1-18-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "a1-18-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-18-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 18 test",
+      "de": "Test Kapitel 18"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-19",
+   "icon": "🧳",
+   "title": {
+    "en": "Holidays",
+    "de": "Im Urlaub"
+   },
+   "lessons": [
+    {
+     "id": "a1-19-w1",
+     "type": "words",
+     "title": {
+      "en": "Planning a trip",
+      "de": "Eine Reise planen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0667-die-reise.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-19-g1",
+     "type": "grammar",
+     "title": {
+      "en": "What I did yesterday: the perfect",
+      "de": "Das Perfekt"
+     },
+     "min": 11,
+     "steps": 3
+    },
+    {
+     "id": "a1-19-w2",
+     "type": "words",
+     "title": {
+      "en": "At the hotel",
+      "de": "Im Hotel"
+     },
+     "min": 5,
+     "img": "/img/vocab/a1/a1-0569-das-doppelzimmer.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-19-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: buchen, übernachten, auspacken …",
+      "de": "Verben: buchen, übernachten, auspacken …"
+     },
+     "min": 9,
+     "steps": 4
+    },
+    {
+     "id": "a1-19-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
+     "id": "a1-19-w3",
+     "type": "words",
+     "title": {
+      "en": "Seeing the sights",
+      "de": "Sehenswürdigkeiten"
+     },
+     "min": 5,
+     "img": "/img/vocab/a1/a1-0540-der-ausflug.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-19-g2",
+     "type": "grammar",
+     "title": {
+      "en": "I was, I had: the simple past",
+      "de": "Das Präteritum"
+     },
+     "min": 11,
+     "steps": 3
+    },
+    {
+     "id": "a1-19-g3",
+     "type": "grammar",
+     "title": {
+      "en": "92 verbs in the past",
+      "de": "92 Verben in der Vergangenheit"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-19-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 13,
+     "sub": "Dialog: Im Hotel · Information im Hotel · Eine Postkarte aus München · Pläne für die Ferien",
+     "steps": 5
+    },
+    {
+     "id": "a1-19-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-19-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
+     "id": "a1-19-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 19 test",
+      "de": "Test Kapitel 19"
+     },
+     "min": 5,
+     "steps": 1
+    }
+   ]
+  },
+  {
+   "id": "a1-20",
+   "icon": "🎉",
+   "title": {
+    "en": "Celebrations and exam",
+    "de": "Feiern und Prüfung"
+   },
+   "lessons": [
+    {
+     "id": "a1-20-w1",
+     "type": "words",
+     "title": {
+      "en": "Invitations",
+      "de": "Einladungen"
+     },
+     "min": 6,
+     "img": "/img/vocab/a1/a1-0578-die-einladung.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-20-g1",
+     "type": "grammar",
+     "title": {
+      "en": "Oh! Wow! Ouch! Interjections",
+      "de": "Interjektionen"
+     },
+     "min": 16,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-w2",
+     "type": "words",
+     "title": {
+      "en": "Congratulations!",
+      "de": "Herzlichen Glückwunsch!"
+     },
+     "min": 5,
+     "img": "/img/vocab/a1/a1-0607-der-glueckwunsch.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-20-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: feiern, einladen, schenken …",
+      "de": "Verben: feiern, einladen, schenken …"
+     },
+     "min": 7,
+     "steps": 4
+    },
+    {
+     "id": "a1-20-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
+     "id": "a1-20-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Sentence patterns at a glance",
+      "de": "Satzmuster im Überblick"
+     },
+     "min": 12,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Requests, Thanks and Apologies",
+      "de": "Redemittel"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-g3",
+     "type": "grammar",
+     "title": {
+      "en": "50 questions for the speaking exam",
+      "de": "50 Fragen für die Prüfung"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading practice",
+      "de": "Lesen"
+     },
+     "min": 13,
+     "sub": "Eine Geburtstagseinladung · Danke für das Geschenk · Einladung zum Kindergeburtstag · Einladung zum Sommerfest",
+     "steps": 5
+    },
+    {
+     "id": "a1-20-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 14,
+     "steps": 5
+    },
+    {
+     "id": "a1-20-x1",
+     "type": "exam",
+     "title": {
+      "en": "Listening exam: set 8",
+      "de": "Hörprüfung: Prüfungssatz 8"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-x2",
+     "type": "exam",
+     "title": {
+      "en": "Listening exam: set 9",
+      "de": "Hörprüfung: Prüfungssatz 9"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-x3",
+     "type": "exam",
+     "title": {
+      "en": "Listening exam: set 10",
+      "de": "Hörprüfung: Prüfungssatz 10"
+     },
+     "min": 9,
+     "steps": 3
+    },
+    {
+     "id": "a1-20-t",
+     "type": "test",
+     "title": {
+      "en": "Chapter 20 test",
+      "de": "Test Kapitel 20"
+     },
+     "min": 6,
+     "steps": 1
+    }
+   ]
+  }
+ ]
+}

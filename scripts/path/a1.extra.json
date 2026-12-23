@@ -1,0 +1,204 @@
+{
+ "about": "Extra A1 grammar questions for the learning path, written for topics that the grammar quiz covers thinly. Key = grammar section. Each question: [question, [right answer, wrong answers...], explanation].",
+ "questions": {
+  "3.1": [
+   ["Setz ein: ___ heiße Maria.", ["Ich", "Du", "Er", "Wir"], "The ending -e belongs to ich: ich heiße."],
+   ["Setz ein: Woher kommst ___?", ["du", "ihr", "er", "ich"], "The ending -st belongs to du: du kommst."],
+   ["Setz ein: Das ist Paul. ___ kommt aus Berlin.", ["Er", "Sie", "Es", "Ihr"], "Paul is a man: er (he)."],
+   ["Setz ein: Das ist Anna. ___ wohnt in Köln.", ["Sie", "Er", "Es", "Wir"], "Anna is a woman: sie (she). The verb ends in -t: sie wohnt."],
+   ["You talk to your boss, Frau Klein. Which word do you use for 'you'?", ["Sie", "du", "ihr", "sie (small s)"], "Sie with a capital S is the polite 'you'."],
+   ["You talk to two friends. Which word do you use for 'you'?", ["ihr", "du", "Sie", "wir"], "ihr is 'you' for two or more friends."],
+   ["Setz ein: Mein Bruder und ich lernen Deutsch. ___ lernen jeden Tag.", ["Wir", "Ihr", "Sie", "Er"], "My brother and I = wir (we)."]
+  ],
+  "2.1": [
+   ["Which article goes with masculine nouns, as in '___ Mann'?", ["der", "die", "das"], "Masculine: der Mann, der Tisch, der Lehrer."],
+   ["Which article goes with every plural noun, as in '___ Bücher'?", ["die", "der", "das"], "In the plural all genders use die: die Bücher, die Männer, die Frauen."]
+  ],
+  "2.2": [
+   ["Setz ein: Das ist ___ Bruder von mir.", ["ein", "eine", "einen"], "der Bruder → ein Bruder."],
+   ["Setz ein: Ich habe ___ Schwester.", ["eine", "ein", "einen"], "die Schwester → eine Schwester."],
+   ["Setz ein: Wir haben ___ Sohn.", ["einen", "ein", "eine"], "After haben the masculine ein becomes einen: der Sohn → einen Sohn."],
+   ["What is the plural of 'ein Kind'?", ["Kinder", "eine Kinder", "einen Kinder"], "ein has no plural: ein Kind → Kinder."]
+  ],
+  "11.2": [
+   ["How do you say '1st' in 'der ___ Mai'?", ["erste", "einste", "einte"], "1st is irregular: der erste Mai."],
+   ["How do you say '3rd' in 'der ___ Oktober'?", ["dritte", "dreite", "dreiste"], "3rd is irregular: der dritte Oktober."],
+   ["How do you say '7th' in 'der ___ Tag'?", ["siebte", "siebente Tag", "siebenste"], "7th is short: der siebte Tag."],
+   ["Setz ein: Heute ist der ___ Dezember. (24.)", ["vierundzwanzigste", "vierundzwanzigte", "zwanzigvierte"], "From 20 on you add -ste: der vierundzwanzigste."],
+   ["Which ending do numbers from 1 to 19 take, as in 'der zehn___ Tag'?", ["-te", "-ste", "-er"], "1 to 19: -te (der zehnte Tag). From 20: -ste."],
+   ["Setz ein: Ich habe am ___ Mai Geburtstag. (5.)", ["fünften", "fünfte", "fünfsten"], "After am the ending is -en: am fünften Mai."],
+   ["What does 'ein halbes Kilo' mean?", ["half a kilo", "one and a half kilos", "a quarter of a kilo"], "halb = half. anderthalb = one and a half."]
+  ],
+  "11.4": [
+   ["'Es ist halb drei.' What time is it?", ["2:30", "3:30", "3:15"], "halb drei means half way to three: 2:30."],
+   ["How do you say 8:15?", ["Viertel nach acht", "Viertel vor acht", "halb acht"], "nach = after: Viertel nach acht."],
+   ["How do you say 9:45?", ["Viertel vor zehn", "Viertel nach zehn", "halb zehn"], "vor = before: Viertel vor zehn, or neun Uhr fünfundvierzig."],
+   ["How do you say 6:30?", ["halb sieben", "halb sechs", "Viertel nach sechs"], "halb looks ahead to the next hour: halb sieben = 6:30."],
+   ["How do you ask for the time?", ["Wie spät ist es?", "Wie alt ist es?", "Wann bist du?"], "Wie spät ist es? or Wie viel Uhr ist es?"],
+   ["'Der Zug fährt um 19:30 Uhr.' How do you read this time at the station?", ["neunzehn Uhr dreißig", "neunzehn dreißig Uhr", "halb neunzehn"], "Timetables use the 24-hour clock: neunzehn Uhr dreißig."]
+  ],
+  "7.6": [
+   ["Setz ein: Der Kurs beginnt ___ 9 Uhr.", ["um", "am", "im"], "Clock times take um: um 9 Uhr."],
+   ["Setz ein: Ich habe ___ Montag frei.", ["am", "im", "um"], "Days take am: am Montag."],
+   ["Setz ein: Ich habe ___ Juli Geburtstag.", ["im", "am", "um"], "Months take im: im Juli."],
+   ["Setz ein: ___ Winter ist es kalt.", ["Im", "Am", "Um"], "Seasons take im: im Winter."],
+   ["Setz ein: ___ Abend sehe ich fern.", ["Am", "Im", "In"], "Parts of the day take am: am Abend. Only the night is different: in der Nacht."],
+   ["Setz ein: Ich schlafe ___ Nacht.", ["in der", "am", "im"], "Night is the exception: in der Nacht."],
+   ["Setz ein: Ich lerne ___ zwei Jahren Deutsch. (and I still do)", ["seit", "vor", "um"], "seit = since or for, still going on. vor zwei Jahren = two years ago."]
+  ],
+  "3.2": [
+   ["Setz ein: Ich habe eine Schwester. ___ Schwester heißt Lea.", ["Meine", "Mein", "Deine"], "ich → mein-. Schwester is feminine: meine Schwester."],
+   ["Setz ein: Paul hat einen Hund. Das ist ___ Hund.", ["sein", "ihr", "mein"], "Paul is a man: his = sein."],
+   ["Setz ein: Anna hat ein Auto. Das ist ___ Auto.", ["ihr", "sein", "euer"], "Anna is a woman: her = ihr."],
+   ["Setz ein: Herr Müller, ist das ___ Tasche?", ["Ihre", "ihre", "deine"], "The polite 'your' has a capital letter: Ihre Tasche."],
+   ["Setz ein: Wir haben zwei Kinder. ___ Kinder sind klein.", ["Unsere", "Eure", "Ihre"], "wir → unser-. Plural: unsere Kinder."],
+   ["Setz ein: Kinder, wo sind ___ Schuhe?", ["eure", "unsere", "deine"], "ihr (you all) → euer. With an ending the e drops out: eure Schuhe."]
+  ],
+  "2.3": [
+   ["Setz ein: Ich habe ___ Hunger.", ["keinen", "keine", "nicht"], "der Hunger. After haben: keinen Hunger."],
+   ["Setz ein: Ich trinke ___ Milch.", ["keine", "kein", "nicht"], "die Milch → keine Milch."],
+   ["Setz ein: Das Essen ist ___ gut.", ["nicht", "kein", "keine"], "gut is an adjective, not a noun: nicht gut."],
+   ["Setz ein: Ich komme heute ___.", ["nicht", "kein", "keinen"], "You say no to the verb: Ich komme nicht."],
+   ["How do you say 'I don't have time'?", ["Ich habe keine Zeit.", "Ich habe nicht Zeit.", "Ich nicht habe Zeit."], "Nouns without der, die, das take kein: keine Zeit."]
+  ],
+  "2.4": [
+   ["How do you say 'I am a teacher' (a woman says it)?", ["Ich bin Lehrerin.", "Ich bin eine Lehrerin.", "Ich bin die Lehrerin."], "No article before jobs after sein: Ich bin Lehrerin."],
+   ["How do you say 'I drink coffee'?", ["Ich trinke Kaffee.", "Ich trinke ein Kaffee.", "Ich trinke der Kaffee."], "Things you cannot count need no article when you speak in general."],
+   ["Setz ein: Ich komme aus ___ Deutschland.", ["(no word)", "dem", "der"], "Most countries have no article: aus Deutschland."],
+   ["Setz ein: Ich komme aus ___ Schweiz.", ["der", "(no word)", "dem"], "Some countries keep their article: die Schweiz → aus der Schweiz."],
+   ["Which sentence is correct?", ["Er ist Arzt.", "Er ist ein Arzt.", "Er ist der ein Arzt."], "No article before jobs after sein."],
+   ["What is the plural of 'Ich kaufe ein Buch'?", ["Ich kaufe Bücher.", "Ich kaufe eine Bücher.", "Ich kaufe einen Bücher."], "ein has no plural, so the plural stands alone."],
+   ["Setz ein: Ich spreche ___ Deutsch.", ["(no word)", "das", "ein"], "Languages need no article: Ich spreche Deutsch."],
+   ["Which sentence is correct?", ["Wir haben Zeit.", "Wir haben eine Zeit.", "Wir haben die eine Zeit."], "Time in general has no article: Wir haben Zeit."]
+  ],
+  "3.4": [
+   ["Setz ein: Ich nehme ___ Jacke hier.", ["diese", "dieser", "dieses"], "die Jacke → diese Jacke."],
+   ["Setz ein: Was kostet ___ Hemd?", ["dieses", "diese", "dieser"], "das Hemd → dieses Hemd."],
+   ["Setz ein: Welcher Pullover gefällt dir? ___ hier.", ["Der", "Die", "Das"], "der Pullover → Der hier = this one here."],
+   ["Setz ein: Welche Schuhe nimmst du? ___ da.", ["Die", "Der", "Das"], "Plural: Die da = those there."],
+   ["Setz ein: Ich möchte ___ Rock da. (der Rock)", ["den", "der", "dem"], "After möchte the masculine der becomes den: den Rock."],
+   ["What does 'Das ist teuer.' mean?", ["That is expensive.", "The expensive one.", "It is not expensive."], "das can stand alone and means 'that'."]
+  ],
+  "7.1": [
+   ["Setz ein: Das Geschenk ist für ___ Vater.", ["meinen", "mein", "meinem"], "für always takes the accusative: für meinen Vater."],
+   ["Setz ein: Wir gehen durch ___ Park.", ["den", "der", "dem"], "durch takes the accusative: der Park → durch den Park."],
+   ["Setz ein: Ich gehe nicht ohne ___.", ["dich", "du", "dir"], "ohne takes the accusative: ohne dich."],
+   ["Which words always take the accusative?", ["für, ohne, durch, gegen, um", "mit, nach, bei, von, zu", "in, an, auf, unter"], "für, ohne, durch, gegen and um always take the accusative."]
+  ],
+  "13.2": [
+   ["Setz ein: Ich möchte heute Pizza ___.", ["essen", "esse", "isst"], "The second verb stays in its basic form and goes to the end."],
+   ["Which sentence is correct?", ["Ich stehe um sieben Uhr auf.", "Ich aufstehe um sieben Uhr.", "Ich stehe auf um sieben Uhr."], "The verb splits: stehe is second, auf goes to the very end."],
+   ["Which sentence is correct?", ["Ich kann heute nicht kommen.", "Ich kann kommen heute nicht.", "Ich kommen kann heute nicht."], "kann is second, kommen goes to the end."],
+   ["In 'Wir kaufen am Samstag ein', where are the two parts of the verb?", ["second place and end", "both at the start", "both at the end"], "The two parts hold the sentence like a bracket."],
+   ["Setz ein: Ruf mich bitte heute Abend ___!", ["an", "auf", "ein"], "anrufen: ruf … an."],
+   ["Which sentence is correct?", ["Heute muss ich lange arbeiten.", "Heute ich muss lange arbeiten.", "Heute muss arbeiten ich lange."], "muss is second even when the sentence starts with heute. arbeiten goes to the end."],
+   ["Setz ein: Der Film fängt um acht Uhr ___.", ["an", "auf", "ab"], "anfangen: Der Film fängt … an."]
+  ],
+  "3.3": [
+   ["Setz ein: Ich wasche ___.", ["mich", "sich", "dich"], "ich → mich: Ich wasche mich."],
+   ["Setz ein: Du freust ___.", ["dich", "sich", "mich"], "du → dich: Du freust dich."],
+   ["Setz ein: Er zieht ___ an.", ["sich", "ihn", "dich"], "er, sie, es → sich: Er zieht sich an."],
+   ["Setz ein: Wir treffen ___ um acht.", ["uns", "sich", "euch"], "wir → uns: Wir treffen uns."],
+   ["Setz ein: Setzen Sie ___, bitte!", ["sich", "Sie", "euch"], "The polite Sie takes sich: Setzen Sie sich, bitte!"]
+  ],
+  "7.3": [
+   ["Setz ein: Das Buch liegt auf ___ Tisch.", ["dem", "den", "der"], "Wo? (no movement) → dative: der Tisch → auf dem Tisch."],
+   ["Setz ein: Ich lege das Buch auf ___ Tisch.", ["den", "dem", "der"], "Wohin? (movement) → accusative: auf den Tisch."],
+   ["Setz ein: Das Bild hängt an ___ Wand.", ["der", "die", "den"], "Wo? → dative: die Wand → an der Wand."],
+   ["Setz ein: Wir gehen in ___ Küche.", ["die", "der", "dem"], "Wohin? → accusative: in die Küche."],
+   ["Setz ein: Die Katze schläft unter ___ Bett.", ["dem", "das", "den"], "Wo? → dative: das Bett → unter dem Bett."],
+   ["Which question goes with the accusative?", ["Wohin?", "Wo?", "Woher?"], "Wohin? = where to? → accusative. Wo? = where? → dative."]
+  ],
+  "5.9": [
+   ["Which sentence is correct?", ["Ich kann gut schwimmen.", "Ich kann gut zu schwimmen.", "Ich kann schwimme gut."], "After können, müssen, wollen … the second verb has no zu."],
+   ["Setz ein: Wir gehen heute ___.", ["schwimmen", "schwimme", "zu schwimmen"], "gehen + basic form: Wir gehen schwimmen."],
+   ["Setz ein: Ich ___ gern Fußball.", ["spiele", "spielen", "mag"], "gern goes with a normal verb: Ich spiele gern = I like playing."],
+   ["Setz ein: Kannst du mir ___?", ["helfen", "hilfst", "zu helfen"], "The second verb stays in its basic form at the end."]
+  ],
+  "6.4": [
+   ["Put them in order, from weak to strong: gut …", ["ziemlich gut, sehr gut", "sehr gut, ein bisschen gut", "sehr gut, ziemlich gut"], "ziemlich = quite, sehr = very."],
+   ["What does 'Der Kaffee ist zu heiß' mean?", ["The coffee is too hot.", "The coffee is very hot.", "The coffee is not hot."], "zu before an adjective means 'too'."],
+   ["Setz ein: Das Buch ist ___ interessant. Ich lese es zweimal!", ["sehr", "nicht", "zu"], "sehr = very."],
+   ["What does 'Er ist gar nicht müde' mean?", ["He is not tired at all.", "He is very tired.", "He is a little tired."], "gar nicht = not at all."]
+  ],
+  "5.8": [
+   ["Setz ein: Paul, ___ bitte langsam! (sprechen)", ["sprich", "sprecht", "sprechst"], "du-form without du and without -st: sprich!"],
+   ["How do you tell your boss 'Please wait'?", ["Warten Sie bitte!", "Warte bitte!", "Wartet bitte!"], "Polite form: verb + Sie."],
+   ["Setz ein: Kinder, ___ leise!", ["seid", "sei", "sind"], "sein is irregular: sei! (du), seid! (ihr), seien Sie!"],
+   ["What does 'Geh geradeaus!' mean?", ["Go straight ahead!", "Turn left!", "Stop here!"], "geradeaus = straight ahead."]
+  ],
+  "7.2": [
+   ["Which words always take the dative?", ["mit, nach, bei, von, zu, aus, seit", "für, ohne, durch, gegen, um", "in, an, auf, unter, über"], "aus, bei, mit, nach, seit, von and zu always take the dative."],
+   ["Setz ein: Ich gehe ___ Arzt.", ["zum", "zur", "ins"], "zu + dem = zum: der Arzt → zum Arzt."],
+   ["Setz ein: Ich fahre mit ___ U-Bahn.", ["der", "die", "dem"], "mit takes the dative: die U-Bahn → mit der U-Bahn."],
+   ["Setz ein: Ich komme gerade ___ Bahnhof.", ["vom", "zum", "aus"], "von + dem = vom: I'm coming from the station."],
+   ["Setz ein: Am Wochenende bin ich ___ meinen Eltern.", ["bei", "zu", "mit"], "bei = at somebody's place."]
+  ],
+  "13.3": [
+   ["Which sentence has the usual order?", ["Ich fahre morgen mit dem Zug nach Berlin.", "Ich fahre nach Berlin mit dem Zug morgen.", "Ich fahre mit dem Zug nach Berlin morgen."], "When? → how? → where to?: morgen, mit dem Zug, nach Berlin."],
+   ["Which sentence is correct?", ["Morgen fahre ich nach Hause.", "Morgen ich fahre nach Hause.", "Morgen nach Hause ich fahre."], "The verb stays in second place: Morgen – fahre – ich."],
+   ["Setz ein: Ich gebe ___ das Buch.", ["meinem Bruder", "mein Bruder", "meinen Bruder"], "The person who gets something is dative and comes first."],
+   ["Which part comes first in the middle of the sentence?", ["when?", "where?", "how?"], "Time comes before manner and place."],
+   ["Which sentence is correct?", ["Um acht Uhr kommt der Bus.", "Um acht Uhr der Bus kommt.", "Der Bus um acht Uhr kommt."], "um acht Uhr counts as one part, then comes the verb."],
+   ["Setz ein: Kaufst du mir ein Eis? Ja, ich kaufe ___ ein Eis.", ["dir", "dich", "du"], "Dative before accusative: dir ein Eis."]
+  ],
+  "3.7": [
+   ["How do you say 'It is raining'?", ["Es regnet.", "Er regnet.", "Regnet."], "Weather needs es: Es regnet."],
+   ["Setz ein: Hier gibt ___ einen Supermarkt.", ["es", "er", "das"], "es gibt = there is, there are."],
+   ["Setz ein: Es gibt hier ___ Park.", ["einen", "ein", "einem"], "es gibt takes the accusative: einen Park."],
+   ["What does 'Es gibt viele Seen.' mean?", ["There are many lakes.", "It gives many lakes.", "He has many lakes."], "es gibt stays the same for one thing or many."],
+   ["Setz ein: Wie geht ___ dir?", ["es", "das", "er"], "Wie geht es dir? = How are you?"]
+  ],
+  "6.5": [
+   ["Which sentence has the usual order?", ["Ich gehe heute zu Fuß nach Hause.", "Ich gehe nach Hause zu Fuß heute.", "Ich gehe zu Fuß heute nach Hause."], "Time (heute), manner (zu Fuß), place (nach Hause)."],
+   ["Setz ein: Wir fahren ___ nach München.", ["morgen mit dem Auto", "mit dem Auto morgen", "mit morgen dem Auto"], "Time before manner: morgen, mit dem Auto."],
+   ["What do T, M and P stand for in the TMP rule?", ["time, manner, place", "today, maybe, past", "time, month, person"], "When? How? Where?"],
+   ["Which word tells you 'how'?", ["zusammen", "morgen", "dort"], "zusammen = together tells you how. morgen = when, dort = where."],
+   ["Which sentence is correct?", ["Heute gehe ich gern ins Kino.", "Heute ich gehe gern ins Kino.", "Heute gern ich gehe ins Kino."], "When heute comes first, the verb still comes second."],
+   ["English: 'I go to school every day.' German: Ich gehe ___.", ["jeden Tag in die Schule", "in die Schule jeden Tag", "Schule jeden Tag"], "German puts time before place."]
+  ],
+  "5.12": [
+   ["Setz ein: Kannst du ___ helfen?", ["mir", "mich", "ich"], "helfen takes the dative: mir."],
+   ["Setz ein: Der Kopf tut ___ weh.", ["mir", "mich", "ich"], "wehtun takes the dative: Der Kopf tut mir weh."],
+   ["Setz ein: Der Film gefällt ___.", ["ihm", "ihn", "er"], "gefallen takes the dative: er → ihm."],
+   ["Setz ein: Schmeckt ___ die Suppe?", ["dir", "dich", "du"], "schmecken takes the dative: Schmeckt dir die Suppe?"],
+   ["Setz ein: Wie geht es ___, Frau Berger?", ["Ihnen", "Sie", "Ihr"], "The polite dative is Ihnen: Wie geht es Ihnen?"],
+   ["Setz ein: Ich danke ___. (du)", ["dir", "dich", "du"], "danken takes the dative: Ich danke dir."]
+  ],
+  "8.2": [
+   ["Setz ein: Ich bleibe zu Hause, weil ich krank ___.", ["bin", "ist", "sein"], "After weil the verb goes to the end: weil ich krank bin."],
+   ["Which sentence is correct?", ["Ich lerne Deutsch, weil ich in Berlin arbeite.", "Ich lerne Deutsch, weil ich arbeite in Berlin.", "Ich lerne Deutsch, weil arbeite ich in Berlin."], "weil sends the verb to the end."]
+  ],
+  "3.6": [
+   ["Setz ein: Ist da ___?", ["jemand", "etwas", "alles"], "jemand = somebody."],
+   ["Setz ein: Nein, hier ist ___.", ["niemand", "jemand", "nichts"], "niemand = nobody."],
+   ["Setz ein: Möchtest du ___ trinken?", ["etwas", "jemand", "niemand"], "etwas = something."],
+   ["What does 'Hier spricht man Deutsch' mean?", ["People speak German here.", "A man speaks German here.", "Speak German here!"], "man (small m) = people, you, one."],
+   ["Setz ein: Danke, ich möchte ___ mehr essen.", ["nichts", "niemand", "nicht etwas"], "nichts = nothing."]
+  ],
+  "10.1": [
+   ["'Hast du keine Zeit?' You do have time. What do you say?", ["Doch!", "Ja!", "Nein!"], "doch says yes to a question with kein or nicht."],
+   ["Which sentence sounds most friendly?", ["Komm doch mal her!", "Komm her!", "Du kommst her!"], "doch and mal make a request softer."],
+   ["What does 'noch nicht' mean?", ["not yet", "not any more", "never"], "noch nicht = not yet. nicht mehr = not any more."],
+   ["What does 'nicht mehr' mean?", ["not any more", "not yet", "not much"], "Ich wohne nicht mehr hier = I don't live here any more."]
+  ],
+  "5.6": [
+   ["Setz ein: Ich ___ gestern Pizza gegessen.", ["habe", "bin", "war"], "Most verbs make the perfect with haben."],
+   ["Setz ein: Wir ___ nach Italien gefahren.", ["sind", "haben", "waren"], "Verbs of going from A to B take sein: wir sind gefahren."],
+   ["What is the perfect of 'machen'?", ["hat gemacht", "ist gemacht", "hat gemachen"], "Regular verbs: ge- + -t: gemacht."],
+   ["Where does 'gekauft' go? Ich habe gestern ein Buch …", ["at the end", "in second place", "after habe"], "The participle goes to the end: Ich habe gestern ein Buch gekauft."],
+   ["What is the perfect of 'einkaufen'?", ["hat eingekauft", "hat geeinkauft", "ist eingekaufen"], "Separable verbs put ge in the middle: ein-ge-kauft."],
+   ["Which verb makes the perfect with 'sein'?", ["gehen", "machen", "kaufen"], "Ich bin gegangen. Movement to a place takes sein."]
+  ],
+  "5.7": [
+   ["Which sentence means 'I was at home'?", ["Ich war zu Hause.", "Ich bin zu Hause.", "Ich hatte zu Hause."], "sein → war: ich war."],
+   ["Which sentence means 'We had no time'?", ["Wir hatten keine Zeit.", "Wir waren keine Zeit.", "Wir haben keine Zeit."], "haben → hatte: wir hatten."]
+  ],
+  "13.10": [
+   ["Which pattern does 'Ich trinke einen Kaffee' follow?", ["subject – verb – accusative object", "subject – verb – dative object", "verb – subject – object"], "Wer? – verb – was?"],
+   ["Which sentence is a question?", ["Kommst du morgen", "Du kommst morgen", "Morgen kommst du"], "A yes or no question starts with the verb."],
+   ["Which sentence is correct?", ["Wann fährt der Zug ab?", "Wann der Zug abfährt?", "Wann abfährt der Zug?"], "Question word, verb, subject, and the prefix at the end."],
+   ["Which sentence is correct?", ["Am Samstag kann ich nicht kommen.", "Am Samstag ich kann nicht kommen.", "Am Samstag kann ich kommen nicht."], "The verb is second, the second verb goes to the end."]
+  ]
+ }
+}

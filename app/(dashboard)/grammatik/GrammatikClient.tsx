@@ -1,7 +1,8 @@
 'use client';
 
-import { useState, useEffect, ReactNode } from 'react';
+import { useState, useEffect } from 'react';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
+import { GrammarBody, type GrammarSection } from '@/components/grammar/GrammarBody';
 
 /* ─── Chapter → level mapping (from index.html GRAM_CH_LEVELS) ─── */
 const GRAM_CH_LEVELS: Record<string, 'A1' | 'A2' | 'B1' | 'B2'> = {
@@ -21,79 +22,10 @@ const GRAM_CH_LEVELS: Record<string, 'A1' | 'A2' | 'B1' | 'B2'> = {
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
 
-interface GrammarSection {
-  title: string;
-  intro: string;
-  tables: string[][][];
-  examples: (string | { de: string; en: string })[];
-  notes?: string[];
-}
-
 interface GrammarChapter {
   ch: string;
   icon: string;
   sections: GrammarSection[];
-}
-
-/* ─── Markdown → JSX ─── */
-function renderMd(text: string): ReactNode {
-  const parts: ReactNode[] = [];
-  const re = /\*\*(.+?)\*\*|\*(.+?)\*/g;
-  let last = 0, m: RegExpExecArray | null, k = 0;
-  while ((m = re.exec(text)) !== null) {
-    if (m.index > last) parts.push(<span key={k++}>{text.slice(last, m.index)}</span>);
-    if (m[1] !== undefined) parts.push(<strong key={k++} style={{ fontWeight: 600, color: 'var(--blue)' }}>{m[1]}</strong>);
-    else parts.push(<em key={k++}>{m[2]}</em>);
-    last = m.index + m[0].length;
-  }
-  if (last < text.length) parts.push(<span key={k++}>{text.slice(last)}</span>);
-  return <>{parts}</>;
-}
-
-/* ─── Intro: paragraphs per line, "- " lines become a bullet list ─── */
-function GIntro({ text }: { text: string }) {
-  const blocks: ReactNode[] = [];
-  let items: string[] = [];
-  const flush = () => {
-    if (!items.length) return;
-    blocks.push(
-      <ul key={blocks.length} style={{ margin: 0, paddingLeft: 20 }}>
-        {items.map((it, i) => <li key={i}>{renderMd(it)}</li>)}
-      </ul>
-    );
-    items = [];
-  };
-  for (const raw of text.split('\n')) {
-    const line = raw.trim();
-    if (!line) continue;
-    if (/^[-•]\s+/.test(line)) { items.push(line.replace(/^[-•]\s+/, '')); continue; }
-    flush();
-    blocks.push(<p key={blocks.length} style={{ margin: 0 }}>{renderMd(line)}</p>);
-  }
-  flush();
-  return <div className="g-intro" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>{blocks}</div>;
-}
-
-/* ─── Grammar table ─── */
-function GTable({ table }: { table: string[][] }) {
-  if (!table?.length) return null;
-  const [head, ...rows] = table;
-  return (
-    <div className="g-tw">
-      <table className="g-tbl">
-        <thead>
-          <tr>{head.map((c, i) => <th key={i}>{c.replace(/\*\*/g, '')}</th>)}</tr>
-        </thead>
-        <tbody>
-          {rows.map((row, ri) => (
-            <tr key={ri}>
-              {row.map((c, ci) => <td key={ci}>{renderMd(c)}</td>)}
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-  );
 }
 
 /* ─── Section accordion ─── */
@@ -109,41 +41,7 @@ function GSection({ section, defaultOpen }: { section: GrammarSection; defaultOp
       </button>
       {open && (
         <div className="gsec-body">
-          {section.intro && <GIntro text={section.intro} />}
-          {section.tables?.map((tbl, ti) => <GTable key={ti} table={tbl} />)}
-          {section.examples?.length > 0 && (
-            <div className="g-exs">
-              {section.examples.map((ex, ei) =>
-                typeof ex === 'string' ? (
-                  <div key={ei} className="g-ex">
-                    <div className="g-ex-de" style={{ fontStyle: 'normal' }}>{renderMd(ex)}</div>
-                  </div>
-                ) : (
-                  <div key={ei} className="g-ex">
-                    <div className="g-ex-de">{renderMd(ex.de)}</div>
-                    <div style={{ color: 'var(--muted)', flexShrink: 0, fontSize: 11.5, paddingTop: 2 }}>→</div>
-                    <div className="g-ex-en">{renderMd(ex.en)}</div>
-                  </div>
-                )
-              )}
-            </div>
-          )}
-          {section.notes && section.notes.length > 0 && (
-            <div
-              className="g-notes"
-              style={{
-                marginTop: 12, padding: '10px 14px', borderRadius: 8,
-                background: 'var(--amber-bg)', border: '1px solid var(--amber-bd)',
-              }}
-            >
-              <div style={{ fontSize: 11, fontWeight: 700, letterSpacing: '.04em', textTransform: 'uppercase', color: 'var(--amber)', marginBottom: 6 }}>
-                💡 Merke · Remember
-              </div>
-              <ul style={{ margin: 0, paddingLeft: 18, display: 'flex', flexDirection: 'column', gap: 4, fontSize: 12.5, lineHeight: 1.65, color: 'var(--ink2)' }}>
-                {section.notes.map((n, ni) => <li key={ni}>{renderMd(n)}</li>)}
-              </ul>
-            </div>
-          )}
+          <GrammarBody section={section} />
         </div>
       )}
     </div>

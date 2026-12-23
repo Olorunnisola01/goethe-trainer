@@ -126,6 +126,7 @@ export interface GameState {
   onboarded: boolean;
   cefr: string | null;                   // self-declared A1/A2/B1/B2
   interests: string[];
+  path: Record<string, number>;          // learning path: lesson id → best score in percent (-1 = skipped)
   updatedAt: number;
 }
 
@@ -135,7 +136,7 @@ export function emptyGameState(): GameState {
     todayDate: todayKey(), todayCount: 0, goalsHit: 0,
     totalExercises: 0, totalCorrect: 0, perfectQuizzes: 0, nightOwl: false,
     skillCounts: {}, achievements: [], activity: [], weakWords: {}, srs: {},
-    onboarded: false, cefr: null, interests: [], updatedAt: Date.now(),
+    onboarded: false, cefr: null, interests: [], path: {}, updatedAt: Date.now(),
   };
 }
 

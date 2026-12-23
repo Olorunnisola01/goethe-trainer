@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "node scripts/vocab-counts.mjs",
+    "predev": "node scripts/vocab-counts.mjs && node scripts/build-path.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/vocab-counts.mjs",
+    "prebuild": "node scripts/vocab-counts.mjs && node scripts/build-path.mjs",
     "build": "next build",
     "postbuild": "node scripts/flatten-segment-prefetch.mjs",
     "start": "firebase emulators:start --only hosting --project demo-goethe",

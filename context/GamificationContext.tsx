@@ -17,6 +17,7 @@ import {
   GameState, emptyGameState, rollToToday, recordActivity, reviewSrs, newSrsCard,
   ActivityType, Achievement, rankForXp, SrsCard, ACHIEVEMENTS,
 } from '@/lib/gamification';
+import { loadPath, mergePath, savePath, type PathProgress } from '@/lib/path';
 
 export interface Toast { id: number; kind: 'xp' | 'achievement' | 'goal' | 'rank'; icon: string; title: string; sub?: string; }
 
@@ -24,7 +25,9 @@ interface GamificationValue {
   state: GameState;
   ready: boolean;
   /** Record one exercise result (awards XP, updates streak/goal/weak-words/achievements). */
-  record: (opts: { type: ActivityType; correct: boolean; word?: { de: string; en: string } }) => void;
+  record: (opts: { type: ActivityType; correct: boolean; word?: { de: string; en: string }; quiet?: boolean }) => void;
+  /** Learning path: lessons just finished, with their score in percent (the best score is kept). */
+  finishLessons: (scores: PathProgress) => void;
   /** SM-2 review for a flashcard; quality 0 (again) / 3 (hard) / 4 (good) / 5 (easy). */
   reviewCard: (key: string, quality: number) => void;
   getCard: (key: string) => SrsCard;
@@ -68,7 +71,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
       const raw = localStorage.getItem(LS(uid));
       if (raw) loaded = { ...emptyGameState(), ...JSON.parse(raw) };
     } catch { /* ignore */ }
-    loaded = rollToToday(loaded);
+    loaded = { ...rollToToday(loaded), path: loadPath(uid, loaded.path) };
     prevRankIdx.current = rankForXp(loaded.xp).index;
     setState(loaded);
     setReady(true);
@@ -87,7 +90,8 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
           setState(local => {
             // Cloud wins when it has more XP (the device that practised more).
             const winner = cloud.xp >= local.xp ? cloud : local;
-            const rolled = rollToToday(winner);
+            // The learning path is never lost: lessons done on either side stay done.
+            const rolled = { ...rollToToday(winner), path: mergePath(cloud.path, local.path) };
             prevRankIdx.current = rankForXp(rolled.xp).index;
             return rolled;
           });
@@ -102,6 +106,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!ready) return;
     try { localStorage.setItem(LS(uid), JSON.stringify(state)); } catch { /* ignore */ }
+    savePath(uid, state.path);
     if (!user || !cloudReady.current) return;
     if (saveTimer.current) clearTimeout(saveTimer.current);
     saveTimer.current = setTimeout(() => {
@@ -115,7 +120,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
       const { state: next, newAchievements, xpGained, goalJustHit } = recordActivity(prev, opts);
       // Toasts (after render, to avoid setState-in-render)
       queueMicrotask(() => {
-        if (!QUIET_XP.includes(opts.type)) pushToast({ kind: 'xp', icon: '✨', title: `+${xpGained} XP` });
+        if (!opts.quiet && !QUIET_XP.includes(opts.type)) pushToast({ kind: 'xp', icon: '✨', title: `+${xpGained} XP` });
         if (goalJustHit) pushToast({ kind: 'goal', icon: '🎯', title: 'Tagesziel erreicht!', sub: `+25 Bonus-XP` });
         const newIdx = rankForXp(next.xp).index;
         if (newIdx > prevRankIdx.current) {
@@ -129,6 +134,9 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
       return next;
     });
   }, [pushToast]);
+
+  const finishLessons = useCallback((scores: PathProgress) =>
+    setState(prev => ({ ...prev, path: mergePath(prev.path, scores), updatedAt: Date.now() })), []);
 
   const reviewCard = useCallback((key: string, quality: number) => {
     setState(prev => {
@@ -160,7 +168,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
 
   return (
     <Ctx.Provider value={{
-      state, ready, record, reviewCard, getCard, setDailyGoal,
+      state, ready, record, finishLessons, reviewCard, getCard, setDailyGoal,
       markPerfectQuiz, completeOnboarding, resetWeakWord, toasts, dismissToast,
     }}>
       {children}
