@@ -436,7 +436,7 @@ export function KonjugationClient() {
                 <div style={{
                   padding: '14px 16px 10px',
                   background: isActive
-                    ? 'linear-gradient(135deg, #bfdbfe 0%, var(--blue-bg) 100%)'
+                    ? 'linear-gradient(135deg, var(--blue-bd) 0%, var(--blue-bg) 100%)'
                     : 'linear-gradient(135deg, var(--blue-bg) 0%, var(--bg2) 100%)',
                   borderBottom: '1px solid var(--blue-bd)',
                   display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: 8,
@@ -509,7 +509,7 @@ export function KonjugationClient() {
                           background: rowActive
                             ? 'var(--blue)'
                             : i % 2 === 0
-                              ? '#ffffff'
+                              ? 'var(--bg)'
                               : 'var(--blue-bg)',
                           transition: 'background .2s',
                         }}>
