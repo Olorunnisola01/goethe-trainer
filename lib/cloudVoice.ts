@@ -166,7 +166,7 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
   Promise.race([loadClips(lang), new Promise(done => setTimeout(done, INDEX_WAIT))]).then(() => {
     const go = () => {
       if (stopped) return;
-      const late = clipUrl(text, lang);
+      const late = clipUrl(text, lang, true);
       if (late) byRecording(late); else byDevice();
     };
     if (paused) wake = go; else go();

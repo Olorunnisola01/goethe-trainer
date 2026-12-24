@@ -2,16 +2,19 @@
    cardVoice.ts — recorded voices for the vocabulary cards.
 
    Every word and example sentence on the cards (A1 to B2) has a German
-   recording in /audio/de and an English one in /audio/en. A file is named
+   recording in /audio/de and an English one in /audio/en (George). A second
+   English voice, Nathaniel, is in /audio/en-nathaniel for part of the cards;
+   it is used when the learner chose it (englishReader.ts). A file is named
    after the text it says: the FNV-1a hash of what toSpeech() makes of it, so
-   a text finds its recording without a lookup table. AUDIO_INDEX_URL lists the hashes that exist per language,
+   a text finds its recording without a lookup table. AUDIO_INDEX_URL lists the hashes that exist per set,
    so anything else goes straight to the voice of the device.
 
    After changing recordings or card texts: node scripts/build-audio-index.mjs
    and raise the version in lib/dataUrls.ts.
    ────────────────────────────────────────────────────────────────────────── */
 
-import { AUDIO_INDEX_URL, AUDIO_VERSION } from './dataUrls';
+import { AUDIO_INDEX_URL, AUDIO_VERSION, type AudioSet } from './dataUrls';
+import { getEnglishReader } from './englishReader';
 import type { SpeechLang } from './speechText';
 
 /** The recordings are spoken calmly. The usual speed setting (DEFAULT_RATES in
@@ -26,35 +29,47 @@ export function clipHash(text: string): number {
   return h;
 }
 
-const urlOf = (hash: number, lang: SpeechLang) => {
+const urlOf = (hash: number, set: AudioSet) => {
   const name = hash.toString(16).padStart(8, '0');
-  return `/audio/${lang}/${name.slice(0, 2)}/${name}.mp3?v=${AUDIO_VERSION[lang]}`;
+  return `/audio/${set}/${name.slice(0, 2)}/${name}.mp3?v=${AUDIO_VERSION[set]}`;
 };
+
+/** Where to look for a recording, the chosen voice first */
+const setsOf = (lang: SpeechLang): AudioSet[] =>
+  lang === 'en' && getEnglishReader() === 'nathaniel' ? ['en-nathaniel', 'en'] : [lang];
 
 /* ── Which recordings exist ───────────────────────────────────────────────── */
 
-const known: Partial<Record<SpeechLang, Set<number>>> = {};
-const loading: Partial<Record<SpeechLang, Promise<void>>> = {};
+const known: Partial<Record<AudioSet, Set<number>>> = {};
+const loading: Partial<Record<AudioSet, Promise<void>>> = {};
 
-/** Loads the list of recordings of a language (at most 70 KB, once per visit) */
+/** Loads the lists of recordings a language needs (at most 70 KB each, once per visit) */
 export function loadClips(lang: SpeechLang): Promise<void> {
-  if (known[lang] || typeof window === 'undefined') return Promise.resolve();
-  return loading[lang] ??= fetch(AUDIO_INDEX_URL[lang])
+  return Promise.all(setsOf(lang).map(loadSet)).then(() => undefined);
+}
+
+export function loadSet(set: AudioSet): Promise<void> {
+  if (known[set] || typeof window === 'undefined') return Promise.resolve();
+  return loading[set] ??= fetch(AUDIO_INDEX_URL[set])
     .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then((d: { hashes: string }) => {
       const bytes = Uint8Array.from(atob(d.hashes), c => c.charCodeAt(0));
-      known[lang] = new Set(new Uint32Array(bytes.buffer));
+      known[set] = new Set(new Uint32Array(bytes.buffer));
     })
-    .catch(() => { delete loading[lang]; });   // try again next time
+    .catch(() => { delete loading[set]; });   // try again next time
 }
 if (typeof window !== 'undefined') setTimeout(() => { loadClips('de'); loadClips('en'); }, 0);
 
-/** The recording of a text: its address, null if there is none, undefined while the list is still loading */
-export function clipUrl(text: string, lang: SpeechLang): string | null | undefined {
-  const list = known[lang];
-  if (!list) return undefined;
+/** The recording of a text: its address, null if there is none, undefined while a list is still loading
+    (loadedOnly: do without a list that is not there yet) */
+export function clipUrl(text: string, lang: SpeechLang, loadedOnly = false): string | null | undefined {
   const h = clipHash(text);
-  return list.has(h) ? urlOf(h, lang) : null;
+  for (const set of setsOf(lang)) {
+    const list = known[set];
+    if (!list && !loadedOnly) return undefined;
+    if (list?.has(h)) return urlOf(h, set);
+  }
+  return null;
 }
 
 /* ── Playing ──────────────────────────────────────────────────────────────── */

@@ -1,11 +1,14 @@
 'use client';
 
-/* Speed panel for vocabulary audio: one slider each for the German word,
-   English word, German sentence and English sentence. Settings are saved
-   and shared by every page that reads vocabulary aloud. */
+/* Speed and voice panel for vocabulary audio: one slider each for the German
+   word, English word, German sentence and English sentence, and the choice of
+   the English voice. Settings are saved and shared by every page that reads
+   vocabulary aloud. */
 
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { speak } from '@/lib/cloudVoice';
+import { loadSet } from '@/lib/cardVoice';
+import { READERS, setEnglishReader, useEnglishReader, type EnglishReader } from '@/lib/englishReader';
 import {
   useSpeechRates, setRate, resetRates, DEFAULT_RATES,
   RATE_MIN, RATE_MAX, RATE_STEP, type RateKey,
@@ -30,6 +33,7 @@ const PANEL_W = 330;
 
 export function SpeedControl() {
   const rates = useSpeechRates();
+  const reader = useEnglishReader();
   const [open, setOpen] = useState(false);
   const [pos, setPos] = useState({ x: 0, w: PANEL_W });   // offset and width that keep the panel on screen
   const boxRef = useRef<HTMLDivElement>(null);
@@ -69,15 +73,20 @@ export function SpeedControl() {
     };
   }, [open]);
 
+  const choose = (id: EnglishReader) => {
+    setEnglishReader(id);
+    speak('I learn German every day.', { lang: 'en', rate: rates.enSentence });   // both have recorded this one
+  };
+
   const changed = (Object.keys(DEFAULT_RATES) as RateKey[]).some(k => rates[k] !== DEFAULT_RATES[k]);
 
   return (
     <div ref={boxRef} style={{ position: 'relative', display: 'inline-block' }}>
       <button
         type="button"
-        onClick={() => setOpen(o => !o)}
+        onClick={() => { loadSet('en-nathaniel'); setOpen(o => !o); }}   // his list is there before he is chosen
         aria-expanded={open}
-        title="Reading speed for words and sentences"
+        title="Reading speed and English voice"
         style={{
           background: open ? 'var(--blue)' : 'var(--bg)', color: open ? '#fff' : 'var(--ink2)',
           border: `1px solid ${open ? 'var(--blue)' : 'var(--border)'}`, padding: '5px 11px', borderRadius: 7,
@@ -85,13 +94,13 @@ export function SpeedControl() {
           display: 'flex', alignItems: 'center', gap: 5,
         }}
       >
-        ⏱ Speed{changed && <span style={{ width: 6, height: 6, borderRadius: '50%', background: open ? '#fff' : 'var(--blue)' }} />}
+        ⏱ Speed &amp; voice{changed && <span style={{ width: 6, height: 6, borderRadius: '50%', background: open ? '#fff' : 'var(--blue)' }} />}
       </button>
 
       {open && (
         <div
           role="dialog"
-          aria-label="Reading speed"
+          aria-label="Reading speed and voice"
           style={{
             position: 'absolute', top: 'calc(100% + 6px)', left: pos.x, zIndex: 60,
             width: pos.w, background: 'var(--bg)', border: '1px solid var(--border)',
@@ -99,8 +108,36 @@ export function SpeedControl() {
           }}
         >
           <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', marginBottom: 8 }}>
-            <span style={{ fontSize: 13, fontWeight: 700, color: 'var(--ink)' }}>Reading speed</span>
+            <span style={{ fontSize: 13, fontWeight: 700, color: 'var(--ink)' }}>Speed and voice</span>
             <span style={{ fontSize: 10.5, color: 'var(--muted)' }}>saved for all pages</span>
+          </div>
+
+          <div role="group" aria-label="English voice" style={{ borderTop: '1px solid var(--border)', padding: '9px 0 10px' }}>
+            <div style={{ fontSize: 12, fontWeight: 600, color: 'var(--ink2)', marginBottom: 6 }}>🇬🇧 English voice</div>
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 6 }}>
+              {READERS.map(r => {
+                const on = r.id === reader;
+                return (
+                  <button
+                    key={r.id}
+                    type="button"
+                    aria-pressed={on}
+                    onClick={() => choose(r.id)}
+                    style={{
+                      padding: '6px 10px', borderRadius: 8, cursor: 'pointer', fontFamily: 'inherit', textAlign: 'left',
+                      border: `1px solid ${on ? 'var(--blue)' : 'var(--border)'}`,
+                      background: on ? 'var(--blue-bg)' : 'var(--bg)', color: on ? 'var(--blue)' : 'var(--ink2)',
+                    }}
+                  >
+                    <span style={{ display: 'block', fontSize: 12.5, fontWeight: 700 }}>{on ? '✓ ' : ''}{r.name}</span>
+                    <span style={{ display: 'block', fontSize: 10.5, color: 'var(--muted)', marginTop: 1 }}>{r.note}</span>
+                  </button>
+                );
+              })}
+            </div>
+            {reader === 'nathaniel' && (
+              <div style={{ fontSize: 10.5, color: 'var(--muted)', marginTop: 6 }}>George reads the cards Nathaniel has not recorded.</div>
+            )}
           </div>
 
           {ROWS.map(row => {
