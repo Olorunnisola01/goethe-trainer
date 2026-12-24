@@ -11,9 +11,9 @@
        handled by the browser as usual.
    ────────────────────────────────────────────────────────────────────────── */
 
-const VERSION = 'dlsw-v24';
+const VERSION = 'dlsw-v25';
 const RUNTIME = VERSION + '-runtime';
-const PRECACHE_URLS = ['/offline.html', '/data/vocab.json?v=10'];  // keep in step with VOCAB_URL in lib/dataUrls.ts
+const PRECACHE_URLS = ['/offline.html', '/data/vocab.json?v=11'];  // keep in step with VOCAB_URL in lib/dataUrls.ts
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
