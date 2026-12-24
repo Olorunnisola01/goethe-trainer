@@ -1,6 +1,6 @@
 /* Lists the recordings in public/audio/de and public/audio/en for the app
    (public/data/audio-de.json and audio-en.json) and reports card texts without
-   a recording. English is recorded for A1, A2 and the first part of B1 only.
+   a recording. Both languages are recorded for all four levels.
    Run after changing recordings or card texts: node scripts/build-audio-index.mjs */
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { toSpeech } from '../lib/speechText.ts';

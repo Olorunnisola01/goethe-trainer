@@ -1,11 +1,10 @@
 /* ──────────────────────────────────────────────────────────────────────────
    cardVoice.ts — recorded voices for the vocabulary cards.
 
-   Every German word and example sentence on the cards (A1 to B2) has a
-   recording in /audio/de, and the English of A1, A2 and the first part of B1
-   has one in /audio/en. A file is named after the text it says: the FNV-1a
-   hash of what toSpeech() makes of it, so a text finds its recording without
-   a lookup table. AUDIO_INDEX_URL lists the hashes that exist per language,
+   Every word and example sentence on the cards (A1 to B2) has a German
+   recording in /audio/de and an English one in /audio/en. A file is named
+   after the text it says: the FNV-1a hash of what toSpeech() makes of it, so
+   a text finds its recording without a lookup table. AUDIO_INDEX_URL lists the hashes that exist per language,
    so anything else goes straight to the voice of the device.
 
    After changing recordings or card texts: node scripts/build-audio-index.mjs

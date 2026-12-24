@@ -11,7 +11,7 @@ export const VOCAB_URL = '/data/vocab.json?v=11';
  * Raise the version of a language when its recordings are added or replaced;
  * it is part of both addresses.
  */
-export const AUDIO_VERSION = { de: 2, en: 2 };
+export const AUDIO_VERSION = { de: 2, en: 3 };
 export const AUDIO_INDEX_URL = {
   de: `/data/audio-de.json?v=${AUDIO_VERSION.de}`,
   en: `/data/audio-en.json?v=${AUDIO_VERSION.en}`,

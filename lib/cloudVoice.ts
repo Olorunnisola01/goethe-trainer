@@ -1,10 +1,9 @@
 /* ──────────────────────────────────────────────────────────────────────────
    cloudVoice.ts — everything the app says aloud, behind one handle-based API.
 
-   The vocabulary cards have recordings (cardVoice.ts): all of the German, and
-   the English of A1, A2 and part of B1. All other text, and anything that
-   cannot be loaded, is spoken by the device: Web Speech API (germanVoice.ts)
-   or Android's TTS.
+   The vocabulary cards have recordings in both languages (cardVoice.ts). All
+   other text, and anything that cannot be loaded, is spoken by the device:
+   Web Speech API (germanVoice.ts) or Android's TTS.
 
      speak(text, { lang, voice, rate, onStart, onEnd, onError }) → handle
      speakDE(text, rate?, opts?)      → German
