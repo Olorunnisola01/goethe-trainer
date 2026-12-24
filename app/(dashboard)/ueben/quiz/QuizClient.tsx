@@ -686,7 +686,7 @@ export function QuizClient() {
                     marginBottom: 18, boxShadow: 'var(--sh-md)', position: 'relative',
                   }}>
                     <div style={{ fontSize: 10, fontWeight: 700, color: LEVEL_COLOR[current.level], textTransform: 'uppercase', letterSpacing: '.1em', marginBottom: 14 }}>
-                      Was bedeutet auf Englisch?
+                      What does it mean in English?
                     </div>
                     <div style={{
                       fontFamily: 'var(--font-lora)', fontSize: 36, fontWeight: 800,

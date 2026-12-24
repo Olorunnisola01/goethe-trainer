@@ -1274,6 +1274,7 @@ body:has(.lp-player) .toast-host { display: none; }   /* pop-ups would cover the
 .lp-loading { text-align: center; padding: 60px 0; color: var(--muted); }
 
 .lp-task { font-size: 14px; font-weight: 700; color: var(--ink2); margin-bottom: 14px; }
+.lp-task.ask { text-align: center; text-wrap: balance; color: var(--blue); }   /* a quiz: right above the question, centred like it */
 .lp-count { float: right; font-weight: 600; color: var(--muted); }
 .lp-again { display: inline-block; margin-right: 8px; padding: 1px 9px; border-radius: 99px; background: var(--amber-bg); border: 1px solid var(--amber-bd); color: var(--amber); font-size: 12px; }
 .lp-h2 { font-family: var(--font-lora, 'Lora'), serif; font-size: 23px; font-weight: 700; line-height: 1.3; color: var(--ink); overflow-wrap: break-word; }
@@ -1329,9 +1330,13 @@ body:has(.lp-player) .toast-host { display: none; }   /* pop-ups would cover the
 .lp-fb.ok b { color: var(--green); font-size: 16px; }
 .lp-fb.no b { color: var(--red); font-size: 16px; }
 .lp-fb-note { color: var(--ink2); font-size: 13.5px; }
-/* Grammar quiz: what to do, above the question */
-.gq-task { font-size: 14px; font-weight: 700; line-height: 1.45; color: var(--ink2); margin: 0 0 10px; }
-.gq-task.small { font-size: 11.5px; color: var(--muted); margin-bottom: 2px; }
+/* Grammar quiz: what to do in a strip on top of the card, the question below it */
+.gq-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 12px; }
+.gq-topic { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; }
+.gq-card { margin-bottom: 16px; border: 1px solid var(--border); border-radius: 12px; background: var(--bg); box-shadow: var(--sh); overflow: hidden; }
+.gq-task { margin: 0; padding: 10px 18px; font-size: 14px; font-weight: 700; line-height: 1.45; text-align: center; text-wrap: balance; color: var(--blue); background: var(--blue-bg); border-bottom: 1px solid var(--border); }
+.gq-task.small { padding: 0 0 2px; font-size: 11.5px; text-align: left; color: var(--muted); background: none; border: 0; }
+.gq-q { margin: 0; min-height: 92px; padding: 20px 18px; display: grid; place-items: center; font-family: var(--font-lora, Lora), serif; font-size: 18px; font-weight: 600; line-height: 1.6; text-align: center; text-wrap: balance; color: var(--ink); }
 /* The German example below an explanation */
 .gq-ex { display: block; margin-top: 7px; padding: 6px 10px; border-left: 3px solid var(--blue); border-radius: 0 6px 6px 0; background: var(--bg); color: var(--ink); }
 

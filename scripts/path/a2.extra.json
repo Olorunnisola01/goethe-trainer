@@ -13,6 +13,12 @@
  },
  "skip": [],
  "pick": [
+  ["^(Which sentence uses a separable verb correctly\\?)", "2.2"],
+  ["^(Which sentence has the right word order\\? \\| Darf ich hier rauchen\\? \\||Where does the infinitive go when there is a modal verb\\?)", "8.1"],
+  ["^(Which sentence is correct when both objects are pronouns\\? \\| Ich gebe es ihm\\. \\||Which sentence is correct when both objects are pronouns\\? \\| Er hat es ihr erklärt\\. \\||Which sentence has the right word order\\? \\| Er hat ihr das Geld zurückgegeben\\. \\|)", "8.2"],
+  ["^(Which sentence has the right word order\\? \\| Ich glaube, dass er kommen wird\\. \\||Which sentence has the right word order\\? \\| Er sagt mir, wo er wohnt\\. \\||Which sentence has the right word order\\? \\| Er hofft, dass sie ihn nicht vergessen hat\\. \\|)", "9.1"],
+  ["^(Which sentence has the right word order\\? \\| Sie sieht ihn täglich im Büro\\. \\|)", "12.2"],
+  ["^(Which sentence has the right word order\\? \\| Wann kommst du nach Hause\\? \\||Which sentence has the right word order\\? \\| Kannst du mir helfen\\? \\||Which sentence has the right word order\\? \\| Wohin fährst du in den Ferien\\? \\|)", "14.2"],
   ["^(Das Singen der ___ war schön\\.)", "1.2"],
   ["^(Die Kinder spielen mit ___ Freunden\\.|Ich schreibe ___ eine E-Mail\\.|Habt ihr ___ Hausaufgaben gemacht\\?)", "2.1"],
   ["^(Gestern ___ der Zug um 9 Uhr ab\\.|Er ___ das Licht ___\\.)", "2.2"],
@@ -27,19 +33,19 @@
   ["^(Er spricht mit ___ Chef\\.|Er lernt bei ___ Professorin\\.|Ich schreibe einen Brief ___ meine Mutter\\.)", "10.2"],
   ["^(Dieser Roman ist ___ einer jungen Autorin\\.|Ich komme ___ meiner Tante zurück\\.)", "11.1"],
   ["^(Sie arbeitet 50 Stunden pro Woche, ihr Bruder nur 20\\. Sie arbeitet ___ als er\\.|Ich koche die Suppe\\. ___ kannst du den Tisch decken, dann sind wir gleichzeitig fertig\\.|Das Lokal, ___ mein Vater mir empfohlen hat, ist leider geschlossen\\.)", "12.2"],
-  ["^(Welcher Satz ist grammatisch richtig\\?)", "13.1"],
+  ["^(Which sentence is grammatically correct\\?)", "13.1"],
   ["^(Er hat das gegen den ___ seiner Eltern gemacht\\.)", "14.1"],
-  ["^(___ möchte einen Kaffee\\?|___ gehört das Buch\\?|___ soll ich anrufen\\?|Welcher Satz ist richtig\\? \\| Sie fragt, ob du kommen kannst\\. \\|)", "14.2"],
+  ["^(___ möchte einen Kaffee\\?|___ gehört das Buch\\?|___ soll ich anrufen\\?|Which sentence is correct\\? \\| Sie fragt, ob du kommen kannst\\. \\|)", "14.2"],
   ["^(Sie hat ___ Auto\\.|Ich habe ___ Geschwister\\.|Sie hat ___ Fragen\\.)", "15.2"],
   ["^(Das blaue Kleid ist ___ als das rote\\.|Die ___ Frau arbeitet hier\\.|Wir helfen dem ___ Mann\\.|Sie kauft eine ___ Jacke\\.|Das ist mein ___ Freund\\.|___ Wetter haben wir heute!|Der alt___ Lehrer erklärt die Regel\\.|Die jung___ Studentin schreibt einen Brief\\.|Das neu___ Buch liegt auf dem Tisch\\.|Sie liest das interessant___ Buch\\.|Er wohnt in der schön___ Stadt\\.|Sie spricht mit dem freundlich___ Lehrer\\.|Das ist das Auto des alt___ Mannes\\.|Die Farbe der schön___ Blume gefällt mir\\.|Dieser interessant___ Film läuft heute\\.|Dieses alt___ Haus gehört meiner Familie\\.|Jeder klug___ Student lernt die Vokabeln\\.|Wir sitzen auf dem bequem___ Stuhl\\.|Sie legt das Buch auf den groß___ Tisch\\.|Er schläft in dem klein___ Zimmer\\.|Das Fenster des groß___ Hauses ist offen\\.|Der Hund der nett___ Frau bellt laut\\.|Er fährt mit dem neu___ Auto in die Stadt\\.|Sie wohnt in dem groß___ Land\\.|Das Tier schläft in diesem klein___ Zimmer\\.|Welcher jung___ Lehrer unterrichtet die Klasse\\?|Welcher hübsch___ Stadt bist du gefolgt\\?|Jede groß___ Stadt hat ein Museum\\.|Der Besitzer des schnell___ Pferdes ist stolz\\.|Sie hört dem alt___ Großvater aufmerksam zu\\.|Wir wohnen in der ruhig___ Straße\\.|Die Farbe des blau___ Himmels ist wunderschön\\.|Die Qualität der frisch___ Zutaten ist wichtig\\.|Er holt das Paket aus dem groß___ Schrank\\.|Das Schloss des alt___ Königs ist beeindruckend\\.|Er vertraut den hilfsbereit___ Kollegen\\.|Jedes neu___ Projekt macht ihn glücklich\\.|Das Buch, das ich lese, gehört dem groß___ Bruder meines Freundes\\.|Sie schreibt mit dem blau___ Stift\\.|Er arbeitet in dem modern___ Büro\\.|Mit laut___ Musik kann ich nicht schlafen\\.|Das ist ein gut___ Wein aus Frankreich\\.|Dein neu___ Auto sieht toll aus\\.|Das ist keine leicht___ Aufgabe\\.|Mein neu___ Handy hat eine tolle Kamera\\.|Unser neu___ Lehrer erklärt sehr gut\\.|Unser lang___ Gespräch hat uns sehr geholfen\\.|Deine neu___ Idee gefällt mir sehr gut\\.|Mein gut___ Freund wohnt jetzt in München\\.|Ein schön___ Abend mit Freunden ist wertvoll\\.|Ich habe einen neu___ Job gefunden\\.|Sie trägt ein rot___ Kleid zur Party\\.|Ich habe keinen gut___ Plan für das Wochenende\\.|Sie hat eine interessant___ Geschichte erzählt\\.|Ich freue mich auf ein gemütlich___ Wochenende\\.|Wir sahen einen herrlich___ Sonnenuntergang am Meer\\.|Das Museum hat eine groß___ Sammlung an Gemälden\\.|Sie hat ein einmalig___ Talent als Sängerin\\.|Er arbeitet bei einem bekannt___ Unternehmen\\.|Sie hat bei einer groß___ Firma angefangen\\.|Sie hilft ihrem klein___ Bruder mit den Hausaufgaben\\.|Er wohnt in einem ruhig___ Viertel am Stadtrand\\.|Er fährt mit einem lang___ Zug nach Hamburg\\.|Er hat kein neu___ Fahrrad und fährt mit dem Bus\\.|Sie ist eine hervorragend___ Pianistin in unserem Orchester\\.|Sie hat uns ein wunderbar___ Abendessen gekocht\\.|Sie hat ihrem klein___ Sohn ein Märchen vorgelesen\\.|Er hat ein gut___ Herz und hilft jedem gerne\\.)", "18.2"],
   ["^(Du kannst ___ hier sitzen, das stört mich nicht\\.|Das ist ___ unglaublich, wie schnell sie das gelernt hat!|Das Essen war ___ köstlich!|Das war ___ eine schwierige Frage!)", "19.2"],
-  ["^(Welcher Satz zeigt die richtige Satzstellung\\?|Welche Satzstellung ist nach 'wenn' korrekt\\?)", "20.1"],
+  ["^(Which sentence has the right word order\\?|Which word order is correct after 'wenn'\\?)", "20.1"],
   ["Bis 2015 ___ sie bei","6.2"],
   ["Lehrerin die Hausaufgaben","3.2"],
   ["wohnt ___ Nähe des",""],
   ["___ (Musik von Mozart|Hund bellt)","4.2"],
   ["\\| Articles$",""],
-  ["^(Welchen Artikel hat '(Explosion|Programm|Schlüssel|Hunger|Balkon))|___ (Soziologie|Oktober|Birne|Eiche)|Plural von 'die (Studentin|Entscheidung)'","1.2"],
+  ["^(Which article does '(Explosion|Programm|Schlüssel|Hunger|Balkon))|___ (Soziologie|Oktober|Birne|Eiche)|plural of 'die (Studentin|Entscheidung)'","1.2"],
   ["des ___ (ist im zweiten Stock|war sehr interessant|ist wichtig|war wunderschön|heißt Max|war ausgezeichnet|steht am See|ist unbekannt)|Das Bett des|Sie half dem ___ bei","3.2"],
   ["Ich ___ ___ jeden Morgen|Er ___ ___ über das Geschenk|Das Mädchen ___ ___ nach|Ich ___ ___ an meinen Urlaub|Wir haben uns lange nicht gesehen","2.1"],
   ["Wann ___ er die Schule|Der Lehrer ___ die Aufgabe|das Auto ___\\.|das Rennen|gestern lange|nach Deutschland ___|Wir haben das Spiel gewonnen","1.1"],
@@ -85,9 +91,9 @@
    ["Der Unterricht ___ um neun Uhr ___.",["fängt … an","anfängt … an","fangt … ab","fängt … auf"],"anfangen: the prefix an goes to the end, and a becomes ä: er fängt an."],
    ["Ich ___ jeden Samstag die Küche ___.",["räume … auf","aufräume … auf","räume … an","räumt … auf"],"aufräumen (to tidy up): ich räume … auf."],
    ["Bitte ___ das Fenster ___! (zumachen, du)",["mach … zu","zumach … zu","mach … auf","machst … zu"],"zumachen = to close. In the imperative the prefix goes to the end too."],
-   ["Was ist das Partizip von 'einkaufen'?",["eingekauft","geeinkauft","eingekaufen","einkauft"],"Separable verbs put ge between prefix and verb: ein-ge-kauft."],
+   ["What is the past participle of 'einkaufen'?",["eingekauft","geeinkauft","eingekaufen","einkauft"],"Separable verbs put ge between prefix and verb: ein-ge-kauft."],
    ["Ich möchte morgen lange ___.",["ausschlafen","aus schlafen","schlafe aus","ausgeschlafen"],"After a modal verb the whole verb stays together at the end: ausschlafen."],
-   ["Welches Verb ist nicht trennbar?",["verkaufen","einkaufen","anrufen","aufstehen"],"be-, er-, ver-, ent- and ge- never come off: ich verkaufe das Auto."],
+   ["Which verb is not separable?",["verkaufen","einkaufen","anrufen","aufstehen"],"be-, er-, ver-, ent- and ge- never come off: ich verkaufe das Auto."],
    ["Der Zug aus Köln ist noch nicht ___.",["angekommen","geankommen","ankommen","angekommt"],"ankommen: ist angekommen (an-ge-kommen)."],
    ["Kannst du mich vom Bahnhof ___?",["abholen","ab holen","holst ab","abgeholt"],"After können the verb stays in one piece at the end: abholen."]
   ],
@@ -98,14 +104,14 @@
    ["Mit ___ Zug fährst du? Mit dem um acht Uhr.",["welchem","welchen","welcher","welches"],"mit takes the dative: mit dem Zug, mit welchem Zug."],
    ["Kennst du ___ Leute dort?",["diese","dieser","diesen","dieses"],"Plural: die Leute, diese Leute."],
    ["In ___ Stadt wohnst du?",["welcher","welche","welchem","welches"],"in with a place takes the dative: in der Stadt, in welcher Stadt."],
-   ["Kennst du den Film? – Ja, ___ kenne ich!",["den","der","dem","das"],"der, die, das can stand alone: den (Film) kenne ich.","Was sagt man?"],
+   ["Kennst du den Film? – Ja, ___ kenne ich!",["den","der","dem","das"],"der, die, das can stand alone: den (Film) kenne ich.","What do you say?"],
    ["___ Schuhe möchten Sie anprobieren?",["Welche","Welcher","Welches","Welchem"],"Plural: die Schuhe, welche Schuhe?"]
   ],
   "1.4": [
-   ["Welchen Artikel hat 'Küchentisch' (die Küche + der Tisch)?",["der","die","das"],"The last word decides: der Tisch, so der Küchentisch."],
-   ["Welchen Artikel hat 'Kinderzimmer' (das Kind + das Zimmer)?",["das","der","die"],"The last word decides: das Zimmer, so das Kinderzimmer."],
-   ["Welchen Artikel hat 'Handtasche' (die Hand + die Tasche)?",["die","der","das"],"The last word decides: die Tasche, so die Handtasche."],
-   ["Was ist ein 'Regenschirm'?",["an umbrella","a rainy day","a raincoat","a rainbow"],"der Regen (rain) + der Schirm (screen, umbrella)."],
+   ["Which article does 'Küchentisch' (die Küche + der Tisch) take?",["der","die","das"],"The last word decides: der Tisch, so der Küchentisch."],
+   ["Which article does 'Kinderzimmer' (das Kind + das Zimmer) take?",["das","der","die"],"The last word decides: das Zimmer, so das Kinderzimmer."],
+   ["Which article does 'Handtasche' (die Hand + die Tasche) take?",["die","der","das"],"The last word decides: die Tasche, so die Handtasche."],
+   ["What is a 'Regenschirm'?",["an umbrella","a rainy day","a raincoat","a rainbow"],"der Regen (rain) + der Schirm (screen, umbrella)."],
    ["Which part of a compound noun gives it its article and plural?",["the last part","the first part","the longest part","the oldest part"],"das Haus + die Tür = die Haustür, plural die Haustüren."]
   ],
   "7.2": [
@@ -127,7 +133,7 @@
    ["Lisa, ___ mir bitte! (helfen)",["hilf","helf","hilfst","helft"],"e to i stays: du hilfst, hilf!"],
    ["___ ruhig, Paul! Es ist nichts passiert. (sein)",["Sei","Bist","Seid","Bin"],"sein is irregular: sei! (du), seid! (ihr), seien Sie!"],
    ["Kinder, ___ jetzt ___! (aufstehen)",["steht … auf","steh … auf","aufsteht","stehen Sie … auf"],"Separable verbs: the prefix goes to the end."],
-   ["Was heißt 'Gehen wir!'?",["Let's go!","We went.","Are they going?","Go away!"],"The wir-form with the verb first is an invitation: Let's …"]
+   ["What does 'Gehen wir!' mean?",["Let's go!","We went.","Are they going?","Go away!"],"The wir-form with the verb first is an invitation: Let's …"]
   ],
   "5.4": [
    ["Hier ___ man nicht parken. Es ist verboten.",["darf","muss","kann","will"],"nicht dürfen = to be not allowed to."],
@@ -139,7 +145,7 @@
   ],
   "5.9": [
    ["Ich höre die Kinder draußen ___.",["spielen","zu spielen","spielt","gespielt"],"hören, sehen and lassen take the infinitive without zu."],
-   ["Was bedeutet 'Ich lasse mein Auto reparieren'?",["Somebody repairs my car for me.","I repair my car myself.","I leave my broken car at home.","My car can't be repaired."],"lassen + infinitive = to have something done."]
+   ["What does 'Ich lasse mein Auto reparieren' mean?",["Somebody repairs my car for me.","I repair my car myself.","I leave my broken car at home.","My car can't be repaired."],"lassen + infinitive = to have something done."]
   ],
   "5.12": [
    ["Ich helfe ___ beim Kochen. (meine Mutter)",["meiner Mutter","meine Mutter","meinen Mutter","meines Mutter"],"helfen takes the dative: meiner Mutter."],
@@ -150,7 +156,7 @@
    ["Mein Kopf tut ___ weh.",["mir","mich","meiner","ich"],"wehtun + dative: It hurts me = es tut mir weh."],
    ["Ich gratuliere ___ zum Geburtstag! (du)",["dir","dich","du","deinen"],"gratulieren + dative."],
    ["Ich gebe ___ Kind einen Apfel.",["dem","das","den","der"],"geben: the person is dative (dem Kind), the thing accusative (einen Apfel)."],
-   ["Welches Verb braucht den Dativ?",["antworten","fragen","sehen","besuchen"],"Ich antworte dir, but: Ich frage dich."]
+   ["Which verb takes the dative?",["antworten","fragen","sehen","besuchen"],"Ich antworte dir, but: Ich frage dich."]
   ],
   "13.9": [
    ["___ Sie mir bitte helfen?",["Könnten","Kannten","Konnten","Kennten"],"A polite request: könnten with ö = could you …? konnten = were able to (past)."],
@@ -158,7 +164,7 @@
    ["Ich brauche Hilfe. ___ du heute Abend Zeit für mich?",["Hättest","Hattest","Hätte","Hatte"],"Polite and careful: Hättest du …? hattest = you had (past)."],
    ["Ich ___ gern nach Japan reisen, aber es ist zu teuer.",["würde","wurde","werde","wäre"],"würde + infinitive = would."],
    ["Es ___ schön, wenn du kommst.",["wäre","war","sei","wird sein"],"Es wäre schön = It would be nice."],
-   ["Welche Bitte ist am höflichsten?",["Könnten Sie das bitte wiederholen?","Wiederholen Sie das!","Können Sie das wiederholen?","Noch einmal!"],"Könnten Sie … bitte …? is the politest form."],
+   ["Which request is the most polite?",["Könnten Sie das bitte wiederholen?","Wiederholen Sie das!","Können Sie das wiederholen?","Noch einmal!"],"Könnten Sie … bitte …? is the politest form."],
    ["Du siehst müde aus. Du ___ früher ins Bett gehen.",["solltest","sollst du","wolltest","durftest"],"Du solltest … = You should … (advice)."],
    ["Mein Akku ist leer. ___ ich kurz Ihr Handy benutzen?",["Dürfte","Durfte","Darfst","Dürfen"],"Very polite: Dürfte ich …? = Might I …? durfte = was allowed to (past)."],
    ["What does 'Ich würde lieber zu Hause bleiben' mean?",["I would rather stay at home.","I had to stay at home.","I will stay at home soon.","I like staying at home alone."],"würde lieber = would rather."],
@@ -178,9 +184,9 @@
    ["Komm bitte ___! Ich möchte dir etwas zeigen.",["her","hin","weg","fort"],"her = towards the speaker."],
    ["Das Konzert ist toll. Geh doch auch ___!",["hin","her","hier","da"],"hin = away from the speaker, to that place."],
    ["Es regnet. Wir bleiben lieber ___.",["drinnen","draußen","nach drinnen","von drinnen"],"drinnen = inside, draußen = outside."],
-   ["Was ist das Gegenteil von 'vorne'?",["hinten","unten","links","draußen"],"vorne = in front, hinten = at the back."],
+   ["What is the opposite of 'vorne'?",["hinten","unten","links","draußen"],"vorne = in front, hinten = at the back."],
    ["Ich habe meine Brille ___ gesucht, aber ich finde sie nicht.",["überall","nirgendwo","irgendwohin","dorthin"],"überall = everywhere, nirgendwo = nowhere."],
-   ["Was heißt 'Komm rein!'?",["Come in!","Go away!","Come down!","Get out!"],"rein = in, raus = out, rauf = up, runter = down."],
+   ["What does 'Komm rein!' mean?",["Come in!","Go away!","Come down!","Get out!"],"rein = in, raus = out, rauf = up, runter = down."],
    ["Woher kommt der Lärm? Der Lärm kommt ___.",["von draußen","draußen","nach draußen","hin"],"Where from? von draußen."]
   ],
   "7.6": [
@@ -199,9 +205,9 @@
    ["Morgen ___ es regnen.",["wird","werdet","wirst","werden"],"es wird regnen = it will rain."],
    ["Wir werden nächstes Jahr ein Haus ___.",["kaufen","kauft","gekauft","zu kaufen"],"The infinitive goes to the end, without zu."],
    ["Die Kinder ___ sich über das Geschenk freuen.",["werden","wird","werdet","wirst"],"die Kinder = sie: sie werden."],
-   ["Welcher Satz spricht über die Zukunft?",["Nächste Woche fliege ich nach Rom.","Gestern flog ich nach Rom.","Ich bin nach Rom geflogen.","Ich flog oft nach Rom."],"With a time word the present tense is enough for the future."],
-   ["Ich werde …",["Ich werde heute Abend kochen.","Ich werde kochen heute Abend.","Ich kochen werde heute Abend.","Kochen ich werde heute Abend."],"werde in position 2, infinitive at the very end.","Wo steht der Infinitiv?"],
-   ["Was bedeutet 'Er wird wohl krank sein'?",["He is probably ill.","He will never be ill.","He was ill.","He wants to be ill."],"werden + wohl = an assumption about now."],
+   ["Which sentence is about the future?",["Nächste Woche fliege ich nach Rom.","Gestern flog ich nach Rom.","Ich bin nach Rom geflogen.","Ich flog oft nach Rom."],"With a time word the present tense is enough for the future."],
+   ["Ich werde …",["Ich werde heute Abend kochen.","Ich werde kochen heute Abend.","Ich kochen werde heute Abend.","Kochen ich werde heute Abend."],"werde in position 2, infinitive at the very end.","Where does the infinitive go?"],
+   ["What does 'Er wird wohl krank sein' mean?",["He is probably ill.","He will never be ill.","He was ill.","He wants to be ill."],"werden + wohl = an assumption about now."],
    ["___ ihr am Samstag auch kommen?",["Werdet","Werden","Wird","Wirst"],"ihr werdet."],
    ["Ich verspreche es: Ich ___ nie wieder zu spät kommen!",["werde","wäre","bin","habe"],"A promise: werde + infinitive."]
   ],
@@ -213,18 +219,18 @@
    ["Wir haben vor, im Mai nach Wien ___.",["zu fahren","fahren","fährt","gefahren"],"vorhaben … zu + infinitive."],
    ["Er versucht, jeden Tag früh ___.",["aufzustehen","zu aufstehen","aufstehen zu","aufgestanden"],"aufstehen: auf-zu-stehen."],
    ["Hast du Zeit, mir kurz ___?",["zu helfen","helfen","hilfst","geholfen"],"Zeit haben … zu + infinitive."],
-   ["Nach welchem Verb steht kein 'zu'?",["müssen","versuchen","vergessen","anfangen"],"Modal verbs never take zu: Ich muss arbeiten."]
+   ["Which verb is not followed by 'zu'?",["müssen","versuchen","vergessen","anfangen"],"Modal verbs never take zu: Ich muss arbeiten."]
   ],
   "13.7": [
    ["Ich habe ___ Hunger.",["keinen","nicht","kein","keine"],"der Hunger, no article: keinen Hunger."],
    ["Das Auto ist ___ neu.",["nicht","kein","keine","nichts"],"Adjectives take nicht."],
    ["Wir haben ___ Milch mehr.",["keine","nicht","kein","nichts"],"die Milch without an article: keine Milch."],
-   ["Ich rufe dich heute an.",["Ich rufe dich heute nicht an.","Ich nicht rufe dich heute an.","Ich rufe dich heute an nicht.","Ich rufe nicht dich an heute."],"nicht stands before the prefix at the end.","Wo steht 'nicht'?"],
-   ["Ich kann schwimmen.",["Ich kann nicht schwimmen.","Ich nicht kann schwimmen.","Ich kann schwimmen nicht.","Nicht ich kann schwimmen."],"nicht stands before the infinitive at the end.","Wo steht 'nicht'?"]
+   ["Ich rufe dich heute an.",["Ich rufe dich heute nicht an.","Ich nicht rufe dich heute an.","Ich rufe dich heute an nicht.","Ich rufe nicht dich an heute."],"nicht stands before the prefix at the end.","Where does 'nicht' go?"],
+   ["Ich kann schwimmen.",["Ich kann nicht schwimmen.","Ich nicht kann schwimmen.","Ich kann schwimmen nicht.","Nicht ich kann schwimmen."],"nicht stands before the infinitive at the end.","Where does 'nicht' go?"]
   ],
   "10.4": [
    ["Ich sehe nichts. Hier ist ___.",["niemand","nie","nirgends","kein"],"niemand = nobody."],
-   ["Was ist das Gegenteil von 'immer'?",["nie","oft","niemand","nichts"],"immer = always, nie = never."],
+   ["What is the opposite of 'immer'?",["nie","oft","niemand","nichts"],"immer = always, nie = never."],
    ["Bist du schon fertig? Nein, ___.",["noch nicht","nicht mehr","nie mehr","noch nie"],"schon = already, noch nicht = not yet."],
    ["Wohnst du noch in Bonn? Nein, ich wohne ___ dort.",["nicht mehr","noch nicht","nie","kein"],"noch = still, nicht mehr = no longer."]
   ],
@@ -237,7 +243,7 @@
    ["Wir haben weder Brot ___ Butter.",["noch","oder","und","auch"],"weder … noch."],
    ["Du kannst entweder heute ___ morgen kommen.",["oder","noch","und","als"],"entweder … oder."],
    ["Sowohl mein Vater ___ meine Mutter arbeiten.",["als auch","und auch","oder","noch"],"sowohl … als auch."],
-   ["Was bedeutet 'Ich mag weder Kaffee noch Tee'?",["I don't like coffee or tea.","I like coffee and tea.","I like coffee more than tea.","I like either coffee or tea."],"weder … noch says no to both things."]
+   ["What does 'Ich mag weder Kaffee noch Tee' mean?",["I don't like coffee or tea.","I like coffee and tea.","I like coffee more than tea.","I like either coffee or tea."],"weder … noch says no to both things."]
   ],
   "13.5": [
    ["Das ist der Mann, ___ neben mir wohnt.",["der","den","dem","das"],"der Mann is the subject of the clause (he lives): der."],
@@ -246,7 +252,7 @@
    ["Die Frau, ___ dort steht, ist meine Lehrerin.",["die","der","das","den"],"die Frau is the subject: die."],
    ["Das ist der Freund, mit ___ ich nach Rom fahre.",["dem","den","der","das"],"mit takes the dative: mit dem Freund."],
    ["Kennst du die Leute, ___ hier wohnen?",["die","der","den","das"],"Plural: die."],
-   ["Wo steht das Verb im Relativsatz?",["at the end","in position 1","in position 2","before the pronoun"],"Das ist der Mann, der neben mir wohnt."]
+   ["Where does the verb go in a relative clause?",["at the end","in position 1","in position 2","before the pronoun"],"Das ist der Mann, der neben mir wohnt."]
   ],
   "7.4": [
    ["___ des Regens bleiben wir zu Hause.",["Wegen","Trotz","Während","Statt"],"wegen = because of."],
@@ -258,16 +264,16 @@
    ["Ich nehme heute den Salat ___ der Pommes.",["statt","wegen","trotz","während"],"statt = instead of."],
    ["Wir wohnen ___ der Stadt, auf dem Land.",["außerhalb","während","wegen","trotz"],"außerhalb = outside of."],
    ["Die Reparatur ist ___ einer Woche fertig.",["innerhalb","außerhalb","trotz","statt"],"innerhalb einer Woche = within a week."],
-   ["Was sagt man oft im Alltag statt 'wegen des Regens'?",["wegen dem Regen","wegen der Regen","wegen den Regen","wegen Regens"],"In everyday speech many people use the dative. In exams and letters write the genitive."]
+   ["What do people often say in everyday speech instead of 'wegen des Regens'?",["wegen dem Regen","wegen der Regen","wegen den Regen","wegen Regens"],"In everyday speech many people use the dative. In exams and letters write the genitive."]
   ],
   "10.2": [
-   ["Ich habe ___ fünf Euro dabei. Das reicht nicht für das Taxi.",["nur","schon","sogar","auch"],"nur = only.","Setz die passende Partikel ein"],
-   ["Sie spricht vier Sprachen, ___ Japanisch!",["sogar","nur","erst","noch"],"sogar = even (a surprise).","Setz die passende Partikel ein"],
-   ["Meine Tochter ist ___ drei Jahre alt. Sie geht noch nicht zur Schule.",["erst","sogar","auch","selbst"],"erst with age or time = only, so far.","Setz die passende Partikel ein"],
-   ["Ich komme aus Ghana. Mein Kollege kommt ___ aus Ghana.",["auch","nur","erst","schon"],"auch = also.","Setz die passende Partikel ein"]
+   ["Ich habe ___ fünf Euro dabei. Das reicht nicht für das Taxi.",["nur","schon","sogar","auch"],"nur = only.","Fill in the right particle"],
+   ["Sie spricht vier Sprachen, ___ Japanisch!",["sogar","nur","erst","noch"],"sogar = even (a surprise).","Fill in the right particle"],
+   ["Meine Tochter ist ___ drei Jahre alt. Sie geht noch nicht zur Schule.",["erst","sogar","auch","selbst"],"erst with age or time = only, so far.","Fill in the right particle"],
+   ["Ich komme aus Ghana. Mein Kollege kommt ___ aus Ghana.",["auch","nur","erst","schon"],"auch = also.","Fill in the right particle"]
   ],
   "10.3": [
-   ["Die Jacke kostet 400 Euro. Das ist mir ___ teuer.",["zu","sehr","ganz","nur"],"zu teuer = too expensive. mir … zu …","Setz die passende Partikel ein"],
+   ["Die Jacke kostet 400 Euro. Das ist mir ___ teuer.",["zu","sehr","ganz","nur"],"zu teuer = too expensive. mir … zu …","Fill in the right particle"],
    ["Which word is fine with friends but too informal for a letter?",["echt","sehr","besonders","ziemlich"],"echt, total and voll are everyday speech."]
   ],
   "21.E": [

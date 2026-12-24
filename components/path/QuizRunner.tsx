@@ -87,7 +87,7 @@ interface ItemProps<T> {
 /** What to do, above the question. A repeated question says so. */
 function Task({ text, again }: { text: string; again: boolean }) {
   const { t } = useT();
-  return <p className="lp-task">{again && <span className="lp-again">↻ {t('path.again')}</span>}{text}</p>;
+  return <p className="lp-task ask">{again && <span className="lp-again">↻ {t('path.again')}</span>}{text}</p>;
 }
 
 function Feedback({ ok, answer, note, onNext }: { ok: boolean; answer?: string; note?: string; onNext: () => void }) {

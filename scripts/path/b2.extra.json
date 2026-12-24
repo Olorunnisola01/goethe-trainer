@@ -6,14 +6,19 @@
  "skip": [
  ],
  "pick": [
-  ["^(Wenn ich mehr schliefe, ___ ich weniger müde\\.|Welcher Satz ist korrekt\\? \\| Wenn ich Zeit hätte, würde ich kommen\\. \\||___ ich früher aufgestanden, hätte ich den Zug noch erwischt\\.|Wenn sie Zeit ___, würde sie mehr Sport treiben\\.|Ich würde ins Ausland ziehen, ___ ich die Sprache gut genug spräche\\.|Wenn sie besser Englisch ___, würde sie die Stelle bekommen\\.|Wenn du gesünder ___, würdest du dich besser fühlen\\.)", "1.1"],
-  ["^(Welcher Satz ist korrekt\\? \\| Das Buch wird von dem Lehrer erklärt\\. \\||Welcher Satz ist korrekt\\? \\| Er sagt, dass das Haus gebaut wird\\. \\|)", "3.1"],
-  ["^(Wenn ich Zeit ___, würde ich dich besuchen\\.|An seiner Stelle ___ ich das nicht tun\\.|Welcher Satz ist korrekt\\? \\| Ich würde gerne kommen, wenn ich Zeit hätte\\. \\||Wenn er pünktlicher ___, würden alle glücklicher sein\\.|Wenn ich Zeit ___, würde ich kommen\\.|___ ich reich ___, würde ich sofort aufhören zu arbeiten\\.|Wenn ich könnte, ___ ich jeden Tag reisen\\.|___ er nicht krank gewesen, wäre er zur Schule gegangen\\.|Could you help me\\?)", "5.1"],
-  ["^(Welcher Satz ist korrekt\\? \\| Der Lehrer, den ich mag, erklärt gut\\. \\||Welcher Satz ist richtig\\? \\| Das ist die Frau, der ich geholfen habe\\. \\||Welcher Satz ist richtig\\? \\| Das ist das Thema, über das wir gesprochen haben\\. \\|)", "6.1"],
-  ["^(Welcher Satz ist korrekt\\? \\| Die Frau, der ich geholfen habe, ist meine Lehrerin\\. \\||Welcher Satz ist korrekt\\? \\| Die Kinder, deren Eltern arbeiten, gehen in den Hort\\. \\||Welcher Satz zeigt korrekte Wortstellung\\? \\| Die Frau, deren Mann Arzt ist, wohnt nebenan\\. \\|)", "18.1"],
-  ["^(Welcher Satz ist korrekt\\? \\| Die Aufgabe musste gelöst werden\\. \\|)", "22.1"],
-  ["^(Welcher Satz ist korrekt\\? \\| Als sie ankam, hatte er schon gegessen\\. \\||Welcher Satz ist korrekt\\? \\| Als er ankam, hatte die Party schon begonnen\\. \\||Welcher Satz ist korrekt\\? \\| Nachdem er das Buch gelesen hatte, gab er es zurück\\. \\|)", "26.1"],
-  ["^(Er könnte die Prüfung bestehen, wenn er mehr ___\\.|Wenn ich reich ___, würde ich viel reisen\\.|Ich ___ gern einen Tee, bitte\\.|Welcher Satz ist korrekt\\? \\| Wenn sie reicher wäre, würde sie reisen\\. \\||Welcher Satz ist korrekt\\? \\| Wenn ich du wäre, würde ich das nicht machen\\. \\||Welcher Satz zeigt korrekte Wortstellung\\? \\| Ich wünschte, dass er öfter anrufen würde\\. \\||Wenn ich Flügel ___, würde ich um die Welt fliegen\\.|Wenn ich in Berlin ___, würde ich das Museum besuchen\\.|Er könnte die Aufgabe lösen, ___ er wollte\\.|___ er reicher wäre, würde er ein Haus kaufen\\.)", "29.1"],
+  ["^(What is the difference between 'obwohl' and 'trotzdem'\\?|___ wir keine Zeit hatten, halfen wir trotzdem\\.)", "2.1"],
+  ["^(Which sentence forms the present passive correctly\\?|Which sentence forms the simple past passive correctly\\?)", "3.1"],
+  ["^(Which sentence uses the passive with a modal verb correctly\\?)", "22.1"],
+  ["^(Das Ergebnis war gut, ___ es nicht perfekt war\\.|___ sie die Sprache nicht beherrschte, versuchte sie es\\.)", "24.1"],
+  ["^(Which sentence has the right word order after a subordinate clause that comes first\\?)", "32.1"],
+  ["^(Wenn ich mehr schliefe, ___ ich weniger müde\\.|Which sentence is correct\\? \\| Wenn ich Zeit hätte, würde ich kommen\\. \\||___ ich früher aufgestanden, hätte ich den Zug noch erwischt\\.|Wenn sie Zeit ___, würde sie mehr Sport treiben\\.|Ich würde ins Ausland ziehen, ___ ich die Sprache gut genug spräche\\.|Wenn sie besser Englisch ___, würde sie die Stelle bekommen\\.|Wenn du gesünder ___, würdest du dich besser fühlen\\.)", "1.1"],
+  ["^(Which sentence is correct\\? \\| Das Buch wird von dem Lehrer erklärt\\. \\||Which sentence is correct\\? \\| Er sagt, dass das Haus gebaut wird\\. \\|)", "3.1"],
+  ["^(Wenn ich Zeit ___, würde ich dich besuchen\\.|An seiner Stelle ___ ich das nicht tun\\.|Which sentence is correct\\? \\| Ich würde gerne kommen, wenn ich Zeit hätte\\. \\||Wenn er pünktlicher ___, würden alle glücklicher sein\\.|Wenn ich Zeit ___, würde ich kommen\\.|___ ich reich ___, würde ich sofort aufhören zu arbeiten\\.|Wenn ich könnte, ___ ich jeden Tag reisen\\.|___ er nicht krank gewesen, wäre er zur Schule gegangen\\.|Could you help me\\?)", "5.1"],
+  ["^(Which sentence is correct\\? \\| Der Lehrer, den ich mag, erklärt gut\\. \\||Which sentence is correct\\? \\| Das ist die Frau, der ich geholfen habe\\. \\||Which sentence is correct\\? \\| Das ist das Thema, über das wir gesprochen haben\\. \\|)", "6.1"],
+  ["^(Which sentence is correct\\? \\| Die Frau, der ich geholfen habe, ist meine Lehrerin\\. \\||Which sentence is correct\\? \\| Die Kinder, deren Eltern arbeiten, gehen in den Hort\\. \\||Which sentence has the right word order\\? \\| Die Frau, deren Mann Arzt ist, wohnt nebenan\\. \\|)", "18.1"],
+  ["^(Which sentence is correct\\? \\| Die Aufgabe musste gelöst werden\\. \\|)", "22.1"],
+  ["^(Which sentence is correct\\? \\| Als sie ankam, hatte er schon gegessen\\. \\||Which sentence is correct\\? \\| Als er ankam, hatte die Party schon begonnen\\. \\||Which sentence is correct\\? \\| Nachdem er das Buch gelesen hatte, gab er es zurück\\. \\|)", "26.1"],
+  ["^(Er könnte die Prüfung bestehen, wenn er mehr ___\\.|Wenn ich reich ___, würde ich viel reisen\\.|Ich ___ gern einen Tee, bitte\\.|Which sentence is correct\\? \\| Wenn sie reicher wäre, würde sie reisen\\. \\||Which sentence is correct\\? \\| Wenn ich du wäre, würde ich das nicht machen\\. \\||Which sentence has the right word order\\? \\| Ich wünschte, dass er öfter anrufen würde\\. \\||Wenn ich Flügel ___, würde ich um die Welt fliegen\\.|Wenn ich in Berlin ___, würde ich das Museum besuchen\\.|Er könnte die Aufgabe lösen, ___ er wollte\\.|___ er reicher wäre, würde er ein Haus kaufen\\.)", "29.1"],
   ["\\| Indirekte Rede$",["7.1","14.1"]],
   ["(Entscheidung treffen|kritisieren) \\| Nominalstil","25.1"],
   ["\\| Nominalstil$","13.1"],
@@ -57,7 +62,7 @@
   ["\\| (der Beste|die Schönste|Deutsche[rn]?) \\||\\| (Schwachen|Jugendlichen|Einzelnen|Betroffenen|Überlebenden|Bedürftigen|Neuen|anderen|Verwundeten) \\| Nouns","20.1"],
   ["\\| (Angeklagten|Verdächtigen|Regierenden|Vermissten|Unterdrückten|Benachteiligten|Verantwortlichen|Beschäftigten) \\| Nouns","20.1"],
   ["\\| (Präsidenten|Helden|Kandidaten|Glaubens|Buchstabens) \\| Nouns","20.1"],
-  ["(Welchen Artikel hat|Was ist der Plural|\\| (Hypothesen|Erlebnisse)).*\\| Nouns",""],
+  ["(Which article does|What is the plural of|\\| (Hypothesen|Erlebnisse)).*\\| Nouns",""],
   ["\\| (Sportlers|des Volkes|Gesetzes|Zeitalters|Forschers|Gebäudes|Unternehmens|Scheiterns|Rätsels|des|Individuums|Ministeriums|Untersuchungen|Kinder|Die Logik) \\| Nouns","13.1"],
   ["\\| Wo\\p{L}+ \\| (Adverbs|Question)","19.1"],
   ["\\| da(r|mit|v)\\p{L}* \\| Adverbs","19.1"],
@@ -85,8 +90,8 @@
  "questions": {
   "15:0": [
    ["Wenn er mehr Zeit ___, ginge er öfter schwimmen. (haben)",["hätte","hatte","habe","hat"],"Konjunktiv II of haben: hatte + umlaut = hätte."],
-   ["Wie heißt der Konjunktiv II von 'kommen' (er)?",["er käme","er kam","er komme","er kommte"],"Simple past kam + umlaut + -e: käme."],
-   ["Wie heißt der Konjunktiv II von 'wissen' (ich)?",["ich wüsste","ich wusste","ich wisse","ich weißte"],"wusste + umlaut = wüsste."],
+   ["What is the Konjunktiv II of 'kommen' (er)?",["er käme","er kam","er komme","er kommte"],"Simple past kam + umlaut + -e: käme."],
+   ["What is the Konjunktiv II of 'wissen' (ich)?",["ich wüsste","ich wusste","ich wisse","ich weißte"],"wusste + umlaut = wüsste."],
    ["Ohne Auto ___ wir morgens nicht zur Arbeit kommen. (können)",["könnten","konnten","könnt","gekonnt"],"An unreal situation: könnten with umlaut. konnten is the past."],
    ["Es ___ mehr Unfälle, wenn niemand kontrollieren würde. (geben)",["gäbe","gab","gebe","gibt"],"es gab + umlaut + -e = es gäbe."],
    ["Which verbs usually use their own Konjunktiv II form instead of würde?",["sein, haben and the modal verbs","all regular verbs","all verbs with a prefix","only werden"],"wäre, hätte, könnte, müsste, dürfte, sollte, wollte."],
@@ -97,27 +102,27 @@
    ["An Ihrer Stelle ___ ich den Vertrag genau lesen.",["würde","wurde","werde","wäre"],"An Ihrer Stelle würde ich … = advice."],
    ["Wenn ich doch nur besser kochen ___!",["könnte","kann","konnte","können"],"An unreal wish: Wenn ich doch nur … könnte!"],
    ["___ Sie so nett, mir die Unterlagen zu schicken?",["Wären","Waren","Würden","Hätten"],"Wären Sie so nett, … zu …? is a very polite request."],
-   ["Was drückt 'Du solltest weniger arbeiten' aus?",["einen Rat","ein Verbot","einen Befehl vom Chef","einen Wunsch für mich"],"Du solltest … = You should … (advice)."],
-   ["Wie kann man 'Wenn ich Zeit hätte, …' ohne 'wenn' sagen?",["Hätte ich Zeit, …","Ich hätte Zeit, …","Ob ich Zeit hätte, …","Zeit hätte ich, …"],"Without wenn the verb moves to position 1."],
+   ["What does 'Du solltest weniger arbeiten' express?",["a piece of advice","a ban","an order from the boss","a wish for myself"],"Du solltest … = You should … (advice)."],
+   ["How can you say 'Wenn ich Zeit hätte, …' without 'wenn'?",["Hätte ich Zeit, …","Ich hätte Zeit, …","Ob ich Zeit hätte, …","Zeit hätte ich, …"],"Without wenn the verb moves to position 1."],
    ["Wenn das Hotel nicht so weit weg ___, ___ wir zu Fuß gehen.",["wäre … könnten","war … konnten","ist … könnten","wäre … konnten"],"Both halves of the sentence are unreal, so both take Konjunktiv II."]
   ],
   "17:0": [
    ["___ es keine Karten mehr gab, sind wir wieder nach Hause gegangen.",["Da","Obwohl","Damit","Denn"],"da = since, as. It gives the reason and often starts the sentence."],
    ["___ er sich sehr bemühte, fand er keine Wohnung.",["Obwohl","Weil","Da","Deshalb"],"A contrast: obwohl = although."],
    ["Auch ___ es regnet, findet das Fest statt.",["wenn","ob","weil","als"],"auch wenn = even if."],
-   ["Welches Wort ist formeller als 'obwohl'?",["obgleich","trotzdem","weil","damit"],"obgleich, obschon and wenngleich mean the same as obwohl but sound more formal."],
-   ["Welcher Satz ist richtig?",["Da er krank ist, kommt er heute nicht.","Da ist er krank, kommt er heute nicht.","Da er krank ist, er kommt heute nicht.","Da er ist krank, kommt er heute nicht."],"Verb at the end of the da-clause, then the main clause starts with its verb."],
+   ["Which word is more formal than 'obwohl'?",["obgleich","trotzdem","weil","damit"],"obgleich, obschon and wenngleich mean the same as obwohl but sound more formal."],
+   ["Which sentence is correct?",["Da er krank ist, kommt er heute nicht.","Da ist er krank, kommt er heute nicht.","Da er krank ist, er kommt heute nicht.","Da er ist krank, kommt er heute nicht."],"Verb at the end of the da-clause, then the main clause starts with its verb."],
    ["Ich habe die Stelle nicht genommen, ___ das Gehalt zu niedrig war.",["weil","denn","deshalb","obwohl"],"The verb (war) is at the end, so it is weil, not denn."],
-   ["Welche Frage beantwortet ein Kausalsatz?",["Warum?","Wozu?","Wann?","Wie?"],"weil and da give the reason: Warum?"]
+   ["Which question does a causal clause answer?",["Warum?","Wozu?","Wann?","Wie?"],"weil and da give the reason: Warum?"]
   ],
   "16:0": [
    ["Zurzeit ___ die Straße repariert.",["wird","ist","hat","werden"],"zurzeit = at the moment: present passive with wird."],
    ["Das Museum wurde 1975 ___. (eröffnen)",["eröffnet","eröffnen","geeröffnet","eröffnete"],"Participle of a verb with er-: no ge-."],
    ["Das Kind wurde ___ einem Hund gebissen.",["von","durch","mit","bei"],"von + dative names who did it."],
    ["Das Dach wurde ___ einen Sturm beschädigt.",["durch","von","mit","bei"],"durch + accusative names a cause that is not a person."],
-   ["Man hilft dem Mann.",["Dem Mann wird geholfen.","Der Mann wird geholfen.","Den Mann wird geholfen.","Dem Mann wird helfen."],"A dative object stays in the dative in the passive.","Bilde das Passiv"],
-   ["Die Firma baut ein neues Werk.",["Ein neues Werk wird von der Firma gebaut.","Ein neues Werk ist von der Firma bauen.","Die Firma wird ein neues Werk gebaut.","Ein neues Werk wird durch die Firma bauen."],"The accusative object becomes the subject.","Bilde das Passiv"],
-   ["In welchem Satz ist 'wird' ein Passiv?",["Hier wird ein Hotel gebaut.","Er wird bald Vater.","Sie wird morgen kommen.","Es wird langsam kalt."],"Passive = werden + past participle (gebaut)."]
+   ["Man hilft dem Mann.",["Dem Mann wird geholfen.","Der Mann wird geholfen.","Den Mann wird geholfen.","Dem Mann wird helfen."],"A dative object stays in the dative in the passive.","Put it in the passive"],
+   ["Die Firma baut ein neues Werk.",["Ein neues Werk wird von der Firma gebaut.","Ein neues Werk ist von der Firma bauen.","Die Firma wird ein neues Werk gebaut.","Ein neues Werk wird durch die Firma bauen."],"The accusative object becomes the subject.","Put it in the passive"],
+   ["In which sentence does 'wird' form a passive?",["Hier wird ein Hotel gebaut.","Er wird bald Vater.","Sie wird morgen kommen.","Es wird langsam kalt."],"Passive = werden + past participle (gebaut)."]
   ],
   "19:0": [
    ["Das Angebot ist ___ günstig, ___ es gibt einen Haken.",["zwar, aber","weder, noch","entweder, oder","sowohl, als auch"],"zwar … aber = admittedly … but."],
@@ -133,91 +138,91 @@
    ["Er kam zwei Stunden zu spät, ___ mich sehr ärgerte.",["was","dass","wer","der"],"was can refer to the whole sentence before the comma."],
    ["Das Projekt, ___ wir arbeiten, endet im Mai.",["an dem","an das","in das","daran"],"arbeiten an + dative: an dem."],
    ["Die Leute, mit ___ ich arbeite, sind sehr nett.",["denen","die","den","deren"],"mit + dative plural of the relative pronoun: denen."],
-   ["Welcher Satz ist richtig?",["Der Mann, auf den ich warte, heißt Jonas.","Der Mann, worauf ich warte, heißt Jonas.","Der Mann, den ich auf warte, heißt Jonas.","Der Mann, auf dem ich warte, heißt Jonas."],"A person: preposition + relative pronoun. warten auf + accusative."]
+   ["Which sentence is correct?",["Der Mann, auf den ich warte, heißt Jonas.","Der Mann, worauf ich warte, heißt Jonas.","Der Mann, den ich auf warte, heißt Jonas.","Der Mann, auf dem ich warte, heißt Jonas."],"A person: preposition + relative pronoun. warten auf + accusative."]
   ],
   "20:0": [
-   ["Er sagt, er ___ müde. (sein)",["sei","seien","seist","sein"],"Reported speech with the Konjunktiv I of sein: er sei, sie seien.","Setz die richtige Form des Verbs ein"],
-   ["Sie sagt, sie ___ morgen. (kommen)",["komme","kommst","komm","gekommen"],"Reported speech with the Konjunktiv I: stem + -e, sie komme.","Setz die richtige Form des Verbs ein"],
-   ["Er behauptet, er ___ nichts davon. (wissen)",["wisse","wissen","weißt","wisst"],"Reported speech with the Konjunktiv I: stem wiss- + -e, er wisse.","Setz die richtige Form des Verbs ein"],
-   ["Sie erklärt, sie ___ noch arbeiten. (müssen)",["müsse","musst","müsst","gemusst"],"Reported speech with the Konjunktiv I: stem müss- + -e, sie müsse.","Setz die richtige Form des Verbs ein"],
-   ["Wie bildet man den Konjunktiv I für er/sie?",["stem of the infinitive + -e","stem of the simple past + umlaut","würde + infinitive","past participle + sei"],"haben: er habe, kommen: er komme, wissen: er wisse."],
-   ["Wo findet man den Konjunktiv I am häufigsten?",["in news reports and formal texts","in chats with friends","in recipes","in song titles"],"In everyday speech people use the indicative or Konjunktiv II instead."]
+   ["Er sagt, er ___ müde. (sein)",["sei","seien","seist","sein"],"Reported speech with the Konjunktiv I of sein: er sei, sie seien.","Fill in the right form of the verb"],
+   ["Sie sagt, sie ___ morgen. (kommen)",["komme","kommst","komm","gekommen"],"Reported speech with the Konjunktiv I: stem + -e, sie komme.","Fill in the right form of the verb"],
+   ["Er behauptet, er ___ nichts davon. (wissen)",["wisse","wissen","weißt","wisst"],"Reported speech with the Konjunktiv I: stem wiss- + -e, er wisse.","Fill in the right form of the verb"],
+   ["Sie erklärt, sie ___ noch arbeiten. (müssen)",["müsse","musst","müsst","gemusst"],"Reported speech with the Konjunktiv I: stem müss- + -e, sie müsse.","Fill in the right form of the verb"],
+   ["How do you form the Konjunktiv I for er/sie?",["stem of the infinitive + -e","stem of the simple past + umlaut","würde + infinitive","past participle + sei"],"haben: er habe, kommen: er komme, wissen: er wisse."],
+   ["Where do you find the Konjunktiv I most often?",["in news reports and formal texts","in chats with friends","in recipes","in song titles"],"In everyday speech people use the indicative or Konjunktiv II instead."]
   ],
   "18:1": [
    ["Er scheint heute keine Zeit ___.",["zu haben","haben","um zu haben","gehabt"],"scheinen + zu + infinitive = seem to."],
    ["Ich habe heute noch viel ___.",["zu erledigen","erledigen","erledigt haben","um zu erledigen"],"haben + zu + infinitive = have to do something."],
    ["Wir freuen uns darauf, Sie bald ___.",["wiederzusehen","zu wiedersehen","wiedersehen","wiedergesehen"],"Separable verbs: zu goes in the middle."],
-   ["Welcher Satz ist richtig?",["Er behauptet, nichts gewusst zu haben.","Er behauptet, nichts zu gewusst haben.","Er behauptet, zu haben nichts gewusst.","Er behauptet, nichts gewusst haben."],"Past infinitive: participle + zu haben."],
-   ["Ich hoffe, dass ich die Prüfung bestehe.",["Ich hoffe, die Prüfung zu bestehen.","Ich hoffe, die Prüfung bestehen.","Ich hoffe, um die Prüfung zu bestehen.","Ich hoffe zu die Prüfung bestehen."],"Same subject in both parts: zu + infinitive can replace dass.","Sag es kürzer"],
-   ["Wann kann man 'dass' nicht durch 'zu' + Infinitiv ersetzen?",["when the two parts have different subjects","when the sentence is long","when the verb is regular","when the sentence is in the present"],"Ich hoffe, dass du kommst. Here ich and du are different people."],
+   ["Which sentence is correct?",["Er behauptet, nichts gewusst zu haben.","Er behauptet, nichts zu gewusst haben.","Er behauptet, zu haben nichts gewusst.","Er behauptet, nichts gewusst haben."],"Past infinitive: participle + zu haben."],
+   ["Ich hoffe, dass ich die Prüfung bestehe.",["Ich hoffe, die Prüfung zu bestehen.","Ich hoffe, die Prüfung bestehen.","Ich hoffe, um die Prüfung zu bestehen.","Ich hoffe zu die Prüfung bestehen."],"Same subject in both parts: zu + infinitive can replace dass.","Say it in a shorter way"],
+   ["When can't you replace 'dass' with 'zu' + infinitive?",["when the two parts have different subjects","when the sentence is long","when the verb is regular","when the sentence is in the present"],"Ich hoffe, dass du kommst. Here ich and du are different people."],
    ["Es ist verboten, hier ___.",["zu parken","parken","geparkt","um zu parken"],"Es ist verboten/wichtig/schwer, … zu + infinitive."]
   ],
   "16:1": [
-   ["Was ist der Unterschied zwischen 'Die Tür wird geschlossen' und 'Die Tür ist geschlossen'?",["action – result","past – future","polite – impolite","active – passive"],"werden = something is happening, sein = the result."],
+   ["What is the difference between 'Die Tür wird geschlossen' and 'Die Tür ist geschlossen'?",["action – result","past – future","polite – impolite","active – passive"],"werden = something is happening, sein = the result."],
    ["Der Tisch ist schon ___. Wir können essen.",["gedeckt","decken","deckend","zu decken"],"The state after the action: sein + participle."],
    ["Das Geschäft ___ seit gestern geschlossen.",["ist","wird","hat","wurde"],"seit gestern: a state that is still going on."],
-   ["Welcher Satz beschreibt einen Zustand?",["Das Auto ist repariert.","Das Auto wird repariert.","Das Auto wurde repariert.","Man repariert das Auto."],"sein + participle = the result, the state."],
-   ["Du hast alles gepackt. Was sagst du?",["Die Koffer sind gepackt.","Die Koffer werden gepackt.","Die Koffer haben gepackt.","Die Koffer sind gepackt worden sein."],"The packing is finished: state passive."],
-   ["Die Suppe wird gerade gekocht.",["ein Vorgang","ein Zustand","beides zugleich","keins von beiden"],"gerade + wird: the action is going on now.","Ein Vorgang oder ein Zustand?"]
+   ["Which sentence describes a state?",["Das Auto ist repariert.","Das Auto wird repariert.","Das Auto wurde repariert.","Man repariert das Auto."],"sein + participle = the result, the state."],
+   ["You have packed everything. What do you say?",["Die Koffer sind gepackt.","Die Koffer werden gepackt.","Die Koffer haben gepackt.","Die Koffer sind gepackt worden sein."],"The packing is finished: state passive."],
+   ["Die Suppe wird gerade gekocht.",["an action","a state","both at once","neither"],"gerade + wird: the action is going on now.","An action or a state?"]
   ],
   "19:1": [
-   ["Er geht nicht ans Telefon. Er ist ___ nicht zu Hause.",["wohl","mal","ruhig","bloß"],"wohl shows that you are guessing: probably.","Setz die passende Partikel ein"],
-   ["So ist es ___. Da kann man nichts machen.",["eben","wohl","etwa","denn"],"eben (or halt): that's just how it is.","Setz die passende Partikel ein"],
-   ["Was drückt 'ja' aus in 'Das ist ja bekannt'?",["We both know that already.","I am asking a question.","I am giving an order.","I don't believe it."],"ja points to shared knowledge."],
-   ["Was drückt 'bloß' aus in 'Was hat er sich bloß gedacht?'",["The speaker can't understand it.","The speaker agrees.","The speaker is making a polite request.","The speaker knows the answer."],"bloß (or nur) in a question shows worry or helplessness."],
-   ["Was meint jemand mit 'Das stimmt schon, aber …'?",["That's true, but …","That was already true.","That can't be true.","Is that true?"],"schon admits a point before a but."],
-   ["Schau ___, was ich gefunden habe!",["mal","wohl","halt","etwa"],"mal makes a request friendly and casual.","Setz die passende Partikel ein"]
+   ["Er geht nicht ans Telefon. Er ist ___ nicht zu Hause.",["wohl","mal","ruhig","bloß"],"wohl shows that you are guessing: probably.","Fill in the right particle"],
+   ["So ist es ___. Da kann man nichts machen.",["eben","wohl","etwa","denn"],"eben (or halt): that's just how it is.","Fill in the right particle"],
+   ["What does 'ja' express in 'Das ist ja bekannt'?",["We both know that already.","I am asking a question.","I am giving an order.","I don't believe it."],"ja points to shared knowledge."],
+   ["What does 'bloß' express in 'Was hat er sich bloß gedacht?'",["The speaker can't understand it.","The speaker agrees.","The speaker is making a polite request.","The speaker knows the answer."],"bloß (or nur) in a question shows worry or helplessness."],
+   ["What does somebody mean by 'Das stimmt schon, aber …'?",["That's true, but …","That was already true.","That can't be true.","Is that true?"],"schon admits a point before a but."],
+   ["Schau ___, was ich gefunden habe!",["mal","wohl","halt","etwa"],"mal makes a request friendly and casual.","Fill in the right particle"]
   ],
   "7.4": [
    ["___ des starken Windes fiel die Fähre aus.",["Aufgrund","Trotz","Statt","Innerhalb"],"aufgrund + genitive = because of (formal)."],
    ["Wegen ___ Unfalls ist die Autobahn gesperrt.",["eines","einem","einen","ein"],"wegen + genitive: eines Unfalls."],
    ["Innerhalb ___ Woche bekam er drei Absagen.",["einer","eine","einem","eines"],"die Woche, genitive: einer Woche."],
    ["Trotz ___ Bemühungen scheiterten die Gespräche. (alle)",["aller","alle","allen","alles"],"Genitive plural: aller Bemühungen."],
-   ["Welche Präposition bedeutet das Gegenteil von 'innerhalb'?",["außerhalb","während","anstatt","wegen"],"innerhalb = within, außerhalb = outside of."],
+   ["Which preposition means the opposite of 'innerhalb'?",["außerhalb","während","anstatt","wegen"],"innerhalb = within, außerhalb = outside of."],
    ["Während ___ Semesters hat sie kaum Freizeit.",["des","dem","das","der"],"das Semester, genitive: des Semesters."]
   ],
   "17:1": [
    ["Sie sparte Strom, ___ sie die Heizung ausschaltete.",["indem","damit","sodass","um"],"indem = by doing. It names the method."],
    ["Es schneite so stark, ___ die Schule ausfiel.",["dass","damit","indem","weil"],"so … dass = so … that."],
    ["Er verließ das Haus, ohne ___ es jemand bemerkte.",["dass","zu","damit","ob"],"Two different subjects: ohne dass + verb at the end."],
-   ["Was drückt 'sodass' aus?",["eine Folge","einen Grund","ein Ziel","einen Gegensatz"],"sodass introduces a result."],
+   ["What does 'sodass' express?",["a result","a reason","a purpose","a contrast"],"sodass introduces a result."],
    ["Ich stelle zwei Wecker, ___ nicht zu verschlafen.",["um","damit","ohne","indem"],"Same subject: um … zu."],
    ["Der Lehrer sprach langsam, ___ ihn alle verstehen konnten.",["damit","um","indem","obwohl"],"Purpose with two different subjects: damit."]
   ],
   "19:2": [
-   ["Wie heißt 'nachdem er angekommen war' im Nominalstil?",["nach seiner Ankunft","nach seinem Ankommen war","vor seiner Ankunft","trotz seiner Ankunft"],"nachdem becomes nach + noun."],
-   ["Wie heißt 'weil es regnete' im Nominalstil?",["wegen des Regens","trotz des Regens","während des Regens","statt des Regens"],"weil becomes wegen + genitive."],
-   ["Wie heißt 'obwohl er krank war' im Nominalstil?",["trotz seiner Krankheit","wegen seiner Krankheit","nach seiner Krankheit","ohne seine Krankheit"],"obwohl becomes trotz + genitive."],
-   ["Wie heißt 'um die Umwelt zu schützen' im Nominalstil?",["zum Schutz der Umwelt","wegen des Schutzes der Umwelt","trotz des Umweltschutzes","nach dem Schutz der Umwelt"],"um … zu becomes zu + dative: zum Schutz."],
-   ["Wie heißt 'während sie studierte' im Nominalstil?",["während ihres Studiums","nach ihrem Studium","vor ihrem Studium","wegen ihres Studiums"],"The conjunction während becomes the preposition während + genitive."],
-   ["Wie heißt 'Die Preise steigen' als Nomengruppe?",["der Anstieg der Preise","die steigen Preise","das Steigen die Preise","die Preise Anstieg"],"Verb to noun: steigen, der Anstieg. The subject becomes a genitive."],
-   ["Wo findet man den Nominalstil besonders oft?",["in official and academic texts","in chats","in fairy tales","in small talk"],"Newspapers, contracts and studies like to use nouns."]
+   ["How do you say 'nachdem er angekommen war' in nominal style?",["nach seiner Ankunft","nach seinem Ankommen war","vor seiner Ankunft","trotz seiner Ankunft"],"nachdem becomes nach + noun."],
+   ["How do you say 'weil es regnete' in nominal style?",["wegen des Regens","trotz des Regens","während des Regens","statt des Regens"],"weil becomes wegen + genitive."],
+   ["How do you say 'obwohl er krank war' in nominal style?",["trotz seiner Krankheit","wegen seiner Krankheit","nach seiner Krankheit","ohne seine Krankheit"],"obwohl becomes trotz + genitive."],
+   ["How do you say 'um die Umwelt zu schützen' in nominal style?",["zum Schutz der Umwelt","wegen des Schutzes der Umwelt","trotz des Umweltschutzes","nach dem Schutz der Umwelt"],"um … zu becomes zu + dative: zum Schutz."],
+   ["How do you say 'während sie studierte' in nominal style?",["während ihres Studiums","nach ihrem Studium","vor ihrem Studium","wegen ihres Studiums"],"The conjunction während becomes the preposition während + genitive."],
+   ["How do you say 'Die Preise steigen' as a noun group?",["der Anstieg der Preise","die steigen Preise","das Steigen die Preise","die Preise Anstieg"],"Verb to noun: steigen, der Anstieg. The subject becomes a genitive."],
+   ["Where do you find nominal style most often?",["in official and academic texts","in chats","in fairy tales","in small talk"],"Newspapers, contracts and studies like to use nouns."]
   ],
   "20:0#2": [
-   ["Der Sprecher sagte, die Gespräche ___ schwierig. (sein)",["seien","sei","seist","sein"],"Konjunktiv I, plural: die Gespräche seien.","Setz die richtige Form des Verbs ein"],
+   ["Der Sprecher sagte, die Gespräche ___ schwierig. (sein)",["seien","sei","seist","sein"],"Konjunktiv I, plural: die Gespräche seien.","Fill in the right form of the verb"],
    ["'Ich habe nichts gesehen.' Der Zeuge sagte, er ___ nichts gesehen.",["habe","haben","sei","habt"],"Reported past with the Konjunktiv I: habe + participle."],
    ["'Ich bin gestern angekommen.' Er sagte, er ___ gestern angekommen.",["sei","seien","habe","sein"],"Reported past with the Konjunktiv I. Verbs with sein: sei + participle."],
    ["'Kommt ihr morgen?' Sie fragte, ___ wir morgen kämen.",["ob","dass","wenn","wann"],"Yes/no questions are reported with ob."],
    ["'Wo wohnen Sie?' Er fragte mich, …",["wo ich wohne.","wo wohne ich.","wo Sie wohnen.","ob wo ich wohne."],"The verb goes to the end, and Sie becomes ich."],
    ["'Mein Chef ist krank.' Anna sagte, ___ Chef sei krank.",["ihr","mein","sein","dein"],"The person changes in reported speech: mein becomes ihr."],
    ["'Warten Sie bitte!' Die Ärztin sagte, ich ___ warten.",["solle","sollen","sollst","sollt"],"Reported requests use the Konjunktiv I of sollen: ich solle warten."],
-   ["Warum schreibt die Zeitung 'Der Minister sagte, er sei unschuldig'?",["It only reports his words.","The minister is really innocent.","The minister is certainly guilty.","He said it in the past."],"Konjunktiv I keeps a distance: the text does not say whether it is true."]
+   ["Why does the newspaper write 'Der Minister sagte, er sei unschuldig'?",["It only reports his words.","The minister is really innocent.","The minister is certainly guilty.","He said it in the past."],"Konjunktiv I keeps a distance: the text does not say whether it is true."]
   ],
   "15:2": [
    ["Wenn wir früher losgefahren ___, hätten wir den Zug erreicht.",["wären","hätten","waren","würden"],"losfahren takes sein: wären losgefahren."],
    ["Du ___ mir das früher sagen sollen!",["hättest","wärst","hast","würdest"],"With a modal verb always hätte + two infinitives."],
-   ["Wie sagt man 'I should have asked'?",["Ich hätte fragen sollen.","Ich sollte gefragt haben sein.","Ich hätte gefragt sollen.","Ich würde fragen sollen."],"hätte + infinitive + sollen."],
+   ["How do you say 'I should have asked'?",["Ich hätte fragen sollen.","Ich sollte gefragt haben sein.","Ich hätte gefragt sollen.","Ich würde fragen sollen."],"hätte + infinitive + sollen."],
    ["Fast ___ ich den Termin vergessen.",["hätte","wäre","würde","war"],"fast + Konjunktiv II of the past = I almost forgot."],
-   ["Was bedeutet 'Hätte ich das gewusst, wäre ich nicht gekommen'?",["I didn't know it, and I came.","I knew it, and I came.","I didn't know it, and I didn't come.","I knew it, and I didn't come."],"Konjunktiv II of the past describes the opposite of what happened."],
+   ["What does 'Hätte ich das gewusst, wäre ich nicht gekommen' mean?",["I didn't know it, and I came.","I knew it, and I came.","I didn't know it, and I didn't come.","I knew it, and I didn't come."],"Konjunktiv II of the past describes the opposite of what happened."],
    ["Ohne deine Hilfe ___ ich das nie geschafft.",["hätte","wäre","würde","habe"],"schaffen takes haben: hätte geschafft."]
   ],
   "18:0": [
    ["Die ___ Preise machen vielen Familien Sorgen. (steigen)",["steigenden","gestiegen","steigend","steigende"],"steigen + d + ending: die steigenden Preise."],
-   ["der Zug, der gerade ankommt",["der ankommende Zug","der angekommene Zug","der ankommen Zug","der anzukommende Zug"],"Happening now: participle I.","Sag es kürzer"],
-   ["die Rechnung, die bezahlt wurde",["die bezahlte Rechnung","die bezahlende Rechnung","die zu bezahlende Rechnung","die bezahlt Rechnung"],"Finished and passive: participle II.","Sag es kürzer"],
+   ["der Zug, der gerade ankommt",["der ankommende Zug","der angekommene Zug","der ankommen Zug","der anzukommende Zug"],"Happening now: participle I.","Say it in a shorter way"],
+   ["die Rechnung, die bezahlt wurde",["die bezahlte Rechnung","die bezahlende Rechnung","die zu bezahlende Rechnung","die bezahlt Rechnung"],"Finished and passive: participle II.","Say it in a shorter way"],
    ["Der ___ Vertrag liegt auf dem Tisch. (unterschreiben)",["unterschriebene","unterschreibende","unterschrieben","unterschreibene"],"Somebody has signed it: participle II + ending."],
-   ["Wie bildet man das Partizip I?",["infinitive + -d","ge- + stem + -t","stem + -te","infinitive + -en"],"lachen, lachend; wachsen, wachsend. In front of a noun it takes an adjective ending."],
-   ["Was ist der Unterschied zwischen 'kochendes Wasser' und 'gekochtes Wasser'?",["still boiling – already boiled","already boiled – still boiling","cold – hot","no difference"],"Participle I is going on, participle II is finished."]
+   ["How do you form the Partizip I?",["infinitive + -d","ge- + stem + -t","stem + -te","infinitive + -en"],"lachen, lachend; wachsen, wachsend. In front of a noun it takes an adjective ending."],
+   ["What is the difference between 'kochendes Wasser' and 'gekochtes Wasser'?",["still boiling – already boiled","already boiled – still boiling","cold – hot","no difference"],"Participle I is going on, participle II is finished."]
   ],
   "17:3": [
    ["___ ich mit dem Studium anfing, wohnte ich noch bei meinen Eltern.",["Als","Wenn","Wann","Bis"],"One moment in the past: als."],
@@ -232,7 +237,7 @@
    ["Die Firma, ___ Chefin ich kenne, sucht Mitarbeiter.",["deren","dessen","die","der"],"die Firma (feminine): deren Chefin."],
    ["Das Dorf, in ___ Nähe wir wohnen, hat keinen Bahnhof.",["dessen","deren","dem","das"],"das Dorf (neuter): in dessen Nähe."],
    ["Die Nachbarin, mit ___ Hund ich oft spazieren gehe, ist verreist.",["deren","dessen","der","dem"],"It is her dog: deren. The preposition does not change it."],
-   ["Wonach richtet sich die Wahl zwischen 'dessen' und 'deren'?",["the noun before the comma","the noun after it","the verb","the preposition"],"der Mann, dessen Frau …; die Frau, deren Mann …"],
+   ["What decides between 'dessen' and 'deren'?",["the noun before the comma","the noun after it","the verb","the preposition"],"der Mann, dessen Frau …; die Frau, deren Mann …"],
    ["Der Mann, dessen neu___ Auto gestohlen wurde, rief die Polizei.",["es","e","en","er"],"After dessen and deren the adjective is declined as if no article came before it: neues Auto."]
   ],
   "5.13": [
@@ -262,24 +267,24 @@
    ["Der Zug hatte Verspätung, ___ ich den Anschluss verpasste.",["sodass","damit","indem","obwohl"],"A result: sodass."],
    ["Er war ___ müde, dass er im Sitzen einschlief.",["so","sehr","zu","ganz"],"so + adjective …, dass."],
    ["Dadurch, ___ viele Menschen Rad fahren, wird die Luft besser.",["dass","weil","indem","damit"],"dadurch, dass = through the fact that."],
-   ["Welcher Satz nennt eine Folge?",["Es regnete, sodass das Spiel ausfiel.","Er kam früher, damit wir reden konnten.","Sie half, indem sie zuhörte.","Er blieb, weil er müde war."],"sodass = with the result that."],
-   ["Sie übte jeden Tag. Auf diese Weise wurde sie besser.",["Sie wurde besser, indem sie jeden Tag übte.","Sie wurde besser, damit sie jeden Tag übte.","Sie wurde besser, obwohl sie jeden Tag übte.","Sie wurde besser, sodass sie jeden Tag übte."],"auf diese Weise = in this way: indem.","Verbinde die Sätze"],
+   ["Which sentence names a result?",["Es regnete, sodass das Spiel ausfiel.","Er kam früher, damit wir reden konnten.","Sie half, indem sie zuhörte.","Er blieb, weil er müde war."],"sodass = with the result that."],
+   ["Sie übte jeden Tag. Auf diese Weise wurde sie besser.",["Sie wurde besser, indem sie jeden Tag übte.","Sie wurde besser, damit sie jeden Tag übte.","Sie wurde besser, obwohl sie jeden Tag übte.","Sie wurde besser, sodass sie jeden Tag übte."],"auf diese Weise = in this way: indem.","Join the sentences"],
    ["Man spart viel Zeit, ___ man online bezahlt.",["indem","sodass","damit","ohne dass"],"How do you save time? indem man online bezahlt."]
   ],
   "16:0#2": [
    ["Das Buch ist in 20 Sprachen übersetzt ___.",["worden","geworden","werden","wurde"],"Passive in the perfect: worden without ge-."],
-   ["Man öffnete die Grenze.",["Die Grenze wurde geöffnet.","Die Grenze wird geöffnet.","Die Grenze ist geöffnet worden.","Die Grenze war geöffnet."],"Simple past passive: wurde + participle.","Setz ins Passiv Präteritum"],
+   ["Man öffnete die Grenze.",["Die Grenze wurde geöffnet.","Die Grenze wird geöffnet.","Die Grenze ist geöffnet worden.","Die Grenze war geöffnet."],"Simple past passive: wurde + participle.","Put it in the passive, simple past"],
    ["Der Unfall hätte vermieden werden ___.",["können","gekonnt","konnte","könnte"],"Passive + modal verb in the past Konjunktiv: hätte … werden können."],
    ["Nachdem das Haus verkauft worden ___, zog die Familie um.",["war","ist","hat","wurde"],"Past perfect passive: war … worden."],
-   ["Welcher Satz steht im Passiv Perfekt?",["Der Brief ist abgeschickt worden.","Der Brief wird abgeschickt.","Der Brief ist angekommen.","Der Brief wurde abgeschickt."],"ist + participle + worden."]
+   ["Which sentence is in the perfect passive (Perfekt)?",["Der Brief ist abgeschickt worden.","Der Brief wird abgeschickt.","Der Brief ist angekommen.","Der Brief wurde abgeschickt."],"ist + participle + worden."]
   ],
   "16:1#2": [
-   ["Was bedeutet 'Das Fenster lässt sich nicht öffnen'?",["The window can't be opened.","The window mustn't be opened.","The window isn't open.","Nobody has opened the window."],"sich lassen + infinitive = can be done."],
-   ["Dieses Wasser kann man trinken.",["Dieses Wasser ist trinkbar.","Dieses Wasser ist getrunken.","Dieses Wasser ist trinkend.","Dieses Wasser wird getrunken."],"-bar = can be done: trinkbar, machbar, lesbar.","Sag es anders"],
+   ["What does 'Das Fenster lässt sich nicht öffnen' mean?",["The window can't be opened.","The window mustn't be opened.","The window isn't open.","Nobody has opened the window."],"sich lassen + infinitive = can be done."],
+   ["Dieses Wasser kann man trinken.",["Dieses Wasser ist trinkbar.","Dieses Wasser ist getrunken.","Dieses Wasser ist trinkend.","Dieses Wasser wird getrunken."],"-bar = can be done: trinkbar, machbar, lesbar.","Say it another way"],
    ["Das Problem ___ sich leicht lösen.",["lässt","ist","kann","wird"],"etwas lässt sich lösen = it can be solved."],
    ["Die Formulare sind bis Montag ___.",["auszufüllen","zu ausfüllen","ausgefüllt zu","ausfüllen"],"sein + zu + infinitive = must (or can) be done."],
-   ["Was bedeutet 'Diese Regeln sind zu beachten'?",["These rules must be followed.","These rules were followed.","These rules are too strict.","Nobody follows these rules."],"sein + zu + infinitive as a duty."],
-   ["Das ist nicht machbar.",["Das kann man nicht machen.","Das muss man nicht machen.","Das hat man nicht gemacht.","Das will man nicht machen."],"machbar = can be done.","Sag es anders"]
+   ["What does 'Diese Regeln sind zu beachten' mean?",["These rules must be followed.","These rules were followed.","These rules are too strict.","Nobody follows these rules."],"sein + zu + infinitive as a duty."],
+   ["Das ist nicht machbar.",["Das kann man nicht machen.","Das muss man nicht machen.","Das hat man nicht gemacht.","Das will man nicht machen."],"machbar = can be done.","Say it another way"]
   ],
   "8.4": [
    ["Die Mieten steigen. ___ ziehen viele Familien aufs Land.",["Deshalb","Trotzdem","Dennoch","Obwohl"],"A result in a new main clause: deshalb."],
@@ -287,7 +292,7 @@
    ["Einerseits möchte ich reisen, ___ fehlt mir das Geld.",["andererseits","deshalb","außerdem","folglich"],"einerseits … andererseits = on the one hand … on the other hand."],
    ["Der Vertrag wurde nicht unterschrieben. ___ ist er nicht gültig.",["Folglich","Dennoch","Trotzdem","Allerdings"],"folglich = consequently (formal)."],
    ["Wir müssen uns beeilen, ___ verpassen wir den Flug.",["sonst","deshalb","trotzdem","außerdem"],"sonst = otherwise."],
-   ["Welcher Satz ist richtig?",["Er war krank, trotzdem ging er arbeiten.","Er war krank, trotzdem er ging arbeiten.","Er war krank, trotzdem er arbeiten ging.","Er war krank, er trotzdem ging arbeiten."],"trotzdem takes position 1, then comes the verb."]
+   ["Which sentence is correct?",["Er war krank, trotzdem ging er arbeiten.","Er war krank, trotzdem er ging arbeiten.","Er war krank, trotzdem er arbeiten ging.","Er war krank, er trotzdem ging arbeiten."],"trotzdem takes position 1, then comes the verb."]
   ],
   "19:2#2": [
    ["Der Vorstand hat gestern eine wichtige Entscheidung ___.",["getroffen","gemacht","genommen","getan"],"eine Entscheidung treffen = to make a decision."],
@@ -297,7 +302,7 @@
    ["Viele Bürger ___ Kritik an dem neuen Gesetz.",["übten","stellten","trafen","leisteten"],"Kritik üben an + dative = to criticise."],
    ["Ich möchte einen Vorschlag ___.",["machen","stellen","treffen","nehmen"],"einen Vorschlag machen = to make a suggestion."],
    ["Die Ministerin gab gestern eine ___ ab.",["Erklärung","Frage","Hilfe","Entscheidung"],"eine Erklärung abgeben = to make a statement."],
-   ["Welches Verb passt zu 'Rücksicht … auf'?",["nehmen","machen","stellen","treffen"],"Rücksicht nehmen auf = to be considerate of."]
+   ["Which verb goes with 'Rücksicht … auf'?",["nehmen","machen","stellen","treffen"],"Rücksicht nehmen auf = to be considerate of."]
   ],
   "5.11": [
    ["Als ich am Bahnhof ankam, ___ der Zug schon abgefahren.",["war","ist","hatte","wurde"],"It happened before the arrival: past perfect with sein."],
@@ -310,31 +315,31 @@
    ["Nachdem der Regen aufgehört ___, gingen wir los.",["hatte","hat","war","ist"],"Main clause in the simple past: past perfect after nachdem."]
   ],
   "18:0#2": [
-   ["Was bedeutet 'die in Berlin lebenden Künstler'?",["die Künstler, die in Berlin leben","die Künstler, die in Berlin gelebt haben","die Künstler, die Berlin beleben","Berlin, in dem Künstler leben"],"Participle I with extra information in front of the noun."],
-   ["Was bedeutet 'das gestern veröffentlichte Buch'?",["das Buch, das gestern veröffentlicht wurde","das Buch, das gestern veröffentlichte","das Buch, das man gestern veröffentlichen will","gestern, als das Buch gelesen wurde"],"Participle II = finished and passive."],
+   ["What does 'die in Berlin lebenden Künstler' mean?",["die Künstler, die in Berlin leben","die Künstler, die in Berlin gelebt haben","die Künstler, die Berlin beleben","Berlin, in dem Künstler leben"],"Participle I with extra information in front of the noun."],
+   ["What does 'das gestern veröffentlichte Buch' mean?",["das Buch, das gestern veröffentlicht wurde","das Buch, das gestern veröffentlichte","das Buch, das man gestern veröffentlichen will","gestern, als das Buch gelesen wurde"],"Participle II = finished and passive."],
    ["Die von der Regierung ___ Maßnahmen sind umstritten. (planen)",["geplanten","planenden","geplant","planten"],"Somebody planned them: participle II + ending."],
-   ["der Mann, der auf den Bus wartet",["der auf den Bus wartende Mann","der wartende auf den Bus Mann","der Mann auf den Bus wartende","der auf den Bus gewartete Mann"],"All the extra information stands between article and participle.","Sag es kürzer"],
-   ["Zu welchem Wort gehört 'die' in 'die vor dem Haus parkenden Autos'?",["Autos","Haus","parkenden","vor"],"Find the noun at the end of the group: die … Autos."],
-   ["die Häuser, die im Krieg zerstört wurden",["die im Krieg zerstörten Häuser","die im Krieg zerstörenden Häuser","die zerstörten Häuser Krieg","die Häuser im Krieg zerstörend"],"Passive and finished: participle II.","Sag es kürzer"],
-   ["Wo findet man solche langen Partizipgruppen besonders oft?",["in newspapers and official texts","in everyday conversation","in children's books","in text messages"],"In speech Germans use a relative clause instead."],
+   ["der Mann, der auf den Bus wartet",["der auf den Bus wartende Mann","der wartende auf den Bus Mann","der Mann auf den Bus wartende","der auf den Bus gewartete Mann"],"All the extra information stands between article and participle.","Say it in a shorter way"],
+   ["Which word does 'die' belong to in 'die vor dem Haus parkenden Autos'?",["Autos","Haus","parkenden","vor"],"Find the noun at the end of the group: die … Autos."],
+   ["die Häuser, die im Krieg zerstört wurden",["die im Krieg zerstörten Häuser","die im Krieg zerstörenden Häuser","die zerstörten Häuser Krieg","die Häuser im Krieg zerstörend"],"Passive and finished: participle II.","Say it in a shorter way"],
+   ["Where do you find long participle groups like this most often?",["in newspapers and official texts","in everyday conversation","in children's books","in text messages"],"In speech Germans use a relative clause instead."],
    ["Die seit Jahren ___ Mieten belasten viele Haushalte. (steigen)",["steigenden","gestiegen","steigen","steigernde"],"Still going on: participle I + ending."]
   ],
   "18:1#2": [
    ["Er nahm das Geld, ___ sich zu bedanken.",["ohne","um","damit","dass"],"ohne … zu = without doing."],
    ["Sie ging ins Ausland, ___ Erfahrungen zu sammeln.",["um","ohne","damit","statt dass"],"um … zu = in order to."],
    ["Ich rufe dich an, ___ du Bescheid weißt.",["damit","um","ohne","statt"],"Two different subjects: damit."],
-   ["Was bedeutet 'Statt zu klagen, sollten wir handeln'?",["We should act instead of complaining.","We should complain and act.","We should complain before we act.","We act without complaining to anybody."],"(an)statt … zu = instead of doing."],
+   ["What does 'Statt zu klagen, sollten wir handeln' mean?",["We should act instead of complaining.","We should complain and act.","We should complain before we act.","We act without complaining to anybody."],"(an)statt … zu = instead of doing."],
    ["Sie rief an, um den Termin ___.",["abzusagen","zu absagen","absagen","abgesagt"],"um … zu with a separable verb: ab-zu-sagen."],
    ["___ das Problem zu lösen, machte er es nur größer.",["Anstatt","Um","Damit","Dass"],"anstatt … zu = instead of."]
   ],
   "15:1#2": [
    ["Er tut so, ___ er alles wüsste.",["als ob","wie ob","ob als","dass"],"als ob + Konjunktiv II = as if."],
    ["Sie sieht aus, als ___ sie krank.",["wäre","ist","sein","war sie"],"als without ob: the verb comes directly after als."],
-   ["Welcher Satz ist richtig?",["Er redet, als wäre er der Chef.","Er redet, als er wäre der Chef.","Er redet, als ob wäre er der Chef.","Er redet, ob als er der Chef wäre."],"als + verb, or als ob + verb at the end."],
+   ["Which sentence is correct?",["Er redet, als wäre er der Chef.","Er redet, als er wäre der Chef.","Er redet, als ob wäre er der Chef.","Er redet, ob als er der Chef wäre."],"als + verb, or als ob + verb at the end."],
    ["Wenn ich bloß seine Nummer ___!",["wüsste","weiß","wusste","wissen"],"An unreal wish with bloß, nur or doch: Konjunktiv II."],
-   ["Was bedeutet 'Sie tut, als hätte sie mich nicht gesehen'?",["She pretends she didn't see me.","She really didn't see me.","She wishes she had seen me.","She has never seen me."],"so tun, als (ob) = to pretend."],
-   ["'Er ruft nie an.' Welcher Wunsch passt dazu?",["Wenn er doch öfter anrufen würde!","Wenn er nur nie anrufen würde!","Wenn er doch angerufen hat!","Wenn er bloß öfter anruft!"],"Wenn … doch + Konjunktiv II = If only …"],
-   ["Wo steht das Verb nach 'als ob'?",["at the end","directly after als ob","in position 2","before the subject"],"Er tut, als ob er schlafen würde. But: Er tut, als würde er schlafen."]
+   ["What does 'Sie tut, als hätte sie mich nicht gesehen' mean?",["She pretends she didn't see me.","She really didn't see me.","She wishes she had seen me.","She has never seen me."],"so tun, als (ob) = to pretend."],
+   ["'Er ruft nie an.' Which wish goes with it?",["Wenn er doch öfter anrufen würde!","Wenn er nur nie anrufen würde!","Wenn er doch angerufen hat!","Wenn er bloß öfter anruft!"],"Wenn … doch + Konjunktiv II = If only …"],
+   ["Where does the verb go after 'als ob'?",["at the end","directly after als ob","in position 2","before the subject"],"Er tut, als ob er schlafen würde. But: Er tut, als würde er schlafen."]
   ],
   "21.B": [
    ["Trotz anhaltend___ Regens wurde gespielt.",["en","es","em","er"],"Genitive masculine without an article: -en, because Regens already shows the case."],
@@ -355,19 +360,19 @@
   ],
   "8.3": [
    ["Je höher das Einkommen, ___ höher die Steuern.",["desto","als","so","wie"],"je … desto (or umso) = the … the."],
-   ["Welcher Satz ist richtig?",["Je länger ich warte, desto nervöser werde ich.","Je länger ich warte, desto ich werde nervöser.","Je länger warte ich, desto nervöser werde ich.","Je ich länger warte, desto werde ich nervöser."],"je: verb at the end; desto + comparative: the verb follows directly."]
+   ["Which sentence is correct?",["Je länger ich warte, desto nervöser werde ich.","Je länger ich warte, desto ich werde nervöser.","Je länger warte ich, desto nervöser werde ich.","Je ich länger warte, desto werde ich nervöser."],"je: verb at the end; desto + comparative: the verb follows directly."]
   ],
   "13.10": [
-   ["Welcher Satz ist richtig?",["Ob er kommt, weiß ich nicht.","Ob er kommt, ich weiß nicht.","Ob kommt er, weiß ich nicht.","Ob er kommt, nicht ich weiß."],"The clause is position 1, so the main clause starts with its verb."],
-   ["Welcher Satz ist richtig?",["Ich habe das Buch, das du mir empfohlen hast, schon gelesen.","Ich habe das Buch, das du mir hast empfohlen, schon gelesen.","Ich habe das Buch schon gelesen, das du hast mir empfohlen.","Ich habe das Buch, das mir du empfohlen hast, gelesen schon."],"The relative clause sits in the middle; its verb stands at its own end."],
-   ["Den Kuchen hat meine Oma gebacken.",["my grandma","the cake","I","nobody knows"],"den Kuchen is accusative, so meine Oma is the subject.","Wer hat gebacken?"],
-   ["Welcher Satz ist richtig?",["Er ist zu Hause geblieben, weil er nicht hat kommen können.","Er ist zu Hause geblieben, weil er nicht kommen können hat.","Er ist zu Hause geblieben, weil er hat nicht gekonnt kommen.","Er ist zu Hause geblieben, weil nicht er kommen können hat."],"With two infinitives at the end, hat stands in front of them."],
-   ["Welcher Satz ist richtig?",["Ich kann mich nicht daran erinnern.","Ich kann nicht mich daran erinnern.","Ich nicht kann mich daran erinnern.","Ich kann mich daran erinnern nicht."],"Pronouns come early, nicht stands before the part it denies."],
-   ["Welcher Satz ist richtig?",["Leider konnte ich gestern wegen des Streiks nicht zur Arbeit fahren.","Leider ich konnte gestern wegen des Streiks nicht zur Arbeit fahren.","Leider konnte ich nicht gestern zur Arbeit wegen des Streiks fahren.","Leider konnte ich gestern wegen des Streiks nicht fahren zur Arbeit."],"Time, reason, place: gestern, wegen des Streiks, zur Arbeit."]
+   ["Which sentence is correct?",["Ob er kommt, weiß ich nicht.","Ob er kommt, ich weiß nicht.","Ob kommt er, weiß ich nicht.","Ob er kommt, nicht ich weiß."],"The clause is position 1, so the main clause starts with its verb."],
+   ["Which sentence is correct?",["Ich habe das Buch, das du mir empfohlen hast, schon gelesen.","Ich habe das Buch, das du mir hast empfohlen, schon gelesen.","Ich habe das Buch schon gelesen, das du hast mir empfohlen.","Ich habe das Buch, das mir du empfohlen hast, gelesen schon."],"The relative clause sits in the middle; its verb stands at its own end."],
+   ["Den Kuchen hat meine Oma gebacken.",["my grandma","the cake","I","nobody knows"],"den Kuchen is accusative, so meine Oma is the subject.","Who did the baking?"],
+   ["Which sentence is correct?",["Er ist zu Hause geblieben, weil er nicht hat kommen können.","Er ist zu Hause geblieben, weil er nicht kommen können hat.","Er ist zu Hause geblieben, weil er hat nicht gekonnt kommen.","Er ist zu Hause geblieben, weil nicht er kommen können hat."],"With two infinitives at the end, hat stands in front of them."],
+   ["Which sentence is correct?",["Ich kann mich nicht daran erinnern.","Ich kann nicht mich daran erinnern.","Ich nicht kann mich daran erinnern.","Ich kann mich daran erinnern nicht."],"Pronouns come early, nicht stands before the part it denies."],
+   ["Which sentence is correct?",["Leider konnte ich gestern wegen des Streiks nicht zur Arbeit fahren.","Leider ich konnte gestern wegen des Streiks nicht zur Arbeit fahren.","Leider konnte ich nicht gestern zur Arbeit wegen des Streiks fahren.","Leider konnte ich gestern wegen des Streiks nicht fahren zur Arbeit."],"Time, reason, place: gestern, wegen des Streiks, zur Arbeit."]
   ],
   "21.E": [
-   ["Was hilft bei langen deutschen Sätzen am meisten?",["Find the parts of the verb first.","Translate every word in order.","Read only the first half.","Skip the clauses."],"The verb in position 2 and the verb at the end show how the sentence is built."],
-   ["Wie lernt man 'eine Entscheidung treffen' am besten?",["as one phrase, in a sentence of your own","as three single words","only the noun","only the verb treffen"],"Fixed phrases stay in your memory as a whole."]
+   ["What helps most with long German sentences?",["Find the parts of the verb first.","Translate every word in order.","Read only the first half.","Skip the clauses."],"The verb in position 2 and the verb at the end show how the sentence is built."],
+   ["What is the best way to learn 'eine Entscheidung treffen'?",["as one phrase, in a sentence of your own","as three single words","only the noun","only the verb treffen"],"Fixed phrases stay in your memory as a whole."]
   ]
  }
 }

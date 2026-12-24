@@ -61,6 +61,9 @@ function renderTip(tip: string) {
   return <>{bold(why)}{example && <span className="gq-ex" lang="de">{bold(example)}</span>}</>;
 }
 
+/** Every question says what to do, in English and always in the same place */
+const taskOf = (it: { q: string; task?: string }) => it.task ?? (it.q.includes('___') ? 'Fill in the gap' : 'Choose the right answer');
+
 /* ─── Sidebar helpers ────────────────────────────────────────── */
 function SideHeading({ children }: { children: React.ReactNode }) {
   return (
@@ -126,7 +129,7 @@ export function GramQuizClient() {
   }, [storageKey]);
 
   useEffect(() => {
-    fetch('/data/gramquiz.json?v=3')
+    fetch('/data/gramquiz.json?v=4')
       .then(r => r.json())
       .then((data: GramQuizItem[]) => { setAllItems(data); setLoading(false); })
       .catch(() => setLoading(false));
@@ -304,10 +307,18 @@ export function GramQuizClient() {
               {isMobile && <FilterToggleButton onClick={() => setFilterOpen(true)} />}
             </div>
           </div>
-          <div className="gch-sub">
-            {questions.length > 0 && !finished
-              ? `Frage ${qIdx + 1} von ${questions.length} · ${score} richtig`
-              : `${pool.length.toLocaleString()} Fragen verfügbar · A1, A2 & B1`}
+          <div className="gch-sub gq-meta">
+            <span>
+              {questions.length > 0 && !finished
+                ? `Frage ${qIdx + 1} von ${questions.length} · ${score} richtig`
+                : `${pool.length.toLocaleString()} Fragen verfügbar · A1, A2 & B1`}
+            </span>
+            {current && !finished && (
+              <span className="gq-topic">
+                <span className={`lvl lvl-${current.level.toLowerCase()}`}>{current.level}</span>
+                {CHAPTER_ICONS[current.ch] ?? '📄'} {current.ch}
+              </span>
+            )}
           </div>
 
           {/* Progress bar */}
@@ -392,37 +403,10 @@ export function GramQuizClient() {
           /* ── ACTIVE QUESTION ── */
           ) : current ? (
             <div>
-              {/* Question card */}
-              <div className="gsec open" style={{ marginBottom: 16 }}>
-                <div style={{ padding: '16px 20px 14px', borderBottom: '1px solid var(--border)' }}>
-
-                  {/* Badges */}
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginBottom: 14 }}>
-                    <span className={`lvl lvl-${current.level.toLowerCase()}`} style={{ fontSize: 10, padding: '2px 7px' }}>
-                      {current.level}
-                    </span>
-                    <span style={{
-                      fontSize: 10, padding: '2px 8px', borderRadius: 100, fontWeight: 600,
-                      background: 'var(--bg3)', color: 'var(--muted)', border: '1px solid var(--border)',
-                    }}>
-                      {CHAPTER_ICONS[current.ch] ?? '📄'} {current.ch}
-                    </span>
-                  </div>
-
-                  {/* What to do, apart from the question itself */}
-                  {current.task && <h2 className="gq-task">{current.task}</h2>}
-
-                  {/* Question text */}
-                  <div className="g-ex" style={{ justifyContent: 'center', borderLeft: 'none', background: 'var(--bg2)' }}>
-                    <p style={{
-                      fontFamily: 'var(--font-lora, Lora), serif',
-                      fontSize: 17, fontWeight: 600,
-                      color: 'var(--ink)', textAlign: 'center', lineHeight: 1.7, margin: 0,
-                    }}>
-                      {current.q}
-                    </p>
-                  </div>
-                </div>
+              {/* Question card: what to do on top, the question below */}
+              <div className="gq-card">
+                <h2 className="gq-task">{taskOf(current)}</h2>
+                <p className="gq-q">{current.q}</p>
               </div>
 
               {/* Options */}

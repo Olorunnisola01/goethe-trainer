@@ -423,7 +423,7 @@ export function RedemittelQuizClient() {
                     marginBottom: 18, boxShadow: 'var(--sh-md)',
                   }}>
                     <div style={{ fontSize: 10, fontWeight: 700, color: LEVEL_COLOR[current.level], textTransform: 'uppercase', letterSpacing: '.1em', marginBottom: 14 }}>
-                      Was bedeutet auf Englisch?
+                      What does it mean in English?
                     </div>
                     <div style={{ fontFamily: 'var(--font-lora)', fontSize: 20, fontWeight: 700, color: 'var(--ink)', lineHeight: 1.5, marginBottom: 14, wordBreak: 'break-word', fontStyle: 'italic' }}>
                       „{current.de}"
