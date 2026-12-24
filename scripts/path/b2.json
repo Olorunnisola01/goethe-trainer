@@ -228,7 +228,7 @@
       "de": "Kommunikation im Beruf"
      },
      "icon": "🗒️",
-     "words": ["die Geschäftskorrespondenz", "die Tagesordnung", "das Protokoll führen", "der Vermerk", "die Agenda", "das Feedback geben", "das Brainstorming", "delegieren", "priorisieren", "das Konzept erarbeiten", "die Deadline einhalten", "die Zielsetzung", "die Ergebnissicherung"]
+     "words": ["die Geschäftskorrespondenz", "die Tagesordnung", "Protokoll führen", "der Vermerk", "die Agenda", "Feedback geben", "das Brainstorming", "delegieren", "priorisieren", "ein Konzept erarbeiten", "die Deadline einhalten", "die Zielsetzung", "die Ergebnissicherung"]
     }
    ],
    "grammar": [
@@ -313,7 +313,7 @@
       "de": "Moderne Berufswege 1"
      },
      "icon": "🪜",
-     "words": ["die New Work", "die agile Arbeitsweise", "die Projektarbeit", "die Jobrotation", "die Leistungskultur", "die Diversity-Strategie", "die Workation", "die Führungskultur", "die Mitarbeiterbindung", "das Change-Management"]
+     "words": ["New Work", "die agile Arbeitsweise", "die Projektarbeit", "die Jobrotation", "die Leistungskultur", "die Diversity-Strategie", "die Workation", "die Führungskultur", "die Mitarbeiterbindung", "das Change-Management"]
     },
     {
      "title": {
@@ -459,7 +459,7 @@
       "de": "Erziehung 1"
      },
      "icon": "🧒",
-     "words": ["die Erziehungsmethode", "das Erziehungsrecht", "die Autoritätserziehung", "die antiautoritäre Erziehung", "der Generationenkonflikt", "die Elternpflicht", "die Familienpolitik", "der Erziehungsstil", "die Geschwisterbeziehung"]
+     "words": ["die Erziehungsmethode", "das Erziehungsrecht", "die autoritäre Erziehung", "die antiautoritäre Erziehung", "der Generationenkonflikt", "die Elternpflicht", "die Familienpolitik", "der Erziehungsstil", "die Geschwisterbeziehung"]
     },
     {
      "title": {
@@ -475,7 +475,7 @@
       "de": "Geschlecht und Vielfalt 1"
      },
      "icon": "♀️",
-     "words": ["die Geschlechterrolle", "die Gleichstellung", "der Gender Pay Gap", "das Transgender", "die non-binär", "die sexuelle Orientierung", "die Homophobie"]
+     "words": ["die Geschlechterrolle", "die Gleichstellung", "der Gender Pay Gap", "transgender", "non-binär", "die sexuelle Orientierung", "die Homophobie"]
     },
     {
      "title": {
@@ -637,7 +637,7 @@
       "de": "Schlaf und Stress 2"
      },
      "icon": "😴",
-     "words": ["die Nervosität", "verunsichern", "der Schlafexperte", "das Fazit ziehen", "das Schlaflabor", "abwägen", "der Kulturwandel", "die Konsequenz"]
+     "words": ["die Nervosität", "verunsichern", "der Schlafexperte", "ein Fazit ziehen", "das Schlaflabor", "abwägen", "der Kulturwandel", "die Konsequenz"]
     },
     {
      "title": {
@@ -677,7 +677,7 @@
       "de": "Therapieformen"
      },
      "icon": "💊",
-     "words": ["die Behandlungsmethode", "die klinische Studie", "chronisch krank", "die Schmerztherapie", "die Suchtbehandlung", "die psychosomatisch", "medikamentös", "stationär", "ambulant", "die Diagnose stellen"]
+     "words": ["die Behandlungsmethode", "die klinische Studie", "chronisch krank", "die Schmerztherapie", "die Suchtbehandlung", "psychosomatisch", "medikamentös", "stationär", "ambulant", "eine Diagnose stellen"]
     }
    ],
    "grammar": [
@@ -770,7 +770,7 @@
       "de": "Medizinische Ethik 2"
      },
      "icon": "⚖️",
-     "words": ["das Schweigegebot", "die Behandlungspflicht", "die künstliche Befruchtung", "das Recht auf Leben", "das Recht auf Selbstbestimmung", "die Triage", "der Placebo-Effekt", "die Experimental-Studie", "die klinische Prüfung"]
+     "words": ["die Schweigepflicht", "die Behandlungspflicht", "die künstliche Befruchtung", "das Recht auf Leben", "das Recht auf Selbstbestimmung", "die Triage", "der Placebo-Effekt", "die Experimentalstudie", "die klinische Prüfung"]
     }
    ],
    "grammar": [
@@ -815,7 +815,7 @@
       "de": "Sprache und Identität 2"
      },
      "icon": "🪪",
-     "words": ["konfrontieren", "trösten", "die Vertrautheit", "das Sachverhalt", "das Parlament", "die Sprachenvielfalt", "voraussetzen", "abschaffen"]
+     "words": ["konfrontieren", "trösten", "die Vertrautheit", "der Sachverhalt", "das Parlament", "die Sprachenvielfalt", "voraussetzen", "abschaffen"]
     },
     {
      "title": {
@@ -916,7 +916,7 @@
       "de": "Wie wir Sprachen lernen 2"
      },
      "icon": "🧠",
-     "words": ["der Transfer", "die Lernstrategie", "das Sprachbad", "die kommunikative Kompetenz", "die interlinguistik", "der Sprachkontakt", "der Code-Switching", "die Fossilisierung"]
+     "words": ["der Transfer", "die Lernstrategie", "das Sprachbad", "die kommunikative Kompetenz", "die Interlinguistik", "der Sprachkontakt", "das Code-Switching", "die Fossilisierung"]
     },
     {
      "title": {
@@ -977,7 +977,7 @@
       "de": "Lernstrategien 1"
      },
      "icon": "🗂️",
-     "words": ["die Eselsbrücke", "das Spaced Repetition", "die Karteikarte", "das Mindmap", "die Loci-Methode", "das aktive Lernen", "das Chunking", "die Elaboration", "die Selbstkontrolle", "das Retrieval Practice"]
+     "words": ["die Eselsbrücke", "die Spaced Repetition", "die Karteikarte", "das Mindmap", "die Loci-Methode", "das aktive Lernen", "das Chunking", "die Elaboration", "die Selbstkontrolle", "Retrieval Practice"]
     },
     {
      "title": {
@@ -985,7 +985,7 @@
       "de": "Lernstrategien 2"
      },
      "icon": "🗂️",
-     "words": ["die Schlafkonsolidierung", "das Vorwissen aktivieren", "die Lernblockade", "die Konzentrationstechnik", "das Multitasking", "die Lernumgebung", "das selbstregulierte Lernen", "die Metakognition", "der Lernstil"]
+     "words": ["die Schlafkonsolidierung", "Vorwissen aktivieren", "die Lernblockade", "die Konzentrationstechnik", "das Multitasking", "die Lernumgebung", "das selbstregulierte Lernen", "die Metakognition", "der Lernstil"]
     },
     {
      "title": {
@@ -1025,7 +1025,7 @@
       "de": "Digital lernen 2"
      },
      "icon": "🖥️",
-     "words": ["die Online-Lerngemeinschaft", "die Selbstlernkompetenz", "die Tablet-Nutzung im Unterricht", "die Schulcloud", "der digitale Nachholbedarf", "die Barrierefreiheit im E-Learning", "das MOOC", "die digitale Lernkompetenz", "das Lernmanagement-System"]
+     "words": ["die Online-Lerngemeinschaft", "die Selbstlernkompetenz", "die Tablet-Nutzung im Unterricht", "die Schulcloud", "der digitale Nachholbedarf", "die Barrierefreiheit im E-Learning", "der MOOC", "die digitale Lernkompetenz", "das Lernmanagement-System"]
     }
    ],
    "grammar": [
@@ -1070,7 +1070,7 @@
       "de": "Wissenschaft und Bildung 2"
      },
      "icon": "🧪",
-     "words": ["außergewöhnlich", "die Initiative", "sanft", "schrumpfen", "analytisch", "verschärfen", "die Initiative ergreifen", "zurückfallen", "die Nachwuchskraft fördern"]
+     "words": ["außergewöhnlich", "die Initiative", "sanft", "schrumpfen", "analytisch", "verschärfen", "die Initiative ergreifen", "zurückfallen", "Nachwuchskräfte fördern"]
     },
     {
      "title": {
@@ -1110,7 +1110,7 @@
       "de": "Wissenschaft und Gesellschaft 1"
      },
      "icon": "🌍",
-     "words": ["die Wissenschaftskommunikation", "die Peer-Review", "die Replikationskrise", "der Wissenstransfer", "die Ethikkommission", "die Pseudowissenschaft", "die Langzeitstudie"]
+     "words": ["die Wissenschaftskommunikation", "das Peer-Review", "die Replikationskrise", "der Wissenstransfer", "die Ethikkommission", "die Pseudowissenschaft", "die Langzeitstudie"]
     },
     {
      "title": {
@@ -1163,7 +1163,7 @@
       "de": "Journalismus"
      },
      "icon": "🎤",
-     "words": ["die Pressekonferenz", "die Berichterstattung", "der Pressesprecher", "recherchieren", "das Radiofeature", "der Feuilleton", "die Informationsfreiheit", "der Leitartikel", "der Sachtext", "die Medienkompetenz", "die Nachrichtenredaktion"]
+     "words": ["die Pressekonferenz", "die Berichterstattung", "der Pressesprecher", "recherchieren", "das Radiofeature", "das Feuilleton", "die Informationsfreiheit", "der Leitartikel", "der Sachtext", "die Medienkompetenz", "die Nachrichtenredaktion"]
     },
     {
      "title": {
@@ -1179,7 +1179,7 @@
       "de": "Soziale Medien 1"
      },
      "icon": "#️⃣",
-     "words": ["der Hashtag", "viral", "der Troll", "die digitale Identität", "der Datenmissbrauch", "das Nutzerkonto", "der digitale Fußabdruck", "anonym", "die Netiquette", "der Content Creator", "die Influencer-Marketing"]
+     "words": ["der Hashtag", "viral", "der Troll", "die digitale Identität", "der Datenmissbrauch", "das Nutzerkonto", "der digitale Fußabdruck", "anonym", "die Netiquette", "der Content Creator", "das Influencer-Marketing"]
     },
     {
      "title": {
@@ -1397,7 +1397,7 @@
       "de": "Start-ups 1"
      },
      "icon": "🚀",
-     "words": ["das Unternehmertum", "die Gründungsphase", "das Geschäftsmodell entwickeln", "der Pitch", "die Seed-Finanzierung", "das Wagniskapital", "der Business Angel", "das Minimum Viable Product", "die Iteration"]
+     "words": ["das Unternehmertum", "die Gründungsphase", "ein Geschäftsmodell entwickeln", "der Pitch", "die Seed-Finanzierung", "das Wagniskapital", "der Business Angel", "das Minimum Viable Product", "die Iteration"]
     },
     {
      "title": {
@@ -1668,7 +1668,7 @@
       "de": "Stadtleben"
      },
      "icon": "🎪",
-     "words": ["die Großstadt", "das Straßenfest", "der öffentliche Raum", "die Subkultur", "die Kreativwirtschaft", "das Coworking Space", "das Kulturzentrum", "der Marktplatz", "die Stadtbibliothek", "das Freizeitangebot", "die Veranstaltungshalle", "das Grünflächenprogramm", "die Verkehrsberuhigung"]
+     "words": ["die Großstadt", "das Straßenfest", "der öffentliche Raum", "die Subkultur", "die Kreativwirtschaft", "das Coworking-Space", "das Kulturzentrum", "der Marktplatz", "die Stadtbibliothek", "das Freizeitangebot", "die Veranstaltungshalle", "das Grünflächenprogramm", "die Verkehrsberuhigung"]
     },
     {
      "title": {
@@ -1793,7 +1793,7 @@
       "de": "Tierschutz 2"
      },
      "icon": "🐄",
-     "words": ["das Jagdrecht", "die Reintegration von Wildtieren", "die Zooethik", "der Pelzhandel", "das Dolphin-Schutzprogramm", "der Wildtierschmuggel", "das Tierschutzgesetz", "die Ethologin"]
+     "words": ["das Jagdrecht", "die Wiederansiedlung von Wildtieren", "die Zooethik", "der Pelzhandel", "das Delfin-Schutzprogramm", "der Wildtierschmuggel", "das Tierschutzgesetz", "die Ethologin"]
     },
     {
      "title": {
@@ -1809,7 +1809,7 @@
       "de": "Landwirtschaft 2"
      },
      "icon": "🌾",
-     "words": ["die Agrarsubvention", "die Lebensmittelsicherheit", "die Ernährungssouveränität", "das Fair Trade", "die Agrarreform", "der Kleinbauer", "die Lebensmittelindustrie", "das Regionalprodukt"]
+     "words": ["die Agrarsubvention", "die Lebensmittelsicherheit", "die Ernährungssouveränität", "der Fair Trade", "die Agrarreform", "der Kleinbauer", "die Lebensmittelindustrie", "das Regionalprodukt"]
     },
     {
      "title": {
@@ -1910,7 +1910,7 @@
       "de": "Anpassung an das Klima 2"
      },
      "icon": "🌊",
-     "words": ["die Versicherung gegen Klimaschäden", "das Schwamm-Stadt-Konzept", "die Begrünung der Städte", "die klimafreundliche Mobilität", "die Klimabildung", "das Carbon Capture", "die erneuerbare Energie ausbauen"]
+     "words": ["die Versicherung gegen Klimaschäden", "das Schwammstadt-Konzept", "die Begrünung der Städte", "die klimafreundliche Mobilität", "die Klimabildung", "das Carbon Capture", "erneuerbare Energien ausbauen"]
     }
    ],
    "grammar": [
@@ -2048,7 +2048,7 @@
       "de": "Strafrecht"
      },
      "icon": "👩‍⚖️",
-     "words": ["die Straftat", "die Anzeige erstatten", "die Bewährung", "die Untersuchungshaft", "der Freispruch", "die Zeugenaussage", "die Staatsanwaltschaft", "die Rechtshilfe", "das Gerichtsverfahren", "Berufung einlegen", "das Gesetz verletzen", "die Rechtsordnung", "die Strafverfolgung"]
+     "words": ["die Straftat", "Anzeige erstatten", "die Bewährung", "die Untersuchungshaft", "der Freispruch", "die Zeugenaussage", "die Staatsanwaltschaft", "die Rechtshilfe", "das Gerichtsverfahren", "Berufung einlegen", "das Gesetz verletzen", "die Rechtsordnung", "die Strafverfolgung"]
     },
     {
      "title": {
@@ -2072,7 +2072,7 @@
       "de": "Kriminalität 2"
      },
      "icon": "🕵️",
-     "words": ["die Bewährungsstrafe", "die Freiheitsstrafe", "die Resozialisierung", "die Kriminalprävention", "der Polizeieinsatz", "die Fahndung", "die forensische Untersuchung", "das Zeugenprogramm", "die Kronzeugenregelung"]
+     "words": ["die Bewährungsstrafe", "die Freiheitsstrafe", "die Resozialisierung", "die Kriminalprävention", "der Polizeieinsatz", "die Fahndung", "die forensische Untersuchung", "das Zeugenschutzprogramm", "die Kronzeugenregelung"]
     },
     {
      "title": {
@@ -2226,7 +2226,7 @@
       "de": "Parlament und Wahlen 2"
      },
      "icon": "🏛️",
-     "words": ["sich distanzieren", "die Beteiligung", "der Orden", "ernennen", "die Laufbahn", "promovieren", "die Entscheidung treffen", "beitreten"]
+     "words": ["sich distanzieren", "die Beteiligung", "der Orden", "ernennen", "die Laufbahn", "promovieren", "eine Entscheidung treffen", "beitreten"]
     },
     {
      "title": {
@@ -2274,7 +2274,7 @@
       "de": "Digitale Verwaltung 2"
      },
      "icon": "🖱️",
-     "words": ["die Interoperabilität", "das Open Data", "das Onlinezugangsgesetz", "das Glasfasernetz", "der Breitbandausbau", "die IT-Infrastruktur", "das Datenleck", "die Cyberkriminalität", "die IT-Sicherheit"]
+     "words": ["die Interoperabilität", "Open Data", "das Onlinezugangsgesetz", "das Glasfasernetz", "der Breitbandausbau", "die IT-Infrastruktur", "das Datenleck", "die Cyberkriminalität", "die IT-Sicherheit"]
     },
     {
      "title": {
@@ -2282,7 +2282,7 @@
       "de": "Werte und Normen"
      },
      "icon": "🧭",
-     "words": ["die Norm", "die Konvention", "die Zivilcourage", "die Menschenwürde", "der Gemeinsinn", "die Verantwortung übernehmen", "der soziale Zusammenhalt", "der Pluralismus", "die demokratische Kultur"]
+     "words": ["die Norm", "die Konvention", "die Zivilcourage", "die Menschenwürde", "der Gemeinsinn", "Verantwortung übernehmen", "der soziale Zusammenhalt", "der Pluralismus", "die demokratische Kultur"]
     }
    ],
    "grammar": [
@@ -2545,7 +2545,7 @@
       "de": "Diplomatie 1"
      },
      "icon": "🤝",
-     "words": ["die internationale Mediation", "der Vermittler", "die Waffenstillstandsvereinbarung", "die diplomatische Immunität", "die Sanktionen verhängen", "der Botschafter", "die Verhandlungsrunde", "das Abkommen unterzeichnen", "einen Kompromiss finden"]
+     "words": ["die internationale Mediation", "der Vermittler", "die Waffenstillstandsvereinbarung", "die diplomatische Immunität", "Sanktionen verhängen", "der Botschafter", "die Verhandlungsrunde", "ein Abkommen unterzeichnen", "einen Kompromiss finden"]
     },
     {
      "title": {
@@ -2662,7 +2662,7 @@
       "de": "Wichtige Wörter 2"
      },
      "icon": "🔖",
-     "words": ["passioniert", "kommerziell", "visuell", "gläubig", "geprägt", "jemandem", "begehrt", "bürgerlich"]
+     "words": ["passioniert", "kommerziell", "visuell", "gläubig", "geprägt", "jemandem treu bleiben", "begehrt", "bürgerlich"]
     }
    ],
    "grammar": [
@@ -2747,7 +2747,7 @@
       "de": "Begriffe zu Konjunktiv und Passiv 2"
      },
      "icon": "🔁",
-     "words": ["der Kausalsatz", "der Konsekutivsatz", "der Temporalsatz", "die Nominalisierung", "der Genitivus", "das Präpositionalobjekt", "die Inversion", "die Topikalisierung"]
+     "words": ["der Kausalsatz", "der Konsekutivsatz", "der Temporalsatz", "die Nominalisierung", "das Genitivattribut", "das Präpositionalobjekt", "die Inversion", "die Topikalisierung"]
     }
    ],
    "grammar": [
@@ -2800,7 +2800,7 @@
       "de": "Sport und Gesellschaft 3"
      },
      "icon": "⚽",
-     "words": ["der Behindertensport", "die Sportförderung", "die Trainingsphilosophie", "der Leistungsdruck", "die sportliche Karriere", "das Trainer-Spieler-Verhältnis", "der Fair Play Preis", "die Sportethik", "die Dopingkontrolle"]
+     "words": ["der Behindertensport", "die Sportförderung", "die Trainingsphilosophie", "der Leistungsdruck", "die sportliche Karriere", "das Trainer-Spieler-Verhältnis", "der Fair-Play-Preis", "die Sportethik", "die Dopingkontrolle"]
     },
     {
      "title": {
@@ -2824,7 +2824,7 @@
       "de": "Adjektive für Fortgeschrittene 1"
      },
      "icon": "✨",
-     "words": ["auffällig", "ausgesprochen", "bestechend", "deprimierend", "dramatisch", "erfolglos", "erstaunlich", "filmreif", "globalentscheidend"]
+     "words": ["auffällig", "ausgesprochen", "bestechend", "deprimierend", "dramatisch", "erfolglos", "erstaunlich", "filmreif", "global entscheidend"]
     },
     {
      "title": {
@@ -2917,7 +2917,7 @@
       "de": "Redewendungen 1"
      },
      "icon": "🐘",
-     "words": ["die Stirn bieten", "ins Schwarze treffen", "den Mut aufbringen", "in die Quere kommen", "einen Schritt zurücktreten", "auf Kosten gehen", "an die Öffentlichkeit gehen", "unter die Lupe nehmen", "den Faden verlieren"]
+     "words": ["die Stirn bieten", "ins Schwarze treffen", "den Mut aufbringen", "in die Quere kommen", "einen Schritt zurücktreten", "auf Kosten von etwas gehen", "an die Öffentlichkeit gehen", "unter die Lupe nehmen", "den Faden verlieren"]
     },
     {
      "title": {

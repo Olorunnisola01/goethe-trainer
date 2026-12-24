@@ -4577,7 +4577,7 @@
       },
       {
         "w": "der Job",
-        "t": "The job (informal",
+        "t": "The job (informal)",
         "de": "Ich suche einen Nebenjob.",
         "en": "I'm looking for a part-time job.",
         "img": "/img/vocab/a1/a1-0623-der-job.webp"
@@ -6930,7 +6930,7 @@
       },
       {
         "w": "die Hauptschule",
-        "t": "The secondary school (lower",
+        "t": "The secondary school (lower level)",
         "de": "Er besucht die Realschule.",
         "en": "He attends secondary school.",
         "img": "/img/vocab/a2/a2-0062-die-hauptschule.webp"
@@ -8187,7 +8187,7 @@
       },
       {
         "w": "weiterleiten",
-        "t": "To forward (an email",
+        "t": "To forward (an email)",
         "de": "Ich leite die E-Mail weiter.",
         "en": "I'll forward the email.",
         "img": "/img/vocab/a2/a2-0221-weiterleiten.webp"
@@ -13334,7 +13334,7 @@
     "entries": [
       {
         "w": "der Mieter",
-        "t": "The tenant (male",
+        "t": "The tenant (male)",
         "de": "Der Mieter hat die Miete bezahlt.",
         "en": "The tenant has paid the rent.",
         "img": "/img/vocab/b1/b1-0103-der-mieter.webp"
@@ -14529,7 +14529,7 @@
       },
       {
         "w": "der Athlet",
-        "t": "Athlete (male",
+        "t": "Athlete (male)",
         "de": "Die Athletin trainiert täglich.",
         "en": "The athlete trains daily.",
         "img": "/img/vocab/b1/b1-0260-der-athlet.webp"
@@ -23548,7 +23548,7 @@
       },
       {
         "w": "der Künstler",
-        "t": "Artist (male",
+        "t": "Artist (male)",
         "de": "Er ist ein bekannter Künstler.",
         "en": "He is a well-known artist.",
         "img": "/img/vocab/b1/b1-1465-der-kuenstler.webp"
@@ -28017,7 +28017,7 @@
       },
       {
         "w": "überqueren",
-        "t": "To cross (a road",
+        "t": "To cross (a road)",
         "de": "Überqueren Sie die Straße.",
         "en": "Cross the street.",
         "img": "/img/vocab/b1/b1-2100-ueberqueren.webp"
@@ -30814,8 +30814,8 @@
         "en": "With familiarity comes the feeling of home."
       },
       {
-        "w": "das Sachverhalt",
-        "t": "matter",
+        "w": "der Sachverhalt",
+        "t": "matter / facts of the case",
         "de": "Der Sachverhalt wurde ausführlich erklärt.",
         "en": "The matter was explained in detail."
       },
@@ -31104,8 +31104,8 @@
       {
         "w": "hinnehmen",
         "t": "to accept",
-        "de": "Das lässt sie sich nicht hinnehmen.",
-        "en": "She will not put up with that."
+        "de": "Das kann sie nicht hinnehmen.",
+        "en": "She cannot accept that."
       },
       {
         "w": "der Spielraum",
@@ -31776,7 +31776,7 @@
       {
         "w": "ableiten",
         "t": "to derive from",
-        "de": "Man kann Schlüsse vom Verhalten ableiten.",
+        "de": "Man kann aus dem Verhalten Schlüsse ableiten.",
         "en": "One can derive conclusions from behaviour."
       },
       {
@@ -32084,7 +32084,7 @@
         "en": "Germany threatens to fall behind in the area of AI."
       },
       {
-        "w": "die Nachwuchskraft fördern",
+        "w": "Nachwuchskräfte fördern",
         "t": "to support junior talent",
         "de": "Man muss Nachwuchskräfte gezielt fördern.",
         "en": "Junior talent must be specifically supported."
@@ -32129,9 +32129,9 @@
       },
       {
         "w": "die Sympathie",
-        "t": "sympathy",
+        "t": "liking / affection",
         "de": "Mit einer Lüge will man Sympathie gewinnen.",
-        "en": "With a lie one wants to gain sympathy."
+        "en": "With a lie, people want to make others like them."
       },
       {
         "w": "die Nervenzelle",
@@ -32331,7 +32331,7 @@
       },
       {
         "w": "verbleiben",
-        "t": "to agree",
+        "t": "to leave it at / to agree (on what happens next)",
         "de": "Dann verbleiben wir so, dass wir uns treffen.",
         "en": "Then we leave it that we will meet."
       },
@@ -32430,7 +32430,7 @@
       {
         "w": "das Welterbe",
         "t": "World Heritage",
-        "de": "UNESCO schützt Welterbestätten.",
+        "de": "Die UNESCO schützt Welterbestätten.",
         "en": "UNESCO protects World Heritage sites."
       },
       {
@@ -33905,7 +33905,7 @@
       },
       {
         "w": "ausgesprochen",
-        "t": "pronounced",
+        "t": "distinctly / extremely",
         "de": "Sie ist ausgesprochen talentiert.",
         "en": "She is distinctly talented."
       },
@@ -33946,7 +33946,7 @@
         "en": "The burglary was like something from a film."
       },
       {
-        "w": "globalentscheidend",
+        "w": "global entscheidend",
         "t": "globally decisive",
         "de": "Das ist eine global entscheidende Frage.",
         "en": "That is a globally decisive question."
@@ -33971,7 +33971,7 @@
       },
       {
         "w": "maßgeblich",
-        "t": "authoritative",
+        "t": "decisive / significant",
         "de": "Sein Beitrag war maßgeblich für den Erfolg.",
         "en": "His contribution was decisive for the success."
       },
@@ -34227,7 +34227,7 @@
       },
       {
         "w": "der Orden",
-        "t": "order",
+        "t": "medal / decoration",
         "de": "Sie erhielt einen Orden für ihre Verdienste.",
         "en": "She received a decoration for her services."
       },
@@ -34250,7 +34250,7 @@
         "en": "She is doing her doctorate at Frankfurt University."
       },
       {
-        "w": "die Entscheidung treffen",
+        "w": "eine Entscheidung treffen",
         "t": "to make a decision",
         "de": "Die Regierung muss eine wichtige Entscheidung treffen.",
         "en": "The government must make an important decision."
@@ -34532,7 +34532,7 @@
         "en": "The sleep expert recommends eight hours of sleep."
       },
       {
-        "w": "das Fazit ziehen",
+        "w": "ein Fazit ziehen",
         "t": "to draw a conclusion",
         "de": "Am Ende zog er ein positives Fazit.",
         "en": "In the end he drew a positive conclusion."
@@ -35010,8 +35010,8 @@
         "en": "Her life is shaped by experiences abroad."
       },
       {
-        "w": "jemandem",
-        "t": "true",
+        "w": "jemandem treu bleiben",
+        "t": "to stay true / loyal to someone",
         "de": "Sie blieb ihren Werten immer treu.",
         "en": "She always remained true to her values."
       },
@@ -35023,7 +35023,7 @@
       },
       {
         "w": "bürgerlich",
-        "t": "civil",
+        "t": "middle-class / civil",
         "de": "Er kommt aus einer bürgerlichen Familie.",
         "en": "He comes from a middle-class family."
       }
@@ -35342,8 +35342,8 @@
         "en": "The radio feature deals with the topic of migration."
       },
       {
-        "w": "der Feuilleton",
-        "t": "arts",
+        "w": "das Feuilleton",
+        "t": "arts and culture section (newspaper)",
         "de": "Im Feuilleton erscheint die Buchkritik.",
         "en": "The book review appears in the culture section."
       },
@@ -35443,7 +35443,7 @@
       },
       {
         "w": "das Gewerbegebiet",
-        "t": "commercial",
+        "t": "commercial area / business park",
         "de": "Das neue Gewerbegebiet soll Arbeitsplätze schaffen.",
         "en": "The new commercial area should create jobs."
       },
@@ -36096,7 +36096,7 @@
       {
         "w": "die Steigerung",
         "t": "comparison",
-        "de": "Es gibt drei Steigerungsstufen: positiv, komparativ, superlativ.",
+        "de": "Es gibt drei Steigerungsstufen: Positiv, Komparativ, Superlativ.",
         "en": "There are three degrees of comparison: positive, comparative, superlative."
       },
       {
@@ -36162,7 +36162,7 @@
         "en": "Addiction treatment often takes months."
       },
       {
-        "w": "die psychosomatisch",
+        "w": "psychosomatisch",
         "t": "psychosomatic",
         "de": "Psychosomatische Beschwerden haben seelische Ursachen.",
         "en": "Psychosomatic complaints have psychological causes."
@@ -36186,7 +36186,7 @@
         "en": "The operation can be performed on an outpatient basis."
       },
       {
-        "w": "die Diagnose stellen",
+        "w": "eine Diagnose stellen",
         "t": "to make a diagnosis",
         "de": "Der Arzt stellte eine klare Diagnose.",
         "en": "The doctor made a clear diagnosis."
@@ -36723,7 +36723,7 @@
       },
       {
         "w": "laktoseintolerant",
-        "t": "intolerant (food)",
+        "t": "lactose intolerant",
         "de": "Sie ist laktoseintolerant.",
         "en": "She is lactose intolerant."
       },
@@ -36786,7 +36786,7 @@
       {
         "w": "der Baustil",
         "t": "architectural style",
-        "de": "Der Baustil ist typisch für das Barock.",
+        "de": "Der Baustil ist typisch für den Barock.",
         "en": "The architectural style is typical of the Baroque."
       },
       {
@@ -37266,7 +37266,7 @@
       {
         "w": "der Blickkontakt",
         "t": "eye contact",
-        "de": "Blickkontakt ist kulturell unterschiedlich bewertet.",
+        "de": "Blickkontakt wird kulturell unterschiedlich bewertet.",
         "en": "Eye contact is assessed differently across cultures."
       },
       {
@@ -37338,7 +37338,7 @@
         "en": "A criminal offence must be reported."
       },
       {
-        "w": "die Anzeige erstatten",
+        "w": "Anzeige erstatten",
         "t": "to file a report",
         "de": "Sie erstattete sofort Anzeige bei der Polizei.",
         "en": "She immediately filed a report with the police."
@@ -37455,7 +37455,7 @@
       },
       {
         "w": "die Vernissage",
-        "t": "opening",
+        "t": "opening (of an art exhibition)",
         "de": "Zur Vernissage kamen viele Gäste.",
         "en": "Many guests came to the opening."
       },
@@ -37468,7 +37468,7 @@
       {
         "w": "töpfern",
         "t": "to do pottery",
-        "de": "Jetzt macht Elias jedes Wochenende Töpfern.",
+        "de": "Jetzt töpfert Elias jedes Wochenende.",
         "en": "Now Elias does pottery every weekend."
       },
       {
@@ -37493,7 +37493,7 @@
       },
       {
         "w": "der Regisseur",
-        "t": "director (film",
+        "t": "director (film, theatre)",
         "de": "Der Regisseur gewann einen Filmpreis.",
         "en": "The director won a film award."
       },
@@ -38202,7 +38202,7 @@
       {
         "w": "die Bleibeperspektive",
         "t": "prospect of being able to stay",
-        "de": "Wer gute Bleibeperspektive hat, soll integriert werden.",
+        "de": "Wer eine gute Bleibeperspektive hat, soll integriert werden.",
         "en": "Those with good prospects of staying should be integrated."
       },
       {
@@ -38298,7 +38298,7 @@
         "en": "Interoperability of systems is technically demanding."
       },
       {
-        "w": "das Open Data",
+        "w": "Open Data",
         "t": "open data",
         "de": "Open Data ermöglicht transparente Verwaltung.",
         "en": "Open data enables transparent administration."
@@ -38732,9 +38732,9 @@
         "en": "The creative industries enliven cities."
       },
       {
-        "w": "das Coworking Space",
+        "w": "das Coworking-Space",
         "t": "coworking space",
-        "de": "In Coworking Spaces arbeiten Freiberufler zusammen.",
+        "de": "In Coworking-Spaces arbeiten Freiberufler zusammen.",
         "en": "Freelancers work together in coworking spaces."
       },
       {
@@ -38880,7 +38880,7 @@
         "en": "The agenda covers five points."
       },
       {
-        "w": "das Protokoll führen",
+        "w": "Protokoll führen",
         "t": "to take minutes",
         "de": "Wer führt heute das Protokoll?",
         "en": "Who is taking the minutes today?"
@@ -38898,7 +38898,7 @@
         "en": "Please stick to the agenda."
       },
       {
-        "w": "das Feedback geben",
+        "w": "Feedback geben",
         "t": "to give feedback",
         "de": "Nach dem Projekt wurde ausführlich Feedback gegeben.",
         "en": "After the project extensive feedback was given."
@@ -38922,7 +38922,7 @@
         "en": "In stressful times one must prioritise."
       },
       {
-        "w": "das Konzept erarbeiten",
+        "w": "ein Konzept erarbeiten",
         "t": "to develop a concept",
         "de": "Das Team erarbeitete ein neues Konzept.",
         "en": "The team developed a new concept."
@@ -39058,7 +39058,7 @@
         "en": "Public spirit promotes living together."
       },
       {
-        "w": "die Verantwortung übernehmen",
+        "w": "Verantwortung übernehmen",
         "t": "to take on responsibility",
         "de": "Wer Macht hat, muss Verantwortung übernehmen.",
         "en": "Whoever has power must take on responsibility."
@@ -39145,7 +39145,7 @@
       },
       {
         "w": "der Transfer",
-        "t": "transfer (positive",
+        "t": "transfer (of skills or knowledge)",
         "de": "Positiver Transfer erleichtert das Lernen neuer Sprachen.",
         "en": "Positive transfer facilitates learning new languages."
       },
@@ -39168,7 +39168,7 @@
         "en": "Communicative competence is the goal of language teaching."
       },
       {
-        "w": "die interlinguistik",
+        "w": "die Interlinguistik",
         "t": "interlinguistics",
         "de": "Interlinguistik untersucht Plansprachen wie Esperanto.",
         "en": "Interlinguistics studies planned languages like Esperanto."
@@ -39180,7 +39180,7 @@
         "en": "New variants emerge through language contact."
       },
       {
-        "w": "der Code-Switching",
+        "w": "das Code-Switching",
         "t": "code-switching",
         "de": "Code-Switching ist bei Mehrsprachigen normal.",
         "en": "Code-switching is normal for multilingual people."
@@ -39396,7 +39396,7 @@
         "en": "Science communication explains research to the public."
       },
       {
-        "w": "die Peer-Review",
+        "w": "das Peer-Review",
         "t": "peer review",
         "de": "Das Peer-Review-Verfahren sichert wissenschaftliche Qualität.",
         "en": "The peer review process ensures scientific quality."
@@ -39757,9 +39757,9 @@
       },
       {
         "w": "die Tabuisierung",
-        "t": "taboo language",
+        "t": "making something taboo",
         "de": "Tabuisierung bestimmter Wörter zeigt Kulturwandel.",
-        "en": "Tabooing of certain words shows cultural change."
+        "en": "Making certain words taboo shows cultural change."
       },
       {
         "w": "die Umgangssprache",
@@ -39856,7 +39856,7 @@
       {
         "w": "der Kalte Krieg",
         "t": "Cold War",
-        "de": "Im Kalten Krieg standen Ost und West gegenüber.",
+        "de": "Im Kalten Krieg standen sich Ost und West gegenüber.",
         "en": "In the Cold War East and West faced each other."
       },
       {
@@ -39976,9 +39976,9 @@
         "en": "A good doctor-patient relationship is healing."
       },
       {
-        "w": "das Schweigegebot",
+        "w": "die Schweigepflicht",
         "t": "duty of confidentiality",
-        "de": "Das ärztliche Schweigegebot schützt Patienten.",
+        "de": "Die ärztliche Schweigepflicht schützt Patienten.",
         "en": "Medical confidentiality protects patients."
       },
       {
@@ -39990,8 +39990,8 @@
       {
         "w": "die künstliche Befruchtung",
         "t": "artificial insemination",
-        "de": "Künstliche Befruchtung ermöglicht Kindern zu bekommen.",
-        "en": "Artificial insemination makes it possible to have children."
+        "de": "Künstliche Befruchtung ermöglicht es vielen Paaren, Kinder zu bekommen.",
+        "en": "Artificial insemination makes it possible for many couples to have children."
       },
       {
         "w": "das Recht auf Leben",
@@ -40008,8 +40008,8 @@
       {
         "w": "die Triage",
         "t": "triage",
-        "de": "Bei Massenanfällen muss eine Triage durchgeführt werden.",
-        "en": "In mass casualty events triage must be carried out."
+        "de": "Bei einem Massenanfall von Verletzten muss eine Triage durchgeführt werden.",
+        "en": "In a mass casualty incident, triage must be carried out."
       },
       {
         "w": "der Placebo-Effekt",
@@ -40018,7 +40018,7 @@
         "en": "The placebo effect is scientifically proven."
       },
       {
-        "w": "die Experimental-Studie",
+        "w": "die Experimentalstudie",
         "t": "experimental study",
         "de": "Experimentalstudien testen neue Behandlungen.",
         "en": "Experimental studies test new treatments."
@@ -40056,15 +40056,15 @@
         "en": "The gender pay gap persists despite equality laws."
       },
       {
-        "w": "das Transgender",
+        "w": "transgender",
         "t": "transgender",
         "de": "Transgender-Personen identifizieren sich nicht mit dem Geburtsgeschlecht.",
         "en": "Transgender people do not identify with their birth gender."
       },
       {
-        "w": "die non-binär",
+        "w": "non-binär",
         "t": "non-binary",
-        "de": "Non-binäre Menschen identifizieren sich weder als männlich noch weiblich.",
+        "de": "Non-binäre Menschen identifizieren sich weder als männlich noch als weiblich.",
         "en": "Non-binary people identify as neither male nor female."
       },
       {
@@ -40684,10 +40684,10 @@
         "en": "Nominalisation is a feature of formal texts."
       },
       {
-        "w": "der Genitivus",
-        "t": "genitive",
-        "de": "Der Genitiv zeigt Zugehörigkeit an.",
-        "en": "The genitive indicates belonging."
+        "w": "das Genitivattribut",
+        "t": "genitive attribute",
+        "de": "Das Genitivattribut zeigt oft Zugehörigkeit an.",
+        "en": "The genitive attribute often indicates belonging."
       },
       {
         "w": "das Präpositionalobjekt",
@@ -40746,8 +40746,8 @@
         "en": "Sometimes one must take a step back."
       },
       {
-        "w": "auf Kosten gehen",
-        "t": "to come at the expense of",
+        "w": "auf Kosten von etwas gehen",
+        "t": "to come at the expense of something",
         "de": "Effizienz darf nicht auf Kosten der Qualität gehen.",
         "en": "Efficiency must not come at the expense of quality."
       },
@@ -41102,7 +41102,7 @@
       {
         "w": "die Pharmakologie",
         "t": "pharmacology",
-        "de": "Pharmakologie erforscht Wirkung von Medikamenten.",
+        "de": "Pharmakologie erforscht die Wirkung von Medikamenten.",
         "en": "Pharmacology researches the effect of medications."
       },
       {
@@ -41162,7 +41162,7 @@
       {
         "w": "die personalisierte Medizin",
         "t": "personalised medicine",
-        "de": "Personalisierte Medizin passt Behandlung an den Patienten an.",
+        "de": "Personalisierte Medizin passt die Behandlung an den Patienten an.",
         "en": "Personalised medicine adapts treatment to the patient."
       },
       {
@@ -41264,7 +41264,7 @@
         "en": "Food sovereignty means deciding for oneself what is grown."
       },
       {
-        "w": "das Fair Trade",
+        "w": "der Fair Trade",
         "t": "fair trade",
         "de": "Fair-Trade-Produkte garantieren faire Löhne.",
         "en": "Fair trade products guarantee fair wages."
@@ -41339,7 +41339,7 @@
       },
       {
         "w": "das Quartier",
-        "t": "quarter",
+        "t": "quarter / district (of a city)",
         "de": "Das Quartier wurde erfolgreich revitalisiert.",
         "en": "The district was successfully revitalised."
       },
@@ -41418,9 +41418,9 @@
         "en": "The right to bring up children lies with the parents."
       },
       {
-        "w": "die Autoritätserziehung",
+        "w": "die autoritäre Erziehung",
         "t": "authoritarian upbringing",
-        "de": "Autoritätserziehung erzeugt oft Widerstand.",
+        "de": "Autoritäre Erziehung erzeugt oft Widerstand.",
         "en": "Authoritarian upbringing often produces resistance."
       },
       {
@@ -41559,9 +41559,9 @@
       },
       {
         "w": "die Gegendarstellung",
-        "t": "counter-narrative",
+        "t": "counterstatement / correction (in the press)",
         "de": "Eine Gegendarstellung korrigiert falsche Behauptungen.",
-        "en": "A counter-narrative corrects false claims."
+        "en": "A counterstatement corrects false claims."
       },
       {
         "w": "der Spin",
@@ -41734,7 +41734,7 @@
         "en": "Accessible e-learning includes everyone."
       },
       {
-        "w": "das MOOC",
+        "w": "der MOOC",
         "t": "MOOC (massive open online course)",
         "de": "MOOCs bieten kostenlose Kurse für Millionen.",
         "en": "MOOCs offer free courses for millions."
@@ -41748,7 +41748,7 @@
       {
         "w": "das Lernmanagement-System",
         "t": "learning management system (LMS)",
-        "de": "Das LMS verwaltet Kurse und Lernenden.",
+        "de": "Das LMS verwaltet Kurse und Lernende.",
         "en": "The LMS manages courses and learners."
       }
     ]
@@ -41856,9 +41856,9 @@
         "en": "The coach-player relationship is decisive."
       },
       {
-        "w": "der Fair Play Preis",
+        "w": "der Fair-Play-Preis",
         "t": "Fair Play Award",
-        "de": "Der Fair Play Preis würdigt vorbildliches Verhalten.",
+        "de": "Der Fair-Play-Preis würdigt vorbildliches Verhalten.",
         "en": "The Fair Play Award honours exemplary behaviour."
       },
       {
@@ -41974,7 +41974,7 @@
       {
         "w": "die Altbausanierung",
         "t": "renovation of old buildings",
-        "de": "Altbausanierung ist oft aufwändig aber sinnvoll.",
+        "de": "Altbausanierung ist oft aufwändig, aber sinnvoll.",
         "en": "Renovation of old buildings is often laborious but worthwhile."
       },
       {
@@ -42084,8 +42084,8 @@
       {
         "w": "die direkte Demokratie",
         "t": "direct democracy",
-        "de": "Schweiz ist bekannt für direkte Demokratie.",
-        "en": "Switzerland is known for direct democracy."
+        "de": "Die Schweiz ist bekannt für ihre direkte Demokratie.",
+        "en": "Switzerland is known for its direct democracy."
       }
     ]
   },
@@ -42409,7 +42409,7 @@
       },
       {
         "w": "die Rendite",
-        "t": "return",
+        "t": "return (on an investment)",
         "de": "Die Rendite dieser Anlage ist attraktiv.",
         "en": "The return on this investment is attractive."
       },
@@ -42738,7 +42738,7 @@
         "en": "Content creators produce content for the internet."
       },
       {
-        "w": "die Influencer-Marketing",
+        "w": "das Influencer-Marketing",
         "t": "influencer marketing",
         "de": "Influencer-Marketing richtet sich an jüngere Zielgruppen.",
         "en": "Influencer marketing targets younger audiences."
@@ -42886,7 +42886,7 @@
       {
         "w": "die digitale Spaltung",
         "t": "digital divide",
-        "de": "Digitale Spaltung trennt arm und reich.",
+        "de": "Digitale Spaltung trennt Arm und Reich.",
         "en": "The digital divide separates rich and poor."
       },
       {
@@ -43024,9 +43024,9 @@
         "en": "A forensic investigation secures evidence."
       },
       {
-        "w": "das Zeugenprogramm",
+        "w": "das Zeugenschutzprogramm",
         "t": "witness protection programme",
-        "de": "Das Zeugenprogramm schützt gefährdete Zeugen.",
+        "de": "Das Zeugenschutzprogramm schützt gefährdete Zeugen.",
         "en": "The witness protection programme protects endangered witnesses."
       },
       {
@@ -43380,10 +43380,10 @@
         "en": "Hunting law regulates what may be hunted."
       },
       {
-        "w": "die Reintegration von Wildtieren",
+        "w": "die Wiederansiedlung von Wildtieren",
         "t": "reintroduction of wildlife",
-        "de": "Wölfe wurden in Deutschland reintegriert.",
-        "en": "Wolves were reintroduced in Germany."
+        "de": "Luchse wurden in Deutschland wieder angesiedelt.",
+        "en": "Lynxes were reintroduced in Germany."
       },
       {
         "w": "die Zooethik",
@@ -43398,7 +43398,7 @@
         "en": "The fur trade is criticised for cruelty."
       },
       {
-        "w": "das Dolphin-Schutzprogramm",
+        "w": "das Delfin-Schutzprogramm",
         "t": "dolphin protection programme",
         "de": "Schutzprogramme retten bedrohte Meerestiere.",
         "en": "Protection programmes save endangered marine animals."
@@ -43474,7 +43474,7 @@
       {
         "w": "der Kommunismus",
         "t": "communism",
-        "de": "Kommunismus strebt nach klassenloser Gesellschaft.",
+        "de": "Kommunismus strebt nach einer klassenlosen Gesellschaft.",
         "en": "Communism strives for a classless society."
       },
       {
@@ -43533,7 +43533,7 @@
       },
       {
         "w": "das Gemeinwesen",
-        "t": "commonwealth",
+        "t": "community / polity",
         "de": "Das Gemeinwesen braucht aktive Bürger.",
         "en": "The polity needs active citizens."
       },
@@ -43602,7 +43602,7 @@
       {
         "w": "die Postmoderne",
         "t": "postmodernism",
-        "de": "Postmoderne hinterfragte alle großen Erzählungen.",
+        "de": "Die Postmoderne hinterfragte alle großen Erzählungen.",
         "en": "Postmodernism questioned all grand narratives."
       },
       {
@@ -43798,8 +43798,8 @@
       {
         "w": "die epidemiologische Kurve",
         "t": "epidemiological curve",
-        "de": "Die Kurve abflachen war das Ziel.",
-        "en": "Flattening the curve was the goal."
+        "de": "Das Ziel war, die Kurve abzuflachen.",
+        "en": "The goal was to flatten the curve."
       },
       {
         "w": "der Lockdown",
@@ -43876,7 +43876,7 @@
         "en": "Capital is scarce in the founding phase."
       },
       {
-        "w": "das Geschäftsmodell entwickeln",
+        "w": "ein Geschäftsmodell entwickeln",
         "t": "to develop a business model",
         "de": "Ein tragfähiges Geschäftsmodell ist entscheidend.",
         "en": "A viable business model is decisive."
@@ -43884,7 +43884,7 @@
       {
         "w": "der Pitch",
         "t": "pitch (business)",
-        "de": "Im Pitch präsentiert man die Idee Investoren.",
+        "de": "Im Pitch präsentiert man Investoren die Idee.",
         "en": "In the pitch one presents the idea to investors."
       },
       {
@@ -44034,9 +44034,9 @@
         "en": "Climate damage is barely insurable any more."
       },
       {
-        "w": "das Schwamm-Stadt-Konzept",
+        "w": "das Schwammstadt-Konzept",
         "t": "sponge city concept",
-        "de": "Das Schwamm-Stadt-Konzept speichert Regenwasser.",
+        "de": "Das Schwammstadt-Konzept speichert Regenwasser.",
         "en": "The sponge city concept stores rainwater."
       },
       {
@@ -44064,7 +44064,7 @@
         "en": "Carbon capture removes CO2 from the atmosphere."
       },
       {
-        "w": "die erneuerbare Energie ausbauen",
+        "w": "erneuerbare Energien ausbauen",
         "t": "to expand renewable energy",
         "de": "Erneuerbare Energien müssen stark ausgebaut werden.",
         "en": "Renewable energies must be greatly expanded."
@@ -44206,7 +44206,7 @@
         "en": "Mnemonics help with remembering words."
       },
       {
-        "w": "das Spaced Repetition",
+        "w": "die Spaced Repetition",
         "t": "spaced repetition",
         "de": "Spaced Repetition optimiert den Lerneffekt.",
         "en": "Spaced repetition optimises the learning effect."
@@ -44254,7 +44254,7 @@
         "en": "Self-testing shows what still needs to be practised."
       },
       {
-        "w": "das Retrieval Practice",
+        "w": "Retrieval Practice",
         "t": "retrieval practice",
         "de": "Retrieval Practice stärkt das Langzeitgedächtnis.",
         "en": "Retrieval practice strengthens long-term memory."
@@ -44266,7 +44266,7 @@
         "en": "Sleep helps to consolidate what has been learned."
       },
       {
-        "w": "das Vorwissen aktivieren",
+        "w": "Vorwissen aktivieren",
         "t": "to activate prior knowledge",
         "de": "Vorwissen aktivieren erleichtert neues Lernen.",
         "en": "Activating prior knowledge facilitates new learning."
@@ -44346,7 +44346,7 @@
         "en": "Diplomatic immunity protects ambassadors."
       },
       {
-        "w": "die Sanktionen verhängen",
+        "w": "Sanktionen verhängen",
         "t": "to impose sanctions",
         "de": "Die EU verhängte Sanktionen gegen das Land.",
         "en": "The EU imposed sanctions against the country."
@@ -44364,7 +44364,7 @@
         "en": "The first round of negotiations was positive."
       },
       {
-        "w": "das Abkommen unterzeichnen",
+        "w": "ein Abkommen unterzeichnen",
         "t": "to sign an agreement",
         "de": "Die Parteien unterzeichneten das Abkommen.",
         "en": "The parties signed the agreement."
@@ -45336,7 +45336,7 @@
       {
         "w": "die Pflegekrise",
         "t": "nursing crisis",
-        "de": "Die Pflegekrise zeigt sich in Personalmangel.",
+        "de": "Die Pflegekrise zeigt sich am Personalmangel.",
         "en": "The nursing crisis is evident in staff shortages."
       },
       {
@@ -45360,7 +45360,7 @@
     "level": "B2",
     "entries": [
       {
-        "w": "die New Work",
+        "w": "New Work",
         "t": "New Work",
         "de": "New Work verändert traditionelle Arbeitsmodelle grundlegend.",
         "en": "New Work is fundamentally changing traditional work models."
