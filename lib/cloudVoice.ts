@@ -1,13 +1,14 @@
 /* ──────────────────────────────────────────────────────────────────────────
    cloudVoice.ts — everything the app says aloud, behind one handle-based API.
 
-   German words and sentences of the vocabulary cards have a recording
-   (cardVoice.ts). All other text, English, and anything that cannot be loaded
-   is spoken by the device: Web Speech API (germanVoice.ts) or Android's TTS.
+   The vocabulary cards have recordings (cardVoice.ts): all of the German, and
+   the English of A1, A2 and part of B1. All other text, and anything that
+   cannot be loaded, is spoken by the device: Web Speech API (germanVoice.ts)
+   or Android's TTS.
 
      speak(text, { lang, voice, rate, onStart, onEnd, onError }) → handle
-     speakDE(text, rate?, opts?)      → German (best on-device voice)
-     speakEN(text, rate?, opts?)      → English (best on-device voice)
+     speakDE(text, rate?, opts?)      → German
+     speakEN(text, rate?, opts?)      → English
      speakDEMale(text, rate?, opts?)  → German, distinct "male" voice for
                                          Konversation dialogue when available
      speakAwait(text, opts?)          → Promise that resolves on end/error
@@ -150,23 +151,23 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
     });
   };
   const byRecording = (url: string) => {
-    clip = playClip(url, rate, { onStart: () => opts.onStart?.(), onEnd: settle, onFail: byDevice });
+    clip = playClip(url, lang, rate, { onStart: () => opts.onStart?.(), onEnd: settle, onFail: byDevice });
   };
 
-  if (lang !== 'de' || voiceGender === 'male' || opts.clips === false) {
+  if (voiceGender === 'male' || opts.clips === false) {
     byDevice();
     return handle;
   }
-  const url = clipUrl(text);
+  const url = clipUrl(text, lang);
   if (url !== undefined) {
     if (url) byRecording(url); else byDevice();
     return handle;
   }
   // The list of recordings is still loading (first seconds of a visit)
-  Promise.race([loadClips(), new Promise(done => setTimeout(done, INDEX_WAIT))]).then(() => {
+  Promise.race([loadClips(lang), new Promise(done => setTimeout(done, INDEX_WAIT))]).then(() => {
     const go = () => {
       if (stopped) return;
-      const late = clipUrl(text);
+      const late = clipUrl(text, lang);
       if (late) byRecording(late); else byDevice();
     };
     if (paused) wake = go; else go();

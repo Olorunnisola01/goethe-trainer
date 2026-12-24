@@ -10,6 +10,7 @@
      Partizip II             → Partizip zwei
      Goodbye (formal)        → Goodbye, formal
      he/she, sb, sth         → he or she, somebody, something
+     Urgent(ly)              → Urgent or urgently
 
    Units such as km/h are left alone. Applied by every speak function.
    ────────────────────────────────────────────────────────────────────────── */
@@ -45,7 +46,9 @@ export function toSpeech(text: string, lang: SpeechLang): string {
       .replace(/\be\.g\./gi, 'for example')
       .replace(/\bi\.e\./gi, 'that is')
       .replace(/\bsb\b/g, 'somebody')
-      .replace(/\bsth\b/g, 'something');
+      .replace(/\bsth\b/g, 'something')
+      // Urgent(ly), Home(land) → Urgent or urgently, Home or homeland
+      .replace(/([A-Za-z]{2,})\(([a-z]+)\)/g, (_m, w, end) => `${w} or ${w.toLowerCase()}${end}`);
   }
 
   s = s

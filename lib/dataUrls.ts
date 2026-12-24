@@ -7,8 +7,12 @@
 export const VOCAB_URL = '/data/vocab.json?v=10';
 
 /**
- * Recorded German of the vocabulary cards (see lib/cardVoice.ts). Raise the
- * version when recordings are added or replaced; it is part of both addresses.
+ * Recorded German and English of the vocabulary cards (see lib/cardVoice.ts).
+ * Raise the version of a language when its recordings are added or replaced;
+ * it is part of both addresses.
  */
-export const AUDIO_VERSION = 2;
-export const AUDIO_INDEX_URL = `/data/audio-de.json?v=${AUDIO_VERSION}`;
+export const AUDIO_VERSION = { de: 2, en: 1 };
+export const AUDIO_INDEX_URL = {
+  de: `/data/audio-de.json?v=${AUDIO_VERSION.de}`,
+  en: `/data/audio-en.json?v=${AUDIO_VERSION.en}`,
+};

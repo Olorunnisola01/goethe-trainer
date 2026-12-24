@@ -1,21 +1,24 @@
 /* ──────────────────────────────────────────────────────────────────────────
-   cardVoice.ts — recorded German for the vocabulary cards.
+   cardVoice.ts — recorded voices for the vocabulary cards.
 
    Every German word and example sentence on the cards (A1 to B2) has a
-   recording in /audio/de. A file is named after the text it says: the
-   FNV-1a hash of what toSpeech() makes of it, so a text finds its recording
-   without a lookup table. AUDIO_INDEX_URL lists the hashes that exist, so
-   anything else goes straight to the voice of the device.
+   recording in /audio/de, and the English of A1, A2 and the first part of B1
+   has one in /audio/en. A file is named after the text it says: the FNV-1a
+   hash of what toSpeech() makes of it, so a text finds its recording without
+   a lookup table. AUDIO_INDEX_URL lists the hashes that exist per language,
+   so anything else goes straight to the voice of the device.
 
    After changing recordings or card texts: node scripts/build-audio-index.mjs
    and raise the version in lib/dataUrls.ts.
    ────────────────────────────────────────────────────────────────────────── */
 
 import { AUDIO_INDEX_URL, AUDIO_VERSION } from './dataUrls';
+import type { SpeechLang } from './speechText';
 
-/** The recordings are spoken calmly. The usual speed setting plays them exactly
-    as they were recorded; other settings are faster or slower from there. */
-const RECORDED_AT = 0.85;
+/** The recordings are spoken calmly. The usual speed setting (DEFAULT_RATES in
+    speechRates.ts) plays them exactly as they were recorded; other settings are
+    faster or slower from there. */
+const RECORDED_AT: Record<SpeechLang, number> = { de: 0.85, en: 0.9 };
 
 /** Name of the recording of a text (after toSpeech) */
 export function clipHash(text: string): number {
@@ -24,35 +27,35 @@ export function clipHash(text: string): number {
   return h;
 }
 
-const urlOf = (hash: number) => {
+const urlOf = (hash: number, lang: SpeechLang) => {
   const name = hash.toString(16).padStart(8, '0');
-  return `/audio/de/${name.slice(0, 2)}/${name}.mp3?v=${AUDIO_VERSION}`;
+  return `/audio/${lang}/${name.slice(0, 2)}/${name}.mp3?v=${AUDIO_VERSION[lang]}`;
 };
 
 /* ── Which recordings exist ───────────────────────────────────────────────── */
 
-let known: Set<number> | null = null;
-let loading: Promise<void> | null = null;
+const known: Partial<Record<SpeechLang, Set<number>>> = {};
+const loading: Partial<Record<SpeechLang, Promise<void>>> = {};
 
-/** Loads the list of recordings (about 50 KB, once per visit) */
-export function loadClips(): Promise<void> {
-  if (known || typeof window === 'undefined') return Promise.resolve();
-  loading ??= fetch(AUDIO_INDEX_URL)
+/** Loads the list of recordings of a language (at most 70 KB, once per visit) */
+export function loadClips(lang: SpeechLang): Promise<void> {
+  if (known[lang] || typeof window === 'undefined') return Promise.resolve();
+  return loading[lang] ??= fetch(AUDIO_INDEX_URL[lang])
     .then(r => { if (!r.ok) throw new Error(String(r.status)); return r.json(); })
     .then((d: { hashes: string }) => {
       const bytes = Uint8Array.from(atob(d.hashes), c => c.charCodeAt(0));
-      known = new Set(new Uint32Array(bytes.buffer));
+      known[lang] = new Set(new Uint32Array(bytes.buffer));
     })
-    .catch(() => { loading = null; });   // try again next time
-  return loading;
+    .catch(() => { delete loading[lang]; });   // try again next time
 }
-if (typeof window !== 'undefined') setTimeout(loadClips, 0);
+if (typeof window !== 'undefined') setTimeout(() => { loadClips('de'); loadClips('en'); }, 0);
 
 /** The recording of a text: its address, null if there is none, undefined while the list is still loading */
-export function clipUrl(text: string): string | null | undefined {
-  if (!known) return undefined;
+export function clipUrl(text: string, lang: SpeechLang): string | null | undefined {
+  const list = known[lang];
+  if (!list) return undefined;
   const h = clipHash(text);
-  return known.has(h) ? urlOf(h) : null;
+  return list.has(h) ? urlOf(h, lang) : null;
 }
 
 /* ── Playing ──────────────────────────────────────────────────────────────── */
@@ -90,7 +93,7 @@ function unlockOnNextTap() {
   events.forEach(e => window.addEventListener(e, unlock, true));
 }
 
-export function playClip(url: string, rate: number, on: ClipEvents): Clip {
+export function playClip(url: string, lang: SpeechLang, rate: number, on: ClipEvents): Clip {
   const mine = (current += 1);
   const a = (player ??= new Audio());
   const live = () => mine === current;
@@ -110,7 +113,7 @@ export function playClip(url: string, rate: number, on: ClipEvents): Clip {
   a.onended = () => finish(on.onEnd);
   a.onerror = fail;
 
-  const speed = Math.min(2, Math.max(0.5, rate / RECORDED_AT));
+  const speed = Math.min(2, Math.max(0.5, rate / RECORDED_AT[lang]));
   a.src = url;
   a.preservesPitch = true;
   a.defaultPlaybackRate = speed;
