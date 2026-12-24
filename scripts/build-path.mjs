@@ -13,7 +13,7 @@
    plan or used twice, so the path always covers the whole level.
 
    Besides the plan each level has scripts/path/<level>.extra.json:
-     questions  hand-written grammar questions: section → [question, [right, wrong…], why];
+     questions  hand-written grammar questions: section → [question, [right, wrong…], why, what to do?];
                 "16:1#2" means the second lesson about that section
      skip       parts of "question > right answer" in gramquiz.json: questions that are wrong
                 or have two right answers
@@ -201,8 +201,8 @@ function articleQuestions(words, n, kind, rand) {
     const [art, noun] = e.w.split(' ');
     if (kind === 'ein') {
       if (e.en.startsWith('the ') && /s$/.test(e.en)) continue;
-      out.push({ q: `ein or eine? ___ ${noun}`, o: ['ein', 'eine'], a: art === 'die' ? 1 : 0, e: `${e.w} → ${art === 'die' ? 'eine' : 'ein'} ${noun} (${e.en})`, t: 'grammar' });
-    } else out.push({ q: `der, die or das? ___ ${noun}`, o: ['der', 'die', 'das'], a: ['der', 'die', 'das'].indexOf(art), e: `${e.w} = ${e.en}`, t: 'grammar' });
+      out.push({ q: `___ ${noun}`, k: 'ein or eine?', o: ['ein', 'eine'], a: art === 'die' ? 1 : 0, e: `${e.w} → ${art === 'die' ? 'eine' : 'ein'} ${noun} (${e.en})`, t: 'grammar' });
+    } else out.push({ q: `___ ${noun}`, k: 'der, die or das?', o: ['der', 'die', 'das'], a: ['der', 'die', 'das'].indexOf(art), e: `${e.w} = ${e.en}`, t: 'grammar' });
   }
   return shuffle(out, rand);
 }
@@ -322,7 +322,7 @@ function buildLevel(level) {
   /** Without doubles among the answers and without numbering in front */
   const tidy = q => {
     const opts = [...new Set(q.opts)];
-    return { q: plain(q.q).replace(/^\(\d+\)\s*/, ''), o: opts, a: opts.indexOf(q.opts[q.ans]), ...(q.tip ? { e: plain(q.tip) } : {}), t: 'grammar' };
+    return { q: plain(q.q).replace(/^\(\d+\)\s*/, ''), o: opts, a: opts.indexOf(q.opts[q.ans]), ...(q.task ? { k: q.task } : {}), ...(q.tip ? { e: plain(q.tip) } : {}), t: 'grammar' };
   };
   const asked = new Set();
   const at = pos => { const t = topics.find(x => x.pos === pos); if (!t) throw new Error(`Learning path: there is no grammar lesson ${pos}`); return t; };
@@ -364,10 +364,10 @@ function buildLevel(level) {
     const [ref, no = '1'] = name.split('#');
     const t = topics.filter(x => x.sections.some(s => s.ref === ref))[Number(no) - 1];
     if (!t) throw new Error(`Learning path: no grammar lesson for the extra questions of ${name}`);
-    for (const [q, o, e] of list) {
+    for (const [q, o, e, k] of list) {
       if (new Set(o).size !== o.length) throw new Error(`Learning path: double answer in "${q}"`);
       const mixed = shuffle(o, rand);
-      t.qs.push({ q, o: mixed, a: mixed.indexOf(o[0]), e, t: 'grammar', score: 100 });
+      t.qs.push({ q, o: mixed, a: mixed.indexOf(o[0]), ...(k ? { k } : {}), e, t: 'grammar', score: 100 });
     }
   }
   if (strict) topics.forEach(t => { t.qs = shuffle(t.qs, rand); });

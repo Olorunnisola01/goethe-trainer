@@ -92,6 +92,7 @@ function Task({ text, again }: { text: string; again: boolean }) {
 
 function Feedback({ ok, answer, note, onNext }: { ok: boolean; answer?: string; note?: string; onNext: () => void }) {
   const { t } = useT();
+  const [why, example] = (note ?? '').split(/\s*E\.g\.,\s*/, 2);   // the German example stands out on a line of its own
   const btn = useRef<HTMLButtonElement>(null);
   useEffect(() => { btn.current?.focus({ preventScroll: true }); }, []);
   return (
@@ -99,7 +100,8 @@ function Feedback({ ok, answer, note, onNext }: { ok: boolean; answer?: string; 
       <div className="lp-fb-text">
         <b>{ok ? `✓ ${t('path.right')}` : `✗ ${t('path.wrong')}`}</b>
         {!ok && answer && <span className="lp-fb-answer">{t('path.answer')}: <strong>{answer}</strong></span>}
-        {note && <span className="lp-fb-note">{note}</span>}
+        {why && <span className="lp-fb-note">{why}</span>}
+        {example && <span className="gq-ex" lang="de">{example}</span>}
       </div>
       <button ref={btn} type="button" className={`lp-btn ${ok ? 'green' : 'red'}`} onClick={onNext}>{t('path.continue')}</button>
     </div>
@@ -144,7 +146,7 @@ function Choice({ item, ok, again, head, seen, onAnswer, onNext }: ItemProps<Cho
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
-  const task = item.hideText ? t('path.task.hear') : item.word ? t('path.task.meaning') : t('path.task.choose');
+  const task = item.hideText ? t('path.task.hear') : item.word ? t('path.task.meaning') : item.task ?? t('path.task.choose');
   return (
     <Frame foot={done
       ? <Feedback ok={ok} answer={item.o[item.a]} note={item.hideText ? `${item.q}${item.e ? ` · ${item.e}` : ''}` : item.e} onNext={onNext} />

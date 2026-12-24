@@ -7,6 +7,7 @@ import type { PathWord, PhraseSet, Question, Step, WordOrder } from './types';
 export interface ChoiceItem {
   k: 'choice';
   q: string;
+  task?: string;                 // what to do, instead of "Choose the right answer"
   sub?: string;
   img?: string;
   hear?: string;                 // German text to listen to (big button, plays by itself)
@@ -75,7 +76,7 @@ function match(list: Pair[]): MatchItem[] {
 const asChoice = (q: Question, part?: number): ChoiceItem => {
   // Right / wrong questions keep their order, all others are mixed
   const o = q.o[0] === 'Richtig' ? q.o : shuffle(q.o);
-  return { k: 'choice', q: q.q, sub: q.s, o, a: o.indexOf(q.o[q.a]), e: q.e, act: q.t === 'verb' ? 'verb' : 'grammar', part };
+  return { k: 'choice', q: q.q, task: q.k, sub: q.s, o, a: o.indexOf(q.o[q.a]), e: q.e, act: q.t === 'verb' ? 'verb' : 'grammar', part };
 };
 const asOrder = (s: WordOrder): OrderItem => ({ k: 'order', a: s.a, end: s.end, e: s.e });
 

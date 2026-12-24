@@ -4,7 +4,7 @@
   "en": "Intermediate B1",
   "de": "Mittelstufe B1"
  },
- "v": "1f9cadc64c",
+ "v": "c6557fd810",
  "counts": {
   "words": 2471,
   "grammar": 46,
@@ -29,6 +29,7 @@
       "de": "Begrüßung und Abschied"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1889-begruessen.webp",
      "steps": 3
     },
     {
@@ -59,6 +60,7 @@
       "de": "Höflich in jeder Kultur"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0875-die-hoeflichkeit.webp",
      "steps": 3
     },
     {
@@ -89,6 +91,7 @@
       "de": "Der Charakter"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2204-ehrlich.webp",
      "steps": 2
     },
     {
@@ -109,6 +112,7 @@
       "de": "Das Aussehen"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1187-der-bart.webp",
      "steps": 3
     },
     {
@@ -139,6 +143,7 @@
       "de": "Der erste Eindruck"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1262-der-eindruck.webp",
      "steps": 3
     },
     {
@@ -159,6 +164,7 @@
       "de": "Angaben zur Person"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1573-die-personalien-plural.webp",
      "steps": 2
     },
     {
@@ -199,6 +205,7 @@
       "de": "Beziehungen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0549-die-beziehung.webp",
      "steps": 3
     },
     {
@@ -219,6 +226,7 @@
       "de": "Liebe und Trennung"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1489-die-liebe.webp",
      "steps": 2
     },
     {
@@ -249,6 +257,7 @@
       "de": "Stolz auf, zufrieden mit 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0388-begeistert-von.webp",
      "steps": 3
     },
     {
@@ -269,6 +278,7 @@
       "de": "Stolz auf, zufrieden mit 2"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0396-enttaeuscht-von.webp",
      "steps": 2
     },
     {
@@ -289,6 +299,7 @@
       "de": "Gute Gefühle"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1350-das-gefuehl.webp",
      "steps": 3
     },
     {
@@ -319,6 +330,7 @@
       "de": "Sorgen und Ärger"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1669-die-sorge.webp",
      "steps": 2
     },
     {
@@ -339,6 +351,7 @@
       "de": "Angst und Mut"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2063-sich-fuerchten-vor.webp",
      "steps": 2
     },
     {
@@ -379,6 +392,7 @@
       "de": "Familienleben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0156-die-scheidung.webp",
      "steps": 3
     },
     {
@@ -409,6 +423,7 @@
       "de": "Verwandte"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1156-der-angehoerige.webp",
      "steps": 2
     },
     {
@@ -439,6 +454,7 @@
       "de": "Kindheit"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1429-die-kindheit.webp",
      "steps": 3
     },
     {
@@ -459,6 +475,7 @@
       "de": "Älter werden"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1206-die-betreuung.webp",
      "steps": 2
     },
     {
@@ -499,6 +516,7 @@
       "de": "Früher und heute"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1777-die-vergangenheit.webp",
      "steps": 3
     },
     {
@@ -519,6 +537,7 @@
       "de": "Immer, je, noch einmal"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2224-ewig.webp",
      "steps": 2
     },
     {
@@ -559,6 +578,7 @@
       "de": "Mein Tag"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1148-der-alltag.webp",
      "steps": 3
     },
     {
@@ -579,6 +599,7 @@
       "de": "Verben und ihre Präpositionen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0322-warten-auf.webp",
      "steps": 2
     },
     {
@@ -609,6 +630,7 @@
       "de": "Verben und ihre Präpositionen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0332-sich-erinnern-an.webp",
      "steps": 2
     },
     {
@@ -629,6 +651,7 @@
       "de": "Sich entscheiden, herausfinden"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0341-herausfinden.webp",
      "steps": 3
     },
     {
@@ -649,6 +672,7 @@
       "de": "Putzen und aufräumen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1854-abwaschen.webp",
      "steps": 2
     },
     {
@@ -679,6 +703,7 @@
       "de": "Bewegungen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1208-die-bewegung.webp",
      "steps": 2
     },
     {
@@ -699,6 +724,7 @@
       "de": "Schnell, schnell!"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1258-die-eile.webp",
      "steps": 2
     },
     {
@@ -739,6 +765,7 @@
       "de": "Eine Wohnung mieten"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0103-der-mieter.webp",
      "steps": 3
     },
     {
@@ -769,6 +796,7 @@
       "de": "Der Wohnungsmarkt"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0569-der-wohnungsmarkt.webp",
      "steps": 3
     },
     {
@@ -799,6 +827,7 @@
       "de": "Die Anzeige lesen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1159-die-annonce.webp",
      "steps": 2
     },
     {
@@ -819,6 +848,7 @@
       "de": "Im Haus"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1742-das-treppenhaus.webp",
      "steps": 3
     },
     {
@@ -849,6 +879,7 @@
       "de": "Einrichten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1269-die-einrichtung.webp",
      "steps": 3
     },
     {
@@ -869,6 +900,7 @@
       "de": "Größe und Form"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1218-die-breite.webp",
      "steps": 2
     },
     {
@@ -909,6 +941,7 @@
       "de": "Werkzeug und Reparaturen 1"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0283-der-schraubenzieher.webp",
      "steps": 3
     },
     {
@@ -939,6 +972,7 @@
       "de": "Werkzeug und Reparaturen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0292-klopfen.webp",
      "steps": 2
     },
     {
@@ -969,6 +1003,7 @@
       "de": "Ein Haus bauen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0272-das-gebaeude.webp",
      "steps": 2
     },
     {
@@ -989,6 +1024,7 @@
       "de": "Schon wieder kaputt!"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-2002-kaputtgehen.webp",
      "steps": 2
     },
     {
@@ -1009,6 +1045,7 @@
       "de": "Material"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1517-das-metall.webp",
      "steps": 2
     },
     {
@@ -1039,6 +1076,7 @@
       "de": "Anschließen und einstellen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1929-einschalten.webp",
      "steps": 2
     },
     {
@@ -1059,6 +1097,7 @@
       "de": "Warm und kalt"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1993-heizen.webp",
      "steps": 2
     },
     {
@@ -1099,6 +1138,7 @@
       "de": "Deine Rechte als Kunde"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0866-das-verbraucherrecht.webp",
      "steps": 3
     },
     {
@@ -1129,6 +1169,7 @@
       "de": "Im Laden"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1266-der-einkauf.webp",
      "steps": 2
     },
     {
@@ -1159,6 +1200,7 @@
       "de": "Bezahlen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1186-das-bargeld.webp",
      "steps": 2
     },
     {
@@ -1179,6 +1221,7 @@
       "de": "Kleidung"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1400-der-hut.webp",
      "steps": 2
     },
     {
@@ -1209,6 +1252,7 @@
       "de": "Online bestellen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1153-der-anbieter.webp",
      "steps": 2
     },
     {
@@ -1229,6 +1273,7 @@
       "de": "Lohnt es sich?"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1813-der-wert.webp",
      "steps": 2
     },
     {
@@ -1269,6 +1314,7 @@
       "de": "In der Küche 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0238-duensten.webp",
      "steps": 3
     },
     {
@@ -1299,6 +1345,7 @@
       "de": "In der Küche 2"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0247-das-muesli.webp",
      "steps": 2
     },
     {
@@ -1329,6 +1376,7 @@
       "de": "Zutaten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1848-die-zutaten-plural.webp",
      "steps": 3
     },
     {
@@ -1349,6 +1397,7 @@
       "de": "Typische Gerichte"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1646-das-schnitzel.webp",
      "steps": 2
     },
     {
@@ -1369,6 +1418,7 @@
       "de": "Obst und Getränke"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1332-die-frucht.webp",
      "steps": 3
     },
     {
@@ -1399,6 +1449,7 @@
       "de": "Zubereiten"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-2147-zubereiten.webp",
      "steps": 2
     },
     {
@@ -1419,6 +1470,7 @@
       "de": "Essen gehen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1340-die-gaststaette.webp",
      "steps": 2
     },
     {
@@ -1459,6 +1511,7 @@
       "de": "Gesund leben 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0191-die-ernaehrung.webp",
      "steps": 3
     },
     {
@@ -1479,6 +1532,7 @@
       "de": "Gesund leben 2"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0198-ausgewogen.webp",
      "steps": 2
     },
     {
@@ -1509,6 +1563,7 @@
       "de": "Der Körper"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1224-die-brust.webp",
      "steps": 2
     },
     {
@@ -1529,6 +1584,7 @@
       "de": "Stress und Ruhe"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-2161-anstrengend.webp",
      "steps": 3
     },
     {
@@ -1549,6 +1605,7 @@
       "de": "Im Körper"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0884-das-immunsystem.webp",
      "steps": 2
     },
     {
@@ -1579,6 +1636,7 @@
       "de": "Sich selbst kennen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0781-die-persoenlichkeit.webp",
      "steps": 2
     },
     {
@@ -1599,6 +1657,7 @@
       "de": "Schlechte Gewohnheiten"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1604-der-raucher.webp",
      "steps": 2
     },
     {
@@ -1639,6 +1698,7 @@
       "de": "Ärzte und Behandlung"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0144-der-kassenarzt.webp",
      "steps": 3
     },
     {
@@ -1669,6 +1729,7 @@
       "de": "Krank sein"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1288-die-erkaeltung.webp",
      "steps": 2
     },
     {
@@ -1699,6 +1760,7 @@
       "de": "Im Notfall"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1557-der-notfall.webp",
      "steps": 2
     },
     {
@@ -1719,6 +1781,7 @@
       "de": "Auf der Station"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1684-die-station.webp",
      "steps": 3
     },
     {
@@ -1749,6 +1812,7 @@
       "de": "Das Gesundheitssystem"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0640-das-gesundheitssystem.webp",
      "steps": 2
     },
     {
@@ -1769,6 +1833,7 @@
       "de": "Wieder gesund"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2016-leiden.webp",
      "steps": 2
     },
     {
@@ -1809,6 +1874,7 @@
       "de": "Sportarten und Wettkämpfe 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0255-der-trainer.webp",
      "steps": 3
     },
     {
@@ -1839,6 +1905,7 @@
       "de": "Sportarten und Wettkämpfe 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0264-der-wintersport.webp",
      "steps": 3
     },
     {
@@ -1869,6 +1936,7 @@
       "de": "Fairplay"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-1117-das-fairplay.webp",
      "steps": 2
     },
     {
@@ -1889,6 +1957,7 @@
       "de": "Gewinnen und verlieren"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1663-der-sieg.webp",
      "steps": 3
     },
     {
@@ -1919,6 +1988,7 @@
       "de": "In Bewegung"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-2006-klettern.webp",
      "steps": 3
     },
     {
@@ -1939,6 +2009,7 @@
       "de": "Leistung"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1483-die-leistung.webp",
      "steps": 2
     },
     {
@@ -1979,6 +2050,7 @@
       "de": "Reisen und Abenteuer"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0529-das-klima.webp",
      "steps": 3
     },
     {
@@ -1999,6 +2071,7 @@
       "de": "Am Flughafen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0301-die-boarding-karte.webp",
      "steps": 3
     },
     {
@@ -2029,6 +2102,7 @@
       "de": "Unterwegs"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1567-der-passagier.webp",
      "steps": 2
     },
     {
@@ -2049,6 +2123,7 @@
       "de": "Übernachten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1748-die-uebernachtung.webp",
      "steps": 3
     },
     {
@@ -2079,6 +2154,7 @@
       "de": "Der Wetterbericht"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1814-der-wetterbericht.webp",
      "steps": 3
     },
     {
@@ -2099,6 +2175,7 @@
       "de": "Hin und zurück"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-2195-dorthin.webp",
      "steps": 2
     },
     {
@@ -2149,6 +2226,7 @@
       "de": "Verkehrsregeln"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0132-die-verkehrsregeln.webp",
      "steps": 3
     },
     {
@@ -2179,6 +2257,7 @@
       "de": "Neue Wege durch die Stadt"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1032-der-carsharing.webp",
      "steps": 2
     },
     {
@@ -2209,6 +2288,7 @@
       "de": "Straßen"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1299-die-fahrbahn.webp",
      "steps": 3
     },
     {
@@ -2229,6 +2309,7 @@
       "de": "Fahrzeuge"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1301-das-fahrzeug.webp",
      "steps": 2
     },
     {
@@ -2259,6 +2340,7 @@
       "de": "Abbiegen, überqueren, überholen"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-2099-ueberholen.webp",
      "steps": 3
     },
     {
@@ -2279,6 +2361,7 @@
       "de": "Transport"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1739-der-transport.webp",
      "steps": 2
     },
     {
@@ -2319,6 +2402,7 @@
       "de": "Berge, Küsten, Regionen 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0892-die-kueste.webp",
      "steps": 3
     },
     {
@@ -2349,6 +2433,7 @@
       "de": "Berge, Küsten, Regionen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0900-der-ballungsraum.webp",
      "steps": 2
     },
     {
@@ -2379,6 +2464,7 @@
       "de": "Wo liegt das?"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0839-sich-befinden-in.webp",
      "steps": 2
     },
     {
@@ -2399,6 +2485,7 @@
       "de": "Draußen"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1710-das-tal.webp",
      "steps": 3
     },
     {
@@ -2419,6 +2506,7 @@
       "de": "Tiere und Pflanzen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1385-das-haustier.webp",
      "steps": 2
     },
     {
@@ -2449,6 +2537,7 @@
       "de": "Wie die Natur funktioniert"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1126-die-verdampfung.webp",
      "steps": 2
     },
     {
@@ -2469,6 +2558,7 @@
       "de": "Die Position"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1997-innen.webp",
      "steps": 2
     },
     {
@@ -2509,6 +2599,7 @@
       "de": "Das Klima und wir 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0072-der-klimawandel.webp",
      "steps": 3
     },
     {
@@ -2539,6 +2630,7 @@
       "de": "Das Klima und wir 2"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0080-das-treibhausgas.webp",
      "steps": 2
     },
     {
@@ -2569,6 +2661,7 @@
       "de": "Klimapolitik"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0538-der-co2-ausstoss.webp",
      "steps": 2
     },
     {
@@ -2589,6 +2682,7 @@
       "de": "Abfall"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1138-der-abfall.webp",
      "steps": 3
     },
     {
@@ -2629,6 +2723,7 @@
       "de": "Etwas tun"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2029-nutzen.webp",
      "steps": 2
     },
     {
@@ -2649,6 +2744,7 @@
       "de": "Wie wichtig?"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2152-absolut.webp",
      "steps": 2
     },
     {
@@ -2689,6 +2785,7 @@
       "de": "Energietechnik"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1042-die-waermepumpe.webp",
      "steps": 3
     },
     {
@@ -2719,6 +2816,7 @@
       "de": "Eine nachhaltige Zukunft"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-1023-die-zukunftsperspektive.webp",
      "steps": 2
     },
     {
@@ -2749,6 +2847,7 @@
       "de": "Industrie"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1403-die-industrie.webp",
      "steps": 2
     },
     {
@@ -2779,6 +2878,7 @@
       "de": "Entstehen und verändern"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1943-entstehen.webp",
      "steps": 2
     },
     {
@@ -2799,6 +2899,7 @@
       "de": "Wie viel?"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1161-die-anzahl.webp",
      "steps": 2
     },
     {
@@ -2839,6 +2940,7 @@
       "de": "Stadtplanung"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0652-die-stadtplanung.webp",
      "steps": 3
     },
     {
@@ -2869,6 +2971,7 @@
       "de": "Wohnraum für alle"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0857-der-soziale-wohnungsbau.webp",
      "steps": 2
     },
     {
@@ -2899,6 +3002,7 @@
       "de": "Sehenswürdigkeiten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1744-der-turm.webp",
      "steps": 3
     },
     {
@@ -2929,6 +3033,7 @@
       "de": "Dienstleistungen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1243-der-dienst.webp",
      "steps": 2
     },
     {
@@ -2949,6 +3054,7 @@
       "de": "Details beschreiben"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1240-das-detail.webp",
      "steps": 2
     },
     {
@@ -2989,6 +3095,7 @@
       "de": "In der Prüfung"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0001-zuordnen.webp",
      "steps": 3
     },
     {
@@ -3009,6 +3116,7 @@
       "de": "Das Bildungssystem"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0617-die-bildungspolitik.webp",
      "steps": 2
     },
     {
@@ -3029,6 +3137,7 @@
       "de": "Im Unterricht"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-2107-unterrichten.webp",
      "steps": 3
     },
     {
@@ -3059,6 +3168,7 @@
       "de": "In der Schule"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1141-das-abitur.webp",
      "steps": 2
     },
     {
@@ -3069,6 +3179,7 @@
       "de": "Ziele und Ergebnisse"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-1144-der-abschluss.webp",
      "steps": 2
     },
     {
@@ -3099,6 +3210,7 @@
       "de": "Wortfamilien 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0308-arbeiten-die-arbeit.webp",
      "steps": 3
     },
     {
@@ -3119,6 +3231,7 @@
       "de": "Wortfamilien 2"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0315-wohnen-die-wohnung.webp",
      "steps": 2
     },
     {
@@ -3139,6 +3252,7 @@
       "de": "Wörter bilden"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0714-un.webp",
      "steps": 2
     },
     {
@@ -3169,6 +3283,7 @@
       "de": "Reden und verstehen 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0088-die-muttersprache.webp",
      "steps": 3
     },
     {
@@ -3189,6 +3304,7 @@
       "de": "Reden und verstehen 2"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0096-zustimmen.webp",
      "steps": 2
     },
     {
@@ -3219,6 +3335,7 @@
       "de": "Weiterbildung"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0167-die-weiterbildung.webp",
      "steps": 2
     },
     {
@@ -3239,6 +3356,7 @@
       "de": "Wörter für die Grammatik"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0469-der-hauptsatz.webp",
      "steps": 3
     },
     {
@@ -3259,6 +3377,7 @@
       "de": "Sprechen und Aussprache"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1179-die-aussprache.webp",
      "steps": 2
     },
     {
@@ -3289,6 +3408,7 @@
       "de": "Studentenleben"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1658-das-semester.webp",
      "steps": 2
     },
     {
@@ -3309,6 +3429,7 @@
       "de": "Richtig und falsch"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2294-korrekt.webp",
      "steps": 2
     },
     {
@@ -3349,6 +3470,7 @@
       "de": "Die Arbeitswelt 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0055-die-wirtschaft.webp",
      "steps": 3
     },
     {
@@ -3379,6 +3501,7 @@
       "de": "Die Arbeitswelt 2"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0063-die-konkurrenz.webp",
      "steps": 2
     },
     {
@@ -3409,6 +3532,7 @@
       "de": "Arbeit suchen"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1165-die-arbeitsstelle.webp",
      "steps": 3
     },
     {
@@ -3429,6 +3553,7 @@
       "de": "Bedingungen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1193-die-bedingung.webp",
      "steps": 2
     },
     {
@@ -3449,6 +3574,7 @@
       "de": "Berufe"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1163-der-arbeiter.webp",
      "steps": 3
     },
     {
@@ -3479,6 +3605,7 @@
       "de": "Was ich kann"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-2240-geeignet.webp",
      "steps": 2
     },
     {
@@ -3499,6 +3626,7 @@
       "de": "Würde, könnte, sollte"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0351-wuerde.webp",
      "steps": 2
     },
     {
@@ -3539,6 +3667,7 @@
       "de": "E-Mails schreiben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1071-betreff.webp",
      "steps": 3
     },
     {
@@ -3559,6 +3688,7 @@
       "de": "Rechte am Arbeitsplatz"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0830-der-arbeitsschutz.webp",
      "steps": 2
     },
     {
@@ -3589,6 +3719,7 @@
       "de": "Im Büro"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1145-die-abteilung.webp",
      "steps": 2
     },
     {
@@ -3609,6 +3740,7 @@
       "de": "Zusammenarbeiten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1843-die-zusammenarbeit.webp",
      "steps": 3
     },
     {
@@ -3629,6 +3761,7 @@
       "de": "Aufgaben erledigen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1954-erstellen.webp",
      "steps": 2
     },
     {
@@ -3659,6 +3792,7 @@
       "de": "Mehr trennbare Verben 1"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0792-auffordern.webp",
      "steps": 2
     },
     {
@@ -3679,6 +3813,7 @@
       "de": "Mehr trennbare Verben 2"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0800-uebernehmen.webp",
      "steps": 2
     },
     {
@@ -3719,6 +3854,7 @@
       "de": "Auf der Bank"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0114-der-zinssatz.webp",
      "steps": 3
     },
     {
@@ -3749,6 +3885,7 @@
       "de": "Post und Anmeldung"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0124-das-paket-aufgeben.webp",
      "steps": 2
     },
     {
@@ -3779,6 +3916,7 @@
       "de": "Formelle Briefe"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0773-die-beschwerde.webp",
      "steps": 2
     },
     {
@@ -3799,6 +3937,7 @@
       "de": "Konto und Überweisung"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1367-das-girokonto.webp",
      "steps": 2
     },
     {
@@ -3839,6 +3978,7 @@
       "de": "Beim Amt"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1152-das-amt.webp",
      "steps": 2
     },
     {
@@ -3859,6 +3999,7 @@
       "de": "Ausfüllen und abgeben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1170-die-aufnahme.webp",
      "steps": 2
     },
     {
@@ -3899,6 +4040,7 @@
       "de": "Handel und Wirtschaft"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0580-der-handel.webp",
      "steps": 3
     },
     {
@@ -3919,6 +4061,7 @@
       "de": "Gewinner und Verlierer"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-1052-der-freihandel.webp",
      "steps": 2
     },
     {
@@ -3949,6 +4092,7 @@
       "de": "Vom Bauernhof in den Laden 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0908-die-landwirtschaft.webp",
      "steps": 2
     },
     {
@@ -3969,6 +4113,7 @@
       "de": "Vom Bauernhof in den Laden 2"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0919-graben.webp",
      "steps": 3
     },
     {
@@ -3989,6 +4134,7 @@
       "de": "Firmen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1986-gruenden.webp",
      "steps": 2
     },
     {
@@ -4019,6 +4165,7 @@
       "de": "Mehr und weniger"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-2245-gering.webp",
      "steps": 2
     },
     {
@@ -4039,6 +4186,7 @@
       "de": "Haben und geben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1910-bieten.webp",
      "steps": 2
     },
     {
@@ -4079,6 +4227,7 @@
       "de": "Journalismus"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0452-der-beitrag.webp",
      "steps": 3
     },
     {
@@ -4099,6 +4248,7 @@
       "de": "Leben im Netz"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0754-das-profil.webp",
      "steps": 3
     },
     {
@@ -4129,6 +4279,7 @@
       "de": "Englische Wörter und Abkürzungen"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0010-bloggen.webp",
      "steps": 2
     },
     {
@@ -4149,6 +4300,7 @@
       "de": "Fernsehen und Radio"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1659-der-sender.webp",
      "steps": 3
     },
     {
@@ -4179,6 +4331,7 @@
       "de": "In der Presse"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1589-die-presse.webp",
      "steps": 3
     },
     {
@@ -4199,6 +4352,7 @@
       "de": "Wahr oder nicht?"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1721-die-tatsache.webp",
      "steps": 2
     },
     {
@@ -4239,6 +4393,7 @@
       "de": "Digitales Leben 1"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0205-die-technologie.webp",
      "steps": 3
     },
     {
@@ -4259,6 +4414,7 @@
       "de": "Digitales Leben 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0214-die-app.webp",
      "steps": 3
     },
     {
@@ -4289,6 +4445,7 @@
       "de": "Die digitale Zukunft"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0627-die-robotik.webp",
      "steps": 2
     },
     {
@@ -4309,6 +4466,7 @@
       "de": "Am Computer"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1608-der-rechner.webp",
      "steps": 3
     },
     {
@@ -4339,6 +4497,7 @@
       "de": "Daten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1236-die-daten-plural.webp",
      "steps": 3
     },
     {
@@ -4359,6 +4518,7 @@
       "de": "So funktioniert es"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-2131-verwenden.webp",
      "steps": 2
     },
     {
@@ -4399,6 +4559,7 @@
       "de": "Forschung 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0222-die-wissenschaft.webp",
      "steps": 3
     },
     {
@@ -4419,6 +4580,7 @@
       "de": "Forschung 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0230-die-chemie.webp",
      "steps": 3
     },
     {
@@ -4449,6 +4611,7 @@
       "de": "Eine Arbeit schreiben"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1099-die-forschungsfrage.webp",
      "steps": 2
     },
     {
@@ -4469,6 +4632,7 @@
       "de": "Ursache und Wirkung"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0411-die-bedeutung.webp",
      "steps": 3
     },
     {
@@ -4489,6 +4653,7 @@
       "de": "Zahlen und Brüche"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0735-addieren.webp",
      "steps": 2
     },
     {
@@ -4519,6 +4684,7 @@
       "de": "Herausfinden"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1820-der-wissenschaftler.webp",
      "steps": 3
     },
     {
@@ -4539,6 +4705,7 @@
       "de": "Prozesse"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1594-der-prozess.webp",
      "steps": 2
     },
     {
@@ -4579,6 +4746,7 @@
       "de": "Kultur"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0041-die-skulptur.webp",
      "steps": 3
     },
     {
@@ -4609,6 +4777,7 @@
       "de": "Design und Kunst"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1110-das-design.webp",
      "steps": 3
     },
     {
@@ -4639,6 +4808,7 @@
       "de": "Auf der Bühne"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1228-die-buehne.webp",
      "steps": 3
     },
     {
@@ -4669,6 +4839,7 @@
       "de": "Bücher"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1496-die-literatur.webp",
      "steps": 3
     },
     {
@@ -4689,6 +4860,7 @@
       "de": "Ein Abend in der Stadt"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1840-der-zuhoerer.webp",
      "steps": 3
     },
     {
@@ -4729,6 +4901,7 @@
       "de": "Feste 1"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0698-der-karneval.webp",
      "steps": 3
     },
     {
@@ -4759,6 +4932,7 @@
       "de": "Feste 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0706-unesco.webp",
      "steps": 3
     },
     {
@@ -4789,6 +4963,7 @@
       "de": "Die deutschsprachige Welt"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0765-das-deutschsprachige-land.webp",
      "steps": 2
     },
     {
@@ -4809,6 +4984,7 @@
       "de": "Feiern"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1736-die-tradition.webp",
      "steps": 3
     },
     {
@@ -4839,6 +5015,7 @@
       "de": "Wann genau?"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1194-der-beginn.webp",
      "steps": 3
     },
     {
@@ -4859,6 +5036,7 @@
       "de": "Das Fest planen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1962-festlegen.webp",
      "steps": 2
     },
     {
@@ -4899,6 +5077,7 @@
       "de": "Anderen helfen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0432-das-ehrenamt.webp",
      "steps": 3
     },
     {
@@ -4919,6 +5098,7 @@
       "de": "Vereine"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-1093-der-vorstand.webp",
      "steps": 3
     },
     {
@@ -4949,6 +5129,7 @@
       "de": "Bürger"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0745-das-gemeinwohl.webp",
      "steps": 2
     },
     {
@@ -4959,6 +5140,7 @@
       "de": "Seinen Teil beitragen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1523-das-mitglied.webp",
      "steps": 3
     },
     {
@@ -4989,6 +5171,7 @@
       "de": "Wort halten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-2125-versprechen.webp",
      "steps": 3
     },
     {
@@ -5009,6 +5192,7 @@
       "de": "Gleich und solche"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2383-solche-solcher-oder-solches.webp",
      "steps": 2
     },
     {
@@ -5039,6 +5223,7 @@
       "de": "Gesellschaft 1"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0018-die-gesellschaft.webp",
      "steps": 3
     },
     {
@@ -5059,6 +5244,7 @@
       "de": "Gesellschaft 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0030-die-integration.webp",
      "steps": 2
     },
     {
@@ -5089,6 +5275,7 @@
       "de": "Regierung 1"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0591-die-verfassung.webp",
      "steps": 2
     },
     {
@@ -5109,6 +5296,7 @@
       "de": "Regierung 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0598-die-steuerpolitik.webp",
      "steps": 3
     },
     {
@@ -5119,6 +5307,7 @@
       "de": "Mitreden"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1247-die-diskussion.webp",
      "steps": 2
     },
     {
@@ -5149,6 +5338,7 @@
       "de": "Auf welche Weise?"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-2287-jedoch.webp",
      "steps": 2
     },
     {
@@ -5169,6 +5359,7 @@
       "de": "Wörter, die verbinden"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-2456-weshalb.webp",
      "steps": 2
     },
     {
@@ -5199,6 +5390,7 @@
       "de": "Vor Gericht"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0439-das-recht.webp",
      "steps": 3
     },
     {
@@ -5229,6 +5421,7 @@
       "de": "Hilfe im Notfall"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1081-der-notruf.webp",
      "steps": 2
     },
     {
@@ -5259,6 +5452,7 @@
       "de": "Straftaten"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1242-der-dieb.webp",
      "steps": 3
     },
     {
@@ -5279,6 +5473,7 @@
       "de": "Erlaubt oder verboten?"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1801-die-vorschrift.webp",
      "steps": 2
     },
     {
@@ -5299,6 +5494,7 @@
       "de": "Vorsicht"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0965-die-sicherheit.webp",
      "steps": 2
     },
     {
@@ -5339,6 +5535,7 @@
       "de": "Migration"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0605-einwandern.webp",
      "steps": 3
     },
     {
@@ -5369,6 +5566,7 @@
       "de": "Im Ausland leben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1061-das-expatriate.webp",
      "steps": 3
     },
     {
@@ -5399,6 +5597,7 @@
       "de": "Heimat und Fremde"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1387-das-heimweh.webp",
      "steps": 3
     },
     {
@@ -5429,6 +5628,7 @@
       "de": "Miteinander auskommen"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1217-die-botschaft.webp",
      "steps": 3
     },
     {
@@ -5449,6 +5649,7 @@
       "de": "Es kommt darauf an"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0956-abhaengig.webp",
      "steps": 3
     },
     {
@@ -5489,6 +5690,7 @@
       "de": "Globale Probleme"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-0177-die-globalisierung.webp",
      "steps": 3
     },
     {
@@ -5509,6 +5711,7 @@
       "de": "Geschichte"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1015-das-jahrhundert.webp",
      "steps": 3
     },
     {
@@ -5539,6 +5742,7 @@
       "de": "Krieg und Frieden"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-1328-der-friede-oder-der-frieden.webp",
      "steps": 2
     },
     {
@@ -5559,6 +5763,7 @@
       "de": "Gedanken"
      },
      "min": 7,
+     "img": "/img/vocab/b1/b1-1346-der-gedanke.webp",
      "steps": 3
     },
     {
@@ -5579,6 +5784,7 @@
       "de": "Wie war es?"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0941-allgemein.webp",
      "steps": 2
     },
     {
@@ -5609,6 +5815,7 @@
       "de": "Veränderungen beschreiben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0559-sich-veraendern.webp",
      "steps": 3
     },
     {
@@ -5629,6 +5836,7 @@
       "de": "Trends"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0674-der-trend.webp",
      "steps": 2
     },
     {
@@ -5659,6 +5867,7 @@
       "de": "Daten"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0512-der-anteil.webp",
      "steps": 3
     },
     {
@@ -5679,6 +5888,7 @@
       "de": "Abläufe 1"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0496-der-ablauf.webp",
      "steps": 2
     },
     {
@@ -5699,6 +5909,7 @@
       "de": "Abläufe 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0504-einreichen.webp",
      "steps": 3
     },
     {
@@ -5729,6 +5940,7 @@
       "de": "Entscheidungen und Gründe"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-1279-die-entscheidung.webp",
      "steps": 2
     },
     {
@@ -5749,6 +5961,7 @@
       "de": "Was kommt?"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-2277-intensiv.webp",
      "steps": 2
     },
     {
@@ -5779,6 +5992,7 @@
       "de": "Die Meinung sagen"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0421-meiner-meinung-nach.webp",
      "steps": 3
     },
     {
@@ -5799,6 +6013,7 @@
       "de": "Schwierige Themen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0686-es-steht-ausser-frage-dass.webp",
      "steps": 2
     },
     {
@@ -5829,6 +6044,7 @@
       "de": "Lob und Kritik"
      },
      "min": 3,
+     "img": "/img/vocab/b1/b1-0850-beurteilen.webp",
      "steps": 2
     },
     {
@@ -5849,6 +6065,7 @@
       "de": "Probleme lösen"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0403-ueberpruefen.webp",
      "steps": 3
     },
     {
@@ -5869,6 +6086,7 @@
       "de": "Andererseits"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0808-zwar-aber.webp",
      "steps": 2
     },
     {
@@ -5899,6 +6117,7 @@
       "de": "Texte schreiben"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0664-der-aufsatz.webp",
      "steps": 2
     },
     {
@@ -5919,6 +6138,7 @@
       "de": "Trotz, während, mithilfe"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0363-trotz.webp",
      "steps": 2
     },
     {
@@ -5959,6 +6179,7 @@
       "de": "Pläne"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0820-vorhaben.webp",
      "steps": 3
     },
     {
@@ -5979,6 +6200,7 @@
       "de": "Vielleicht, wahrscheinlich"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0520-moeglicherweise.webp",
      "steps": 2
     },
     {
@@ -5999,6 +6221,7 @@
       "de": "Werte"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0459-die-ethik.webp",
      "steps": 2
     },
     {
@@ -6029,6 +6252,7 @@
       "de": "Feste Ausdrücke 1"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0372-eine-rolle-spielen.webp",
      "steps": 2
     },
     {
@@ -6039,6 +6263,7 @@
       "de": "Feste Ausdrücke 2"
      },
      "min": 5,
+     "img": "/img/vocab/b1/b1-0380-unter-anderem.webp",
      "steps": 3
     },
     {
@@ -6069,6 +6294,7 @@
       "de": "Redewendungen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0480-unter-die-arme-greifen.webp",
      "steps": 2
     },
     {
@@ -6089,6 +6315,7 @@
       "de": "Redewendungen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b1/b1-0488-die-ruhe-bewahren.webp",
      "steps": 2
     },
     {
@@ -6109,6 +6336,7 @@
       "de": "Reflexive Verben"
      },
      "min": 6,
+     "img": "/img/vocab/b1/b1-0721-sich-auskennen-in.webp",
      "steps": 2
     },
     {

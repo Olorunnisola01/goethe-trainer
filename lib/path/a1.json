@@ -4,7 +4,7 @@
   "en": "Beginner A1",
   "de": "Anfänger A1"
  },
- "v": "010535b83b",
+ "v": "eb352e4451",
  "counts": {
   "words": 888,
   "grammar": 54,
@@ -538,7 +538,7 @@
       "de": "Dieser, andere, alle"
      },
      "min": 6,
-     "img": "/img/vocab/a1/a1-0801-andere-anderer-oder-anderes.webp",
+     "img": "/img/vocab/a1/a1-0821-dieser-diese-oder-dieses.webp",
      "steps": 3
     },
     {
@@ -1005,7 +1005,7 @@
       "de": "Mein, dein, unser"
      },
      "min": 6,
-     "img": "/img/vocab/a1/a1-0748-gehoeren.webp",
+     "img": "/img/vocab/a1/a1-0856-mein-oder-meine.webp",
      "steps": 3
     },
     {

@@ -11,6 +11,15 @@
  },
  "skip": [],
  "pick": [
+  ["^(Welcher Satz ist korrekt\\? \\| Der Lehrer, den ich mag, erklärt gut\\. \\|)", "1.1"],
+  ["^(Welcher Satz ist korrekt\\? \\| Die Frau, der ich geholfen habe, ist meine Lehrerin\\. \\||Welcher Satz ist richtig\\? \\| Das ist die Frau, der ich geholfen habe\\. \\|)", "3.1"],
+  ["^(Welcher Satz ist richtig\\? \\| Das ist das Thema, über das wir gesprochen haben\\. \\|)", "5.2"],
+  ["^(Welcher Satz ist korrekt\\? \\| Das Buch wird von dem Lehrer erklärt\\. \\||Welcher Satz ist korrekt\\? \\| Er sagt, dass das Haus gebaut wird\\. \\|)", "6.1"],
+  ["^(Welcher Satz ist korrekt\\? \\| Entweder kommst du mit, oder du bleibst zu Hause\\. \\|)", "9.1"],
+  ["^(Welcher Satz ist korrekt\\? \\| Die Aufgabe musste gelöst werden\\. \\|)", "10.1"],
+  ["^(Welcher Satz ist korrekt\\? \\| Als sie ankam, hatte er schon gegessen\\. \\||Welcher Satz ist korrekt\\? \\| Als er ankam, hatte die Party schon begonnen\\. \\||Welcher Satz ist korrekt\\? \\| Nachdem er das Buch gelesen hatte, gab er es zurück\\. \\|)", "11.1"],
+  ["^(Welcher Satz ist korrekt\\? \\| Die Kinder, deren Eltern arbeiten, gehen in den Hort\\. \\||Welcher Satz zeigt korrekte Wortstellung\\? \\| Die Frau, deren Mann Arzt ist, wohnt nebenan\\. \\|)", "27.2"],
+  ["^(Welcher Satz ist korrekt\\? \\| Wenn ich Zeit hätte, würde ich kommen\\. \\||Welcher Satz ist korrekt\\? \\| Wenn sie reicher wäre, würde sie reisen\\. \\||Welcher Satz ist korrekt\\? \\| Wenn ich du wäre, würde ich das nicht machen\\. \\||Welcher Satz ist korrekt\\? \\| Ich würde gerne kommen, wenn ich Zeit hätte\\. \\||Welcher Satz zeigt korrekte Wortstellung\\? \\| Ich wünschte, dass er öfter anrufen würde\\. \\|)", "32.1"],
   ["\\| Interjections$","28.1"],
   ["(Während|statt|innerhalb|außerhalb).*\\| Prep","17.1"],
   ["Nachdem [^|]*___ hatte","11.1"],
@@ -35,7 +44,7 @@
   ["\\| (der Beste|die Schönste|Deutsche[rn]?) \\||\\| (Schwachen|Jugendlichen|Einzelnen|Betroffenen|Überlebenden|Bedürftigen|Neuen|anderen|Verwundeten) \\| Nouns","23.1"],
   ["\\| (Angeklagten|Verdächtigen|Regierenden|Vermissten|Unterdrückten|Benachteiligten|Verantwortlichen|Beschäftigten) \\| Nouns",["31.1","23.1"]],
   ["\\| (Präsidenten|Helden|Kandidaten|Glaubens|Buchstabens) \\| Nouns","14.2"],
-  ["(Welchen Artikel hat|Was ist der Plural|Setz den Plural).*\\| Nouns","3.2"],
+  ["(Welchen Artikel hat|Was ist der Plural|\\| (Hypothesen|Erlebnisse)).*\\| Nouns","3.2"],
   ["\\| (Sportlers|des Volkes|Gesetzes|Zeitalters|Forschers|Gebäudes|Unternehmens|Scheiterns|Rätsels|des|Individuums|Ministeriums|Untersuchungen|Kinder|Die Logik) \\| Nouns","22.1"],
   ["\\| Wo\\p{L}+ \\| (Adverbs|Question)","4.2"],
   ["\\| da(r|mit|v)\\p{L}* \\| Adverbs","29.1"],
@@ -145,7 +154,7 @@
   "9.2#2": [
    ["Der Urlaub beginnt am Freitag. Ich freue mich schon ___!",["darauf","darüber","dafür","daran"],"sich freuen auf something to come: darauf."],
    ["Hast du den Schlüssel? – Nein, ich habe nicht ___ gedacht.",["daran","darauf","damit","davon"],"denken an: daran."],
-   ["Womit ersetzt man eine Person? 'Ich warte auf Anna.'",["Ich warte auf sie.","Ich warte darauf.","Ich warte worauf.","Ich warte dafür."],"da-words are only for things. For people use preposition + pronoun."]
+   ["Ich warte auf Anna.",["Ich warte auf sie.","Ich warte darauf.","Ich warte worauf.","Ich warte dafür."],"da-words are only for things. For people use preposition + pronoun.","Womit ersetzt man eine Person?"]
   ],
   "17:1": [
    ["Ich spreche leise, ___ das Baby nicht aufwacht.",["damit","um","dass","weil"],"Two different subjects (ich, das Baby): damit."],
@@ -158,7 +167,7 @@
    ["Das Rad ___ bis Freitag repariert werden. Ich brauche es am Samstag!",["muss","ist","wird","hat"],"Modal verb + participle + werden."],
    ["Hier darf nicht geraucht ___.",["werden","worden","wird","sein"],"Passive with a modal verb: participle + werden at the end."],
    ["Was bedeutet 'Die Suppe kann warm oder kalt gegessen werden'?",["You can eat the soup warm or cold.","The soup is eating.","The soup was eaten.","You must eat the soup."],"kann gegessen werden = can be eaten."],
-   ["Bilde das Passiv: 'Man muss die Fenster putzen.'",["Die Fenster müssen geputzt werden.","Die Fenster müssen putzen werden.","Die Fenster werden geputzt müssen.","Die Fenster müssen geputzt worden."],"müssen + geputzt + werden."],
+   ["Man muss die Fenster putzen.",["Die Fenster müssen geputzt werden.","Die Fenster müssen putzen werden.","Die Fenster werden geputzt müssen.","Die Fenster müssen geputzt worden."],"müssen + geputzt + werden.","Bilde das Passiv"],
    ["Früher ___ hier viele Häuser gebaut werden.",["mussten","müssten","gemusst","wurden"],"Past: mussten + gebaut + werden."],
    ["Das Paket kann bei der Post ___ werden.",["abgeholt","abholen","abzuholen","holen ab"],"The participle: ab-ge-holt."]
   ],

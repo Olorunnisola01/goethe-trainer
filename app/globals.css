@@ -1329,6 +1329,11 @@ body:has(.lp-player) .toast-host { display: none; }   /* pop-ups would cover the
 .lp-fb.ok b { color: var(--green); font-size: 16px; }
 .lp-fb.no b { color: var(--red); font-size: 16px; }
 .lp-fb-note { color: var(--ink2); font-size: 13.5px; }
+/* Grammar quiz: what to do, above the question */
+.gq-task { font-size: 14px; font-weight: 700; line-height: 1.45; color: var(--ink2); margin: 0 0 10px; }
+.gq-task.small { font-size: 11.5px; color: var(--muted); margin-bottom: 2px; }
+/* The German example below an explanation */
+.gq-ex { display: block; margin-top: 7px; padding: 6px 10px; border-left: 3px solid var(--blue); border-radius: 0 6px 6px 0; background: var(--bg); color: var(--ink); }
 
 /* Listening, dialogue, story */
 .lp-tools { display: flex; flex-wrap: wrap; gap: 9px; margin: 8px 0 16px; }

@@ -4,7 +4,7 @@
   "en": "Elementary A2",
   "de": "Grundlagen A2"
  },
- "v": "fbfd97a9bc",
+ "v": "7a52be0e63",
  "counts": {
   "words": 819,
   "grammar": 43,
@@ -29,6 +29,7 @@
       "de": "Charakter"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0152-freundlich.webp",
      "steps": 3
     },
     {
@@ -59,6 +60,7 @@
       "de": "Aussehen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0159-blond.webp",
      "steps": 3
     },
     {
@@ -99,6 +101,7 @@
       "de": "Nachbarn und Freunde"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0467-der-nachbar.webp",
      "steps": 3
     },
     {
@@ -129,6 +132,7 @@
       "de": "Reden und sich verlieben"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0646-sich-verlieben.webp",
      "steps": 3
     },
     {
@@ -169,6 +173,7 @@
       "de": "Der Morgen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0673-wecken.webp",
      "steps": 3
     },
     {
@@ -209,6 +214,7 @@
       "de": "Der Haushalt"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0020-der-haushalt.webp",
      "steps": 3
     },
     {
@@ -249,6 +255,7 @@
       "de": "Wie oft und wann?"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0748-manchmal.webp",
      "steps": 3
     },
     {
@@ -289,6 +296,7 @@
       "de": "Was man jeden Tag macht"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0575-aufmachen.webp",
      "steps": 3
     },
     {
@@ -339,6 +347,7 @@
       "de": "Wohnungsanzeigen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0341-die-quadratmeter.webp",
      "steps": 3
     },
     {
@@ -379,6 +388,7 @@
       "de": "Der Umzug"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0546-der-umzug.webp",
      "steps": 3
     },
     {
@@ -419,6 +429,7 @@
       "de": "Zimmer und Möbel"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0559-das-wohnzimmer.webp",
      "steps": 3
     },
     {
@@ -449,6 +460,7 @@
       "de": "Geräte im Haus"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0414-das-geraet.webp",
      "steps": 3
     },
     {
@@ -499,6 +511,7 @@
       "de": "Kleidung"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0420-das-hemd.webp",
      "steps": 3
     },
     {
@@ -539,6 +552,7 @@
       "de": "Mäntel, Stiefel und Schmuck"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0450-der-mantel.webp",
      "steps": 3
     },
     {
@@ -579,6 +593,7 @@
       "de": "In den Geschäften"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0014-einkaufen-gehen.webp",
      "steps": 3
     },
     {
@@ -609,6 +624,7 @@
       "de": "Bestellen und reklamieren"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0483-das-produkt.webp",
      "steps": 3
     },
     {
@@ -659,6 +675,7 @@
       "de": "Im Restaurant"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0054-die-vorspeise.webp",
      "steps": 3
     },
     {
@@ -689,6 +706,7 @@
       "de": "Lebensmittel"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0431-der-kaese.webp",
      "steps": 3
     },
     {
@@ -729,6 +747,7 @@
       "de": "Süß, sauer, scharf"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0398-das-eis.webp",
      "steps": 3
     },
     {
@@ -759,6 +778,7 @@
       "de": "Messer, Gabel, Löffel"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0410-die-gabel.webp",
      "steps": 3
     },
     {
@@ -789,6 +809,7 @@
       "de": "Was steht auf der Packung?"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0357-glutenfrei.webp",
      "steps": 3
     },
     {
@@ -839,6 +860,7 @@
       "de": "Hobbys"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0027-singen.webp",
      "steps": 3
     },
     {
@@ -869,6 +891,7 @@
       "de": "Ausgehen"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0578-ausgehen.webp",
      "steps": 3
     },
     {
@@ -909,6 +932,7 @@
       "de": "Musik"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0037-die-musik.webp",
      "steps": 3
     },
     {
@@ -939,6 +963,7 @@
       "de": "Spiel und Spaß"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0041-das-spiel.webp",
      "steps": 3
     },
     {
@@ -989,6 +1014,7 @@
       "de": "Sportarten"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0024-sport-treiben.webp",
      "steps": 3
     },
     {
@@ -1029,6 +1055,7 @@
       "de": "Fit bleiben"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0332-trainieren.webp",
      "steps": 3
     },
     {
@@ -1069,6 +1096,7 @@
       "de": "Körperpflege"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0291-die-zahnpasta.webp",
      "steps": 3
     },
     {
@@ -1109,6 +1137,7 @@
       "de": "Körper und Schmerzen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0418-der-hals.webp",
      "steps": 3
     },
     {
@@ -1159,6 +1188,7 @@
       "de": "Krank sein"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0102-die-gesundheit.webp",
      "steps": 3
     },
     {
@@ -1199,6 +1229,7 @@
       "de": "In der Arztpraxis"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0299-der-hausarzt.webp",
      "steps": 3
     },
     {
@@ -1239,6 +1270,7 @@
       "de": "In der Apotheke"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0303-die-apotheke.webp",
      "steps": 3
     },
     {
@@ -1279,6 +1311,7 @@
       "de": "Im Krankenhaus"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0206-das-krankenhaus.webp",
      "steps": 3
     },
     {
@@ -1329,6 +1362,7 @@
       "de": "Gute Gefühle"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0127-froh.webp",
      "steps": 3
     },
     {
@@ -1369,6 +1403,7 @@
       "de": "Traurig, nervös, ängstlich"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0115-traurig.webp",
      "steps": 3
     },
     {
@@ -1419,6 +1454,7 @@
       "de": "Ärger und Streit"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0119-sich-aergern-ueber.webp",
      "steps": 3
     },
     {
@@ -1469,6 +1505,7 @@
       "de": "Feste"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0140-weihnachten.webp",
      "steps": 3
     },
     {
@@ -1509,6 +1546,7 @@
       "de": "Termine"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0007-der-kalender.webp",
      "steps": 3
     },
     {
@@ -1549,6 +1587,7 @@
       "de": "Passt es dir?"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0335-wann-passt-es-dir.webp",
      "steps": 3
     },
     {
@@ -1589,6 +1628,7 @@
       "de": "Rat und höfliche Bitten"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0252-du-solltest.webp",
      "steps": 3
     },
     {
@@ -1639,6 +1679,7 @@
       "de": "Orte in der Stadt"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0567-das-zentrum.webp",
      "steps": 3
     },
     {
@@ -1679,6 +1720,7 @@
       "de": "Den Weg finden"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0556-der-weg.webp",
      "steps": 3
     },
     {
@@ -1719,6 +1761,7 @@
       "de": "Drinnen und draußen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0753-neben.webp",
      "steps": 3
     },
     {
@@ -1749,6 +1792,7 @@
       "de": "Im Verkehr"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0550-der-verkehr.webp",
      "steps": 3
     },
     {
@@ -1799,6 +1843,7 @@
       "de": "Mit dem Zug"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0186-der-fahrschein.webp",
      "steps": 3
     },
     {
@@ -1839,6 +1884,7 @@
       "de": "Die Unterkunft"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0045-die-unterkunft.webp",
      "steps": 3
     },
     {
@@ -1879,7 +1925,7 @@
       "de": "Im Urlaub"
      },
      "min": 6,
-     "img": "/img/vocab/rucksack.webp",
+     "img": "/img/vocab/a2/a2-0404-die-ferien-plural.webp",
      "steps": 3
     },
     {
@@ -1920,6 +1966,7 @@
       "de": "Länder und Sprachen"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0279-deutschland.webp",
      "steps": 3
     },
     {
@@ -1970,6 +2017,7 @@
       "de": "Das Wetter"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0092-sonnig.webp",
      "steps": 3
     },
     {
@@ -2010,6 +2058,7 @@
       "de": "Heiß und kalt"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0731-heiss.webp",
      "steps": 3
     },
     {
@@ -2050,6 +2099,7 @@
       "de": "In der Natur"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0098-die-natur.webp",
      "steps": 3
     },
     {
@@ -2080,6 +2130,7 @@
       "de": "Tiere"
      },
      "min": 5,
+     "img": "/img/vocab/a2/a2-0101-das-tier.webp",
      "steps": 3
     },
     {
@@ -2130,6 +2181,7 @@
       "de": "Schulen und Fächer"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0061-die-grundschule.webp",
      "steps": 3
     },
     {
@@ -2170,6 +2222,7 @@
       "de": "Prüfungen und Noten"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0065-bestehen.webp",
      "steps": 3
     },
     {
@@ -2210,6 +2263,7 @@
       "de": "Auf dem Schreibtisch"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0001-das-heft.webp",
      "steps": 3
     },
     {
@@ -2250,6 +2304,7 @@
       "de": "Mit Sprache arbeiten"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0580-aussprechen.webp",
      "steps": 3
     },
     {
@@ -2300,6 +2355,7 @@
       "de": "An der Universität"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0209-die-vorlesung.webp",
      "steps": 3
     },
     {
@@ -2330,6 +2386,7 @@
       "de": "Papiere an der Uni"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0370-die-pruefungsanmeldung.webp",
      "steps": 3
     },
     {
@@ -2370,6 +2427,7 @@
       "de": "Die Meinung sagen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0310-ich-finde-dass.webp",
      "steps": 3
     },
     {
@@ -2400,6 +2458,7 @@
       "de": "Dafür, dagegen und warum"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0453-die-meinung.webp",
      "steps": 3
     },
     {
@@ -2450,6 +2509,7 @@
       "de": "Berufe"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0271-der-elektriker.webp",
      "steps": 3
     },
     {
@@ -2490,6 +2550,7 @@
       "de": "Im Büro"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0077-das-buero.webp",
      "steps": 3
     },
     {
@@ -2530,6 +2591,7 @@
       "de": "Die Bewerbung"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0349-die-stellenausschreibung.webp",
      "steps": 3
     },
     {
@@ -2560,6 +2622,7 @@
       "de": "Aufgaben erledigen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0573-aendern.webp",
      "steps": 3
     },
     {
@@ -2610,6 +2673,7 @@
       "de": "Telefon und Briefe"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0461-das-mobiltelefon.webp",
      "steps": 3
     },
     {
@@ -2640,6 +2704,7 @@
       "de": "Chatten"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0592-chatten.webp",
      "steps": 3
     },
     {
@@ -2680,6 +2745,7 @@
       "de": "Im Internet"
      },
      "min": 7,
+     "img": "/img/vocab/a2/a2-0761-online.webp",
      "steps": 3
     },
     {
@@ -2710,6 +2776,7 @@
       "de": "Nachrichten und Unterhaltung"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0082-die-nachricht.webp",
      "steps": 3
     },
     {
@@ -2770,6 +2837,7 @@
       "de": "Auf der Bank"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0133-der-kontostand.webp",
      "steps": 3
     },
     {
@@ -2810,6 +2878,7 @@
       "de": "Das Fundbüro"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0409-die-fundsachen-plural.webp",
      "steps": 3
     },
     {
@@ -2860,6 +2929,7 @@
       "de": "Wie sieht es aus?"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0236-rund.webp",
      "steps": 3
     },
     {
@@ -2920,6 +2990,7 @@
       "de": "Was ist passiert?"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0262-passieren.webp",
      "steps": 3
     },
     {
@@ -2960,6 +3031,7 @@
       "de": "Was für ein Tag!"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0161-schlimm.webp",
      "steps": 3
     },
     {
@@ -3010,6 +3082,7 @@
       "de": "Kleine Wörter 1"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0714-etwas.webp",
      "steps": 3
     },
     {
@@ -3070,6 +3143,7 @@
       "de": "Sicher oder nicht?"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0783-sicher.webp",
      "steps": 3
     },
     {
@@ -3110,6 +3184,7 @@
       "de": "Vergleichen"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0244-groesser-als.webp",
      "steps": 3
     },
     {
@@ -3150,6 +3225,7 @@
       "de": "Kleine Wörter 2"
      },
      "min": 6,
+     "img": "/img/vocab/a2/a2-0782-selbst.webp",
      "steps": 3
     },
     {

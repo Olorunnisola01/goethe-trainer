@@ -11,6 +11,7 @@ type LevelFilter = 'ALL' | Level;
 
 interface GramQuizItem {
   q: string;
+  task?: string;   // what to do, shown as a header above the question
   opts: string[];
   ans: number;
   ch: string;
@@ -46,12 +47,18 @@ function shuffle<T>(arr: T[]): T[] {
   return a;
 }
 
-function renderTip(tip: string) {
-  return tip.split(/\*\*(.*?)\*\*/g).map((part, i) =>
+function bold(text: string) {
+  return text.split(/\*\*(.*?)\*\*/g).map((part, i) =>
     i % 2 === 1
       ? <strong key={i} style={{ fontWeight: 600, color: 'var(--blue)' }}>{part}</strong>
       : <span key={i}>{part}</span>
   );
+}
+
+/** The explanation in English; the German example stands out on a line of its own */
+function renderTip(tip: string) {
+  const [why, example] = tip.split(/\s*E\.g\.,\s*/, 2);
+  return <>{bold(why)}{example && <span className="gq-ex" lang="de">{bold(example)}</span>}</>;
 }
 
 /* ─── Sidebar helpers ────────────────────────────────────────── */
@@ -106,7 +113,7 @@ export function GramQuizClient() {
   const [score,     setScore]     = useState(0);
   const [finished,  setFinished]  = useState(false);
   const [history,   setHistory]   = useState<{
-    q: string; correct: number; chosen: number; tip: string;
+    q: string; task?: string; correct: number; chosen: number; tip: string;
   }[]>([]);
 
   const [savedScore, setSavedScore] = useState({ attempts: 0, correct: 0 });
@@ -119,7 +126,7 @@ export function GramQuizClient() {
   }, [storageKey]);
 
   useEffect(() => {
-    fetch('/data/gramquiz.json?v=2')
+    fetch('/data/gramquiz.json?v=3')
       .then(r => r.json())
       .then((data: GramQuizItem[]) => { setAllItems(data); setLoading(false); })
       .catch(() => setLoading(false));
@@ -160,7 +167,7 @@ export function GramQuizClient() {
     const next = { attempts: savedScore.attempts + 1, correct: savedScore.correct + (isCorrect ? 1 : 0) };
     setSavedScore(next);
     try { localStorage.setItem(storageKey, JSON.stringify(next)); } catch { /* ignore */ }
-    setHistory(h => [...h, { q: current.q, correct: current.ans, chosen: optIdx, tip: current.tip }]);
+    setHistory(h => [...h, { q: current.q, task: current.task, correct: current.ans, chosen: optIdx, tip: current.tip }]);
   };
 
   const nextQ = () => {
@@ -355,6 +362,7 @@ export function GramQuizClient() {
                         {h.chosen === h.correct ? '✓' : '✗'}
                       </span>
                       <div style={{ flex: 1, minWidth: 0 }}>
+                        {h.task && <div className="gq-task small">{h.task}</div>}
                         <div style={{ fontSize: 13, color: 'var(--ink)', lineHeight: 1.5 }}>{h.q}</div>
                         {h.chosen !== h.correct && (
                           <div style={{ marginTop: 6, fontSize: 11.5, color: 'var(--amber)', background: 'var(--amber-bg)', borderRadius: 6, padding: '6px 10px' }}>
@@ -400,6 +408,9 @@ export function GramQuizClient() {
                       {CHAPTER_ICONS[current.ch] ?? '📄'} {current.ch}
                     </span>
                   </div>
+
+                  {/* What to do, apart from the question itself */}
+                  {current.task && <h2 className="gq-task">{current.task}</h2>}
 
                   {/* Question text */}
                   <div className="g-ex" style={{ justifyContent: 'center', borderLeft: 'none', background: 'var(--bg2)' }}>
@@ -487,7 +498,7 @@ export function GramQuizClient() {
                       background: 'var(--amber-bg)', display: 'flex', gap: 8, alignItems: 'flex-start',
                     }}>
                       <span style={{ flexShrink: 0 }}>💡</span>
-                      <span>{renderTip(current.tip)}</span>
+                      <span style={{ flex: 1, minWidth: 0 }}>{renderTip(current.tip)}</span>
                     </div>
                   </div>
 

@@ -1,5 +1,18 @@
 {
  "about": "Extra A1 grammar questions for the learning path, written for topics that the grammar quiz covers thinly. Key = grammar section. Each question: [question, [right answer, wrong answers...], explanation].",
+ "pick": [
+  ["^(What is the correct indefinite article for 'Katze' \\(cat\\) in nominative\\?|What is the correct definite article for 'Haus' \\(house\\) in nominative\\?|Which definite article is used for ALL plural nouns in nominative\\?|What is the definite article for 'Baum' \\(tree\\) in nominative\\?)", "3.2"],
+  ["^(___ wohnst du\\? — In Berlin\\.)", "4.2"],
+  ["^(Was bedeutet 'außerdem' auf Englisch\\?)", "6.3"],
+  ["^(Welchen Artikel hat 'Tochter' \\(daughter\\)\\?)", "7.2"],
+  ["^(What is the correct dative plural of 'die Bücher'\\?|What is the nominalized verb form of 'lesen'\\?|What is the correct genitive form of 'die Frau'\\?|'I am reading a book\\.' = Ich lese ___ Buch\\.|'I have no time\\.' = Ich habe ___ Zeit\\.)", "8.1"],
+  ["^(Was bedeutet 'deshalb' auf Englisch\\?)", "12.2"],
+  ["^(Bitte komm ___ mir!)", "14.1"],
+  ["^(Welchen Artikel hat 'Problem'\\?)", "16.3"],
+  ["^(What does 'solange' mean in German\\?)", "17.1"],
+  ["^(What does the German conjunction 'oder' mean\\?)", "17.2"],
+  ["^(___ kommst du\\? — Aus Frankreich\\.|___ heißt dein Lehrer\\?|___ kostet ein Kaffee hier\\?|___ kommst du zu spät\\? — Weil der Bus weg war\\.|___ hast du Geburtstag\\? — Am 5\\. März\\.|___ machst du\\? — Ich lerne Deutsch\\.|___ alt ist deine Schwester\\? — 17 Jahre\\.)", "20.3"]
+ ],
  "questions": {
   "3.1": [
    ["___ heiße Maria.", ["Ich", "Du", "Er", "Wir"], "The ending -e belongs to ich: ich heiße."],
@@ -44,7 +57,7 @@
    ["___ Winter ist es kalt.", ["Im", "Am", "Um"], "Seasons take im: im Winter."],
    ["___ Abend sehe ich fern.", ["Am", "Im", "In"], "Parts of the day take am: am Abend. Only the night is different: in der Nacht."],
    ["Ich schlafe ___ Nacht.", ["in der", "am", "im"], "Night is the exception: in der Nacht."],
-   ["Ich lerne ___ zwei Jahren Deutsch. (and I still do)", ["seit", "vor", "um"], "seit = since or for, still going on. vor zwei Jahren = two years ago."]
+   ["Ich lerne ___ zwei Jahren Deutsch.", ["seit", "vor", "um"], "seit = since or for, still going on. vor zwei Jahren = two years ago."]
   ],
   "3.2": [
    ["Ich habe eine Schwester. ___ Schwester heißt Lea.", ["Meine", "Mein", "Deine"], "ich → mein-. Schwester is feminine: meine Schwester."],
@@ -76,7 +89,7 @@
    ["Was kostet ___ Hemd?", ["dieses", "diese", "dieser"], "das Hemd → dieses Hemd."],
    ["Welcher Pullover gefällt dir? ___ hier.", ["Der", "Die", "Das"], "der Pullover → Der hier = this one here."],
    ["Welche Schuhe nimmst du? ___ da.", ["Die", "Der", "Das"], "Plural: Die da = those there."],
-   ["Ich möchte ___ Rock da. (der Rock)", ["den", "der", "dem"], "After möchte the masculine der becomes den: den Rock."],
+   ["Ich möchte ___ Rock da.", ["den", "der", "dem"], "After möchte the masculine der becomes den: den Rock."],
    ["What does 'Das ist teuer.' mean?", ["That is expensive.", "The expensive one.", "It is not expensive."], "das can stand alone and means 'that'."]
   ],
   "7.1": [
@@ -116,7 +129,7 @@
    ["Kannst du mir ___?", ["helfen", "hilfst", "zu helfen"], "The second verb stays in its basic form at the end."]
   ],
   "6.4": [
-   ["Put them in order, from weak to strong: gut …", ["ziemlich gut, sehr gut", "sehr gut, ein bisschen gut", "sehr gut, ziemlich gut"], "ziemlich = quite, sehr = very."],
+   ["gut …", ["ziemlich gut, sehr gut", "sehr gut, ein bisschen gut", "sehr gut, ziemlich gut"], "ziemlich = quite, sehr = very.", "Put them in order, from weak to strong"],
    ["What does 'Der Kaffee ist zu heiß' mean?", ["The coffee is too hot.", "The coffee is very hot.", "The coffee is not hot."], "zu before an adjective means 'too'."],
    ["Das Buch ist ___ interessant. Ich lese es zweimal!", ["sehr", "nicht", "zu"], "sehr = very."],
    ["What does 'Er ist gar nicht müde' mean?", ["He is not tired at all.", "He is very tired.", "He is a little tired."], "gar nicht = not at all."]
@@ -186,7 +199,7 @@
    ["Ich ___ gestern Pizza gegessen.", ["habe", "bin", "war"], "Most verbs make the perfect with haben."],
    ["Wir ___ nach Italien gefahren.", ["sind", "haben", "waren"], "Verbs of going from A to B take sein: wir sind gefahren."],
    ["What is the perfect of 'machen'?", ["hat gemacht", "ist gemacht", "hat gemachen"], "Regular verbs: ge- + -t: gemacht."],
-   ["Where does 'gekauft' go? Ich habe gestern ein Buch …", ["at the end", "in second place", "after habe"], "The participle goes to the end: Ich habe gestern ein Buch gekauft."],
+   ["Ich habe gestern ein Buch …", ["at the end", "in second place", "after habe"], "The participle goes to the end: Ich habe gestern ein Buch gekauft.", "Where does 'gekauft' go?"],
    ["What is the perfect of 'einkaufen'?", ["hat eingekauft", "hat geeinkauft", "ist eingekaufen"], "Separable verbs put ge in the middle: ein-ge-kauft."],
    ["Which verb makes the perfect with 'sein'?", ["gehen", "machen", "kaufen"], "Ich bin gegangen. Movement to a place takes sein."]
   ],

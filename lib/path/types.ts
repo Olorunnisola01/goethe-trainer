@@ -33,6 +33,7 @@ export interface PathWord { w: string; t: string; de: string; en: string; img?: 
 export interface Question {
   q: string; o: string[]; a: number;
   e?: string;                      // explanation
+  k?: string;                      // what to do, shown as the header
   s?: string;                      // small line above the question
   t?: 'grammar' | 'verb';
 }

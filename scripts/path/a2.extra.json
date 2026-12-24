@@ -13,23 +13,35 @@
  },
  "skip": [],
  "pick": [
+  ["^(Das Singen der ___ war schön\\.)", "1.2"],
+  ["^(Die Kinder spielen mit ___ Freunden\\.|Ich schreibe ___ eine E-Mail\\.|Habt ihr ___ Hausaufgaben gemacht\\?)", "2.1"],
+  ["^(Gestern ___ der Zug um 9 Uhr ab\\.|Er ___ das Licht ___\\.)", "2.2"],
+  ["^(Ich komme aus Köln, und meine Frau kommt ___ aus Köln\\.)", "2.3"],
+  ["^(Wir treffen uns ___ Bahnhof\\.|Sie wohnt ___ Stadtmitte\\.|Wir wohnen ___ Dorf\\.|Nach der Schule gehe ich ___ Park\\.|Das Buch liegt auf ___ Tisch\\.|Ich lege das Heft auf ___ Tisch\\.|Er hängt das Bild ___ Wand\\.|Das Poster hängt ___ Wand\\.|Er wohnt ___ Nähe des Bahnhofs\\.|Wir sitzen alle ___ den Tisch herum\\.|Wir fahren ___ Stadt\\.|Sie geht ___ Supermarkt\\.)", "3.1"],
+  ["^(Wir spielen mit den ___\\.|Er erzählt den ___ eine Geschichte\\.|Das Auto des ___ steht vor dem Haus\\.|Das Neue ___ dieser Stadt gefällt mir\\.|Er sprach mit dem ___ über den Fall\\.|Ich gebe ___ Mann das Buch\\.|Das Fahrrad ___ Lehrers ist neu\\.|Das ist die Tasche ___ Frau\\.|Das Haus ___ Nachbarn ist groß\\.|Ich schenke ___ Bruder ein Buch\\.|Der Ball ___ Kindes liegt dort\\.|Das Ergebnis ___ Prüfung war gut\\.)", "3.2"],
+  ["^(Ich sehe die ___ Katze\\.|Sie hat eine schwierig___ Entscheidung getroffen\\.)", "4.1"],
+  ["^(Das ist der ___ Tag meines Lebens\\.|Das ist sehr ___ zu erklären\\.|viel \\| viel – mehr – am meisten \\|)", "7.1"],
+  ["^(Ich helfe ___ Frau\\.)", "8.2"],
+  ["^(___ es draußen kalt ist, trage ich meinen Mantel\\.|___ die Sonne scheint, gehen wir spazieren\\.|Ich frage mich, ___ er wirklich kommen ___\\.|Ich weiß nicht, ___ das Wetter morgen sein wird\\.|Das ist das Museum, ___ ich schon als Kind besucht habe\\.)", "9.1"],
+  ["^(Sie kommt nicht zur Party, ___ sie arbeitet bis spät\\.)", "9.2"],
+  ["^(Er spricht mit ___ Chef\\.|Er lernt bei ___ Professorin\\.|Ich schreibe einen Brief ___ meine Mutter\\.)", "10.2"],
+  ["^(Dieser Roman ist ___ einer jungen Autorin\\.|Ich komme ___ meiner Tante zurück\\.)", "11.1"],
+  ["^(Sie arbeitet 50 Stunden pro Woche, ihr Bruder nur 20\\. Sie arbeitet ___ als er\\.|Ich koche die Suppe\\. ___ kannst du den Tisch decken, dann sind wir gleichzeitig fertig\\.|Das Lokal, ___ mein Vater mir empfohlen hat, ist leider geschlossen\\.)", "12.2"],
+  ["^(Welcher Satz ist grammatisch richtig\\?)", "13.1"],
+  ["^(Er hat das gegen den ___ seiner Eltern gemacht\\.)", "14.1"],
+  ["^(___ möchte einen Kaffee\\?|___ gehört das Buch\\?|___ soll ich anrufen\\?|Welcher Satz ist richtig\\? \\| Sie fragt, ob du kommen kannst\\. \\|)", "14.2"],
+  ["^(Sie hat ___ Auto\\.|Ich habe ___ Geschwister\\.|Sie hat ___ Fragen\\.)", "15.2"],
+  ["^(Das blaue Kleid ist ___ als das rote\\.|Die ___ Frau arbeitet hier\\.|Wir helfen dem ___ Mann\\.|Sie kauft eine ___ Jacke\\.|Das ist mein ___ Freund\\.|___ Wetter haben wir heute!|Der alt___ Lehrer erklärt die Regel\\.|Die jung___ Studentin schreibt einen Brief\\.|Das neu___ Buch liegt auf dem Tisch\\.|Sie liest das interessant___ Buch\\.|Er wohnt in der schön___ Stadt\\.|Sie spricht mit dem freundlich___ Lehrer\\.|Das ist das Auto des alt___ Mannes\\.|Die Farbe der schön___ Blume gefällt mir\\.|Dieser interessant___ Film läuft heute\\.|Dieses alt___ Haus gehört meiner Familie\\.|Jeder klug___ Student lernt die Vokabeln\\.|Wir sitzen auf dem bequem___ Stuhl\\.|Sie legt das Buch auf den groß___ Tisch\\.|Er schläft in dem klein___ Zimmer\\.|Das Fenster des groß___ Hauses ist offen\\.|Der Hund der nett___ Frau bellt laut\\.|Er fährt mit dem neu___ Auto in die Stadt\\.|Sie wohnt in dem groß___ Land\\.|Das Tier schläft in diesem klein___ Zimmer\\.|Welcher jung___ Lehrer unterrichtet die Klasse\\?|Welcher hübsch___ Stadt bist du gefolgt\\?|Jede groß___ Stadt hat ein Museum\\.|Der Besitzer des schnell___ Pferdes ist stolz\\.|Sie hört dem alt___ Großvater aufmerksam zu\\.|Wir wohnen in der ruhig___ Straße\\.|Die Farbe des blau___ Himmels ist wunderschön\\.|Die Qualität der frisch___ Zutaten ist wichtig\\.|Er holt das Paket aus dem groß___ Schrank\\.|Das Schloss des alt___ Königs ist beeindruckend\\.|Er vertraut den hilfsbereit___ Kollegen\\.|Jedes neu___ Projekt macht ihn glücklich\\.|Das Buch, das ich lese, gehört dem groß___ Bruder meines Freundes\\.|Sie schreibt mit dem blau___ Stift\\.|Er arbeitet in dem modern___ Büro\\.|Mit laut___ Musik kann ich nicht schlafen\\.|Das ist ein gut___ Wein aus Frankreich\\.|Dein neu___ Auto sieht toll aus\\.|Das ist keine leicht___ Aufgabe\\.|Mein neu___ Handy hat eine tolle Kamera\\.|Unser neu___ Lehrer erklärt sehr gut\\.|Unser lang___ Gespräch hat uns sehr geholfen\\.|Deine neu___ Idee gefällt mir sehr gut\\.|Mein gut___ Freund wohnt jetzt in München\\.|Ein schön___ Abend mit Freunden ist wertvoll\\.|Ich habe einen neu___ Job gefunden\\.|Sie trägt ein rot___ Kleid zur Party\\.|Ich habe keinen gut___ Plan für das Wochenende\\.|Sie hat eine interessant___ Geschichte erzählt\\.|Ich freue mich auf ein gemütlich___ Wochenende\\.|Wir sahen einen herrlich___ Sonnenuntergang am Meer\\.|Das Museum hat eine groß___ Sammlung an Gemälden\\.|Sie hat ein einmalig___ Talent als Sängerin\\.|Er arbeitet bei einem bekannt___ Unternehmen\\.|Sie hat bei einer groß___ Firma angefangen\\.|Sie hilft ihrem klein___ Bruder mit den Hausaufgaben\\.|Er wohnt in einem ruhig___ Viertel am Stadtrand\\.|Er fährt mit einem lang___ Zug nach Hamburg\\.|Er hat kein neu___ Fahrrad und fährt mit dem Bus\\.|Sie ist eine hervorragend___ Pianistin in unserem Orchester\\.|Sie hat uns ein wunderbar___ Abendessen gekocht\\.|Sie hat ihrem klein___ Sohn ein Märchen vorgelesen\\.|Er hat ein gut___ Herz und hilft jedem gerne\\.)", "18.2"],
+  ["^(Du kannst ___ hier sitzen, das stört mich nicht\\.|Das ist ___ unglaublich, wie schnell sie das gelernt hat!|Das Essen war ___ köstlich!|Das war ___ eine schwierige Frage!)", "19.2"],
+  ["^(Welcher Satz zeigt die richtige Satzstellung\\?|Welche Satzstellung ist nach 'wenn' korrekt\\?)", "20.1"],
   ["Bis 2015 ___ sie bei","6.2"],
-  ["Tisch\\. \\(Mask\\.","3.1"],
-  ["\\((an|in)\\+(die|der|den|dem),","3.1"],
-  ["Mask\\., Dativ\\) \\|","3.2"],
-  ["\\(Genitiv ","3.2"],
-  ["\\(Fem\\., Dativ\\)","3.2"],
   ["Lehrerin die Hausaufgaben","3.2"],
-  ["\\(helfen \\+ Dativ","8.2"],
-  ["\\((mit|bei) \\+ Dativ","10.2"],
-  ["\\(negieren|\\(kein, |\\(keine, ","15.2"],
   ["wohnt ___ Nähe des",""],
   ["___ (Musik von Mozart|Hund bellt)","4.2"],
   ["\\| Articles$",""],
   ["^(Welchen Artikel hat '(Explosion|Programm|Schlüssel|Hunger|Balkon))|___ (Soziologie|Oktober|Birne|Eiche)|Plural von 'die (Studentin|Entscheidung)'","1.2"],
   ["des ___ (ist im zweiten Stock|war sehr interessant|ist wichtig|war wunderschön|heißt Max|war ausgezeichnet|steht am See|ist unbekannt)|Das Bett des|Sie half dem ___ bei","3.2"],
   ["Ich ___ ___ jeden Morgen|Er ___ ___ über das Geschenk|Das Mädchen ___ ___ nach|Ich ___ ___ an meinen Urlaub|Wir haben uns lange nicht gesehen","2.1"],
-  ["(soll ich anrufen|gehört das Buch|möchte einen Kaffee)\\? \\(ask","14.2"],
   ["Wann ___ er die Schule|Der Lehrer ___ die Aufgabe|das Auto ___\\.|das Rennen|gestern lange|nach Deutschland ___|Wir haben das Spiel gewonnen","1.1"],
   ["trennbares Verb|zieht sich jeden Morgen|dass ich früh aufstehe","2.2"],
   ["Imperativsatz","7.2"],
@@ -86,7 +98,7 @@
    ["Mit ___ Zug fährst du? Mit dem um acht Uhr.",["welchem","welchen","welcher","welches"],"mit takes the dative: mit dem Zug, mit welchem Zug."],
    ["Kennst du ___ Leute dort?",["diese","dieser","diesen","dieses"],"Plural: die Leute, diese Leute."],
    ["In ___ Stadt wohnst du?",["welcher","welche","welchem","welches"],"in with a place takes the dative: in der Stadt, in welcher Stadt."],
-   ["Was sagt man? 'Kennst du den Film?' – 'Ja, ___ kenne ich!'",["den","der","dem","das"],"der, die, das can stand alone: den (Film) kenne ich."],
+   ["Kennst du den Film? – Ja, ___ kenne ich!",["den","der","dem","das"],"der, die, das can stand alone: den (Film) kenne ich.","Was sagt man?"],
    ["___ Schuhe möchten Sie anprobieren?",["Welche","Welcher","Welches","Welchem"],"Plural: die Schuhe, welche Schuhe?"]
   ],
   "1.4": [
@@ -141,14 +153,14 @@
    ["Welches Verb braucht den Dativ?",["antworten","fragen","sehen","besuchen"],"Ich antworte dir, but: Ich frage dich."]
   ],
   "13.9": [
-   ["___ Sie mir bitte helfen? (höflich)",["Könnten","Kannten","Konnten","Kennten"],"könnten with ö = could you …? konnten = were able to (past)."],
+   ["___ Sie mir bitte helfen?",["Könnten","Kannten","Konnten","Kennten"],"A polite request: könnten with ö = could you …? konnten = were able to (past)."],
    ["Ich ___ gern ein Glas Wasser.",["hätte","hatte","habe","hat"],"Ich hätte gern … = I would like to have …"],
-   ["___ du heute Abend Zeit für mich? (höflich)",["Hättest","Hattest","Hast du","Hatte"],"Polite and careful: Hättest du …? hattest = you had (past)."],
+   ["Ich brauche Hilfe. ___ du heute Abend Zeit für mich?",["Hättest","Hattest","Hätte","Hatte"],"Polite and careful: Hättest du …? hattest = you had (past)."],
    ["Ich ___ gern nach Japan reisen, aber es ist zu teuer.",["würde","wurde","werde","wäre"],"würde + infinitive = would."],
    ["Es ___ schön, wenn du kommst.",["wäre","war","sei","wird sein"],"Es wäre schön = It would be nice."],
    ["Welche Bitte ist am höflichsten?",["Könnten Sie das bitte wiederholen?","Wiederholen Sie das!","Können Sie das wiederholen?","Noch einmal!"],"Könnten Sie … bitte …? is the politest form."],
    ["Du siehst müde aus. Du ___ früher ins Bett gehen.",["solltest","sollst du","wolltest","durftest"],"Du solltest … = You should … (advice)."],
-   ["___ ich kurz Ihr Handy benutzen? (höflich)",["Dürfte","Durfte","Darfst","Dürfen"],"Dürfte ich …? = Might I …? durfte = was allowed to (past)."],
+   ["Mein Akku ist leer. ___ ich kurz Ihr Handy benutzen?",["Dürfte","Durfte","Darfst","Dürfen"],"Very polite: Dürfte ich …? = Might I …? durfte = was allowed to (past)."],
    ["What does 'Ich würde lieber zu Hause bleiben' mean?",["I would rather stay at home.","I had to stay at home.","I will stay at home soon.","I like staying at home alone."],"würde lieber = would rather."],
    ["Wir ___ gern einen Tisch für vier Personen.",["hätten","hatten","haben","hättet"],"Wir hätten gern … is what you say in a restaurant."]
   ],
@@ -188,7 +200,7 @@
    ["Wir werden nächstes Jahr ein Haus ___.",["kaufen","kauft","gekauft","zu kaufen"],"The infinitive goes to the end, without zu."],
    ["Die Kinder ___ sich über das Geschenk freuen.",["werden","wird","werdet","wirst"],"die Kinder = sie: sie werden."],
    ["Welcher Satz spricht über die Zukunft?",["Nächste Woche fliege ich nach Rom.","Gestern flog ich nach Rom.","Ich bin nach Rom geflogen.","Ich flog oft nach Rom."],"With a time word the present tense is enough for the future."],
-   ["Wo steht der Infinitiv? 'Ich werde …'",["Ich werde heute Abend kochen.","Ich werde kochen heute Abend.","Ich kochen werde heute Abend.","Kochen ich werde heute Abend."],"werde in position 2, infinitive at the very end."],
+   ["Ich werde …",["Ich werde heute Abend kochen.","Ich werde kochen heute Abend.","Ich kochen werde heute Abend.","Kochen ich werde heute Abend."],"werde in position 2, infinitive at the very end.","Wo steht der Infinitiv?"],
    ["Was bedeutet 'Er wird wohl krank sein'?",["He is probably ill.","He will never be ill.","He was ill.","He wants to be ill."],"werden + wohl = an assumption about now."],
    ["___ ihr am Samstag auch kommen?",["Werdet","Werden","Wird","Wirst"],"ihr werdet."],
    ["Ich verspreche es: Ich ___ nie wieder zu spät kommen!",["werde","wäre","bin","habe"],"A promise: werde + infinitive."]
@@ -207,8 +219,8 @@
    ["Ich habe ___ Hunger.",["keinen","nicht","kein","keine"],"der Hunger, no article: keinen Hunger."],
    ["Das Auto ist ___ neu.",["nicht","kein","keine","nichts"],"Adjectives take nicht."],
    ["Wir haben ___ Milch mehr.",["keine","nicht","kein","nichts"],"die Milch without an article: keine Milch."],
-   ["Wo steht 'nicht'? 'Ich rufe dich heute an.'",["Ich rufe dich heute nicht an.","Ich nicht rufe dich heute an.","Ich rufe dich heute an nicht.","Ich rufe nicht dich an heute."],"nicht stands before the prefix at the end."],
-   ["Wo steht 'nicht'? 'Ich kann schwimmen.'",["Ich kann nicht schwimmen.","Ich nicht kann schwimmen.","Ich kann schwimmen nicht.","Nicht ich kann schwimmen."],"nicht stands before the infinitive at the end."]
+   ["Ich rufe dich heute an.",["Ich rufe dich heute nicht an.","Ich nicht rufe dich heute an.","Ich rufe dich heute an nicht.","Ich rufe nicht dich an heute."],"nicht stands before the prefix at the end.","Wo steht 'nicht'?"],
+   ["Ich kann schwimmen.",["Ich kann nicht schwimmen.","Ich nicht kann schwimmen.","Ich kann schwimmen nicht.","Nicht ich kann schwimmen."],"nicht stands before the infinitive at the end.","Wo steht 'nicht'?"]
   ],
   "10.4": [
    ["Ich sehe nichts. Hier ist ___.",["niemand","nie","nirgends","kein"],"niemand = nobody."],
@@ -249,25 +261,25 @@
    ["Was sagt man oft im Alltag statt 'wegen des Regens'?",["wegen dem Regen","wegen der Regen","wegen den Regen","wegen Regens"],"In everyday speech many people use the dative. In exams and letters write the genitive."]
   ],
   "10.2": [
-   ["Setz die passende Partikel ein: Ich habe ___ fünf Euro dabei. Das reicht nicht für das Taxi.",["nur","schon","sogar","auch"],"nur = only."],
-   ["Setz die passende Partikel ein: Sie spricht vier Sprachen, ___ Japanisch!",["sogar","nur","erst","noch"],"sogar = even (a surprise)."],
-   ["Setz die passende Partikel ein: Meine Tochter ist ___ drei Jahre alt. Sie geht noch nicht zur Schule.",["erst","sogar","auch","selbst"],"erst with age or time = only, so far."],
-   ["Setz die passende Partikel ein: Ich komme aus Ghana. Mein Kollege kommt ___ aus Ghana.",["auch","nur","erst","schon"],"auch = also."]
+   ["Ich habe ___ fünf Euro dabei. Das reicht nicht für das Taxi.",["nur","schon","sogar","auch"],"nur = only.","Setz die passende Partikel ein"],
+   ["Sie spricht vier Sprachen, ___ Japanisch!",["sogar","nur","erst","noch"],"sogar = even (a surprise).","Setz die passende Partikel ein"],
+   ["Meine Tochter ist ___ drei Jahre alt. Sie geht noch nicht zur Schule.",["erst","sogar","auch","selbst"],"erst with age or time = only, so far.","Setz die passende Partikel ein"],
+   ["Ich komme aus Ghana. Mein Kollege kommt ___ aus Ghana.",["auch","nur","erst","schon"],"auch = also.","Setz die passende Partikel ein"]
   ],
   "10.3": [
-   ["Setz die passende Partikel ein: Die Jacke kostet 400 Euro. Das ist mir ___ teuer.",["zu","sehr","ganz","nur"],"zu teuer = too expensive. mir … zu …"],
+   ["Die Jacke kostet 400 Euro. Das ist mir ___ teuer.",["zu","sehr","ganz","nur"],"zu teuer = too expensive. mir … zu …","Setz die passende Partikel ein"],
    ["Which word is fine with friends but too informal for a letter?",["echt","sehr","besonders","ziemlich"],"echt, total and voll are everyday speech."]
   ],
   "21.E": [
    ["What is the best way to learn new nouns?",["with article and plural","without the article","only in the plural","only in a long list from A to Z"],"der Tisch, die Tische: learn all three things at once."],
    ["Which verb forms should you learn together?",["fahren, fährt, fuhr, ist gefahren","fahren, die Fahrt, der Fahrer","ich fahre, du fährst","fahren, laufen, gehen"],"The key forms: infinitive, er-form, simple past, perfect."],
    ["Which plan helps you most?",["20 minutes every day","three hours once a month","one long day before the exam","only when you feel like it"],"Short and regular beats long and rare."],
-   ["Learn it with its article: ___ Rechnung",["die","der","das"],"Nouns in -ung are always feminine: die Rechnung, die Wohnung."],
-   ["Learn it with its article: ___ Mädchen",["das","die","der"],"Nouns in -chen are always neuter: das Mädchen, das Brötchen."],
+   ["___ Rechnung",["die","der","das"],"Nouns in -ung are always feminine: die Rechnung, die Wohnung.","Learn it with its article"],
+   ["___ Mädchen",["das","die","der"],"Nouns in -chen are always neuter: das Mädchen, das Brötchen.","Learn it with its article"],
    ["Which article do nouns in -heit, -keit and -schaft have?",["die","der","das"],"die Gesundheit, die Möglichkeit, die Freundschaft."],
    ["What is the plural of 'der Apfel'?",["die Äpfel","die Apfels","die Apfeln","die Äpfeln"],"Learn it with the noun: der Apfel, die Äpfel."],
-   ["Complete the key forms: gehen, geht, ging, …",["ist gegangen","hat gegangen","ist geht","hat gegeht"],"Movement from A to B: perfect with sein."],
-   ["Complete the key forms: nehmen, nimmt, nahm, …",["hat genommen","ist genommen","hat genehmt","hat genimmt"],"nehmen, nimmt, nahm, hat genommen."]
+   ["gehen, geht, ging, …",["ist gegangen","hat gegangen","ist geht","hat gegeht"],"Movement from A to B: perfect with sein.","Complete the key forms"],
+   ["nehmen, nimmt, nahm, …",["hat genommen","ist genommen","hat genehmt","hat genimmt"],"nehmen, nimmt, nahm, hat genommen.","Complete the key forms"]
   ]
  }
 }
