@@ -4,7 +4,7 @@
   "en": "Upper intermediate B2",
   "de": "Obere Mittelstufe B2"
  },
- "v": "8099381132",
+ "v": "8ceaa698d4",
  "counts": {
   "words": 2270,
   "grammar": 32,
@@ -29,6 +29,7 @@
       "de": "Heimat und Auswandern 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0001-das-fernweh.webp",
      "steps": 2
     },
     {
@@ -49,6 +50,7 @@
       "de": "Heimat und Auswandern 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0009-die-auslandserfahrung.webp",
      "steps": 3
     },
     {
@@ -79,6 +81,7 @@
       "de": "Zugehörigkeit 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0533-empfinden.webp",
      "steps": 2
     },
     {
@@ -99,6 +102,7 @@
       "de": "Zugehörigkeit 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0540-ausbremsen.webp",
      "steps": 2
     },
     {
@@ -109,6 +113,7 @@
       "de": "Reisen und Tourismus"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0898-der-massentourismus.webp",
      "steps": 2
     },
     {
@@ -139,6 +144,7 @@
       "de": "Kulturreisen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1822-der-kulturtourismus.webp",
      "steps": 2
     },
     {
@@ -159,6 +165,7 @@
       "de": "Kulturreisen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1831-die-interkulturelle-begegnung.webp",
      "steps": 2
     },
     {
@@ -189,6 +196,7 @@
       "de": "Sich verstehen"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0033-missverstaendlich.webp",
      "steps": 2
     },
     {
@@ -209,6 +217,7 @@
       "de": "Interkulturelle Konflikte"
      },
      "min": 7,
+     "img": "/img/vocab/b2/b2-1012-der-ethnozentrismus.webp",
      "steps": 3
     },
     {
@@ -239,6 +248,7 @@
       "de": "Bräuche und Traditionen"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0763-die-braeuche.webp",
      "steps": 2
     },
     {
@@ -259,6 +269,7 @@
       "de": "Kritik und Konflikte 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0065-kritik-austeilen.webp",
      "steps": 2
     },
     {
@@ -289,6 +300,7 @@
       "de": "Kritik und Konflikte 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0073-der-spielraum.webp",
      "steps": 2
     },
     {
@@ -309,6 +321,7 @@
       "de": "Debattieren"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1223-die-redekunst.webp",
      "steps": 2
     },
     {
@@ -349,6 +362,7 @@
       "de": "Stellensuche und Bewerbung 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0081-die-stellenanzeige.webp",
      "steps": 2
     },
     {
@@ -369,6 +383,7 @@
       "de": "Stellensuche und Bewerbung 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0090-zielorientiert.webp",
      "steps": 3
     },
     {
@@ -399,6 +414,7 @@
       "de": "Praktikum und Karriere 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0681-absolvieren.webp",
      "steps": 2
     },
     {
@@ -419,6 +435,7 @@
       "de": "Praktikum und Karriere 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0690-bisherig.webp",
      "steps": 2
     },
     {
@@ -439,6 +456,7 @@
       "de": "Am Telefon 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0260-die-durchwahl.webp",
      "steps": 2
     },
     {
@@ -469,6 +487,7 @@
       "de": "Am Telefon 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0268-die-wertschaetzung.webp",
      "steps": 2
     },
     {
@@ -489,6 +508,7 @@
       "de": "Kommunikation im Beruf"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1261-die-geschaeftskorrespondenz.webp",
      "steps": 2
     },
     {
@@ -519,6 +539,7 @@
       "de": "Arbeitsumfeld 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0098-das-arbeitsumfeld.webp",
      "steps": 2
     },
     {
@@ -539,6 +560,7 @@
       "de": "Arbeitsumfeld 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0108-der-stellenwechsel.webp",
      "steps": 3
     },
     {
@@ -559,6 +581,7 @@
       "de": "Teamarbeit und Veranstaltungen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0118-der-teamgeist.webp",
      "steps": 2
     },
     {
@@ -589,6 +612,7 @@
       "de": "Teamarbeit und Veranstaltungen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0127-uebersichtlich.webp",
      "steps": 2
     },
     {
@@ -599,6 +623,7 @@
       "de": "Neue Formen der Arbeit 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1098-das-homeoffice.webp",
      "steps": 2
     },
     {
@@ -629,6 +654,7 @@
       "de": "Neue Formen der Arbeit 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1107-der-freiberufler.webp",
      "steps": 2
     },
     {
@@ -649,6 +675,7 @@
       "de": "Moderne Berufswege 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2243-new-work.webp",
      "steps": 2
     },
     {
@@ -669,6 +696,7 @@
       "de": "Moderne Berufswege 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2253-die-interne-kommunikation.webp",
      "steps": 2
     },
     {
@@ -699,6 +727,7 @@
       "de": "Musik und Erinnerung 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0344-die-demenz.webp",
      "steps": 2
     },
     {
@@ -719,6 +748,7 @@
       "de": "Musik und Erinnerung 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0354-vorhanden.webp",
      "steps": 3
     },
     {
@@ -749,6 +779,7 @@
       "de": "Starke Gefühle 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0629-sich-sehnen.webp",
      "steps": 2
     },
     {
@@ -769,6 +800,7 @@
       "de": "Starke Gefühle 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0964-die-eifersucht.webp",
      "steps": 2
     },
     {
@@ -779,6 +811,7 @@
       "de": "Schwierige Entscheidungen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0364-das-dilemma.webp",
      "steps": 2
     },
     {
@@ -809,6 +842,7 @@
       "de": "Schwierige Entscheidungen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0373-schwoeren.webp",
      "steps": 2
     },
     {
@@ -829,6 +863,7 @@
       "de": "Wie wir uns sehen"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0734-die-wahrnehmung.webp",
      "steps": 2
     },
     {
@@ -859,6 +894,7 @@
       "de": "Familie und Rollenbilder 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0187-die-erwerbstaetigkeit.webp",
      "steps": 2
     },
     {
@@ -879,6 +915,7 @@
       "de": "Familie und Rollenbilder 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0197-unentschlossen.webp",
      "steps": 3
     },
     {
@@ -899,6 +936,7 @@
       "de": "Erziehung 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1652-die-erziehungsmethode.webp",
      "steps": 2
     },
     {
@@ -919,6 +957,7 @@
       "de": "Erziehung 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1661-die-grossfamilie.webp",
      "steps": 2
     },
     {
@@ -939,6 +978,7 @@
       "de": "Geschlecht und Vielfalt 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1440-die-geschlechterrolle.webp",
      "steps": 2
     },
     {
@@ -969,6 +1009,7 @@
       "de": "Geschlecht und Vielfalt 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1447-das-coming-out.webp",
      "steps": 2
     },
     {
@@ -979,6 +1020,7 @@
       "de": "Eine alternde Gesellschaft 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0796-der-demografische-wandel.webp",
      "steps": 2
     },
     {
@@ -999,6 +1041,7 @@
       "de": "Eine alternde Gesellschaft 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0805-die-abwanderung.webp",
      "steps": 2
     },
     {
@@ -1029,6 +1072,7 @@
       "de": "Wahrheit und Lüge 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0226-schwindeln.webp",
      "steps": 2
     },
     {
@@ -1049,6 +1093,7 @@
       "de": "Wahrheit und Lüge 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0236-die-tendenz.webp",
      "steps": 3
     },
     {
@@ -1069,6 +1114,7 @@
       "de": "Verhalten in Gruppen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1372-das-gruppendenken.webp",
      "steps": 2
     },
     {
@@ -1099,6 +1145,7 @@
       "de": "Verhalten in Gruppen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1380-der-soziale-vergleich.webp",
      "steps": 2
     },
     {
@@ -1109,6 +1156,7 @@
       "de": "Psychische Gesundheit 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1789-die-angststoerung.webp",
      "steps": 2
     },
     {
@@ -1139,6 +1187,7 @@
       "de": "Psychische Gesundheit 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1799-die-soziale-unterstuetzung.webp",
      "steps": 2
     },
     {
@@ -1159,6 +1208,7 @@
       "de": "Soziale Strukturen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1354-die-schicht.webp",
      "steps": 2
     },
     {
@@ -1179,6 +1229,7 @@
       "de": "Soziale Strukturen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1363-die-soziologie.webp",
      "steps": 2
     },
     {
@@ -1209,6 +1260,7 @@
       "de": "Schlaf und Stress 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0594-der-schlafmangel.webp",
      "steps": 2
     },
     {
@@ -1229,6 +1281,7 @@
       "de": "Schlaf und Stress 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0602-die-nervositaet.webp",
      "steps": 3
     },
     {
@@ -1259,6 +1312,7 @@
       "de": "Ernährung und Lebensstil 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0918-die-ausgewogene-ernaehrung.webp",
      "steps": 2
     },
     {
@@ -1279,6 +1333,7 @@
       "de": "Ernährung und Lebensstil 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0929-der-vegetarismus.webp",
      "steps": 2
     },
     {
@@ -1289,6 +1344,7 @@
       "de": "Körper und Sinne"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0808-der-herzinfarkt.webp",
      "steps": 2
     },
     {
@@ -1319,6 +1375,7 @@
       "de": "Digitale Medizin"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0640-die-koerpertemperatur.webp",
      "steps": 2
     },
     {
@@ -1339,6 +1396,7 @@
       "de": "Therapieformen"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0845-die-behandlungsmethode.webp",
      "steps": 2
     },
     {
@@ -1369,6 +1427,7 @@
       "de": "Medizinische Versorgung 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1274-die-zweiklassenmedizin.webp",
      "steps": 2
     },
     {
@@ -1389,6 +1448,7 @@
       "de": "Medizinische Versorgung 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1282-die-pharmaindustrie.webp",
      "steps": 3
     },
     {
@@ -1409,6 +1469,7 @@
       "de": "Öffentliche Gesundheit 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2014-die-gesundheitspolitik.webp",
      "steps": 2
     },
     {
@@ -1429,6 +1490,7 @@
       "de": "Öffentliche Gesundheit 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2023-die-kontaktverfolgung.webp",
      "steps": 2
     },
     {
@@ -1449,6 +1511,7 @@
       "de": "Medizinische Forschung 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1599-die-genomforschung.webp",
      "steps": 2
     },
     {
@@ -1479,6 +1542,7 @@
       "de": "Medizinische Forschung 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1609-die-virologie.webp",
      "steps": 2
     },
     {
@@ -1489,6 +1553,7 @@
       "de": "Medizinische Ethik 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1421-die-bioethik.webp",
      "steps": 2
     },
     {
@@ -1509,6 +1574,7 @@
       "de": "Medizinische Ethik 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1431-die-schweigepflicht.webp",
      "steps": 2
     },
     {
@@ -1539,6 +1605,7 @@
       "de": "Sprache und Identität 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0016-die-identitaet.webp",
      "steps": 2
     },
     {
@@ -1559,6 +1626,7 @@
       "de": "Sprache und Identität 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0025-konfrontieren.webp",
      "steps": 3
     },
     {
@@ -1589,6 +1657,7 @@
       "de": "Mehrsprachig aufwachsen 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0045-bilingual.webp",
      "steps": 2
     },
     {
@@ -1609,6 +1678,7 @@
       "de": "Mehrsprachig aufwachsen 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0055-unterfordern.webp",
      "steps": 2
     },
     {
@@ -1619,6 +1689,7 @@
       "de": "Sprachgebrauch"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0699-lexikalisch.webp",
      "steps": 2
     },
     {
@@ -1649,6 +1720,7 @@
       "de": "Sprachensterben 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0293-der-muttersprachler.webp",
      "steps": 2
     },
     {
@@ -1669,6 +1741,7 @@
       "de": "Sprachensterben 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0302-der-organismus.webp",
      "steps": 2
     },
     {
@@ -1699,6 +1772,7 @@
       "de": "Varietäten des Deutschen 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1388-der-sprachwandel.webp",
      "steps": 2
     },
     {
@@ -1719,6 +1793,7 @@
       "de": "Varietäten des Deutschen 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1398-die-umgangssprache.webp",
      "steps": 3
     },
     {
@@ -1749,6 +1824,7 @@
       "de": "Wie wir Sprachen lernen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1294-der-spracherwerb.webp",
      "steps": 2
     },
     {
@@ -1769,6 +1845,7 @@
       "de": "Wie wir Sprachen lernen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1303-der-transfer.webp",
      "steps": 2
     },
     {
@@ -1779,6 +1856,7 @@
       "de": "Methoden zum Sprachenlernen"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0988-die-sprachkompetenz.webp",
      "steps": 2
     },
     {
@@ -1809,6 +1887,7 @@
       "de": "Sprache und Macht 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1669-die-machtsprache.webp",
      "steps": 2
     },
     {
@@ -1829,6 +1908,7 @@
       "de": "Sprache und Macht 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1679-das-codewort.webp",
      "steps": 2
     },
     {
@@ -1859,6 +1939,7 @@
       "de": "Lernstrategien 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2083-die-eselsbruecke.webp",
      "steps": 2
     },
     {
@@ -1879,6 +1960,7 @@
       "de": "Lernstrategien 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-2093-die-schlafkonsolidierung.webp",
      "steps": 3
     },
     {
@@ -1909,6 +1991,7 @@
       "de": "Das Schulsystem"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0752-die-paedagogik.webp",
      "steps": 2
     },
     {
@@ -1929,6 +2012,7 @@
       "de": "Lehren und Lernen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1205-die-differenzierung.webp",
      "steps": 2
     },
     {
@@ -1939,6 +2023,7 @@
       "de": "Lehren und Lernen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1214-die-ganztagsschule.webp",
      "steps": 2
     },
     {
@@ -1969,6 +2054,7 @@
       "de": "Digital lernen 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1688-die-lernplattform.webp",
      "steps": 2
     },
     {
@@ -1989,6 +2075,7 @@
       "de": "Digital lernen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1698-die-online-lerngemeinschaft.webp",
      "steps": 2
     },
     {
@@ -2019,6 +2106,7 @@
       "de": "Wissenschaft und Bildung 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0207-die-naturwissenschaft.webp",
      "steps": 2
     },
     {
@@ -2039,6 +2127,7 @@
       "de": "Wissenschaft und Bildung 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0217-aussergewoehnlich.webp",
      "steps": 3
     },
     {
@@ -2059,6 +2148,7 @@
       "de": "Hochschulen 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-2192-die-hochschulreform.webp",
      "steps": 2
     },
     {
@@ -2079,6 +2169,7 @@
       "de": "Hochschulen 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-2199-die-akademisierung.webp",
      "steps": 2
     },
     {
@@ -2099,6 +2190,7 @@
       "de": "Forschungsmethoden 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0855-empirisch.webp",
      "steps": 2
     },
     {
@@ -2109,6 +2201,7 @@
       "de": "Forschungsmethoden 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2262-die-forschungsethik.webp",
      "steps": 2
     },
     {
@@ -2139,6 +2232,7 @@
       "de": "Wissenschaft und Gesellschaft 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1340-die-wissenschaftskommunikation.webp",
      "steps": 2
     },
     {
@@ -2149,6 +2243,7 @@
       "de": "Wissenschaft und Gesellschaft 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1347-die-metaanalyse.webp",
      "steps": 2
     },
     {
@@ -2169,6 +2264,7 @@
       "de": "Forschungsethik"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2166-die-gentechnik.webp",
      "steps": 2
     },
     {
@@ -2199,6 +2295,7 @@
       "de": "Journalismus"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0723-die-pressekonferenz.webp",
      "steps": 2
     },
     {
@@ -2219,6 +2316,7 @@
       "de": "Medienkonsum"
      },
      "min": 7,
+     "img": "/img/vocab/b2/b2-0886-das-streaming.webp",
      "steps": 3
     },
     {
@@ -2239,6 +2337,7 @@
       "de": "Soziale Medien 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0954-der-hashtag.webp",
      "steps": 2
     },
     {
@@ -2259,6 +2358,7 @@
       "de": "Soziale Medien 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1859-der-feed.webp",
      "steps": 2
     },
     {
@@ -2279,6 +2379,7 @@
       "de": "Sicher im Netz 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0245-die-verschluesselung.webp",
      "steps": 2
     },
     {
@@ -2309,6 +2410,7 @@
       "de": "Sicher im Netz 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0253-der-kaufvertrag.webp",
      "steps": 2
     },
     {
@@ -2319,6 +2421,7 @@
       "de": "Sucht und digitales Leben 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0170-die-suchtkrankheit.webp",
      "steps": 2
     },
     {
@@ -2339,6 +2442,7 @@
       "de": "Sucht und digitales Leben 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0179-in-mode-kommen.webp",
      "steps": 2
     },
     {
@@ -2369,6 +2473,7 @@
       "de": "Werbung und Verbraucher 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1563-der-konsumismus.webp",
      "steps": 2
     },
     {
@@ -2389,6 +2494,7 @@
       "de": "Werbung und Verbraucher 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1573-der-impulskauf.webp",
      "steps": 3
     },
     {
@@ -2409,6 +2515,7 @@
       "de": "Unternehmen 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0564-hierzulande.webp",
      "steps": 2
     },
     {
@@ -2429,6 +2536,7 @@
       "de": "Unternehmen 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0571-respektvoll.webp",
      "steps": 2
     },
     {
@@ -2449,6 +2557,7 @@
       "de": "Geld und Finanzen"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0976-die-deflation.webp",
      "steps": 2
     },
     {
@@ -2459,6 +2568,7 @@
       "de": "Geldanlage 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1803-der-aktienmarkt.webp",
      "steps": 2
     },
     {
@@ -2489,6 +2599,7 @@
       "de": "Geldanlage 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1813-der-zentralbankzins.webp",
      "steps": 2
     },
     {
@@ -2499,6 +2610,7 @@
       "de": "Verben für Fortgeschrittene 1 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0463-anknuepfen.webp",
      "steps": 2
     },
     {
@@ -2519,6 +2631,7 @@
       "de": "Verben für Fortgeschrittene 1 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0471-sicherstellen.webp",
      "steps": 2
     },
     {
@@ -2549,6 +2662,7 @@
       "de": "Wirtschaftspolitik"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1249-die-fiskalpolitik.webp",
      "steps": 2
     },
     {
@@ -2569,6 +2683,7 @@
       "de": "Welthandel 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1998-die-exportstrategie.webp",
      "steps": 3
     },
     {
@@ -2579,6 +2694,7 @@
       "de": "Welthandel 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2006-die-waehrungsabwertung.webp",
      "steps": 2
     },
     {
@@ -2609,6 +2725,7 @@
       "de": "Globalisierung 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0784-die-freihandelszone.webp",
      "steps": 2
     },
     {
@@ -2619,6 +2736,7 @@
       "de": "Globalisierung 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0792-der-wohlstand.webp",
      "steps": 2
     },
     {
@@ -2639,6 +2757,7 @@
       "de": "Start-ups 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2031-das-unternehmertum.webp",
      "steps": 2
     },
     {
@@ -2659,6 +2778,7 @@
       "de": "Start-ups 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2040-das-pivot.webp",
      "steps": 2
     },
     {
@@ -2679,6 +2799,7 @@
       "de": "Steuern 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1932-das-steuersystem.webp",
      "steps": 2
     },
     {
@@ -2689,6 +2810,7 @@
       "de": "Steuern 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1940-die-steuervermeidung.webp",
      "steps": 2
     },
     {
@@ -2719,6 +2841,7 @@
       "de": "Welterbe 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0275-das-weltkulturerbe.webp",
      "steps": 2
     },
     {
@@ -2739,6 +2862,7 @@
       "de": "Welterbe 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0284-gestehen.webp",
      "steps": 3
     },
     {
@@ -2749,6 +2873,7 @@
       "de": "Kreativität"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1038-die-kreativitaet.webp",
      "steps": 2
     },
     {
@@ -2779,6 +2904,7 @@
       "de": "Kunstepochen 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1984-die-renaissance.webp",
      "steps": 2
     },
     {
@@ -2789,6 +2915,7 @@
       "de": "Kunstepochen 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1991-die-postmoderne.webp",
      "steps": 2
     },
     {
@@ -2799,6 +2926,7 @@
       "de": "Kultur und Förderung"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2206-die-kulturelle-identitaet.webp",
      "steps": 2
     },
     {
@@ -2819,6 +2947,7 @@
       "de": "Deutsche Kultur 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1759-die-aufklaerung.webp",
      "steps": 2
     },
     {
@@ -2839,6 +2968,7 @@
       "de": "Deutsche Kultur 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1766-die-deutsche-einheit.webp",
      "steps": 2
     },
     {
@@ -2859,6 +2989,7 @@
       "de": "Verben für Fortgeschrittene 2 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0478-nicken.webp",
      "steps": 2
     },
     {
@@ -2869,6 +3000,7 @@
       "de": "Verben für Fortgeschrittene 2 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0486-bedecken.webp",
      "steps": 2
     },
     {
@@ -2899,6 +3031,7 @@
       "de": "Theater und Film 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1048-die-auffuehrung.webp",
      "steps": 2
     },
     {
@@ -2919,6 +3052,7 @@
       "de": "Theater und Film 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1057-der-kinofilm.webp",
      "steps": 3
     },
     {
@@ -2929,6 +3063,7 @@
       "de": "Musik 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1066-die-komposition.webp",
      "steps": 2
     },
     {
@@ -2959,6 +3094,7 @@
       "de": "Musik 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1074-das-genre.webp",
      "steps": 2
     },
     {
@@ -2969,6 +3105,7 @@
       "de": "Lektüre und Film 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0610-die-lektuere.webp",
      "steps": 2
     },
     {
@@ -2999,6 +3136,7 @@
       "de": "Lektüre und Film 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0620-fraglich.webp",
      "steps": 2
     },
     {
@@ -3009,6 +3147,7 @@
       "de": "Literarische Gattungen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1082-die-lyrik.webp",
      "steps": 2
     },
     {
@@ -3029,6 +3168,7 @@
       "de": "Literarische Gattungen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1090-die-metapher.webp",
      "steps": 2
     },
     {
@@ -3059,6 +3199,7 @@
       "de": "Wohnen"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0740-der-wohnungsmangel.webp",
      "steps": 2
     },
     {
@@ -3079,6 +3220,7 @@
       "de": "Stadtleben"
      },
      "min": 7,
+     "img": "/img/vocab/b2/b2-1236-die-grossstadt.webp",
      "steps": 3
     },
     {
@@ -3099,6 +3241,7 @@
       "de": "Stadtentwicklung 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1636-die-stadtentwicklung.webp",
      "steps": 2
     },
     {
@@ -3129,6 +3272,7 @@
       "de": "Stadtentwicklung 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1646-der-nahverkehrsausbau.webp",
      "steps": 2
     },
     {
@@ -3139,6 +3283,7 @@
       "de": "Architektur 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0940-das-baudenkmal.webp",
      "steps": 2
     },
     {
@@ -3169,6 +3314,7 @@
       "de": "Architektur 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0947-die-denkmalpflege.webp",
      "steps": 2
     },
     {
@@ -3189,6 +3335,7 @@
       "de": "Design 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1726-das-industriedesign.webp",
      "steps": 2
     },
     {
@@ -3209,6 +3356,7 @@
       "de": "Design 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1735-der-klimabau.webp",
      "steps": 2
     },
     {
@@ -3239,6 +3387,7 @@
       "de": "Tierwelt 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1182-die-artenvielfalt.webp",
      "steps": 2
     },
     {
@@ -3259,6 +3408,7 @@
       "de": "Tierwelt 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1194-die-meereserwaermung.webp",
      "steps": 3
     },
     {
@@ -3279,6 +3429,7 @@
       "de": "Natur und Wissenschaft 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0578-die-spezies.webp",
      "steps": 2
     },
     {
@@ -3299,6 +3450,7 @@
       "de": "Natur und Wissenschaft 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0586-vergehen.webp",
      "steps": 2
     },
     {
@@ -3319,6 +3471,7 @@
       "de": "Tierschutz 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1948-die-tierrechte.webp",
      "steps": 2
     },
     {
@@ -3339,6 +3492,7 @@
       "de": "Tierschutz 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1956-das-jagdrecht.webp",
      "steps": 2
     },
     {
@@ -3359,6 +3513,7 @@
       "de": "Landwirtschaft 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1619-die-agrarwirtschaft.webp",
      "steps": 2
     },
     {
@@ -3379,6 +3534,7 @@
       "de": "Landwirtschaft 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1628-die-agrarsubvention.webp",
      "steps": 2
     },
     {
@@ -3399,6 +3555,7 @@
       "de": "Naturgewalten"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2120-der-vulkanausbruch.webp",
      "steps": 2
     },
     {
@@ -3429,6 +3586,7 @@
       "de": "Klimawandel"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0999-die-klimaerwaermung.webp",
      "steps": 2
     },
     {
@@ -3449,6 +3607,7 @@
       "de": "Energie"
      },
      "min": 7,
+     "img": "/img/vocab/b2/b2-0711-das-atomkraftwerk.webp",
      "steps": 3
     },
     {
@@ -3469,6 +3628,7 @@
       "de": "Nachhaltigkeit 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2132-die-klimakrise.webp",
      "steps": 2
     },
     {
@@ -3489,6 +3649,7 @@
       "de": "Nachhaltigkeit 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-2228-die-emissionsminderung.webp",
      "steps": 2
     },
     {
@@ -3509,6 +3670,7 @@
       "de": "Umweltrecht 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1454-das-umweltrecht.webp",
      "steps": 2
     },
     {
@@ -3539,6 +3701,7 @@
       "de": "Umweltrecht 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1463-die-co2-steuer.webp",
      "steps": 2
     },
     {
@@ -3549,6 +3712,7 @@
       "de": "Anpassung an das Klima 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2049-die-klimaanpassung.webp",
      "steps": 2
     },
     {
@@ -3569,6 +3733,7 @@
       "de": "Anpassung an das Klima 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-2057-die-versicherung-gegen-klimaschaeden.webp",
      "steps": 2
     },
     {
@@ -3599,6 +3764,7 @@
       "de": "Roboter 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0382-interagieren.webp",
      "steps": 2
     },
     {
@@ -3619,6 +3785,7 @@
       "de": "Roboter 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0392-optimieren.webp",
      "steps": 3
     },
     {
@@ -3639,6 +3806,7 @@
       "de": "Innovation 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0819-die-vernetzung.webp",
      "steps": 2
     },
     {
@@ -3669,6 +3837,7 @@
       "de": "Innovation 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0827-die-forschung-und-entwicklung.webp",
      "steps": 2
     },
     {
@@ -3679,6 +3848,7 @@
       "de": "Digitale Industrie 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1510-die-industrie-4-0.webp",
      "steps": 2
     },
     {
@@ -3709,6 +3879,7 @@
       "de": "Digitale Industrie 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1519-der-digitale-wandel.webp",
      "steps": 2
     },
     {
@@ -3729,6 +3900,7 @@
       "de": "Technik und Ethik 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1868-die-technikethik.webp",
      "steps": 2
     },
     {
@@ -3749,6 +3921,7 @@
       "de": "Technik und Ethik 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1878-das-deepfake.webp",
      "steps": 2
     },
     {
@@ -3779,6 +3952,7 @@
       "de": "Recht und Gesetz"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0772-die-gesetzgebung.webp",
      "steps": 2
     },
     {
@@ -3799,6 +3973,7 @@
       "de": "Strafrecht"
      },
      "min": 7,
+     "img": "/img/vocab/b2/b2-1025-die-straftat.webp",
      "steps": 3
     },
     {
@@ -3829,6 +4004,7 @@
       "de": "Vor Gericht"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-2218-die-verfassungsbeschwerde.webp",
      "steps": 2
     },
     {
@@ -3839,6 +4015,7 @@
       "de": "Kriminalität 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1887-die-organisierte-kriminalitaet.webp",
      "steps": 2
     },
     {
@@ -3859,6 +4036,7 @@
       "de": "Kriminalität 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1896-die-bewaehrungsstrafe.webp",
      "steps": 2
     },
     {
@@ -3879,6 +4057,7 @@
       "de": "Recht im digitalen Raum 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1471-die-datenschutzgrundverordnung.webp",
      "steps": 2
     },
     {
@@ -3899,6 +4078,7 @@
       "de": "Recht im digitalen Raum 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1481-der-digitale-binnenmarkt.webp",
      "steps": 2
     },
     {
@@ -3929,6 +4109,7 @@
       "de": "Chancengleichheit 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0136-die-chancengleichheit.webp",
      "steps": 2
     },
     {
@@ -3949,6 +4130,7 @@
       "de": "Chancengleichheit 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0145-infrage-kommen.webp",
      "steps": 3
     },
     {
@@ -3959,6 +4141,7 @@
       "de": "Armut 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0153-die-notlage.webp",
      "steps": 2
     },
     {
@@ -3989,6 +4172,7 @@
       "de": "Armut 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0162-die-lebenslage.webp",
      "steps": 2
     },
     {
@@ -3999,6 +4183,7 @@
       "de": "Der Sozialstaat 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1115-der-sozialstaat.webp",
      "steps": 2
     },
     {
@@ -4029,6 +4214,7 @@
       "de": "Der Sozialstaat 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1124-die-eingliederungshilfe.webp",
      "steps": 2
     },
     {
@@ -4039,6 +4225,7 @@
       "de": "Sozialpolitik"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1905-die-armutsgrenze.webp",
      "steps": 2
     },
     {
@@ -4059,6 +4246,7 @@
       "de": "Werte der Gesellschaft"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-2154-die-soziale-ungleichheit.webp",
      "steps": 2
     },
     {
@@ -4089,6 +4277,7 @@
       "de": "Parlament und Wahlen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0547-die-bundestagsfraktion.webp",
      "steps": 2
     },
     {
@@ -4109,6 +4298,7 @@
       "de": "Parlament und Wahlen 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0556-sich-distanzieren.webp",
      "steps": 3
     },
     {
@@ -4119,6 +4309,7 @@
       "de": "Demokratie 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0875-die-abstimmung.webp",
      "steps": 2
     },
     {
@@ -4149,6 +4340,7 @@
       "de": "Demokratie 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0882-die-gewaltenteilung.webp",
      "steps": 2
     },
     {
@@ -4159,6 +4351,7 @@
       "de": "Politische Teilhabe 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1743-das-volksbegehren.webp",
      "steps": 2
     },
     {
@@ -4179,6 +4372,7 @@
       "de": "Politische Teilhabe 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1751-die-kommunale-selbstverwaltung.webp",
      "steps": 2
     },
     {
@@ -4199,6 +4393,7 @@
       "de": "Digitale Verwaltung 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1164-das-e-government.webp",
      "steps": 2
     },
     {
@@ -4219,6 +4414,7 @@
       "de": "Digitale Verwaltung 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1173-die-interoperabilitaet.webp",
      "steps": 2
     },
     {
@@ -4229,6 +4425,7 @@
       "de": "Werte und Normen"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1285-die-norm.webp",
      "steps": 2
     },
     {
@@ -4259,6 +4456,7 @@
       "de": "Vor langer Zeit 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0310-die-antike.webp",
      "steps": 2
     },
     {
@@ -4279,6 +4477,7 @@
       "de": "Vor langer Zeit 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0319-kennzeichnen.webp",
      "steps": 3
     },
     {
@@ -4289,6 +4488,7 @@
       "de": "DDR und Mauerfall 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0327-die-teilung.webp",
      "steps": 2
     },
     {
@@ -4319,6 +4519,7 @@
       "de": "DDR und Mauerfall 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0336-die-schliessung.webp",
      "steps": 2
     },
     {
@@ -4329,6 +4530,7 @@
       "de": "Das zwanzigste Jahrhundert 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1407-die-weimarer-republik.webp",
      "steps": 2
     },
     {
@@ -4349,6 +4551,7 @@
       "de": "Das zwanzigste Jahrhundert 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1414-die-dekolonisierung.webp",
      "steps": 2
     },
     {
@@ -4369,6 +4572,7 @@
       "de": "Erinnerung 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1839-das-kollektive-gedaechtnis.webp",
      "steps": 2
     },
     {
@@ -4379,6 +4583,7 @@
       "de": "Erinnerung 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1848-die-taeterperspektive.webp",
      "steps": 2
     },
     {
@@ -4409,6 +4614,7 @@
       "de": "Asyl und Integration 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1148-das-asylverfahren.webp",
      "steps": 2
     },
     {
@@ -4429,6 +4635,7 @@
       "de": "Asyl und Integration 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1156-die-segregation.webp",
      "steps": 3
     },
     {
@@ -4439,6 +4646,7 @@
       "de": "Zusammenhalt 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2064-die-anerkennung-von-abschluessen.webp",
      "steps": 2
     },
     {
@@ -4459,6 +4667,7 @@
       "de": "Zusammenhalt 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2074-die-identitaetsbildung.webp",
      "steps": 2
     },
     {
@@ -4479,6 +4688,7 @@
       "de": "Globale Gerechtigkeit"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0864-die-entwicklungslaender.webp",
      "steps": 2
     },
     {
@@ -4489,6 +4699,7 @@
       "de": "Globale Herausforderungen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1311-die-globale-erwaermung.webp",
      "steps": 2
     },
     {
@@ -4509,6 +4720,7 @@
       "de": "Globale Herausforderungen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1319-die-nachhaltige-entwicklung.webp",
      "steps": 2
     },
     {
@@ -4529,6 +4741,7 @@
       "de": "Menschenrechte 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1773-die-redefreiheit.webp",
      "steps": 2
     },
     {
@@ -4539,6 +4752,7 @@
       "de": "Menschenrechte 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1781-der-internationale-strafgerichtshof.webp",
      "steps": 2
     },
     {
@@ -4569,6 +4783,7 @@
       "de": "Internationale Beziehungen 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1491-die-geopolitik.webp",
      "steps": 2
     },
     {
@@ -4589,6 +4804,7 @@
       "de": "Internationale Beziehungen 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1501-die-humanitaere-intervention.webp",
      "steps": 3
     },
     {
@@ -4599,6 +4815,7 @@
       "de": "Krieg und Frieden 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1582-der-bewaffnete-konflikt.webp",
      "steps": 2
     },
     {
@@ -4629,6 +4846,7 @@
       "de": "Krieg und Frieden 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1591-die-versoehnung.webp",
      "steps": 2
     },
     {
@@ -4639,6 +4857,7 @@
       "de": "Diplomatie 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2102-die-internationale-mediation.webp",
      "steps": 2
     },
     {
@@ -4659,6 +4878,7 @@
       "de": "Diplomatie 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-2111-die-sicherheitsratsresolution.webp",
      "steps": 2
     },
     {
@@ -4679,6 +4899,7 @@
       "de": "Weltpolitik"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-2177-die-handelsbeziehungen.webp",
      "steps": 2
     },
     {
@@ -4689,6 +4910,7 @@
       "de": "Verben für Fortgeschrittene 3"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-0493-ertoenen.webp",
      "steps": 2
     },
     {
@@ -4719,6 +4941,7 @@
       "de": "Ethik 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1133-der-grundsatz.webp",
      "steps": 2
     },
     {
@@ -4739,6 +4962,7 @@
       "de": "Ethik 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1141-die-subjektivitaet.webp",
      "steps": 3
     },
     {
@@ -4749,6 +4973,7 @@
       "de": "Utopien 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1964-die-utopie.webp",
      "steps": 2
     },
     {
@@ -4779,6 +5004,7 @@
       "de": "Utopien 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-1974-die-normative-theorie.webp",
      "steps": 2
     },
     {
@@ -4789,6 +5015,7 @@
       "de": "Abstrakte Nomen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0445-die-abhaengigkeit.webp",
      "steps": 2
     },
     {
@@ -4819,6 +5046,7 @@
       "de": "Abstrakte Nomen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0454-aufrechterhalten.webp",
      "steps": 2
     },
     {
@@ -4829,6 +5057,7 @@
       "de": "Wichtige Wörter 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0664-die-dringlichkeit.webp",
      "steps": 2
     },
     {
@@ -4849,6 +5078,7 @@
       "de": "Wichtige Wörter 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0673-passioniert.webp",
      "steps": 2
     },
     {
@@ -4879,6 +5109,7 @@
       "de": "Konnektoren"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0419-abgesehen.webp",
      "steps": 2
     },
     {
@@ -4899,6 +5130,7 @@
       "de": "Schreiben und berichten 1"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0430-eine-meinung-vertreten.webp",
      "steps": 3
     },
     {
@@ -4919,6 +5151,7 @@
       "de": "Schreiben und berichten 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0438-beleuchten.webp",
      "steps": 2
     },
     {
@@ -4939,6 +5172,7 @@
       "de": "Grammatische Begriffe 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0830-der-relativsatz.webp",
      "steps": 2
     },
     {
@@ -4949,6 +5183,7 @@
       "de": "Grammatische Begriffe 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0838-das-adjektiv.webp",
      "steps": 2
     },
     {
@@ -4979,6 +5214,7 @@
       "de": "Begriffe zu Konjunktiv und Passiv 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1528-der-konjunktiv-i.webp",
      "steps": 2
     },
     {
@@ -4989,6 +5225,7 @@
       "de": "Begriffe zu Konjunktiv und Passiv 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1537-der-kausalsatz.webp",
      "steps": 2
     },
     {
@@ -5019,6 +5256,7 @@
       "de": "Sport und Gesellschaft 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0910-der-leistungssport.webp",
      "steps": 2
     },
     {
@@ -5039,6 +5277,7 @@
       "de": "Sport und Gesellschaft 2"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1708-das-sportereignis.webp",
      "steps": 3
     },
     {
@@ -5049,6 +5288,7 @@
       "de": "Sport und Gesellschaft 3"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1717-der-behindertensport.webp",
      "steps": 2
     },
     {
@@ -5079,6 +5319,7 @@
       "de": "Feste Ausdrücke 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0650-auf-nummer-sicher-gehen.webp",
      "steps": 2
     },
     {
@@ -5089,6 +5330,7 @@
       "de": "Feste Ausdrücke 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-0657-auf-den-richtigen-weg-bringen.webp",
      "steps": 2
     },
     {
@@ -5109,6 +5351,7 @@
       "de": "Adjektive für Fortgeschrittene 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0506-auffaellig.webp",
      "steps": 2
     },
     {
@@ -5129,6 +5372,7 @@
       "de": "Adjektive für Fortgeschrittene 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0515-hervorragend.webp",
      "steps": 2
     },
     {
@@ -5139,6 +5383,7 @@
       "de": "Adjektive für Fortgeschrittene 3"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0524-belebt.webp",
      "steps": 2
     },
     {
@@ -5169,6 +5414,7 @@
       "de": "Zukunftsvisionen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-0402-vorhersagen.webp",
      "steps": 2
     },
     {
@@ -5189,6 +5435,7 @@
       "de": "Zukunftsvisionen 2"
      },
      "min": 5,
+     "img": "/img/vocab/b2/b2-0411-zukunftssicher.webp",
      "steps": 3
     },
     {
@@ -5209,6 +5456,7 @@
       "de": "Wandel der Arbeitswelt"
      },
      "min": 6,
+     "img": "/img/vocab/b2/b2-1327-die-digitalisierung-der-arbeit.webp",
      "steps": 2
     },
     {
@@ -5229,6 +5477,7 @@
       "de": "Regionen im Wandel 1"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1918-der-laendliche-raum.webp",
      "steps": 2
     },
     {
@@ -5239,6 +5488,7 @@
       "de": "Regionen im Wandel 2"
      },
      "min": 3,
+     "img": "/img/vocab/b2/b2-1925-der-klimaguertel.webp",
      "steps": 2
     },
     {
@@ -5269,6 +5519,7 @@
       "de": "Redewendungen 1"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1545-die-stirn-bieten.webp",
      "steps": 2
     },
     {
@@ -5279,6 +5530,7 @@
       "de": "Redewendungen 2"
      },
      "min": 4,
+     "img": "/img/vocab/b2/b2-1554-auf-eigene-faust-handeln.webp",
      "steps": 2
     },
     {

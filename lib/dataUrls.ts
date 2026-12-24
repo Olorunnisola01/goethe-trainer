@@ -4,7 +4,7 @@
  * to make every visitor load the new copy at once (and keep the precache
  * URL in public/sw.js the same).
  */
-export const VOCAB_URL = '/data/vocab.json?v=9';
+export const VOCAB_URL = '/data/vocab.json?v=10';
 
 /**
  * Recorded German of the vocabulary cards (see lib/cardVoice.ts). Raise the
