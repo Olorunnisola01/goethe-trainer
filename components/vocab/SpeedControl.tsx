@@ -14,8 +14,8 @@ import {
 const ROWS: { key: RateKey; flag: string; label: string; lang: 'de' | 'en'; sample: string }[] = [
   { key: 'deWord',     flag: '🇩🇪', label: 'German word',      lang: 'de', sample: 'das Wörterbuch' },
   { key: 'enWord',     flag: '🇬🇧', label: 'English word',     lang: 'en', sample: 'the dictionary' },
-  { key: 'deSentence', flag: '🇩🇪', label: 'German sentence',  lang: 'de', sample: 'Ich lerne jeden Tag neue Wörter.' },
-  { key: 'enSentence', flag: '🇬🇧', label: 'English sentence', lang: 'en', sample: 'I learn new words every day.' },
+  { key: 'deSentence', flag: '🇩🇪', label: 'German sentence',  lang: 'de', sample: 'Ich lerne jeden Tag Deutsch.' },
+  { key: 'enSentence', flag: '🇬🇧', label: 'English sentence', lang: 'en', sample: 'I learn German every day.' },
 ];
 
 function speedName(r: number): string {

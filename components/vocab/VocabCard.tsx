@@ -1,6 +1,6 @@
 'use client';
 import { useState, useEffect } from 'react';
-import { speakDE } from '@/lib/germanVoice';
+import { speakDE } from '@/lib/cloudVoice';
 import { getRate } from '@/lib/speechRates';
 
 interface VocabEntry {

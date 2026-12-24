@@ -1,6 +1,9 @@
 /* ──────────────────────────────────────────────────────────────────────────
-   cloudVoice.ts — Local Web Speech API TTS (germanVoice.ts) wrapped behind
-   the same handle-based API the components already use.
+   cloudVoice.ts — everything the app says aloud, behind one handle-based API.
+
+   German words and sentences of the vocabulary cards have a recording
+   (cardVoice.ts). All other text, English, and anything that cannot be loaded
+   is spoken by the device: Web Speech API (germanVoice.ts) or Android's TTS.
 
      speak(text, { lang, voice, rate, onStart, onEnd, onError }) → handle
      speakDE(text, rate?, opts?)      → German (best on-device voice)
@@ -15,6 +18,7 @@
 import { applyGermanVoice, applyEnglishVoice, getGermanVoicePair } from './germanVoice';
 import { isNative, nativeSpeak, nativeStop } from './nativeTts';
 import { toSpeech } from './speechText';
+import { clipUrl, loadClips, playClip, type Clip } from './cardVoice';
 
 export {
   warmUpVoices,
@@ -32,6 +36,8 @@ export interface SpeakOptions {
   lang?: SpeakLang;
   voice?: SpeakVoiceGender;
   rate?: number;
+  /** false: always the device voice, for texts read in one go (dialogues, stories), so the voice stays the same */
+  clips?: boolean;
   onStart?: () => void;
   onEnd?: () => void;
   onError?: (err?: unknown) => void;
@@ -74,9 +80,11 @@ export function resumeSpeaking(): void {
 
 /* ── Core speak() ─────────────────────────────────────────────────────────── */
 
+const INDEX_WAIT = 1200;   // ms to wait for the list of recordings when something is spoken right after loading
+
 /**
- * Speak `text` using the best available on-device Web Speech voice.
- * Cancels any currently-playing speech first.
+ * Speak `text`: the recording if the vocabulary cards have one, otherwise the
+ * best available on-device voice. Cancels any currently-playing speech first.
  */
 export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
   const lang: SpeakLang = opts.lang ?? 'de';
@@ -88,6 +96,9 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
 
   let stopped = false;
   let settled = false;
+  let clip: Clip | null = null;      // set while a recording is playing
+  let paused = false;
+  let wake: (() => void) | null = null;   // what to do on resume, if paused before anything played
 
   const settle = () => {
     if (settled) return;
@@ -99,7 +110,9 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
   const handle: SpeakHandle = {
     stop() {
       stopped = true;
-      if (isNative()) {
+      if (clip) {
+        clip.stop();
+      } else if (isNative()) {
         nativeStop();
       } else if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         try { window.speechSynthesis.cancel(); } catch { /* ignore */ }
@@ -107,12 +120,17 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
       settle();
     },
     pause() {
+      paused = true;
+      if (clip) { clip.pause(); return; }
       if (isNative()) return;
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         try { window.speechSynthesis.pause(); } catch { /* ignore */ }
       }
     },
     resume() {
+      paused = false;
+      if (wake) { const go = wake; wake = null; go(); return; }
+      if (clip) { clip.resume(); return; }
       if (isNative()) return;
       if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
         try { window.speechSynthesis.resume(); } catch { /* ignore */ }
@@ -122,20 +140,54 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
 
   _activeHandle = handle;
 
-  if (isNative()) {
-    opts.onStart?.();
-    nativeSpeak(text, lang, rate)
-      .then(() => { if (!stopped) settle(); })
-      .catch(() => { if (!stopped) { opts.onError?.(); settle(); } });
+  const byDevice = () => {
+    clip = null;
+    if (stopped) return;
+    speakOnDevice(text, lang, voiceGender, rate, {
+      onStart: () => opts.onStart?.(),
+      onEnd: () => { if (!stopped) settle(); },
+      onError: () => { if (!stopped) { opts.onError?.(); settle(); } },
+    });
+  };
+  const byRecording = (url: string) => {
+    clip = playClip(url, rate, { onStart: () => opts.onStart?.(), onEnd: settle, onFail: byDevice });
+  };
+
+  if (lang !== 'de' || voiceGender === 'male' || opts.clips === false) {
+    byDevice();
     return handle;
+  }
+  const url = clipUrl(text);
+  if (url !== undefined) {
+    if (url) byRecording(url); else byDevice();
+    return handle;
+  }
+  // The list of recordings is still loading (first seconds of a visit)
+  Promise.race([loadClips(), new Promise(done => setTimeout(done, INDEX_WAIT))]).then(() => {
+    const go = () => {
+      if (stopped) return;
+      const late = clipUrl(text);
+      if (late) byRecording(late); else byDevice();
+    };
+    if (paused) wake = go; else go();
+  });
+  return handle;
+}
+
+interface DeviceEvents { onStart: () => void; onEnd: () => void; onError: () => void }
+
+/** The voice of the device: Android's own in the app, Web Speech in the browser */
+function speakOnDevice(text: string, lang: SpeakLang, voiceGender: SpeakVoiceGender, rate: number, on: DeviceEvents): void {
+  if (isNative()) {
+    on.onStart();
+    nativeSpeak(text, lang, rate).then(on.onEnd).catch(on.onError);
+    return;
   }
 
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-    opts.onError?.();
-    settle();
-    return handle;
+    on.onError();
+    return;
   }
-  if (stopped) return handle;
 
   const utt = new SpeechSynthesisUtterance(text);
   if (lang === 'de') {
@@ -148,12 +200,10 @@ export function speak(text: string, opts: SpeakOptions = {}): SpeakHandle {
   } else {
     applyEnglishVoice(utt, rate);
   }
-  utt.onstart = () => opts.onStart?.();
-  utt.onend = () => settle();
-  utt.onerror = () => { opts.onError?.(); settle(); };
+  utt.onstart = on.onStart;
+  utt.onend = on.onEnd;
+  utt.onerror = on.onError;
   window.speechSynthesis.speak(utt);
-
-  return handle;
 }
 
 /** German voice. Mirrors the old `speakDE(text, rate)` signature. */

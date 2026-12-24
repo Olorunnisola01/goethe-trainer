@@ -57,19 +57,20 @@ export function useReader() {
   const [at, setAt] = useState(-1);
 
   const stop = () => { run.current += 1; stopAll(); setAt(-1); };
-  const play = async (lines: Spoken[], from = 0) => {
+  // Recordings only for a single text: a dialogue, a story or a verb table keeps one voice throughout
+  const play = async (lines: Spoken[], from = 0, clips = lines.length === 1) => {
     stopAll();
     const mine = (run.current += 1);
     for (let i = from; i < lines.length; i++) {
       setAt(i);
       const kind = lines[i].de.includes(' ') ? 'deSentence' : 'deWord';
-      await speakAwait(lines[i].de, { lang: 'de', voice: lines[i].v === 'm' ? 'male' : 'female', rate: getRate(kind) });
+      await speakAwait(lines[i].de, { lang: 'de', voice: lines[i].v === 'm' ? 'male' : 'female', rate: getRate(kind), clips });
       if (run.current !== mine) return;
     }
     setAt(-1);
   };
   /** One line only; it keeps its place for the highlight */
-  const say = (lines: Spoken[], i: number) => play(lines.slice(0, i + 1), i);
+  const say = (lines: Spoken[], i: number) => play(lines.slice(0, i + 1), i, lines.length === 1);
 
   useEffect(() => () => { run.current += 1; stopAll(); }, []);
   return { at, play, say, stop };

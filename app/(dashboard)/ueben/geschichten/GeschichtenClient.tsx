@@ -38,7 +38,7 @@ function splitSentences(text: string): string[] {
 /** Speak a chunk and resolve when it ENDS (or errors / safety timeout). */
 function speakChunk(text: string, lang: 'de' | 'en', rate: number): Promise<void> {
   if (!text.trim()) return Promise.resolve();
-  return speakAwait(text, { lang, rate });
+  return speakAwait(text, { lang, rate, clips: false });
 }
 
 /** Wait while pausedRef.current is true. Resolves immediately if not paused. */

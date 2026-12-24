@@ -65,7 +65,7 @@ export function KonversationClient() {
     stopAll();
     setPlayingIdx(idx);
     const line = item.lines[idx];
-    const opts = { onEnd: () => setPlayingIdx(null), onError: () => setPlayingIdx(null) };
+    const opts = { clips: false, onEnd: () => setPlayingIdx(null), onError: () => setPlayingIdx(null) };
     if (line.side === 'left') speakDE(line.de, LINE_RATE.left, opts);
     else speakDEMale(line.de, LINE_RATE.right, opts);
   };
@@ -87,7 +87,7 @@ export function KonversationClient() {
       if (!autoRef.current) break;
       setPlayingIdx(idx);
       const line = item.lines[idx];
-      await speakAwait(line.de, { lang: 'de', voice: line.side === 'left' ? 'female' : 'male', rate: LINE_RATE[line.side] });
+      await speakAwait(line.de, { lang: 'de', voice: line.side === 'left' ? 'female' : 'male', rate: LINE_RATE[line.side], clips: false });
       if (!autoRef.current) break;
       await sleep(500);
     }

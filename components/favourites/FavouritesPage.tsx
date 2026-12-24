@@ -3,7 +3,7 @@
 import { useState } from 'react';
 import { FavouriteItem } from '@/types';
 import { Button } from '@/components/ui/Button';
-import { speakDE, speakEN } from '@/lib/germanVoice';
+import { speakDE, speakEN } from '@/lib/cloudVoice';
 import { getRate } from '@/lib/speechRates';
 import { Card } from '@/components/ui/Card';
 import { clsx } from 'clsx';

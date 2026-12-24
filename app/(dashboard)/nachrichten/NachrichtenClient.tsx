@@ -554,7 +554,7 @@ export function NachrichtenClient() {
     let idx = fromIdx;
     while (playRef.current && idx < sentences.length) {
       setSentIdx(idx);
-      await speakAwait(sentences[idx], { lang: 'de', rate: speedRef.current });
+      await speakAwait(sentences[idx], { lang: 'de', rate: speedRef.current, clips: false });
       if (!playRef.current) return;
       await sleep(280); idx++;
     }
