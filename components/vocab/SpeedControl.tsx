@@ -5,10 +5,10 @@
    the English voice. Settings are saved and shared by every page that reads
    vocabulary aloud. */
 
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { speak } from '@/lib/cloudVoice';
 import { loadSet } from '@/lib/cardVoice';
 import { READERS, setEnglishReader, useEnglishReader, type EnglishReader } from '@/lib/englishReader';
+import { usePanel } from './usePanel';
 import {
   useSpeechRates, setRate, resetRates, DEFAULT_RATES,
   RATE_MIN, RATE_MAX, RATE_STEP, type RateKey,
@@ -34,44 +34,7 @@ const PANEL_W = 330;
 export function SpeedControl() {
   const rates = useSpeechRates();
   const reader = useEnglishReader();
-  const [open, setOpen] = useState(false);
-  const [pos, setPos] = useState({ x: 0, w: PANEL_W });   // offset and width that keep the panel on screen
-  const boxRef = useRef<HTMLDivElement>(null);
-
-  // Place the panel under the button, nudged left/right so it never leaves the screen.
-  useLayoutEffect(() => {
-    if (!open || !boxRef.current) return;
-    const place = () => {
-      const r = boxRef.current!.getBoundingClientRect();
-      // the visible width: on phones innerWidth can be wider than the screen
-      const vw = Math.min(window.innerWidth, document.documentElement.clientWidth || Infinity,
-        window.visualViewport?.width ?? Infinity);
-      const w = Math.min(PANEL_W, vw - 16);
-      let x = 0;
-      if (r.left + w > vw - 8) x = vw - 8 - (r.left + w);
-      if (r.left + x < 8) x = 8 - r.left;
-      setPos({ x, w });
-    };
-    place();
-    window.addEventListener('resize', place);
-    return () => window.removeEventListener('resize', place);
-  }, [open]);
-
-  useEffect(() => {
-    if (!open) return;
-    const onDown = (e: MouseEvent | TouchEvent) => {
-      if (boxRef.current && !boxRef.current.contains(e.target as Node)) setOpen(false);
-    };
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
-    document.addEventListener('mousedown', onDown);
-    document.addEventListener('touchstart', onDown);
-    document.addEventListener('keydown', onKey);
-    return () => {
-      document.removeEventListener('mousedown', onDown);
-      document.removeEventListener('touchstart', onDown);
-      document.removeEventListener('keydown', onKey);
-    };
-  }, [open]);
+  const { open, setOpen, pos, boxRef } = usePanel(PANEL_W);
 
   const choose = (id: EnglishReader) => {
     setEnglishReader(id);

@@ -9,6 +9,8 @@ import { warmUpVoices, warmUpEnglishVoice, speakAwait, stopAll } from '@/lib/clo
 import { getRate } from '@/lib/speechRates';
 import { VOCAB_URL } from '@/lib/dataUrls';
 import { SpeedControl } from '@/components/vocab/SpeedControl';
+import { SoundscapeControl } from '@/components/vocab/SoundscapeControl';
+import { soundscapeWithReading, useSoundscapePage } from '@/lib/soundscapePlayer';
 import {
   LevelChips, GroupList, describeSelection, selectedLevels, selectionKey,
   readStoredSelection, storeSelection,
@@ -56,6 +58,7 @@ interface Props { level: Level; }
 export function VocabClient({ level }: Props) {
   const { user } = useAuth();
   const { add, remove, has } = useFavourites(user?.uid ?? null);
+  useSoundscapePage();
 
   const [allCategories, setAllCategories] = useState<VocabCategory[]>([]);
   const [loading, setLoading]             = useState(true);
@@ -392,6 +395,7 @@ export function VocabClient({ level }: Props) {
     stopBilingual(); // ensure bilingual mode is stopped when starting German playlist
     if (isReading) { stopPlaylist(); return; }
 
+    soundscapeWithReading();
     stopRef.current = false;
     setIsReading(true);
 
@@ -402,6 +406,7 @@ export function VocabClient({ level }: Props) {
 
   /* ── Start from a specific pool index ───────────────────────── */
   const startFromEntry = useCallback(async (globalIdx: number) => {
+    soundscapeWithReading();
     stopBilingual(); // ensure no bilingual is running
     stopRef.current = true;
     userPausedRef.current = false;
@@ -456,6 +461,7 @@ export function VocabClient({ level }: Props) {
 
   const startBilingualReading = useCallback(async () => {
     if (bilingualReadingRef.current) return;
+    soundscapeWithReading();   // before any waiting: phones only start sound straight from a tap
 
     // Stop German playlist cleanly
     stopPlaylist();
@@ -592,7 +598,8 @@ export function VocabClient({ level }: Props) {
 
   /* ── Shared playback controls (used in both desktop bar and mobile row) ── */
   const playbackControls = (
-    <div style={{ display: 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
+    // on phones the buttons share the row with the filter button
+    <div style={{ display: isMobile ? 'contents' : 'flex', gap: 6, alignItems: 'center', flexWrap: 'wrap' }}>
       {/* Existing German-only playlist (untouched) */}
       {!isReading ? (
         <button
@@ -682,6 +689,9 @@ export function VocabClient({ level }: Props) {
 
       {/* Reading speed for German/English words and sentences */}
       <SpeedControl />
+
+      {/* Background sounds with their own volume */}
+      <SoundscapeControl />
     </div>
   );
 
@@ -826,7 +836,7 @@ export function VocabClient({ level }: Props) {
               </button>
             </div>
           </MobileFilterDrawer>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '10px 16px', borderBottom: '1px solid var(--border)', flexWrap: 'wrap' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6, padding: '10px 16px', borderBottom: '1px solid var(--border)', flexWrap: 'wrap' }}>
             <FilterToggleButton onClick={() => setFilterOpen(true)} label="⚙ Filter" />
             {playbackControls}
           </div>

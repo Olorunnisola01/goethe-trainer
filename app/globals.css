@@ -344,6 +344,17 @@ body {
 .chip:hover { border-color: var(--blue-bd); color: var(--blue); background: var(--blue-bg); }
 .chip.on { background: var(--blue); border-color: var(--blue); color: #fff; }
 
+/* Background sounds of the vocabulary player */
+.sound-chip {
+  display: flex; align-items: center; gap: 7px; min-height: 36px; padding: 5px 10px;
+  border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--ink2);
+  font-family: inherit; font-size: 12px; font-weight: 500; line-height: 1.25; text-align: left; cursor: pointer;
+}
+.sound-chip:hover { border-color: var(--blue-bd); color: var(--blue); background: var(--blue-bg); }
+.sound-chip:focus-visible { outline: 2px solid var(--blue); outline-offset: 1px; }
+.sound-chip[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; font-weight: 600; }
+.sound-chip[aria-busy="true"] { animation: pulse 1.2s ease-in-out infinite; }
+
 /* Search box */
 .srchbox {
   display: flex; align-items: center; gap: 7px;
