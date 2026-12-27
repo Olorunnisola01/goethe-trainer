@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import {
-  PATH_LEVELS, SKIPPED, countDone, currentLesson, isDone, lessonHref, nextLevel, pathHref, pathPercent, saveLevel, type PathProgress,
+  PATH_LEVELS, SKIPPED, countDone, currentLesson, isDone, lessonHref, nextLevel, pathHref, pathPercent, saveLevel, settled, type PathProgress,
 } from '@/lib/path';
 import type { ChapterInfo, LessonInfo, LessonType, PathInfo } from '@/lib/path/types';
 import { loadRoad } from '@/lib/path/useRoad';
@@ -20,7 +20,7 @@ export function PathRoadmap({ path }: { path: PathInfo }) {
   const { state, ready } = useGame();
   const { t, lang } = useT();
   // Until the saved progress is read, show the road without marks (same height, no jump)
-  const progress: PathProgress = ready ? state.path : {};
+  const progress: PathProgress = ready ? settled(path, state.path) : {};
   const now = ready ? currentLesson(path, progress) : null;
   const nowChapter = now ? path.chapters.findIndex(c => c.lessons.includes(now)) : -1;
   const percent = pathPercent(path, progress);
@@ -48,7 +48,7 @@ export function PathRoadmap({ path }: { path: PathInfo }) {
           <span className="lp-go-text">
             <small>{t('path.chapter', { n: nowChapter + 1 })} · {path.chapters[nowChapter].title[lang]}</small>
             <b>{now.title[lang]}</b>
-            <small>{t(`path.type.${now.type}`)} · {t('path.min', { n: now.min })}</small>
+            <small><LessonFacts lesson={now} /></small>
           </span>
           <span className="lp-go-btn">{started ? t('path.continue') : t('path.start')}</span>
         </Link>
@@ -67,6 +67,16 @@ function LessonPicture({ lesson }: { lesson: LessonInfo }) {
       {/* eslint-disable-next-line @next/next/no-img-element -- static export: small pre-sized WebP files */}
       {lesson.img ? <img src={lesson.img} alt="" loading="lazy" /> : LESSON_ICON[lesson.type]}
     </span>
+  );
+}
+
+/** "Grammar · 🎬 2 videos · 18 min" */
+function LessonFacts({ lesson: { type, videos, min } }: { lesson: LessonInfo }) {
+  const { t } = useT();
+  return (
+    <>
+      {t(`path.type.${type}`)} · {videos && <><span className="lp-video">🎬 {videos > 1 ? t('path.videos', { n: videos }) : t('path.video')}</span> · </>}{t('path.min', { n: min })}
+    </>
   );
 }
 
@@ -103,7 +113,7 @@ function Chapter({ chapter, no, now, progress, current }: { chapter: ChapterInfo
                   <span className="lp-stop-text">
                     <b>{l.title[lang]}</b>
                     <small>
-                      {t(`path.type.${l.type}`)} · {t('path.min', { n: l.min })}
+                      <LessonFacts lesson={l} />
                       {score !== undefined && ` · ${score === SKIPPED ? t('path.skipped') : `${score} %`}`}
                     </small>
                   </span>

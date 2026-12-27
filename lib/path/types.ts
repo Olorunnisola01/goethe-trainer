@@ -14,7 +14,8 @@ export interface LessonInfo {
   id: string;            // "a1-03-w2": level, chapter, lesson
   type: LessonType;
   title: TwoLang;
-  min: number;           // about how many minutes it takes
+  min: number;           // about how many minutes it takes, with its videos
+  videos?: number;       // lesson videos in it (grammar)
   steps: number;
   img?: string;
   sub?: string;

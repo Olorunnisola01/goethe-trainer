@@ -118,26 +118,38 @@
   "14:0": [
    ["How do you pronounce the 'd' at the end of 'Hund'?",["like t","like d","It is silent.","like s"],"At the end of a word d sounds like t: [hʊnt]."],
    ["How do you pronounce the 'b' at the end of 'Urlaub'?",["like p","like b","like w","It is silent."],"At the end b sounds like p."],
-   ["How do you pronounce the 'g' at the end of 'Tag'?",["like k","like g","like ch","like sch"],"At the end g sounds like k in standard German: [taːk]."],
+   ["How can you feel that a sound is voiced, for example d or b?",["Your throat buzzes.","Your lips stay closed.","You need more air.","Your tongue does not move."],"Put your fingers on your throat: with d it buzzes, with t it doesn't."],
+   ["Which sound is the voiceless twin of b?",["p","d","w","m"],"Your lips do the same for b and p. Only the voice is missing in p."],
    ["In which word do you hear a real 'd'?",["Hunde","Hund","Land","Rad"],"Hun-de: the d stands before a vowel, so it stays voiced."],
-   ["In which word does the 'g' sound like 'k'?",["Zug","Züge","Tage","liegen"],"In Zug the g stands at the end."],
    ["In which word do you hear a real 'b'?",["Diebe","Dieb","halb","gelb"],"Die-be: before a vowel b stays b."],
    ["Which sounds change at the end of a word?",["b, d and g","p, t and k","m, n and l","all vowels"],"The voiced sounds b, d, g become p, t, k."],
    ["What changes between 'Kind' and 'Kinder'?",["the sound of the d","the spelling of the d","the vowel i","nothing"],"Kind ends in a t sound, Kinder has a real d. The spelling stays the same."],
    ["How do you pronounce 'ab' in 'abfahren'?",["ap","ab","aw","a"],"ab is a syllable of its own, so the b stands at the end: ap-fahren."],
    ["Which letters in 'Abend' sound different from how they are written?",["only the d (like t)","only the b (like p)","the b and the d","none"],"A-bend: b stands before a vowel and stays b; d stands at the end and sounds like t."]
   ],
-  "14:7": [
+  "14:4": [
+   ["How do you pronounce the 'g' at the end of 'Tag' in standard German?",["like k","like g","like ch","like sch"],"At the end g sounds like k: [taːk]."],
+   ["In which word does the 'g' sound like 'k'?",["Zug","Züge","Tage","liegen"],"In Zug the g stands at the end."],
+   ["How do you pronounce '-ig' at the end of 'wichtig'?",["-ich","-ik","-ig with a hard g","-isch"],"In standard German -ig at the end sounds like ich: wichtich."],
+   ["How does 'sie sagt' sound?",["sakt","saagt with a soft g","sacht","sat"],"Before t the g is hard too: sagt = [zaːkt]."],
+   ["How do you pronounce the 'v' at the end of 'brav'?",["like f","like w","like b","like p"],"brav ends in an f sound, but in brave the v sounds like the v in 'very'."],
+   ["In which word does the 'v' sound like the v in 'very'?",["aktive","aktiv","Nerv","Vater"],"ak-ti-ve: the v stands before a vowel. In aktiv, Nerv and Vater it sounds like f."],
+   ["How do you pronounce the 's' at the end of 'Haus'?",["sharp, like the s in 'bus'","buzzing, like the z in 'zoo'","like the sh in 'shoe'","It is silent."],"At the end of a word s is always sharp: [haʊ̯s]."],
+   ["In which word does the 's' buzz like the z in 'zoo'?",["Gläser","Glas","Eis","Preis"],"Glä-ser: the s stands before a vowel. In Glas, Eis and Preis it stands at the end."],
    ["Which two words sound exactly the same?",["Rat und Rad","Rat und Räder","Rad und Rede","Rat und Raten"],"Both end in a t sound: [raːt]."],
-   ["You hear [toːt] and mean the adjective (dead). How do you write it?",["tot","Tod","tod","todt"],"tot (dead) with t, der Tod (death) with d. Test: tote, Todes."],
+   ["You hear [toːt] and mean the adjective (dead). How do you write it?",["tot","Tod","tod","todt"],"tot (dead) with t, der Tod (death) with d. Test: tote, Todes."]
+  ],
+  "14:8": [
    ["How do you find out if a word is written with d or t?",["Make it longer: Hund, Hunde","Say it louder","Look at the first letter","Say it in the past"],"With a vowel after it you hear the real sound."],
    ["How do you write the word for 'mountain'? You hear [bɛɐ̯k], plural [ˈbɛɐ̯ɡə].",["Berg","Berk","Bergk","Berch"],"The plural Berge shows the g."],
-   ["How do you pronounce '-ig' at the end of 'wichtig'?",["-ich","-ik","-ig with a hard g","-isch"],"In standard German -ig at the end sounds like ich: wichtich."],
+   ["You hear [valt] (forest), plural [ˈvɛldɐ]. How do you write the singular?",["Wald","Walt","Waldt","Wallt"],"The plural Wälder shows the d."],
    ["How do you pronounce the 'd' in 'Handbuch'?",["like t","like d","It is silent.","like n"],"Hand is the end of the first part, so d sounds like t."],
    ["How do you pronounce the 'd' in 'Hundeleine'?",["like d","like t","It is silent.","like b"],"Hun-de-leine: a vowel follows, so d stays d."],
-   ["How do you pronounce the 'v' at the end of 'brav'?",["like f","like w","like b","like p"],"brav ends in an f sound, but in brave you hear w."],
+   ["How do you pronounce the 'g' in 'Wegweiser'?",["like k","like g","like ch","It is silent."],"Weg is the end of the first part, so g sounds like k."],
    ["English 'bed' keeps a voiced d at the end. How does German 'Bad' end?",["with a t sound","with a voiced d","with a silent d","with an s sound"],"English speakers have to practise this: Bad ends in a t sound, Bäder has a real d."],
-   ["How does 'sie sagt' sound?",["sakt","saagt with a soft g","sacht","sat"],"Before t the g is hard too: sagt = [zaːkt]."]
+   ["Which word ends in a t sound?",["Geld","Korb","Zug","Haus"],"d sounds like t in Geld. Korb ends in p, Zug in k and Haus in s."],
+   ["Which word ends in a p sound?",["Korb","Geld","Berg","aktiv"],"b sounds like p in Korb. Geld ends in t, Berg in k and aktiv in f."],
+   ["What is true at the end of a word?",["v sounds like f","b sounds like t","d sounds like k","g sounds like p"],"The pairs are b and p, d and t, g and k, v and f. The s simply becomes sharp."]
   ],
   "13.9": [
    ["___ Sie mir bitte sagen, wie spät es ist?",["Könnten","Konnten","Kannten","Könnte"],"Polite question: Könnten Sie …?"],

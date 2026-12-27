@@ -7,6 +7,7 @@ import { PrefixFilmsLink } from '@/components/grammar/PrefixFilmsLink';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { topWeakWords } from '@/lib/gamification';
+import { lessonVideoOf } from '@/lib/lessonVideos';
 import { grammarQuiz, phraseQuiz, reviewQuiz, shuffle, textQuiz, wordQuiz, type QuizItem } from '@/lib/path/quiz';
 import type { ChapterContent, Dialogue, Line, PathWord, Step, Story, Turn, VerbCardData, WritingTask } from '@/lib/path/types';
 import { Frame, Next, PlayButton, useAutoPlay, useReader } from './Frame';
@@ -175,7 +176,7 @@ function Grammar({ step, onDone }: P & { step: Of<'grammar'> }) {
   const { t } = useT();
   return (
     <Frame wide foot={<Next onNext={() => onDone()} label={t('path.toExercises')} />}>
-      <p className="lp-task">{t('path.task.grammar')}</p>
+      <p className="lp-task">{t(step.sections.some(s => lessonVideoOf(s.title)) ? 'path.task.grammarVideo' : 'path.task.grammar')}</p>
       {step.sections.map(s => (
         <section key={s.title} className="lp-card lp-gram">
           <h2 className="lp-h2">{s.title.replace(/^(\d+\.\d+|[A-Z]\.) /, '')}</h2>

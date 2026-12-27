@@ -1547,8 +1547,17 @@
       "en": "Hund sounds like Hunt: final devoicing",
       "de": "Die Auslautverhärtung"
      },
-     "sections": ["14:0", "14:2", "14:3", "14:4"],
+     "sections": ["14:0", "14:1", "14:2", "14:3"],
      "order": ["Negation"]
+    },
+    {
+     "title": {
+      "en": "Tag, brav, Haus: g, v and s at the end",
+      "de": "Auslautverhärtung: g, v und s"
+     },
+     "sections": ["14:4", "14:5", "14:6", "14:7"],
+     "order": ["Perfekt"],
+     "later": true
     }
    ],
    "phrases": ["Präsentationsfeedback geben und auf Fragen reagieren (B1)"],
@@ -2271,7 +2280,7 @@
       "en": "Lieb or liep? More on final sounds",
       "de": "Auslautverhärtung: Stamm und Komposita"
      },
-     "sections": ["14:7", "14:8", "14:9", "14:10"],
+     "sections": ["14:8", "14:9", "14:10", "14:11"],
      "order": ["Vergleichssätze"]
     }
    ],

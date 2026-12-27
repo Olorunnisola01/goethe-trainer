@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
-import { PATH_LEVELS, countDone, currentLesson, lessonHref, pathHref, pathPercent, saveLevel, startLevel } from '@/lib/path';
+import { PATH_LEVELS, countDone, currentLesson, lessonHref, pathHref, pathPercent, saveLevel, settled, startLevel } from '@/lib/path';
 import { useRoad } from '@/lib/path/useRoad';
 
 /** Home page: where the learner is on the path, one tap from the next lesson */
@@ -15,9 +15,10 @@ export function PathCard() {
   const level = picked ?? (ready ? startLevel(state.path) : '');   // '': not known yet
   const { road } = useRoad(level);
 
-  const now = road && currentLesson(road, state.path);
-  const fresh = !!road && countDone(road.chapters.flatMap(c => c.lessons), state.path) === 0;
-  const percent = road ? pathPercent(road, state.path) : 0;
+  const progress = road ? settled(road, state.path) : {};
+  const now = road && currentLesson(road, progress);
+  const fresh = !!road && countDone(road.chapters.flatMap(c => c.lessons), progress) === 0;
+  const percent = road ? pathPercent(road, progress) : 0;
   const pick = (l: string) => { setPicked(l); saveLevel(l); };
 
   // Until level and progress are known the card keeps its size and stays quiet, so nothing jumps

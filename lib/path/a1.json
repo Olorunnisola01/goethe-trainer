@@ -164,7 +164,8 @@
       "en": "I, you, he, she: pronouns",
       "de": "Personalpronomen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -216,7 +217,8 @@
       "en": "To be and to have",
       "de": "sein und haben"
      },
-     "min": 12,
+     "min": 16,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -247,7 +249,8 @@
       "en": "The present tense",
       "de": "Das Präsens"
      },
-     "min": 11,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -465,7 +468,8 @@
       "en": "Questions with who, what, where",
       "de": "W-Fragen"
      },
-     "min": 13,
+     "min": 23,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -517,7 +521,8 @@
       "en": "Yes or no questions",
       "de": "Ja/Nein-Fragen"
      },
-     "min": 13,
+     "min": 19,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -548,7 +553,8 @@
       "en": "The verb comes second",
       "de": "Das Verb auf Position 2"
      },
-     "min": 9,
+     "min": 10,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -818,7 +824,8 @@
       "en": "Am, im, um: prepositions of time",
       "de": "Zeitpräpositionen"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -849,7 +856,8 @@
       "en": "Today, often, never: time adverbs",
       "de": "Temporaladverbien"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -932,7 +940,8 @@
       "en": "My, your, his: possessives",
       "de": "Possessivpronomen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1150,7 +1159,8 @@
       "en": "I eat, you eat: stem changes",
       "de": "Verben mit Vokalwechsel"
      },
-     "min": 12,
+     "min": 18,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1181,7 +1191,8 @@
       "en": "Not and no: nicht and kein",
       "de": "nicht und kein"
      },
-     "min": 12,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1316,7 +1327,8 @@
       "en": "This one, that one",
       "de": "Demonstrativpronomen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1347,7 +1359,8 @@
       "en": "For, without, through: accusative",
       "de": "Präpositionen mit Akkusativ"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1430,7 +1443,8 @@
       "en": "I get up: separable verbs",
       "de": "Trennbare Verben"
      },
-     "min": 11,
+     "min": 16,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1482,7 +1496,8 @@
       "en": "The sentence bracket",
       "de": "Die Satzklammer"
      },
-     "min": 9,
+     "min": 11,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1513,7 +1528,8 @@
       "en": "Myself, yourself: reflexive verbs",
       "de": "Reflexivpronomen"
      },
-     "min": 10,
+     "min": 16,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1596,7 +1612,8 @@
       "en": "Where is it? Where to? Two-way prepositions",
       "de": "Wechselpräpositionen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1648,7 +1665,8 @@
       "en": "Am, im, zum: short forms",
       "de": "Verschmelzungen"
      },
-     "min": 10,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1679,7 +1697,8 @@
       "en": "Here, there, upstairs: place adverbs",
       "de": "Lokaladverbien"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1762,7 +1781,8 @@
       "en": "Can, must, want: modal verbs",
       "de": "Modalverben"
      },
-     "min": 11,
+     "min": 17,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1814,7 +1834,8 @@
       "en": "Two verbs in one sentence",
       "de": "Infinitiv ohne zu"
      },
-     "min": 13,
+     "min": 20,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -1907,7 +1928,8 @@
       "en": "The house is big: adjectives",
       "de": "Adjektive im Satz"
      },
-     "min": 10,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1959,7 +1981,8 @@
       "en": "Big, bigger, biggest",
       "de": "Komparation"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1980,7 +2003,8 @@
       "en": "Very, quite, too",
       "de": "Gradadverbien"
      },
-     "min": 12,
+     "min": 18,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2052,7 +2076,8 @@
       "en": "Where to, where, where from",
       "de": "Wohin, wo, woher"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2104,7 +2129,8 @@
       "en": "Go! Wait! The imperative",
       "de": "Der Imperativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2197,7 +2223,8 @@
       "en": "By train, to the doctor: dative",
       "de": "Präpositionen mit Dativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2249,7 +2276,8 @@
       "en": "Word order in a sentence",
       "de": "Wortstellung im Hauptsatz"
      },
-     "min": 9,
+     "min": 11,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2342,7 +2370,8 @@
       "en": "It rains, there is: es",
       "de": "Das Pronomen es"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2394,7 +2423,8 @@
       "en": "Time, manner, place",
       "de": "Die TMP-Regel"
      },
-     "min": 9,
+     "min": 11,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2487,7 +2517,8 @@
       "en": "Joining sentences: und, aber, denn",
       "de": "Nebenordnende Konjunktionen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2539,7 +2570,8 @@
       "en": "Because: weil sends the verb to the end",
       "de": "Nebensätze mit weil"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2559,7 +2591,8 @@
       "en": "It hurts me, it helps you: dative verbs",
       "de": "Verben mit Dativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2631,7 +2664,8 @@
       "en": "Someone, nobody, something",
       "de": "Indefinitpronomen"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2683,7 +2717,8 @@
       "en": "Doch, mal, ja: little words",
       "de": "Kleine Partikeln"
      },
-     "min": 13,
+     "min": 26,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2777,7 +2812,8 @@
       "en": "What I did yesterday: the perfect",
       "de": "Das Perfekt"
      },
-     "min": 11,
+     "min": 20,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2829,7 +2865,8 @@
       "en": "I was, I had: the simple past",
       "de": "Das Präteritum"
      },
-     "min": 11,
+     "min": 24,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2911,7 +2948,8 @@
       "en": "Oh! Wow! Ouch! Interjections",
       "de": "Interjektionen"
      },
-     "min": 16,
+     "min": 28,
+     "videos": 3,
      "steps": 3
     },
     {
@@ -2952,7 +2990,8 @@
       "en": "Sentence patterns at a glance",
       "de": "Satzmuster im Überblick"
      },
-     "min": 12,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2972,7 +3011,8 @@
       "en": "50 questions for the speaking exam",
       "de": "50 Fragen für die Prüfung"
      },
-     "min": 9,
+     "min": 25,
+     "videos": 1,
      "steps": 3
     },
     {

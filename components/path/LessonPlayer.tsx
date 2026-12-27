@@ -8,7 +8,7 @@ import { useT } from '@/context/LanguageContext';
 import { stopAll, warmUpVoices } from '@/lib/cloudVoice';
 import {
   PASS_MARK, PATH_LEVELS, SKIPPED, currentLesson, findLesson, isDone, isOpen, lessonHref, levelOf, loadChapter, nextLevel, pathHref,
-  readStep, saveLevel, saveStep, type LessonPlace, type PathProgress,
+  readStep, saveLevel, saveStep, settled, type LessonPlace, type PathProgress,
 } from '@/lib/path';
 import type { ChapterContent, Step } from '@/lib/path/types';
 import { useRoad } from '@/lib/path/useRoad';
@@ -55,7 +55,7 @@ function Lesson({ place }: { place: LessonPlace }) {
   const { state, finishLessons, markPerfectQuiz } = useGame();
   const router = useRouter();
 
-  const [locked] = useState(() => !isOpen(place, state.path));
+  const [locked] = useState(() => !isOpen(place, settled(path, state.path)));
   const [resume] = useState(() => readStep(lesson.id));
   const [content, setContent] = useState<ChapterContent | null>(null);
   const [failed, setFailed] = useState(false);
@@ -144,7 +144,7 @@ function Finished({ place, result, onRestart }: { place: LessonPlace; result: Re
   const router = useRouter();
   const { score, passed, right, total, missed } = result;
   // The next open lesson; a repeated lesson leads back to where the learner really is
-  const next = currentLesson(path, state.path);
+  const next = currentLesson(path, settled(path, state.path));
   const after = next ? undefined : nextLevel(path.level);
   const chapterDone = passed && chapter.lessons.every(l => isDone(state.path, l.id)) && lesson.type === 'test';
 

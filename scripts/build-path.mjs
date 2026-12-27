@@ -5,12 +5,16 @@
    In:   scripts/path/<level>.json   the hand-made plan: chapters, themed word
                                      lessons, grammar topics, dialogues, stories…
          public/data/*.json          the material itself
+         lib/lessonVideos.json       the lesson videos: marks grammar lessons and counts their minutes
    Out:  lib/path/<level>.json             the roadmap (chapters, lessons, titles)
          public/data/path/<level>-NN.json  everything the lessons of chapter NN need
 
    The build stops when a word, phrase set, dialogue, story, reading text, writing
    task, speaking task, listening exam or verb of the level is missing from the
    plan or used twice, so the path always covers the whole level.
+
+   A grammar lesson with "later": true came to the plan when the path was already live.
+   It gets its own random numbers, so the other lessons keep their questions.
 
    Besides the plan each level has scripts/path/<level>.extra.json:
      questions  hand-written grammar questions: section → [question, [right, wrong…], why, what to do?];
@@ -47,6 +51,9 @@ function shuffle(list, rand) {
   return a;
 }
 const plain = s => s.replace(/\*+/g, '');
+/** Length in seconds of the video about a grammar section, 0 without one (same match as lib/lessonVideos.ts) */
+const VIDEOS = JSON.parse(readFileSync(path.join(ROOT, 'lib/lessonVideos.json'), 'utf8'));
+const videoSec = section => VIDEOS[/^\d+\.\d+/.exec(section.title)?.[0]]?.sec ?? 0;
 const LEVELS = ['A1', 'A2', 'B1', 'B2'];
 const upTo = level => LEVELS.slice(0, LEVELS.indexOf(level) + 1);
 /** What the levels before have used already (B2 also revises with questions and sentences of B1) */
@@ -303,7 +310,7 @@ function buildLevel(level) {
   const { questions: extra, skip = [], pick = [], strict = false, voices: voicePlan = {} } = extraOf(level);
 
   /* Grammar questions: each question goes to the topic of the path it fits best */
-  const topics = ch.flatMap((c, ci) => c.grammar.map((g, gi) => ({ key: `${ci}-${gi}`, pos: `${ci + 1}.${gi + 1}`, sections: g.sections.map(section), qs: [] })));
+  const topics = ch.flatMap((c, ci) => c.grammar.map((g, gi) => ({ key: `${ci}-${gi}`, pos: `${ci + 1}.${gi + 1}`, sections: g.sections.map(section), qs: [], rand: g.later ? rng(`path-${level}-${g.sections[0]}`) : rand })));
   const tokens = s => (plain(s).toLowerCase().match(/[\p{L}0-9]+/gu) ?? []).filter(t => t.length > 1 && !STOP.has(t));
   for (const t of topics) {
     t.names = new Set(t.sections.map(s => s.chapter));
@@ -366,11 +373,11 @@ function buildLevel(level) {
     if (!t) throw new Error(`Learning path: no grammar lesson for the extra questions of ${name}`);
     for (const [q, o, e, k] of list) {
       if (new Set(o).size !== o.length) throw new Error(`Learning path: double answer in "${q}"`);
-      const mixed = shuffle(o, rand);
+      const mixed = shuffle(o, t.rand);
       t.qs.push({ q, o: mixed, a: mixed.indexOf(o[0]), ...(k ? { k } : {}), e, t: 'grammar', score: 100 });
     }
   }
-  if (strict) topics.forEach(t => { t.qs = shuffle(t.qs, rand); });
+  if (strict) topics.forEach(t => { t.qs = shuffle(t.qs, t.rand); });
   topics.forEach(t => t.qs.sort((a, b) => b.score - a.score));
   const clean = ({ score, ...q }) => q;   // eslint-disable-line @typescript-eslint/no-unused-vars
   const topicOf = (ci, gi) => topics.find(t => t.key === `${ci}-${gi}`);
@@ -402,12 +409,12 @@ function buildLevel(level) {
     const rest = sorted.slice(first.length);
     orderBank.set(t, [...first, ...rest].map(f => f.shift()).concat(sorted.flat()));
   }
-  const orders = (wanted, n) => {
+  const orders = (wanted, n, later) => {
     const out = [];
     for (let i = 0; out.length < n && wanted.length && i < n * 4; i++) {
       const s = orderBank.get(wanted[i % wanted.length])?.shift();
       if (!s) continue;
-      used.sentences.add(s.correct);
+      if (!later) used.sentences.add(s.correct);
       const end = /^[.?!]$/.test(s.answer.at(-1)) ? s.answer.at(-1) : '';
       const a = end ? s.answer.slice(0, -1) : s.answer;
       out.push({ a, ...(end ? { end } : {}), ...(s.tip ? { e: plain(s.tip) } : {}) });
@@ -451,7 +458,7 @@ function buildLevel(level) {
   const long = s => (s.k === 'read' ? s.text.length / 700 + .3 * s.qs.length : s.items.reduce((m, x) => m + x.turns.reduce((n, t) => n + t.de.length, 0) / 800 + .25 * x.qs.length, 0));
   const minutes = steps => Math.max(3, Math.round(steps.reduce((m, s) => m + (level === 'B2' && s.k === 'speak' ? s.x.duration / 60 : level !== 'A1' && (s.k === 'read' || s.k === 'listen') ? long(s) : (MIN[s.k] ?? 1) * (
     s.k === 'words' || s.k === 'wquiz' ? s.w.length : s.k === 'quiz' ? s.qs.length + s.ord.length : s.k === 'phrases' || s.k === 'pquiz' ? s.set.phrases.length
-      : s.k === 'verbs' ? s.verbs.length : s.k === 'grammar' ? s.sections.length : s.k === 'listen' ? s.items.length
+      : s.k === 'verbs' ? s.verbs.length : s.k === 'grammar' ? s.sections.reduce((n, x) => n + Math.max(1, videoSec(x) / 60 / MIN.grammar), 0) : s.k === 'listen' ? s.items.length
         : s.k === 'review' ? s.n + s.old.length + s.nq + s.no : 1)), 0)));
 
   const roadmap = [];
@@ -531,11 +538,12 @@ function buildLevel(level) {
         qs.push(...verbQuestions(list.map(v => metVerbs.get(v)).filter(Boolean), n, tense, verbBank, rand));
       }
       t.asked = qs.filter(q => q.t !== 'verb');
+      const videos = t.sections.filter(videoSec).length;
       add(stop, `g${i + 1}`, 'grammar', g.title, [
         { k: 'grammar', sections: t.sections.map(({ title, intro, tables, examples, notes }) => ({ title, intro, tables, examples, notes })) },
-        { k: 'quiz', qs, ord: orders(g.order, 5) },
+        { k: 'quiz', qs, ord: orders(g.order, 5, g.later) },
         ...tale(stop),
-      ]);
+      ], videos ? { videos } : {});
     };
     const verbLesson = (stop, i) => {
       const names = verbParts[i];
@@ -600,12 +608,12 @@ function buildLevel(level) {
       // Few new questions left: ask some of the lesson's again
       const enough = test ? 8 : 5;
       if (!a1 && pool.length < enough) {
-        const seen = [ci, ...(test ? [ci - 1, ci - 2] : back)].filter(x => x >= 0).flatMap(b => ch[b].grammar.flatMap((_, gi) => shuffle(topicOf(b, gi).asked ?? [], rand).slice(0, 3)));
+        const seen = [ci, ...(test ? [ci - 1, ci - 2] : back)].filter(x => x >= 0).flatMap(b => ch[b].grammar.flatMap((_, gi) => shuffle(topicOf(b, gi).asked ?? [], topicOf(b, gi).rand).slice(0, 3)));
         pool.push(...seen.slice(0, enough - pool.length));
       }
       const vs = c.verbs.length ? verbQuestions(shuffle(c.verbs, rand).slice(0, 4).map(v => verbs.get(v)), 1, a1 ? 'present' : VERB_TENSES[level].at(-1), verbBank, rand) : [];
       const qs = [...pool, ...(test || pool.length < 4 ? vs : [])];
-      const ord = orders([...new Set([c, ...back.map(b => ch[b])].flatMap(x => x.grammar.flatMap(g => g.order)))], test ? 8 : 5);
+      const ord = orders([...new Set([c, ...back.map(b => ch[b])].flatMap(x => x.grammar.flatMap(g => (g.later ? [] : g.order))))], test ? 8 : 5);
       return { k: 'review', w: mine, n: Math.min(mine.length, test ? 10 : 8), old, qs, nq: Math.min(qs.length, test ? 6 : 5), ord, no: Math.min(ord.length, 3), ...(test ? { test: true } : {}) };
     };
 

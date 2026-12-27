@@ -4,13 +4,13 @@
   "en": "Intermediate B1",
   "de": "Mittelstufe B1"
  },
- "v": "94311429cf",
+ "v": "743ca6fb7a",
  "counts": {
   "words": 2471,
-  "grammar": 46,
+  "grammar": 47,
   "dialogues": 100,
   "stories": 100,
-  "lessons": 576
+  "lessons": 577
  },
  "chapters": [
   {
@@ -39,7 +39,8 @@
       "en": "The man who …: relative clauses",
       "de": "Relativsätze im Nominativ und Akkusativ"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -122,7 +123,8 @@
       "en": "The new neighbour: adjectives after der, die, das",
       "de": "Adjektive nach dem bestimmten Artikel"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -215,7 +217,8 @@
       "en": "Proud of, afraid of: adjectives with prepositions",
       "de": "Adjektive mit Präpositionen"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -309,7 +312,8 @@
       "en": "A new friend: adjectives after ein, mein, kein",
       "de": "Adjektive nach dem unbestimmten Artikel"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -402,7 +406,8 @@
       "en": "The woman I helped: relative clauses in the dative",
       "de": "Relativsätze im Dativ"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -588,7 +593,8 @@
       "en": "Wait for, think of: verbs with prepositions",
       "de": "Verben mit Präpositionen"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -682,7 +688,8 @@
       "en": "What are you waiting for? worauf, wovon, woran",
       "de": "Worauf? Wovon? Woran?"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -775,7 +782,8 @@
       "en": "Good location, warm water: adjectives without an article",
       "de": "Adjektive ohne Artikel"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -858,7 +866,8 @@
       "en": "The house we live in: relative clauses with prepositions",
       "de": "Relativsätze mit Präposition"
      },
-     "min": 9,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -951,7 +960,8 @@
       "en": "The house is being built: the passive",
       "de": "Das Passiv im Präsens und Präteritum"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1148,7 +1158,8 @@
       "en": "Cheaper, better, more: comparing",
       "de": "Der Komparativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1324,7 +1335,8 @@
       "en": "The best, the most: superlatives",
       "de": "Der Superlativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1407,7 +1419,8 @@
       "en": "Both … and, neither … nor",
       "de": "Sowohl … als auch, weder … noch"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1521,7 +1534,8 @@
       "en": "The more, the better: je … desto, zwar … aber",
       "de": "Je … desto, zwar … aber"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1708,7 +1722,8 @@
       "en": "It must be done: the passive with modal verbs",
       "de": "Das Passiv mit Modalverben"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1884,7 +1899,8 @@
       "en": "After I had trained: the past perfect",
       "de": "Das Plusquamperfekt"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2060,7 +2076,8 @@
       "en": "Before, while, since, as soon as: time clauses",
       "de": "Temporale Nebensätze"
      },
-     "min": 10,
+     "min": 16,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2236,7 +2253,8 @@
       "en": "Because of the rain, despite the rain",
       "de": "Präpositionen mit Genitiv: wegen, trotz"
      },
-     "min": 10,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2412,7 +2430,8 @@
       "en": "The village where I grew up: wo, wohin, woher",
       "de": "Relativsätze mit wo, wohin, woher"
      },
-     "min": 9,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2516,7 +2535,8 @@
       "en": "The boy, the hero, the name: n-declension",
       "de": "Die n-Deklination"
      },
-     "min": 10,
+     "min": 17,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2609,7 +2629,8 @@
       "en": "It is important to …: infinitive with zu",
       "de": "Infinitiv mit zu"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2795,7 +2816,8 @@
       "en": "In order to, without, instead of: um … zu, ohne … zu",
       "de": "Um … zu, ohne … zu, anstatt … zu"
      },
-     "min": 10,
+     "min": 16,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2950,7 +2972,8 @@
       "en": "During, instead of, within: more genitive prepositions",
       "de": "Während, statt, innerhalb, außerhalb"
      },
-     "min": 10,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -3105,7 +3128,8 @@
       "en": "Do you know if …? Indirect questions",
       "de": "Indirekte Fragen"
      },
-     "min": 13,
+     "min": 18,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -3293,8 +3317,19 @@
       "en": "Hund sounds like Hunt: final devoicing",
       "de": "Die Auslautverhärtung"
      },
-     "min": 19,
+     "min": 31,
+     "videos": 4,
      "steps": 3
+    },
+    {
+     "id": "b1-19-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: widersprechen, formulieren, argumentieren …",
+      "de": "Verben: widersprechen, formulieren, argumentieren …"
+     },
+     "min": 6,
+     "steps": 4
     },
     {
      "id": "b1-19-w2",
@@ -3308,14 +3343,14 @@
      "steps": 2
     },
     {
-     "id": "b1-19-v",
-     "type": "verbs",
+     "id": "b1-19-rd",
+     "type": "reading",
      "title": {
-      "en": "Verbs: widersprechen, formulieren, argumentieren …",
-      "de": "Verben: widersprechen, formulieren, argumentieren …"
+      "en": "Reading: Im Sprachcafé",
+      "de": "Lesen: Im Sprachcafé"
      },
-     "min": 6,
-     "steps": 4
+     "min": 8,
+     "steps": 3
     },
     {
      "id": "b1-19-r",
@@ -3339,14 +3374,14 @@
      "steps": 2
     },
     {
-     "id": "b1-19-rd",
-     "type": "reading",
+     "id": "b1-19-p",
+     "type": "phrases",
      "title": {
-      "en": "Reading: Im Sprachcafé",
-      "de": "Lesen: Im Sprachcafé"
+      "en": "Useful phrases: Giving Presentation Feedback and Responding to Questions",
+      "de": "Redemittel: Präsentationsfeedback geben und auf Fragen reagieren"
      },
-     "min": 8,
-     "steps": 3
+     "min": 4,
+     "steps": 2
     },
     {
      "id": "b1-19-w4",
@@ -3360,14 +3395,14 @@
      "steps": 3
     },
     {
-     "id": "b1-19-p",
-     "type": "phrases",
+     "id": "b1-19-l",
+     "type": "listening",
      "title": {
-      "en": "Useful phrases: Giving Presentation Feedback and Responding to Questions",
-      "de": "Redemittel: Präsentationsfeedback geben und auf Fragen reagieren"
+      "en": "Listening practice",
+      "de": "Hören"
      },
-     "min": 4,
-     "steps": 2
+     "min": 3,
+     "steps": 1
     },
     {
      "id": "b1-19-w5",
@@ -3381,14 +3416,15 @@
      "steps": 2
     },
     {
-     "id": "b1-19-l",
-     "type": "listening",
+     "id": "b1-19-g2",
+     "type": "grammar",
      "title": {
-      "en": "Listening practice",
-      "de": "Hören"
+      "en": "Tag, brav, Haus: g, v and s at the end",
+      "de": "Auslautverhärtung: g, v und s"
      },
-     "min": 4,
-     "steps": 2
+     "min": 31,
+     "videos": 4,
+     "steps": 3
     },
     {
      "id": "b1-19-r2",
@@ -3480,7 +3516,8 @@
       "en": "Could you …? I would like …: polite requests",
       "de": "Höfliche Bitten mit dem Konjunktiv II"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -3677,7 +3714,8 @@
       "en": "However, therefore, nevertheless: connectors",
       "de": "Allerdings, deshalb, dennoch"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4050,7 +4088,8 @@
       "en": "The unemployed, the young: adjectives as nouns",
       "de": "Adjektive als Nomen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4237,7 +4276,8 @@
       "en": "Denn, doch, mal: little words with feeling",
       "de": "Modalpartikeln"
      },
-     "min": 10,
+     "min": 17,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4403,7 +4443,8 @@
       "en": "It has been repaired: the passive in the perfect",
       "de": "Das Passiv im Perfekt"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4569,7 +4610,8 @@
       "en": "The sleeping child: participle I",
       "de": "Das Partizip I als Adjektiv"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4756,7 +4798,8 @@
       "en": "A cooked egg: participle II",
       "de": "Das Partizip II als Adjektiv"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4828,7 +4871,8 @@
       "en": "The woman whose son …: dessen and deren",
       "de": "Relativsätze mit dessen und deren"
      },
-     "min": 9,
+     "min": 11,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -4911,7 +4955,8 @@
       "en": "Oh dear! Hurray! Interjections",
       "de": "Interjektionen"
      },
-     "min": 16,
+     "min": 26,
+     "videos": 3,
      "steps": 3
     },
     {
@@ -4994,7 +5039,8 @@
       "en": "Lieb or liep? More on final sounds",
       "de": "Auslautverhärtung: Stamm und Komposita"
      },
-     "min": 19,
+     "min": 28,
+     "videos": 4,
      "steps": 3
     },
     {
@@ -5087,7 +5133,8 @@
       "en": "I'm looking forward to it: darauf, damit, davon",
       "de": "Darauf, damit, davon"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -5233,7 +5280,8 @@
       "en": "So that: damit and um … zu",
       "de": "Finalsätze mit damit"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -5400,7 +5448,8 @@
       "en": "The accused, something new",
       "de": "Der Angeklagte, etwas Neues"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -5545,7 +5594,8 @@
       "en": "If I had time …: Konjunktiv II",
       "de": "Irreale Bedingungen mit dem Konjunktiv II"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -5700,7 +5750,8 @@
       "en": "If I had known: Konjunktiv II in the past",
       "de": "Konjunktiv II der Vergangenheit"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -5825,7 +5876,8 @@
       "en": "Because, although, even though: reasons and contrasts",
       "de": "Kausale und konzessive Sätze"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -6002,7 +6054,8 @@
       "en": "Halt, eben, wohl: more modal particles",
       "de": "Noch mehr Modalpartikeln"
      },
-     "min": 13,
+     "min": 24,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -6189,7 +6242,8 @@
       "en": "Sentence patterns at a glance",
       "de": "Satzmuster im Überblick"
      },
-     "min": 10,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {

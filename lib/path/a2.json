@@ -39,7 +39,8 @@
       "en": "What I did: the perfect tense",
       "de": "Das Perfekt"
      },
-     "min": 13,
+     "min": 21,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -183,7 +184,8 @@
       "en": "Myself, yourself: reflexive verbs",
       "de": "Reflexive Verben"
      },
-     "min": 12,
+     "min": 18,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -265,7 +267,8 @@
       "en": "Get up, tidy up: separable verbs",
       "de": "Trennbare Verben"
      },
-     "min": 12,
+     "min": 18,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -316,7 +319,8 @@
       "en": "Yesterday, soon, often: time adverbs",
       "de": "Temporaladverbien"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -357,7 +361,8 @@
       "en": "On the wall or onto the wall?",
       "de": "Wechselpräpositionen"
      },
-     "min": 10,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -521,7 +526,8 @@
       "en": "The new coat: adjectives after der, die, das",
       "de": "Adjektive nach dem bestimmten Artikel"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -603,7 +609,8 @@
       "en": "This one, which one?",
       "de": "Dieser, welcher"
      },
-     "min": 13,
+     "min": 20,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -685,7 +692,8 @@
       "en": "A good soup: adjectives after ein",
       "de": "Adjektive nach dem unbestimmten Artikel"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -767,7 +775,8 @@
       "en": "Without, for, through: accusative prepositions",
       "de": "Präpositionen mit Akkusativ"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -870,7 +879,8 @@
       "en": "Fresh air, cold water: adjectives without an article",
       "de": "Adjektive ohne Artikel"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -952,7 +962,8 @@
       "en": "I was, I had, I could: the simple past",
       "de": "Das Präteritum"
      },
-     "min": 12,
+     "min": 26,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1024,7 +1035,8 @@
       "en": "Fast, faster, fastest: comparison",
       "de": "Komparativ und Superlativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1106,7 +1118,8 @@
       "en": "Run! Stop! The imperative",
       "de": "Der Imperativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1198,7 +1211,8 @@
       "en": "You must, you may, you should: modal verbs",
       "de": "Modalverben"
      },
-     "min": 15,
+     "min": 24,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -1280,7 +1294,8 @@
       "en": "To help, to thank: verbs with the dative",
       "de": "Verben mit Dativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1372,7 +1387,8 @@
       "en": "Because, that, if: verb at the end",
       "de": "Nebensätze mit weil, dass, wenn"
      },
-     "min": 13,
+     "min": 21,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -1433,7 +1449,8 @@
       "en": "And, but, so: joining sentences",
       "de": "Hauptsätze verbinden"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1515,7 +1532,8 @@
       "en": "Could you? I would like: polite forms",
       "de": "Höflich mit dem Konjunktiv II"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1597,7 +1615,8 @@
       "en": "To somebody or at somebody's? Dative prepositions",
       "de": "Präpositionen mit Dativ"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1689,7 +1708,8 @@
       "en": "Where to? Where? Where from?",
       "de": "Wohin, wo, woher"
      },
-     "min": 13,
+     "min": 19,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -1771,7 +1791,8 @@
       "en": "Here, there, upstairs: place adverbs",
       "de": "Lokaladverbien"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1853,7 +1874,8 @@
       "en": "On Monday, in May, for a week",
       "de": "Zeitpräpositionen"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -1935,7 +1957,8 @@
       "en": "When, why, how, where: the order of details",
       "de": "Die Wortstellung im Satz"
      },
-     "min": 13,
+     "min": 18,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2027,7 +2050,8 @@
       "en": "Therefore, nevertheless: connectors",
       "de": "Deshalb, trotzdem"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2109,7 +2133,8 @@
       "en": "I will: the future",
       "de": "Das Futur"
      },
-     "min": 10,
+     "min": 14,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2191,7 +2216,8 @@
       "en": "The boy, the boy's: n-declension",
       "de": "Die n-Deklination"
      },
-     "min": 10,
+     "min": 17,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2273,7 +2299,8 @@
       "en": "Asking questions",
       "de": "Fragen stellen"
      },
-     "min": 13,
+     "min": 22,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2365,7 +2392,8 @@
       "en": "To learn, to forget to learn: zu + infinitive",
       "de": "Infinitiv mit zu"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2447,7 +2475,8 @@
       "en": "Not, no, never: saying no",
       "de": "Verneinung"
      },
-     "min": 13,
+     "min": 21,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2519,7 +2548,8 @@
       "en": "Either … or, both … and",
       "de": "Zweiteilige Konnektoren"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2601,7 +2631,8 @@
       "en": "Come on! Little words with feeling",
       "de": "Modalpartikeln"
      },
-     "min": 10,
+     "min": 17,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2683,7 +2714,8 @@
       "en": "The man who …: relative clauses",
       "de": "Relativsätze"
      },
-     "min": 10,
+     "min": 13,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2755,7 +2787,8 @@
       "en": "Gladly, well, together: how?",
       "de": "Modaladverbien"
      },
-     "min": 13,
+     "min": 20,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2847,7 +2880,8 @@
       "en": "Because of the weather: genitive prepositions",
       "de": "Präpositionen mit Genitiv"
      },
-     "min": 9,
+     "min": 12,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -2898,7 +2932,8 @@
       "en": "Adjective endings at a glance",
       "de": "Adjektivendungen im Überblick"
      },
-     "min": 13,
+     "min": 15,
+     "videos": 1,
      "steps": 3
     },
     {
@@ -3000,7 +3035,8 @@
       "en": "Oh! Ouch! Great! Interjections",
       "de": "Interjektionen"
      },
-     "min": 15,
+     "min": 25,
+     "videos": 3,
      "steps": 3
     },
     {
@@ -3051,7 +3087,8 @@
       "en": "Even, only, very: small but strong",
       "de": "Fokus- und Intensitätspartikeln"
      },
-     "min": 12,
+     "min": 20,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -3153,7 +3190,8 @@
       "en": "Sentence patterns at a glance",
       "de": "Satzmuster im Überblick"
      },
-     "min": 16,
+     "min": 22,
+     "videos": 3,
      "steps": 3
     },
     {

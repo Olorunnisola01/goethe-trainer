@@ -49,6 +49,12 @@ export function isOpen(place: LessonPlace, progress: PathProgress): boolean {
   return now?.id === place.lesson.id || (place.lesson.type === 'test' && !!now && place.chapter.lessons.includes(now));
 }
 
+/** A passed chapter test closes its chapter, also for a lesson the path got later: nobody is sent back to it */
+export function settled(path: PathInfo, progress: PathProgress): PathProgress {
+  const late = path.chapters.filter(c => isDone(progress, c.lessons[c.lessons.length - 1].id)).flatMap(c => c.lessons).filter(l => !isDone(progress, l.id));
+  return late.length ? { ...progress, ...Object.fromEntries(late.map(l => [l.id, SKIPPED])) } : progress;
+}
+
 export const countDone = (lessons: LessonInfo[], progress: PathProgress) => lessons.filter(l => isDone(progress, l.id)).length;
 
 export function pathPercent(path: PathInfo, progress: PathProgress): number {
