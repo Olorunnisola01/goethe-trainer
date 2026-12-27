@@ -5,7 +5,8 @@
 
 import data from './lessonVideos.json';
 
-export interface LessonVideo {
+/** What the player needs to know about a film. */
+export interface FilmInfo {
   no: string;
   title: string;
   /** File name without its ending; also the poster's name. */
@@ -14,6 +15,9 @@ export interface LessonVideo {
   sec: number;
   /** Chapters: name and start in seconds. */
   steps: [string, number][];
+}
+
+export interface LessonVideo extends FilmInfo {
   /** German text (see `plainText`) → the second at which it is spoken. */
   at: Record<string, number>;
 }
@@ -24,8 +28,8 @@ const VERSION = 2;   // raise it when a video file is replaced: browsers keep th
 export function lessonVideoOf(title: string): LessonVideo | undefined {
   return VIDEOS[/^\d+\.\d+/.exec(title)?.[0] ?? ''];
 }
-export const videoSrc = (v: LessonVideo) => `/video/lessons/${v.file}.mp4?v=${VERSION}`;
-export const posterSrc = (v: LessonVideo) => `/video/lessons/${v.file}.webp?v=${VERSION}`;
+export const videoSrc = (v: FilmInfo) => `/video/lessons/${v.file}.mp4?v=${VERSION}`;
+export const posterSrc = (v: FilmInfo) => `/video/lessons/${v.file}.webp?v=${VERSION}`;
 
 /** Letters only, so that bold marks, brackets and punctuation don't matter. */
 export function plainText(s: string): string {

@@ -3,6 +3,7 @@
 import { useMemo, useRef, useState } from 'react';
 import { VocabCard } from '@/components/vocab/VocabCard';
 import { GrammarBody } from '@/components/grammar/GrammarBody';
+import { PrefixFilmsLink } from '@/components/grammar/PrefixFilmsLink';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { topWeakWords } from '@/lib/gamification';
@@ -179,6 +180,7 @@ function Grammar({ step, onDone }: P & { step: Of<'grammar'> }) {
         <section key={s.title} className="lp-card lp-gram">
           <h2 className="lp-h2">{s.title.replace(/^(\d+\.\d+|[A-Z]\.) /, '')}</h2>
           <GrammarBody section={s} />
+          {s.title.startsWith('5.5 ') && <PrefixFilmsLink />}
         </section>
       ))}
     </Frame>

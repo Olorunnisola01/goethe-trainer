@@ -1485,3 +1485,42 @@ button.lv-jump { position: relative; flex-shrink: 0; min-height: 0; display: inl
 .lv-thumb i { position: absolute; right: 6px; bottom: 7px; font-style: normal; font-size: 10.5px; font-weight: 700; color: #fff; background: rgba(15,23,42,.72); padding: 1px 6px; border-radius: 4px; }
 .lv-thumb u { position: absolute; left: 0; bottom: 0; height: 3px; background: #1d4ed8; }
 .lv-row button:hover .lv-thumb { border-color: var(--blue); }
+
+/* ─── The 12 prefixes, one by one (grammar lesson 5.5) ─── */
+.pf { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--border); scroll-margin-top: 100px; }
+.pf-extra, .pf-grid button { font-family: inherit; cursor: pointer; text-align: left; color: var(--ink); }
+.pf h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; margin: 0 0 6px; font-size: 16px; font-weight: 700; color: var(--ink); }
+.pf h3 span { font-size: 12px; font-weight: 500; color: var(--muted); white-space: nowrap; }
+.pf > p { max-width: 640px; margin: 0 0 14px; font-size: 13px; line-height: 1.6; color: var(--ink2); }
+.pf-extra { display: flex; align-items: center; gap: 10px; width: 100%; max-width: 760px; min-height: 46px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 11px; background: var(--bg2); font-size: 13px; }
+.pf-extra span { flex-shrink: 0; font-size: 11px; font-weight: 700; color: var(--muted); }
+.pf-extra b { flex: 1; font-weight: 700; }
+.pf-extra i { font-style: normal; font-size: 12px; color: var(--muted); }
+.pf-extra:hover, .pf-extra.on { border-color: var(--blue); }
+.pf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 10px; max-width: 760px; margin: 10px 0; }
+.pf-grid button { position: relative; overflow: hidden; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; padding: 12px 12px 13px; border: 1px solid var(--border); border-radius: 13px; background: var(--bg); }
+.pf-grid b, .pf-film h4 b { padding: 3px 11px 5px; border-radius: 9px; background: var(--c); color: #fff; font-size: 17px; font-weight: 800; line-height: 1.25; }
+.pf-grid span { margin-top: 2px; font-size: 13px; font-weight: 600; }
+.pf-grid i { font-style: normal; font-size: 11.5px; color: var(--muted); }
+.pf-grid u { position: absolute; left: 0; bottom: 0; height: 4px; background: var(--c); }
+.pf-grid button:hover { border-color: var(--c); }
+.pf-grid button.on { border-color: var(--c); box-shadow: 0 0 0 2px var(--c); }
+.pf-film { margin-top: 20px; scroll-margin-top: 122px; }
+.pf-film h4 { display: flex; align-items: center; gap: 10px; margin: 0 0 11px; font-size: 15px; font-weight: 700; color: var(--ink); }
+.pf-film .lv { margin-bottom: 4px; }
+.lv-steps.verbs { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); }
+.lv-steps.verbs button { display: flex; text-align: left; align-items: center; justify-content: space-between; gap: 8px; min-height: 44px; padding: 6px 11px; border-radius: 10px; white-space: normal; }
+.lv-steps.verbs span { min-width: 0; font-size: 11.5px; font-weight: 500; line-height: 1.35; color: var(--muted); }
+.lv-steps.verbs b { display: block; font-size: 13px; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }
+.lv-steps.verbs button:hover { border-color: var(--c, var(--blue)); }
+.lv-steps.verbs button.on { background: var(--c, var(--blue)); border-color: var(--c, var(--blue)); }
+.lv-steps.verbs button.on span, .lv-steps.verbs button.on b { color: #fff; }
+.pf-link { display: flex; align-items: center; gap: 12px; margin-top: 16px; padding: 12px 14px; border: 1px solid var(--blue-bd); border-radius: 12px; background: var(--blue-bg); color: var(--ink2); font-size: 12.5px; line-height: 1.5; text-decoration: none; }
+.pf-link span:nth-child(2) { flex: 1; }
+.pf-link b { display: block; font-size: 13.5px; font-weight: 700; color: var(--blue); }
+@media (max-width: 768px) { .pf { scroll-margin-top: 134px; } .pf-film { scroll-margin-top: 150px; } }
+@media (max-width: 560px) {
+  .pf-grid { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .lv-steps.verbs { grid-template-columns: repeat(2, 1fr); }
+  .lv-steps.verbs button { padding: 6px 9px; gap: 5px; }
+}

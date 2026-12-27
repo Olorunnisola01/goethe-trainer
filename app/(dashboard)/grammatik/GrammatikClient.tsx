@@ -4,6 +4,7 @@ import { useState, useEffect, useRef } from 'react';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
 import { GrammarBody, type GrammarSection } from '@/components/grammar/GrammarBody';
 import { VideoChapters, VideoRow } from '@/components/grammar/LessonVideo';
+import { PrefixFilms } from '@/components/grammar/PrefixFilms';
 import { clock, lessonVideoOf, type LessonVideo } from '@/lib/lessonVideos';
 
 /* ─── Chapter → level mapping (from index.html GRAM_CH_LEVELS) ─── */
@@ -30,6 +31,10 @@ interface GrammarChapter {
   sections: GrammarSection[];
 }
 
+/** The lesson that also has the films on the 12 prefixes ("5.5-an" and so on in links). */
+const PREFIX_LESSON = '5.5';
+const lessonNo = (no: string) => no.split('-')[0];
+
 /* ─── Section accordion ─── */
 type Start = { no: string; t: number; key: number };
 
@@ -45,20 +50,22 @@ function GSection({ section, defaultOpen, start, next, onNext }: {
   const [seen, setSeen] = useState(start);
   if (start !== seen) { setSeen(start); if (start) setOpen(true); }
   const box = useRef<HTMLDivElement>(null);
-  useEffect(() => { if (start) box.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, [start]);
   const video = lessonVideoOf(section.title);
+  const own = start && start.no === video?.no ? start : undefined;   // otherwise it is for one of the prefix films
+  useEffect(() => { if (own) box.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, [own]);
   return (
     <div ref={box} className={`gsec${open ? ' open' : ''}`}>
       <button className="gsec-hd" onClick={() => setOpen(o => !o)}>
         <span className="gsec-hd-t">{section.title}</span>
-        {video && <span className="gsec-video">▶ {clock(video.sec)}</span>}
+        {video && <span className="gsec-video">▶ {clock(video.sec)}{video.no === PREFIX_LESSON && ' + 14 films'}</span>}
         <svg className="gsec-chev" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M2 4.5l4.5 4.5 4.5-4.5" />
         </svg>
       </button>
       {open && (
         <div className="gsec-body">
-          <GrammarBody section={section} start={start} next={next && `${next.no} ${next.title}`} onNext={onNext} />
+          <GrammarBody section={section} start={own} next={next && `${next.no} ${next.title}`} onNext={onNext} />
+          {video?.no === PREFIX_LESSON && <PrefixFilms start={own ? undefined : start} />}
         </div>
       )}
     </div>
@@ -76,7 +83,7 @@ export function GrammatikClient() {
   const openVideo = (no: string, t = 0) => setStart(s => ({ no, t, key: (s?.key ?? 0) + 1 }));
 
   useEffect(() => {
-    fetch('/data/grammar.json?v=4')
+    fetch('/data/grammar.json?v=5')
       .then(r => r.json())
       .then((data: GrammarChapter[]) => {
         setChapters(data);
@@ -84,7 +91,7 @@ export function GrammatikClient() {
         // A link to a video lesson: /grammatik?lesson=3.4&t=95
         const q = new URLSearchParams(window.location.search);
         const lesson = q.get('lesson');
-        const linked = lesson && data.find(ch => ch.sections.some(s => lessonVideoOf(s.title)?.no === lesson));
+        const linked = lesson && data.find(ch => ch.sections.some(s => lessonVideoOf(s.title)?.no === lessonNo(lesson)));
         if (lesson && linked) {
           setLevels(new Set([GRAM_CH_LEVELS[linked.ch] ?? 'A1']));
           setActiveChapter(linked.ch);
@@ -232,7 +239,7 @@ export function GrammatikClient() {
                 return (
                   <GSection
                     key={sec.title} section={sec} defaultOpen={si === 0}
-                    start={video && start?.no === video.no ? start : undefined}
+                    start={video && start && lessonNo(start.no) === video.no ? start : undefined}
                     next={next} onNext={next && (() => openVideo(next.no))}
                   />
                 );

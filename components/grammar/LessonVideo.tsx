@@ -5,7 +5,7 @@
    the learner scrolls on, it moves to the corner of the screen. */
 
 import { useCallback, useEffect, useImperativeHandle, useRef, useState, type Ref } from 'react';
-import { clock, posterSrc, readWatched, saveWatched, videoSrc, type LessonVideo as Video } from '@/lib/lessonVideos';
+import { clock, posterSrc, readWatched, saveWatched, videoSrc, type FilmInfo, type LessonVideo as Video } from '@/lib/lessonVideos';
 
 export interface LessonPlayer { play: (from?: number) => void }
 
@@ -13,8 +13,15 @@ const PlayIcon = ({ size = 26 }: { size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4l-11-6.8A.8.8 0 0 0 8 5.2z" /></svg>
 );
 
+/** "zurück|schlagen": on a narrow phone the line may only break after the prefix. */
+function VerbName({ name }: { name: string }) {
+  const [a, b] = name.split('|');
+  return <b>{a}{b && <wbr />}{b}</b>;
+}
+
 export function LessonVideo({ video, ref, start, next, onNext }: {
-  video: Video;
+  /** A film with `gloss` lists its verbs with their meaning instead of chapters (PrefixFilms). */
+  video: FilmInfo & { gloss?: string[] };
   ref?: Ref<LessonPlayer>;
   /** Play from here as soon as the card appears (opened from the video row or a link). */
   start?: { t: number; key: number };
@@ -106,7 +113,7 @@ export function LessonVideo({ video, ref, start, next, onNext }: {
           {!started && !failed && (
             <button type="button" className="lv-start" onClick={() => play(resume || undefined)}>
               <span className="lv-play"><PlayIcon /></span>
-              <span className="lv-label">{resume ? `Continue at ${clock(resume)}` : 'Watch the lesson'}<i>{clock(video.sec)}</i></span>
+              <span className="lv-label">{resume ? `Continue at ${clock(resume)}` : video.gloss ? 'Watch the film' : 'Watch the lesson'}<i>{clock(video.sec)}</i></span>
             </button>
           )}
           {ended && (
@@ -122,13 +129,19 @@ export function LessonVideo({ video, ref, start, next, onNext }: {
           )}
         </div>
       </div>
-      <div className="lv-steps" role="group" aria-label="Chapters of the video">
-        {video.steps.map(([name, t], i) => (
-          <button key={name} type="button" className={started && step === i ? 'on' : ''} onClick={() => play(t)}>{name}<i>{clock(t)}</i></button>
-        ))}
-      </div>
+      {video.steps.length > 0 && (
+        <div className={`lv-steps${video.gloss ? ' verbs' : ''}`} role="group" aria-label={video.gloss ? 'Verbs in the film' : 'Chapters of the video'}>
+          {video.steps.map(([name, t], i) => (
+            <button key={name} type="button" className={started && step === i ? 'on' : ''} onClick={() => play(t)}>
+              {video.gloss ? <span><VerbName name={name} />{video.gloss[i]}</span> : name}<i>{clock(t)}</i>
+            </button>
+          ))}
+        </div>
+      )}
       <div className="lv-foot">
-        <span>Tap <b className="lv-dot"><PlayIcon size={9} /></b> next to a sentence below to hear it in the video.</span>
+        {video.gloss
+          ? <span>{video.steps.length > 0 && 'Tap a verb to jump to it in the film.'}</span>
+          : <span>Tap <b className="lv-dot"><PlayIcon size={9} /></b> next to a sentence below to hear it in the video.</span>}
         <span className="lv-acts">
           {started && <button type="button" className="lv-turn" onClick={() => setBig(true)}>⛶ Full screen</button>}
           <button type="button" onClick={copy}>{copied ? '✓ Copied' : '🔗 Copy link'}</button>
