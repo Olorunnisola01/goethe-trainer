@@ -1,7 +1,11 @@
-import type { ReactNode } from 'react';
+import { useCallback, useRef, type ReactNode } from 'react';
+import { JumpButton, LessonVideo, type LessonPlayer } from './LessonVideo';
+import { lessonVideoOf, plainText } from '@/lib/lessonVideos';
 
 /* One section of the grammar book: introduction, tables, examples and notes.
-   Used by the grammar page and by the grammar lessons of the learning path. */
+   Used by the grammar page and by the grammar lessons of the learning path.
+   A section with a video shows it first, and each sentence that is spoken in it
+   gets a small ▶ that plays that moment. */
 
 export interface GrammarSection {
   title: string;
@@ -51,19 +55,19 @@ function GIntro({ text }: { text: string }) {
 }
 
 /* ─── Grammar table ─── */
-function GTable({ table }: { table: string[][] }) {
+function GTable({ table, jump }: { table: string[][]; jump: (text: string) => ReactNode }) {
   if (!table?.length) return null;
   const [head, ...rows] = table;
   return (
     <div className="g-tw">
-      <table className="g-tbl">
+      <table className={head.length < 3 ? 'g-tbl two' : 'g-tbl'}>
         <thead>
           <tr>{head.map((c, i) => <th key={i}>{c.replace(/\*\*/g, '')}</th>)}</tr>
         </thead>
         <tbody>
           {rows.map((row, ri) => (
             <tr key={ri}>
-              {row.map((c, ci) => <td key={ci}>{renderMd(c)}</td>)}
+              {row.map((c, ci) => <td key={ci}>{ci === 0 && jump(row.join(' '))}{renderMd(c)}</td>)}
             </tr>
           ))}
         </tbody>
@@ -72,20 +76,37 @@ function GTable({ table }: { table: string[][] }) {
   );
 }
 
-export function GrammarBody({ section }: { section: GrammarSection }) {
+export function GrammarBody({ section, start, next, onNext }: {
+  section: GrammarSection;
+  /** Start the video at this second (see LessonVideo). */
+  start?: { t: number; key: number };
+  /** Name of the next video and how to open it. */
+  next?: string;
+  onNext?: () => void;
+}) {
+  const video = lessonVideoOf(section.title);
+  const player = useRef<LessonPlayer>(null);
+  const play = useCallback((t: number) => player.current?.play(t), []);
+  const jump = (text: string) => {
+    const t = video?.at[plainText(text)];
+    return t === undefined ? null : <JumpButton at={t} onJump={play} />;
+  };
   return (
     <>
+      {video && <LessonVideo video={video} ref={player} start={start} next={next} onNext={onNext} />}
       {section.intro && <GIntro text={section.intro} />}
-      {section.tables?.map((tbl, ti) => <GTable key={ti} table={tbl} />)}
+      {section.tables?.map((tbl, ti) => <GTable key={ti} table={tbl} jump={jump} />)}
       {section.examples?.length > 0 && (
         <div className="g-exs">
           {section.examples.map((ex, ei) =>
             typeof ex === 'string' ? (
               <div key={ei} className="g-ex">
+                {jump(ex)}
                 <div className="g-ex-de" style={{ fontStyle: 'normal' }}>{renderMd(ex)}</div>
               </div>
             ) : (
               <div key={ei} className="g-ex">
+                {jump(ex.de)}
                 <div className="g-ex-de">{renderMd(ex.de)}</div>
                 <div style={{ color: 'var(--muted)', flexShrink: 0, fontSize: 11.5, paddingTop: 2 }}>→</div>
                 <div className="g-ex-en">{renderMd(ex.en)}</div>

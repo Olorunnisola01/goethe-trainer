@@ -1,8 +1,10 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
 import { GrammarBody, type GrammarSection } from '@/components/grammar/GrammarBody';
+import { VideoChapters, VideoRow } from '@/components/grammar/LessonVideo';
+import { clock, lessonVideoOf, type LessonVideo } from '@/lib/lessonVideos';
 
 /* ─── Chapter → level mapping (from index.html GRAM_CH_LEVELS) ─── */
 const GRAM_CH_LEVELS: Record<string, 'A1' | 'A2' | 'B1' | 'B2'> = {
@@ -29,19 +31,34 @@ interface GrammarChapter {
 }
 
 /* ─── Section accordion ─── */
-function GSection({ section, defaultOpen }: { section: GrammarSection; defaultOpen?: boolean }) {
-  const [open, setOpen] = useState(!!defaultOpen);
+type Start = { no: string; t: number; key: number };
+
+function GSection({ section, defaultOpen, start, next, onNext }: {
+  section: GrammarSection;
+  defaultOpen?: boolean;
+  /** Open this section and play its video from here. */
+  start?: Start;
+  next?: LessonVideo;
+  onNext?: () => void;
+}) {
+  const [open, setOpen] = useState(!!defaultOpen || !!start);
+  const [seen, setSeen] = useState(start);
+  if (start !== seen) { setSeen(start); if (start) setOpen(true); }
+  const box = useRef<HTMLDivElement>(null);
+  useEffect(() => { if (start) box.current?.scrollIntoView({ block: 'start', behavior: 'smooth' }); }, [start]);
+  const video = lessonVideoOf(section.title);
   return (
-    <div className={`gsec${open ? ' open' : ''}`}>
+    <div ref={box} className={`gsec${open ? ' open' : ''}`}>
       <button className="gsec-hd" onClick={() => setOpen(o => !o)}>
         <span className="gsec-hd-t">{section.title}</span>
+        {video && <span className="gsec-video">▶ {clock(video.sec)}</span>}
         <svg className="gsec-chev" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M2 4.5l4.5 4.5 4.5-4.5" />
         </svg>
       </button>
       {open && (
         <div className="gsec-body">
-          <GrammarBody section={section} />
+          <GrammarBody section={section} start={start} next={next && `${next.no} ${next.title}`} onNext={onNext} />
         </div>
       )}
     </div>
@@ -54,14 +71,26 @@ export function GrammatikClient() {
   const [levels, setLevels] = useState<Set<Level>>(new Set(['A1']));
   const [activeChapter, setActiveChapter] = useState<string>('');
   const [sidebarCollapsed, setSidebarCollapsed] = useState(true); // Hide by default
+  const [start, setStart] = useState<Start | undefined>();
   const { filterOpen, setFilterOpen, isMobile } = useMobileFilter();
+  const openVideo = (no: string, t = 0) => setStart(s => ({ no, t, key: (s?.key ?? 0) + 1 }));
 
   useEffect(() => {
-    fetch('/data/grammar.json?v=3')
+    fetch('/data/grammar.json?v=4')
       .then(r => r.json())
       .then((data: GrammarChapter[]) => {
         setChapters(data);
         setLoading(false);
+        // A link to a video lesson: /grammatik?lesson=3.4&t=95
+        const q = new URLSearchParams(window.location.search);
+        const lesson = q.get('lesson');
+        const linked = lesson && data.find(ch => ch.sections.some(s => lessonVideoOf(s.title)?.no === lesson));
+        if (lesson && linked) {
+          setLevels(new Set([GRAM_CH_LEVELS[linked.ch] ?? 'A1']));
+          setActiveChapter(linked.ch);
+          setStart({ no: lesson, t: Math.max(0, Number(q.get('t')) || 0), key: 1 });
+          return;
+        }
         // Auto-select first chapter
         const first = data.find(ch => levels.has(GRAM_CH_LEVELS[ch.ch] ?? 'A1'));
         if (first) setActiveChapter(first.ch);
@@ -90,6 +119,9 @@ export function GrammatikClient() {
   }, [levels]);
 
   const current = visible.find(ch => ch.ch === activeChapter);
+  const videosOf = (ch?: GrammarChapter) => (ch?.sections ?? []).map(s => lessonVideoOf(s.title)).filter((v): v is LessonVideo => !!v);
+  const videos = videosOf(current);
+  const withVideos = visible.map(ch => ({ name: ch.ch, icon: ch.icon, count: videosOf(ch).length })).filter(c => c.count > 0);
 
   if (loading) {
     return (
@@ -192,9 +224,19 @@ export function GrammatikClient() {
               <div className="gch-sub">
                 Level {GRAM_CH_LEVELS[current.ch] ?? 'A1'} · {current.sections.length} Abschnitte
               </div>
-              {current.sections.map((sec, si) => (
-                <GSection key={si} section={sec} defaultOpen={si === 0} />
-              ))}
+              {withVideos.length > 1 && <VideoChapters chapters={withVideos} active={current.ch} onPick={setActiveChapter} />}
+              {videos.length > 1 && <VideoRow key={current.ch} videos={videos} onPick={v => openVideo(v.no)} />}
+              {current.sections.map((sec, si) => {
+                const video = lessonVideoOf(sec.title);
+                const next = video && videos[videos.indexOf(video) + 1];
+                return (
+                  <GSection
+                    key={sec.title} section={sec} defaultOpen={si === 0}
+                    start={video && start?.no === video.no ? start : undefined}
+                    next={next} onNext={next && (() => openVideo(next.no))}
+                  />
+                );
+              })}
             </div>
           ) : (
             <div style={{ textAlign: 'center', padding: '60px 40px', color: 'var(--muted)' }}>

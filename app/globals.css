@@ -665,6 +665,7 @@ body {
   /* Tables — horizontal scroll */
   .g-tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
   .g-tbl { min-width: 440px; }
+  .g-tbl.two { min-width: 0; }
 }
 
 /* ════════════════════════════════════════════════════════════════
@@ -1418,3 +1419,69 @@ body:has(.lp-player) .toast-host { display: none; }   /* pop-ups would cover the
   .lp-q { font-size: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .lp-end-icon { animation: none; } .lp-bar > span { transition: none; } }
+
+/* ─── Lesson videos (components/grammar/LessonVideo.tsx) ─── */
+.gsec { scroll-margin-top: 112px; }
+@media (max-width: 768px) { .gsec { scroll-margin-top: 146px; } }   /* the level bar has two lines there */
+.gsec-hd-t { flex: 1; }
+.gsec-video { font-size: 11px; font-weight: 700; color: var(--blue); background: var(--blue-bg); border: 1px solid var(--blue-bd); border-radius: 99px; padding: 2px 9px; margin: 0 12px 0 8px; white-space: nowrap; }
+.gsec.open .gsec-video { color: #fff; background: rgba(255,255,255,.18); border-color: transparent; }
+
+.lv { max-width: 760px; margin: 0 0 18px; }
+.lv button { font-family: inherit; cursor: pointer; }
+.lv-box { aspect-ratio: 16 / 9; border-radius: 12px; background: #f8f7f4; box-shadow: var(--sh-md); }
+.lv-stage { position: relative; width: 100%; height: 100%; border-radius: 12px; overflow: hidden; background: #f8f7f4; }
+.lv-video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.lv-start { position: absolute; inset: 0; width: 100%; border: none; background: linear-gradient(to top, rgba(15,23,42,.62), rgba(15,23,42,0) 46%); color: #fff; }
+.lv-play { position: absolute; left: 50%; top: 50%; width: 68px; height: 68px; margin: -34px 0 0 -34px; border-radius: 50%; background: #1d4ed8; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 26px rgba(15,23,42,.35); transition: transform .15s; }
+.lv-play svg { width: 34px; height: 34px; margin-left: 3px; }
+.lv-start:hover .lv-play { transform: scale(1.07); }
+.lv-label { position: absolute; left: 16px; right: 16px; bottom: 13px; display: flex; align-items: center; justify-content: space-between; font-size: 14px; font-weight: 700; }
+.lv-label i { font-style: normal; font-size: 12px; background: rgba(15,23,42,.66); padding: 3px 9px; border-radius: 6px; }
+.lv-end { position: absolute; inset: 0; display: flex; flex-wrap: wrap; align-content: center; align-items: center; justify-content: center; gap: 10px; padding: 14px; background: rgba(15,23,42,.72); }
+.lv-end p { width: 100%; margin: 0; text-align: center; color: #fff; font-size: 13px; }
+.lv-end button { padding: 10px 17px; border-radius: 9px; border: 1px solid rgba(255,255,255,.5); background: transparent; color: #fff; font-size: 13px; font-weight: 700; }
+.lv-end button.main { background: #1d4ed8; border-color: #1d4ed8; }
+.lv-x { position: absolute; right: 8px; top: 8px; z-index: 2; width: 34px; height: 34px; border-radius: 50%; border: none; background: rgba(15,23,42,.66); color: #fff; font-size: 14px; }
+.lv-stage.mini { position: fixed; right: 18px; bottom: 86px; width: min(372px, calc(100vw - 36px)); height: auto; aspect-ratio: 16 / 9; z-index: 480; box-shadow: 0 14px 40px rgba(15,23,42,.34); }
+/* Held upright, a phone shows the video turned by 90° so that it fills the screen */
+.lv-stage.big { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100dvh; z-index: 900; border-radius: 0; background: #f8f7f4; }
+.lv-stage.big .lv-video { position: absolute; max-width: none; max-height: none; left: 100vw; top: 0; width: 100vh; width: 100dvh; height: 100vw; transform: rotate(90deg); transform-origin: 0 0; }
+.lv-stage.big .lv-x { right: 10px; top: auto; bottom: 14px; width: 42px; height: 42px; }
+.lv-turn { display: none; }
+@media (max-width: 768px) and (orientation: portrait) { .lv-turn { display: inline-block; } }
+@media (orientation: landscape) { .lv-stage.big .lv-video { left: 0; width: 100vw; height: 100vh; height: 100dvh; transform: none; } }
+
+.lv-steps { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 11px; }
+.lv-steps button { padding: 6px 11px; border-radius: 99px; border: 1px solid var(--border); background: var(--bg); color: var(--ink2); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.lv-steps button i { font-style: normal; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.lv-steps button:hover { border-color: var(--blue); }
+.lv-steps button.on { background: var(--blue); border-color: var(--blue); color: #fff; }
+.lv-steps button.on i { color: rgba(255,255,255,.82); }
+.lv-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 14px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.lv-dot { display: inline-flex; width: 17px; height: 17px; border-radius: 50%; background: var(--blue-bg); color: var(--blue); align-items: center; justify-content: center; vertical-align: -4px; }
+.lv-acts { display: flex; gap: 14px; }
+.lv-acts button { border: none; background: none; padding: 6px 0; color: var(--blue); font-size: 12px; font-weight: 600; white-space: nowrap; }
+button.lv-jump { position: relative; flex-shrink: 0; min-height: 0; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-right: 8px; padding: 0; border: 1px solid var(--blue-bd); border-radius: 50%; background: var(--blue-bg); color: var(--blue); cursor: pointer; vertical-align: -4px; }
+.lv-jump::after { content: ''; position: absolute; inset: -9px; }   /* a finger-sized target */
+.lv-jump:hover { background: var(--blue); color: #fff; }
+.g-ex .lv-jump { margin-right: 2px; }
+
+.lv-chs { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0 0 16px; }
+.lv-chs > span { font-size: 12.5px; font-weight: 700; color: var(--ink); margin-right: 3px; }
+.lv-chs button { font-family: inherit; cursor: pointer; padding: 7px 12px; border-radius: 99px; border: 1px solid var(--border); background: var(--bg); color: var(--ink2); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.lv-chs button i { font-style: normal; font-weight: 700; color: var(--blue); margin-left: 4px; }
+.lv-chs button:hover { border-color: var(--blue); }
+.lv-chs button.on { background: var(--blue-bg); border-color: var(--blue); color: var(--blue); }
+
+.lv-row { margin: 0 0 20px; }
+.lv-row h3 { margin: 0 0 9px; font-size: 13.5px; font-weight: 700; color: var(--ink); }
+.lv-row h3 span { font-size: 12px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.lv-row > div { display: flex; gap: 12px; overflow-x: auto; padding: 2px 2px 10px; scroll-snap-type: x proximity; }
+.lv-row button { flex: 0 0 172px; scroll-snap-align: start; border: none; background: none; padding: 0; text-align: left; cursor: pointer; font-family: inherit; color: var(--ink); }
+.lv-row b { display: block; margin-top: 7px; font-size: 12.5px; font-weight: 600; line-height: 1.35; }
+.lv-thumb { position: relative; display: block; aspect-ratio: 16 / 9; border-radius: 9px; overflow: hidden; border: 1px solid var(--border); background: #f8f7f4; }
+.lv-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.lv-thumb i { position: absolute; right: 6px; bottom: 7px; font-style: normal; font-size: 10.5px; font-weight: 700; color: #fff; background: rgba(15,23,42,.72); padding: 1px 6px; border-radius: 4px; }
+.lv-thumb u { position: absolute; left: 0; bottom: 0; height: 3px; background: #1d4ed8; }
+.lv-row button:hover .lv-thumb { border-color: var(--blue); }
