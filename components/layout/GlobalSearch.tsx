@@ -32,6 +32,7 @@ const PAGES: PageEntry[] = [
   { label: 'Redemittel B2', href: '/redemittel/B2', icon: '💬' },
   { label: 'Deutsche Nachrichten', href: '/nachrichten', icon: '📰' },
   { label: 'Prüfungsinfo', href: '/pruefungsinfo', icon: '📋' },
+  { label: 'Modellprüfung B1', href: '/ueben/pruefung', icon: '🎓' },
   { label: 'Lernplan', href: '/lernplan', icon: '📅' },
   { label: 'Karteikarten', href: '/ueben/karteikarten', icon: '🃏' },
   { label: 'Vokabel-Quiz', href: '/ueben/quiz', icon: '🎯' },

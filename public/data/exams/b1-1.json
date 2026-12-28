@@ -1,0 +1,478 @@
+{
+  "id": "b1-1",
+  "level": "B1",
+  "reading": {
+    "min": 65,
+    "parts": [
+      {
+        "kind": "tf",
+        "min": 10,
+        "task": "Read the blog post. Are the statements right or wrong?",
+        "instr": "Lesen Sie den Blogbeitrag und die Aufgaben 1 bis 6. Welche Aussagen sind richtig, welche falsch?",
+        "texts": [
+          {
+            "title": "Mein Jahr in Finnland",
+            "source": "Blog von Jule, 17 Jahre",
+            "paras": [
+              "Hallo zusammen,\nseit drei Wochen bin ich wieder zu Hause in Kassel, und jeden Tag fragt mich jemand: „Na, wie war es in Finnland?“ Deshalb schreibe ich hier endlich auf, was ich in den zehn Monaten erlebt habe.",
+              "Eigentlich wollte ich nach Kanada, so wie meine ältere Schwester vor vier Jahren. Aber die Plätze dort waren schnell weg, und die Organisation hat mir Finnland vorgeschlagen. Zuerst war ich enttäuscht. Ich kannte das Land nur von Fotos mit Schnee und Seen. Heute bin ich froh, dass es so gekommen ist.",
+              "Meine Gastfamilie wohnte in einem kleinen Ort, 40 Kilometer von der nächsten Stadt entfernt. Es gab dort eine Schule, einen Supermarkt und sehr viel Wald. Meine Gasteltern waren herzlich, aber ruhig. In den ersten Wochen dachte ich, dass sie mich nicht mögen, weil beim Essen kaum jemand redete. Erst meine Gastschwester Aino hat mir erklärt, dass Schweigen in Finnland ganz normal ist und nichts Schlechtes bedeutet.",
+              "In der Schule habe ich am Anfang fast nichts verstanden. Zum Glück sprachen alle gut Englisch. Trotzdem wollte ich Finnisch lernen und bin zweimal pro Woche zu einer pensionierten Lehrerin gegangen, die mir kostenlos Unterricht gegeben hat. Nach einem halben Jahr konnte ich mich im Alltag verständigen, auch wenn ich bis heute viele Fehler mache.",
+              "Am schwersten waren für mich November und Dezember. Um drei Uhr nachmittags war es schon dunkel, und ich hatte großes Heimweh. Eine Woche lang habe ich jeden Abend mit meinen Eltern telefoniert. Danach habe ich mich besonders allein gefühlt. Also haben wir ausgemacht, nur noch sonntags zu sprechen. Das klingt hart, aber es hat mir geholfen: Ich bin öfter aus dem Haus gegangen und habe beim Eishockey schnell Freunde gefunden.",
+              "Natürlich hat so ein Jahr auch Nachteile. Ich muss jetzt in Mathe und Chemie viel nachholen und habe deshalb beschlossen, die elfte Klasse zu wiederholen. Meine alten Freunde machen also vor mir Abitur. Das ist ein komisches Gefühl, aber ich würde es wieder so machen.",
+              "Im Sommer kommt Aino für zwei Wochen zu uns. Ich bin gespannt, was sie zu unseren lauten Mittagessen sagt!\nHabt ihr Fragen zum Austauschjahr? Dann schreibt mir einfach einen Kommentar.\nEure Jule"
+            ],
+            "items": [
+              { "q": "Jule hatte sich von Anfang an Finnland gewünscht.", "a": false, "e": "Her first choice was Canada. Finland was the suggestion of the organisation, and at first she was disappointed.", "ev": "Eigentlich wollte ich nach Kanada" },
+              { "q": "Jule hat die stille Art ihrer Gasteltern zuerst falsch verstanden.", "a": true, "e": "She thought they did not like her. Her host sister explained later that silence is normal in Finland.", "ev": "In den ersten Wochen dachte ich, dass sie mich nicht mögen" },
+              { "q": "Für ihren Finnischunterricht musste Jule nichts bezahlen.", "a": true, "e": "“Kostenlos” means that it costs nothing.", "ev": "die mir kostenlos Unterricht gegeben hat" },
+              { "q": "Jule spricht inzwischen fehlerfrei Finnisch.", "a": false, "e": "She can manage in everyday life, but she still makes many mistakes.", "ev": "auch wenn ich bis heute viele Fehler mache" },
+              { "q": "Weniger Kontakt mit den Eltern machte Jule das Leben in Finnland leichter.", "a": true, "e": "They agreed to talk only on Sundays, and she says that this helped her.", "ev": "nur noch sonntags zu sprechen. Das klingt hart, aber es hat mir geholfen" },
+              { "q": "Jule macht zusammen mit ihrer früheren Klasse Abitur.", "a": false, "e": "She repeats year 11, so her old friends finish school before her.", "ev": "Meine alten Freunde machen also vor mir Abitur." }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "mc",
+        "min": 20,
+        "task": "Read the two press articles. Choose the right answer for each question.",
+        "instr": "Lesen Sie die beiden Zeitungstexte und die Aufgaben 7 bis 12. Welche Lösung ist richtig: a, b oder c?",
+        "texts": [
+          {
+            "title": "Taschengeld: Wie viel ist genug?",
+            "source": "aus einer deutschen Zeitung",
+            "paras": [
+              "Fast alle Eltern in Deutschland geben ihren Kindern Taschengeld, doch in vielen Familien gibt es deswegen Streit. Eine Beratungsstelle hat nun 800 Familien gefragt, wie sie das Thema regeln. Das Ergebnis überrascht: Nicht die Höhe des Betrags sorgt für den meisten Ärger, sondern die Frage, was die Kinder davon bezahlen müssen. „Viele Eltern erwarten, dass ihr Sohn oder ihre Tochter davon auch Schulhefte oder das Handy bezahlt“, sagt die Leiterin Petra Vogt. „Das ist nicht der Sinn von Taschengeld. Es soll für persönliche Wünsche da sein.“",
+              "Vogt rät den Familien, klare Regeln zu vereinbaren und sie aufzuschreiben. Das Geld sollte immer am gleichen Tag kommen, ohne dass die Kinder danach fragen müssen. Auf keinen Fall sollte man es als Strafe streichen, zum Beispiel wegen einer schlechten Note. Denn dann lernen Kinder nicht, mit Geld umzugehen, sondern nur, dass Geld Macht bedeutet.",
+              "Und wenn schon nach einer Woche alles ausgegeben ist? Dann sollten Eltern ruhig bleiben und nichts dazugeben, findet die Beraterin. „Fehler gehören dazu. Wer mit zehn Jahren einmal drei Wochen ohne Geld auskommen muss, plant beim nächsten Mal besser.“ Jüngere Kinder bekommen ihr Geld am besten jede Woche, denn ein ganzer Monat ist für sie schwer zu überblicken. Ab etwa zehn Jahren reicht eine Zahlung im Monat."
+            ],
+            "items": [
+              { "q": "In diesem Text geht es darum,", "o": ["warum Kinder heute mehr Geld brauchen.", "wie Familien mit dem Taschengeld umgehen sollten.", "wie teuer Schulsachen geworden sind."], "a": 1, "e": "The whole text gives advice on rules for pocket money. The amount and the school things are only mentioned in passing.", "ev": "Vogt rät den Familien, klare Regeln zu vereinbaren und sie aufzuschreiben." },
+              { "q": "Streit gibt es vor allem,", "o": ["weil Eltern und Kinder andere Vorstellungen davon haben, wofür das Geld da ist.", "weil die Kinder eine höhere Summe verlangen.", "weil das Geld oft zu spät kommt."], "a": 0, "e": "The text says directly that it is not the amount, but the question of what the children have to pay for with it.", "ev": "Nicht die Höhe des Betrags sorgt für den meisten Ärger, sondern die Frage, was die Kinder davon bezahlen müssen." },
+              { "q": "Was empfiehlt Frau Vogt, wenn das Geld zu früh weg ist?", "o": ["Die Eltern geben im nächsten Monat weniger.", "Das Kind verdient sich etwas dazu.", "Das Kind wartet bis zur nächsten Zahlung."], "a": 2, "e": "The parents should not add anything, so the child has to manage until the next payment.", "ev": "Dann sollten Eltern ruhig bleiben und nichts dazugeben" }
+            ]
+          },
+          {
+            "title": "Bücher leihen bis Mitternacht",
+            "source": "aus einer Regionalzeitung",
+            "paras": [
+              "Die Stadtbibliothek in Winterstedt ist seit September jeden Tag von 6 bis 24 Uhr geöffnet, auch am Sonntag. Das Besondere daran: Mitarbeiterinnen und Mitarbeiter trifft man dort nur noch am Nachmittag. In der übrigen Zeit öffnen die Besucher die Tür selbst mit ihrer Bibliothekskarte und leihen ihre Bücher an einem Automaten aus.",
+              "„Wir hatten vor zwei Jahren nur noch halb so viele Besucher wie früher“, erzählt Direktor Henning Krause. „In unserer Umfrage sagten die meisten, dass sie die Bibliothek mögen, aber zu unseren alten Öffnungszeiten arbeiten müssen.“ Weil die Stadt kein Geld für zusätzliches Personal hatte, kam Krause auf die Idee mit der Karte. Vorbild war eine Bibliothek in Dänemark.",
+              "Anfangs hatten viele Angst, dass Bücher gestohlen oder Möbel kaputt gemacht werden. Beides ist bisher nicht passiert. Dafür gab es ein anderes Problem: Abends wurde es an manchen Tischen so laut, dass sich andere Leser beschwerten. Nun gibt es im ersten Stock einen Raum, in dem man sich unterhalten darf. Im Erdgeschoss soll es dagegen ruhig bleiben.",
+              "Besonders freuen sich die Studentinnen und Studenten der Stadt. „Zu Hause werde ich ständig abgelenkt“, sagt Malik Arslan, der hier für seine Prüfungen lernt. „Hier schaffe ich in zwei Stunden mehr als sonst an einem ganzen Tag.“ Die Zahl der Besucher ist um ein Drittel gestiegen. Im kommenden Jahr will die Stadt auch das Schwimmbad länger öffnen, allerdings mit Personal."
+            ],
+            "items": [
+              { "q": "Was ist neu in der Bibliothek?", "o": ["Am Abend helfen dort Studierende.", "Man bestellt die Bücher vorher im Internet.", "Man kommt auch herein, wenn kein Personal da ist."], "a": 2, "e": "Outside the afternoon hours the visitors open the door themselves with their card.", "ev": "In der übrigen Zeit öffnen die Besucher die Tür selbst mit ihrer Bibliothekskarte" },
+              { "q": "Der Grund für die Änderung war, dass", "o": ["viele Leute zu den alten Zeiten nicht kommen konnten.", "die alten Räume zu klein waren.", "die Stadt neue Mitarbeiter eingestellt hat."], "a": 0, "e": "In the survey most people said that they have to work during the old opening hours. The city had no money for more staff.", "ev": "aber zu unseren alten Öffnungszeiten arbeiten müssen" },
+              { "q": "Welche Schwierigkeit gab es?", "o": ["Es wurden Bücher gestohlen.", "Einige Besucher fühlten sich durch Gespräche gestört.", "Die Automaten funktionierten nicht."], "a": 1, "e": "People were afraid of theft, but it did not happen. The real problem was the noise in the evening.", "ev": "Abends wurde es an manchen Tischen so laut, dass sich andere Leser beschwerten." }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "ads",
+        "min": 10,
+        "task": "Match each person with the right ad. You can use each ad only once. There is no suitable ad for one person: choose 0.",
+        "instr": "Lesen Sie die Situationen 13 bis 19 und die Anzeigen a bis j. Welche Anzeige passt zu welcher Person? Jede Anzeige passt nur einmal. Für eine Person gibt es keine passende Anzeige. Wählen Sie dann 0.",
+        "lead": "Sieben Personen suchen eine Arbeit für die Ferien oder für ihre Freizeit.",
+        "ads": [
+          { "title": "Sommer an der Ostsee!", "text": "Für unser Ferienlager suchen wir Betreuerinnen und Betreuer für Kinder von 8 bis 12 Jahren. Du bist mindestens 18, spielst gern und kannst gut schwimmen? Einsatz im Juli oder August, zwei bis vier Wochen. Unterkunft und Essen frei, 45 Euro am Tag." },
+          { "title": "Restaurant Zur Linde", "text": "Wir brauchen Hilfe in der Küche! Mittwoch bis Samstag von 18 bis 22 Uhr. Erfahrung ist nicht nötig, wir zeigen dir alles. 15 Euro pro Stunde und ein warmes Essen. Die Bushaltestelle ist direkt vor der Tür. Komm einfach vorbei!" },
+          { "title": "Nachhilfe per Video", "text": "Du bist gut in Mathe, Physik oder Programmieren und erklärst gern? Wir suchen Studierende, die Schülern online helfen. Du brauchst nur einen Computer und schnelles Internet. Deine Zeiten bestimmst du selbst. 18 Euro pro Stunde." },
+          { "title": "Hotel Alpenstern", "text": "1.600 Meter hoch! Von Dezember bis März suchen wir freundliche Leute für Service und Rezeption. Zimmer im Haus und ein Skipass für die freien Tage gehören dazu. Auch ohne Ausbildung möglich. Mindestalter: 18 Jahre." },
+          { "title": "Pizza Presto liefert bis Mitternacht", "text": "Für unser Team suchen wir Fahrerinnen und Fahrer, vor allem freitags und samstags ab 19 Uhr. Führerschein Klasse B notwendig, das Auto bekommst du von uns. Das Trinkgeld behältst du selbst." },
+          { "title": "Reiterhof Sonnental", "text": "Unsere zwölf Pferde freuen sich auf dich! Füttern, putzen und den Stall sauber machen, samstags und sonntags von 8 bis 13 Uhr. Ab 15 Jahren. Eine Reitstunde pro Monat gibt es gratis dazu." },
+          { "title": "Tierarztpraxis Dr. Seidel", "text": "Wir suchen ab sofort eine Aushilfe für Telefon und Anmeldung, montags bis freitags von 8 bis 12 Uhr. Sie sind freundlich, arbeiten genau und haben keine Angst vor großen Hunden? Dann bewerben Sie sich bitte schriftlich." },
+          { "title": "Taschengeld verdienen", "text": "Wer trägt unsere Wochenzeitung aus? Immer mittwochs in deinem Stadtteil. Du bist mindestens 13 Jahre alt, zuverlässig und gern draußen. Mit dem Fahrrad schaffst du es in zwei Stunden. Deine Eltern müssen einverstanden sein." },
+          { "title": "Sprachen sind Ihre Stärke?", "text": "Das Stadtkrankenhaus sucht Personen, die bei Gesprächen zwischen Ärzten und Patienten übersetzen. Zurzeit brauchen wir vor allem Arabisch, Ukrainisch und Türkisch. Termine tagsüber, 25 Euro pro Einsatz." },
+          { "title": "Wir gehen donnerstags tanzen!", "text": "Deshalb suchen wir einen lieben Menschen ab 16 Jahren, der von 18 bis 22 Uhr auf unsere Kinder (4 und 7) aufpasst. Wir wünschen uns jemanden, der das ganze Jahr über kommt. Familie Hollmann" }
+        ],
+        "items": [
+          { "q": "Nele möchte abends in einem Restaurant arbeiten. Sie hat keinen Führerschein.", "a": 1, "e": "The kitchen job is in the evening and easy to reach by bus. The pizza service needs a driving licence.", "ev": "Mittwoch bis Samstag von 18 bis 22 Uhr" },
+          { "q": "Pauline, 16, liebt Tiere, hat aber nur am Wochenende Zeit.", "a": 5, "e": "The riding stable needs help on Saturdays and Sundays. The vet's practice is only looking for help from Monday to Friday.", "ev": "samstags und sonntags von 8 bis 13 Uhr. Ab 15 Jahren." },
+          { "q": "Jonas, 17, möchte in den Sommerferien einen Monat lang mit Kindern arbeiten.", "a": -1, "e": "No ad fits. For the summer camp he must be at least 18, and the Hollmann family needs someone every Thursday evening all year." },
+          { "q": "Samuel, 19, möchte nach dem Abitur ein paar Monate in den Bergen arbeiten.", "a": 3, "e": "The hotel is 1,600 metres high and needs people from December to March. Samuel is old enough.", "ev": "Von Dezember bis März suchen wir freundliche Leute" },
+          { "q": "Amira ist mit Arabisch und Deutsch aufgewachsen und möchte damit etwas verdienen.", "a": 8, "e": "The hospital pays people who translate, and Arabic is one of the languages it needs.", "ev": "Zurzeit brauchen wir vor allem Arabisch, Ukrainisch und Türkisch." },
+          { "q": "Frau Behrens sucht für ihren Sohn, 14, eine kleine Arbeit an der frischen Luft.", "a": 7, "e": "Delivering the newspaper is possible from the age of 13 and is outdoors. The riding stable only takes people from 15.", "ev": "Du bist mindestens 13 Jahre alt, zuverlässig und gern draußen." },
+          { "q": "Deniz studiert Informatik und möchte beim Geldverdienen nicht aus dem Haus gehen.", "a": 2, "e": "The lessons are given online, and the company is looking for students who are good at programming.", "ev": "Wir suchen Studierende, die Schülern online helfen." }
+        ]
+      },
+      {
+        "kind": "yn",
+        "min": 15,
+        "task": "Read the comments. Is the person in favour of the idea? Choose yes or no.",
+        "instr": "Lesen Sie die Kommentare 20 bis 26. Ist die Person dafür, dass alle Kinder bis 16 Uhr in der Schule bleiben? Wählen Sie Ja oder Nein.",
+        "lead": "In einem Internetforum diskutieren Leute über diese Frage: „Sollen alle Kinder bis 16 Uhr in der Schule bleiben?“",
+        "items": [
+          { "who": "Ute, 44", "text": "Als unsere Tochter in die Schule kam, musste ich im Büro auf zwanzig Stunden reduzieren. Mittags stand sie ja schon wieder vor der Tür. Heute besucht ihr kleiner Bruder eine Ganztagsschule, und ich arbeite wieder voll. Er macht dort seine Hausaufgaben und lernt sogar Gitarre. So sollte es in allen Familien sein.", "a": true, "e": "She has compared both systems and wants all families to have the long school day.", "ev": "So sollte es in allen Familien sein." },
+          { "who": "Florian, 17", "text": "Ich bin in der elften Klasse und dreimal pro Woche bis vier in der Schule. Danach bin ich so müde, dass ich nicht mehr zum Training gehe. Meine Lehrer sagen, daran gewöhnt man sich. Ich finde, nach dem Mittagessen sollte jeder selbst entscheiden dürfen, was er mit seiner Zeit macht.", "a": false, "e": "He wants everybody to decide freely about the afternoon, so he is against a duty for all. Only his teachers see it differently.", "ev": "nach dem Mittagessen sollte jeder selbst entscheiden dürfen" },
+          { "who": "Margarete, 71", "text": "Zu meiner Zeit war die Schule um eins zu Ende, und wir haben bis zum Abend im Hof gespielt. Das war schön. Aber heute sitzen viele Kinder nachmittags allein vor dem Bildschirm, weil niemand zu Hause ist. Da sind sie in der Schule mit anderen zusammen doch besser aufgehoben.", "a": true, "e": "She has good memories of the short school day, but for the children of today she finds the school the better place.", "ev": "Da sind sie in der Schule mit anderen zusammen doch besser aufgehoben." },
+          { "who": "Burak, 39", "text": "Viele Kollegen schimpfen über den langen Schultag. Ich bin selbst Lehrer und kenne die Probleme: zu wenig Räume, schlechtes Mittagessen. Das kann man aber ändern. Entscheidend ist für mich, dass Kinder, denen zu Hause niemand helfen kann, am Nachmittag Unterstützung bekommen. Deshalb darf man nicht länger warten.", "a": true, "e": "He names problems, but they can be solved. He wants the change to come soon because of the children who need help.", "ev": "Deshalb darf man nicht länger warten." },
+          { "who": "Svenja, 35", "text": "Natürlich ist es praktisch, wenn man sich um nichts kümmern muss. Aber ich möchte mit meinen Söhnen zu Mittag essen, sie zum Fußball bringen und hören, was sie erlebt haben. Wer Betreuung braucht, soll sie bekommen, aber bitte freiwillig.", "a": false, "e": "“Freiwillig” is the key word: the offer is fine for her, but not a duty for all children.", "ev": "Wer Betreuung braucht, soll sie bekommen, aber bitte freiwillig." },
+          { "who": "Herbert, 58", "text": "Ich trainiere seit zwanzig Jahren die Jugend in unserem Schwimmverein. Früher hatten wir montags dreißig Kinder, heute sind es noch elf. Der Grund ist einfach: Sie sitzen bis vier Uhr im Klassenzimmer. Wenn das für alle Pflicht wird, können wir zumachen. Und wo lernen die Kinder dann schwimmen?", "a": false, "e": "He is afraid that his swimming club will have to close if all children stay at school until four.", "ev": "Wenn das für alle Pflicht wird, können wir zumachen." },
+          { "who": "Leonie, 22", "text": "Ich war selbst auf so einer Schule und fand es am Anfang furchtbar, weil meine Freundinnen mittags frei hatten. Später habe ich gemerkt, wie angenehm es ist, wenn man abends wirklich fertig ist und nichts mehr lernen muss. Kein Kind sollte darauf verzichten müssen.", "a": true, "e": "She disliked it at first but changed her mind, and now wants it for every child.", "ev": "Kein Kind sollte darauf verzichten müssen." }
+        ]
+      },
+      {
+        "kind": "mc",
+        "min": 10,
+        "task": "Read the rules. Choose the right answer for each question.",
+        "instr": "Sie möchten in einem Gemeinschaftsgarten mitmachen. Lesen Sie die Regeln und die Aufgaben 27 bis 30. Welche Lösung ist richtig: a, b oder c?",
+        "texts": [
+          {
+            "title": "Gemeinschaftsgarten Sonnenhof: Regeln für alle",
+            "source": "",
+            "paras": [
+              "Mitglied werden\nIm Garten mitmachen darf jeder, der in unserem Stadtteil wohnt. Wer ein eigenes Beet möchte, meldet sich bei der Gartengruppe an und zahlt einmal im Jahr 30 Euro. Familien zahlen nicht mehr als Einzelpersonen. Sind alle Beete vergeben, kommt man auf eine Warteliste.",
+              "Gemeinsame Arbeit\nJedes Mitglied hilft mindestens zwei Stunden im Monat bei gemeinsamen Arbeiten, zum Beispiel beim Rasenmähen. Wer an einem Termin keine Zeit hat, sucht selbst eine Vertretung. Werkzeug liegt im Schuppen bereit und kommt am selben Tag sauber dorthin zurück.",
+              "Wasser und Pflanzen\nGegossen wird nur vor 10 Uhr oder nach 18 Uhr. Benutzen Sie zuerst das Regenwasser aus den Tonnen und erst dann den Wasserhahn. Chemische Mittel gegen Insekten und Unkraut sind im ganzen Garten verboten. Ernten dürfen Sie nur, was in Ihrem eigenen Beet wächst. Die Obstbäume am Zaun gehören allen Mitgliedern.",
+              "Besuch, Feste und Tiere\nGäste sind willkommen, solange ein Mitglied dabei ist. Grillen ist nur auf dem Platz neben dem Eingang erlaubt. Wenn Sie mit mehr als zehn Personen feiern möchten, fragen Sie bitte eine Woche vorher die Gartengruppe. Hunde dürfen mitkommen, müssen aber an der Leine bleiben.",
+              "Beet zurückgeben\nSie können Ihr Beet jederzeit zum Monatsende zurückgeben. Das bezahlte Geld bekommen Sie nicht zurück. Wer sich drei Monate lang nicht um sein Beet kümmert, verliert es nach einer schriftlichen Erinnerung."
+            ],
+            "items": [
+              { "q": "Ein eigenes Beet", "o": ["kostet für Familien mehr als für eine Person.", "bekommt man nur, wenn gerade eines frei ist.", "können auch Leute aus anderen Stadtteilen mieten."], "a": 1, "e": "If all the beds are taken, you have to wait. Families pay the same, and you must live in the district.", "ev": "Sind alle Beete vergeben, kommt man auf eine Warteliste." },
+              { "q": "Wer bei der gemeinsamen Arbeit fehlt,", "o": ["muss eine andere Person schicken.", "muss 30 Euro bezahlen.", "verliert sofort sein Beet."], "a": 0, "e": "“Vertretung” is a person who does the work in your place, and you have to find this person yourself.", "ev": "Wer an einem Termin keine Zeit hat, sucht selbst eine Vertretung." },
+              { "q": "Die Mitglieder dürfen", "o": ["ihre Pflanzen mittags gießen.", "chemische Mittel gegen Insekten benutzen.", "Früchte von den Bäumen am Zaun nehmen."], "a": 2, "e": "The fruit trees belong to all members. Watering at noon and chemicals are not allowed.", "ev": "Die Obstbäume am Zaun gehören allen Mitgliedern." },
+              { "q": "Eine Feier mit zwanzig Gästen", "o": ["ist im Garten nicht erlaubt.", "muss man vorher mit der Gartengruppe besprechen.", "darf nur neben dem Eingang stattfinden."], "a": 1, "e": "With more than ten people you have to ask one week before. Only the barbecue is limited to the place next to the entrance.", "ev": "Wenn Sie mit mehr als zehn Personen feiern möchten, fragen Sie bitte eine Woche vorher die Gartengruppe." }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "listening": {
+    "min": 40,
+    "parts": [
+      {
+        "plays": 2,
+        "prep": 10,
+        "task": "Listen to five short recordings, each one twice. Answer two questions for each recording.",
+        "instr": "Sie hören fünf kurze Texte. Jeden Text hören Sie zweimal. Lösen Sie zu jedem Text zwei Aufgaben: Ist die Aussage richtig oder falsch? Und welche Antwort passt: a, b oder c?",
+        "recs": [
+          {
+            "id": "h1-1",
+            "what": "Nachricht auf der Mailbox",
+            "lines": [
+              { "v": "f", "t": "Guten Tag, Frau Aydin, hier ist die Zahnarztpraxis Doktor Brandt, mein Name ist Keller. Sie haben am Donnerstag um neun Uhr einen Termin bei uns. Leider ist Frau Doktor Brandt in dieser Woche auf einer Fortbildung. Ich kann Ihnen den kommenden Montag um halb neun anbieten oder den Mittwoch um vierzehn Uhr. Rufen Sie uns bitte bis morgen Mittag zurück, sonst geben wir die Termine weiter. Und bitte bringen Sie dann Ihre neue Versichertenkarte mit, die alte ist nicht mehr gültig. Vielen Dank und auf Wiederhören!" }
+            ],
+            "items": [
+              { "q": "Frau Aydin soll an einem anderen Tag in die Praxis kommen.", "a": true, "e": "The dentist is away on Thursday, so the practice offers two new appointments.", "ev": "Ich kann Ihnen den kommenden Montag um halb neun anbieten oder den Mittwoch um vierzehn Uhr." },
+              { "q": "Was soll Frau Aydin bis morgen machen?", "o": ["Eine neue Karte bestellen.", "In der Praxis anrufen.", "Die Rechnung bezahlen."], "a": 1, "e": "She should call back by noon tomorrow. She only has to bring the card to the appointment.", "ev": "Rufen Sie uns bitte bis morgen Mittag zurück" }
+            ]
+          },
+          {
+            "id": "h1-2",
+            "what": "Durchsage am Bahnhof",
+            "lines": [
+              { "v": "m", "t": "Achtung am Gleis sieben! Meine Damen und Herren, der Intercity nach Stuttgart über Kassel und Frankfurt, Abfahrt fünfzehn Uhr zwölf, kommt heute circa vierzig Minuten später. Grund dafür ist eine Reparatur am Zug. Reisende nach Frankfurt können auch den Regionalexpress auf Gleis drei nehmen. Er fährt in zehn Minuten ab. Ihre Fahrkarte ist auch in diesem Zug gültig. Plätze kann man dort leider nicht reservieren. Für wartende Fahrgäste gibt es am Informationsschalter in der Haupthalle kostenlose Getränke. Wir bitten um Entschuldigung." }
+            ],
+            "items": [
+              { "q": "Der Zug nach Stuttgart fährt heute nicht.", "a": false, "e": "The train is about 40 minutes late, but it is still coming.", "ev": "kommt heute circa vierzig Minuten später" },
+              { "q": "Fahrgäste nach Frankfurt", "o": ["können mit einem anderen Zug fahren.", "müssen eine neue Fahrkarte kaufen.", "bekommen im Zug ein Getränk."], "a": 0, "e": "They can take the regional train on platform 3 with the same ticket. The drinks are at the information desk, not on the train.", "ev": "Reisende nach Frankfurt können auch den Regionalexpress auf Gleis drei nehmen." }
+            ]
+          },
+          {
+            "id": "h1-3",
+            "what": "Veranstaltungstipp im Radio",
+            "lines": [
+              { "v": "f", "t": "Und hier noch ein Tipp fürs Wochenende: Am Sonntag lädt das Technikmuseum zum Tag der offenen Tür ein. Kinder können kleine Roboter bauen, und um vierzehn Uhr zeigt die Feuerwehr, wie sie bei einem Brand arbeitet. Der Eintritt ist an diesem Tag frei. Parken kann man dort wegen einer Baustelle leider nicht. Kommen Sie also am besten mit dem Rad oder mit der Straßenbahn. Wer auch das große Lager besichtigen möchte, muss sich vorher im Internet anmelden. Und jetzt zum Wetter: Am Samstag regnet es noch, aber am Sonntag bleibt es trocken bei achtzehn Grad." }
+            ],
+            "items": [
+              { "q": "Der Besuch im Museum kostet am Sonntag nichts.", "a": true, "e": "“Der Eintritt ist frei” means that you do not have to pay.", "ev": "Der Eintritt ist an diesem Tag frei." },
+              { "q": "Wofür braucht man eine Anmeldung?", "o": ["Für einen Parkplatz.", "Für das Bauen von Robotern.", "Für den Rundgang durch das Lager."], "a": 2, "e": "Only the visit to the storage rooms needs a registration on the internet.", "ev": "Wer auch das große Lager besichtigen möchte, muss sich vorher im Internet anmelden." }
+            ]
+          },
+          {
+            "id": "h1-4",
+            "what": "Nachricht auf der Mailbox",
+            "lines": [
+              { "v": "f", "t": "Hi Tobi, hier ist Lara. Du, wegen Samstag: Ich habe mit den anderen gesprochen, und wir wollen doch nicht grillen. Es soll nämlich den ganzen Tag regnen. Wir treffen uns jetzt um sieben bei Malte, der hat die größte Wohnung. Jeder bringt etwas zu essen mit. Kannst du vielleicht deinen leckeren Kartoffelsalat machen? Die Getränke kauft Malte, das Geld geben wir ihm dann. Ach ja, die Musik mache ich, da musst du dich um nichts kümmern. Ich hole dich um halb sieben mit dem Auto ab. Bis dann!" }
+            ],
+            "items": [
+              { "q": "Die Freunde feiern am Samstag draußen.", "a": false, "e": "They wanted to have a barbecue, but because of the rain they are meeting in Malte's flat.", "ev": "Wir treffen uns jetzt um sieben bei Malte" },
+              { "q": "Was soll Tobi mitbringen?", "o": ["Die Getränke.", "Einen Salat.", "Musik."], "a": 1, "e": "Lara asks for his potato salad. Malte buys the drinks, and Lara takes care of the music.", "ev": "Kannst du vielleicht deinen leckeren Kartoffelsalat machen?" }
+            ]
+          },
+          {
+            "id": "h1-5",
+            "what": "Durchsage im Kaufhaus",
+            "lines": [
+              { "v": "m", "t": "Liebe Kundinnen und Kunden, herzlich willkommen im Kaufhaus Berger! Heute eröffnen wir im dritten Stock unsere neue Sportabteilung. Zur Eröffnung bekommen Sie auf alle Laufschuhe zwanzig Prozent Rabatt, allerdings nur heute. Unsere Mitarbeiter beraten Sie gern. Die Spielwaren finden Sie ab sofort nicht mehr im dritten Stock, sondern im Erdgeschoss, gleich neben den Heften und Stiften. Und noch ein Hinweis: Wegen einer Feier für unser Personal schließen wir heute schon um achtzehn Uhr. Wir wünschen Ihnen einen angenehmen Einkauf!" }
+            ],
+            "items": [
+              { "q": "Das Kaufhaus macht heute früher zu als sonst.", "a": true, "e": "“Schon um achtzehn Uhr” shows that this is earlier than usual. The reason is a party for the staff.", "ev": "schließen wir heute schon um achtzehn Uhr" },
+              { "q": "Was ist nur heute billiger?", "o": ["Schuhe zum Laufen.", "Spielzeug für Kinder.", "Hefte und Stifte."], "a": 0, "e": "There is a 20 per cent discount on running shoes, only today. The toys have only moved to another floor.", "ev": "Zur Eröffnung bekommen Sie auf alle Laufschuhe zwanzig Prozent Rabatt, allerdings nur heute." }
+            ]
+          }
+        ]
+      },
+      {
+        "plays": 1,
+        "prep": 60,
+        "task": "Listen to a talk. You hear it only once. Choose the right answer for each question.",
+        "instr": "Sie besuchen eine Schokoladenfabrik und hören die Begrüßung vor dem Rundgang. Sie hören den Text einmal. Welche Lösung ist richtig: a, b oder c?",
+        "recs": [
+          {
+            "id": "h2",
+            "what": "Begrüßung in der Schokoladenfabrik",
+            "lines": [
+              { "v": "f", "t": "Guten Morgen, meine Damen und Herren, und herzlich willkommen in der Schokoladenfabrik Hansen! Ich heiße Renate Wolff. Ich habe hier früher dreißig Jahre lang im Labor gearbeitet und neue Sorten entwickelt. Seit ich in Rente bin, zeige ich Besuchern das Haus, weil ich mich von der Schokolade einfach nicht trennen kann." },
+              { "v": "f", "t": "Zuerst ein paar Worte zur Geschichte. Der Gründer, Karl Hansen, war eigentlich Apotheker. In seiner Apotheke in der Altstadt verkaufte er im Jahr 1894 eine Schokolade, die gegen Husten helfen sollte. Geholfen hat sie wahrscheinlich nicht, aber sie schmeckte so gut, dass die Leute auch gesund zu ihm kamen. Zehn Jahre später baute er diese Fabrik. Heute arbeiten hier zweihundertvierzig Menschen, und noch immer gehört die Firma der Familie." },
+              { "v": "f", "t": "Nun zum Ablauf. Unser Rundgang dauert ungefähr eineinhalb Stunden. Wir beginnen im Lager, wo Sie die Kakaobohnen riechen und anfassen können. Danach gehen wir in die Produktion. Dort ist es sehr laut, deshalb bekommen Sie von mir gleich Kopfhörer, über die Sie mich hören. Außerdem müssen wir alle einen weißen Mantel tragen. Schmuck und Uhren lassen Sie bitte in den Schließfächern am Eingang. Ihre Handys dürfen Sie mitnehmen, aber in der Produktion bitte nicht fotografieren. Im Lager und im Museum ist das kein Problem." },
+              { "v": "f", "t": "Zum Schluss kommt das, worauf sich die meisten freuen: In unserer Probierküche dürfen Sie selbst eine Tafel Schokolade machen, mit Nüssen, Früchten oder auch mit Chili. Während die Tafeln im Kühlschrank fest werden, können Sie sich einen kurzen Film ansehen oder im Café etwas trinken. Nach zwanzig Minuten sind sie fertig, und Sie nehmen sie mit nach Hause." },
+              { "v": "f", "t": "Noch ein Hinweis zu unserem Laden: Dort bekommen Sie heute alles etwas günstiger, wenn Sie Ihre Eintrittskarte zeigen. Werfen Sie sie also bitte nicht weg. So, haben Sie noch Fragen? Nein? Dann verteile ich jetzt die Mäntel, und wir gehen los." }
+            ],
+            "items": [
+              { "q": "Frau Wolff", "o": ["arbeitet im Labor der Fabrik.", "ist die Chefin der Fabrik.", "war früher in der Fabrik angestellt."], "a": 2, "e": "She worked in the laboratory for 30 years and is retired now. She only shows visitors around.", "ev": "Ich habe hier früher dreißig Jahre lang im Labor gearbeitet" },
+              { "q": "Karl Hansens erste Schokolade", "o": ["war als Medizin gedacht.", "wurde in dieser Fabrik hergestellt.", "schmeckte den Leuten nicht."], "a": 0, "e": "It was sold in his pharmacy and was supposed to help against coughs. The factory came ten years later.", "ev": "eine Schokolade, die gegen Husten helfen sollte" },
+              { "q": "In der Produktion", "o": ["muss man sein Handy abgeben.", "kann man Kakaobohnen anfassen.", "darf man keine Fotos machen."], "a": 2, "e": "Phones are allowed, but not photos. You can touch the cocoa beans in the storage room.", "ev": "aber in der Produktion bitte nicht fotografieren" },
+              { "q": "Was passiert am Ende des Rundgangs?", "o": ["Alle sehen zusammen einen Film.", "Die Besucher stellen selbst etwas her.", "Es gibt ein Essen im Café."], "a": 1, "e": "The visitors make their own bar of chocolate. The film and the café are only offers for the waiting time.", "ev": "In unserer Probierküche dürfen Sie selbst eine Tafel Schokolade machen" },
+              { "q": "Die Eintrittskarte braucht man noch,", "o": ["um in die Produktion zu kommen.", "um im Laden weniger zu bezahlen.", "um die eigene Schokolade abzuholen."], "a": 1, "e": "With the ticket everything in the shop is a little cheaper today.", "ev": "Dort bekommen Sie heute alles etwas günstiger, wenn Sie Ihre Eintrittskarte zeigen." }
+            ]
+          }
+        ]
+      },
+      {
+        "plays": 1,
+        "prep": 60,
+        "task": "Listen to a conversation. You hear it only once. Are the statements right or wrong?",
+        "instr": "Sie warten an einer Haltestelle und hören, wie sich ein Mann und eine Frau über eine Reise unterhalten. Sie hören das Gespräch einmal. Sind die Aussagen richtig oder falsch?",
+        "recs": [
+          {
+            "id": "h3",
+            "what": "Gespräch an der Haltestelle",
+            "lines": [
+              { "v": "f", "who": "Katrin", "t": "Philipp! Das ist ja eine Überraschung. Ich dachte, du bist noch in Norwegen." },
+              { "v": "m", "who": "Philipp", "t": "Hallo Katrin! Nein, wir sind schon vorgestern zurückgekommen, drei Tage früher als geplant." },
+              { "v": "f", "who": "Katrin", "t": "Oh, ist etwas passiert? War jemand krank?" },
+              { "v": "m", "who": "Philipp", "t": "Nein, gesund waren wir alle. Aber das Wetter war so schlecht, dass wir keine Lust mehr hatten. Es hat neun Tage lang geregnet, und wir waren mit Zelten unterwegs." },
+              { "v": "f", "who": "Katrin", "t": "Ach du Schreck! Wie viele wart ihr denn?" },
+              { "v": "m", "who": "Philipp", "t": "Fünf. Zwei Kollegen aus dem Büro, meine Schwester, ihr Freund und ich." },
+              { "v": "f", "who": "Katrin", "t": "Deine Schwester war auch dabei? Ich dachte, ihr streitet euch immer." },
+              { "v": "m", "who": "Philipp", "t": "Früher, ja. Aber diesmal haben wir viel zusammen gelacht, das hat mich selbst überrascht. Schwierig war eher mein Kollege Olli. Der wollte jeden Morgen um sechs Uhr loswandern, und die anderen wollten ausschlafen." },
+              { "v": "f", "who": "Katrin", "t": "Und du? Du schläfst doch auch gern lange." },
+              { "v": "m", "who": "Philipp", "t": "Zu Hause schon. Aber im Urlaub bin ich gern früh draußen, da ist die Natur am schönsten. Also bin ich oft mit Olli allein losgegangen. Nach ein paar Tagen waren die anderen ein bisschen beleidigt." },
+              { "v": "f", "who": "Katrin", "t": "Das kenne ich. Letztes Jahr war ich mit drei Freundinnen in Rom. Die eine wollte nur ins Museum, die andere nur einkaufen. Am zweiten Tag haben wir dann ausgemacht, dass tagsüber jede macht, was sie will. Getroffen haben wir uns erst zum Abendessen. Das hat super funktioniert." },
+              { "v": "m", "who": "Philipp", "t": "Das hätten wir auch so machen sollen. Und das Geld war auch ein Thema, Norwegen ist wirklich teuer. Wir hatten eine gemeinsame Kasse, aber der Freund meiner Schwester isst für drei!" },
+              { "v": "f", "who": "Katrin", "t": "Na ja, das gehört wohl dazu. Hast du wenigstens schöne Fotos gemacht?" },
+              { "v": "m", "who": "Philipp", "t": "Leider nicht. Meine Kamera ist am zweiten Tag ins Wasser gefallen. Aber Olli hat viel fotografiert, er will mir die Bilder noch schicken." },
+              { "v": "f", "who": "Katrin", "t": "Und würdest du noch einmal mit der Gruppe wegfahren?" },
+              { "v": "m", "who": "Philipp", "t": "Mit der Gruppe schon, aber nicht mehr im Zelt. Wir überlegen, im nächsten Sommer ein Haus am Meer zu mieten, vielleicht in Dänemark. Dann hat jeder sein eigenes Zimmer." },
+              { "v": "f", "who": "Katrin", "t": "Das klingt vernünftig. Ich bleibe in diesem Sommer übrigens hier. Ich habe ja im Mai meine neue Stelle angefangen und bekomme erst im Herbst Urlaub." },
+              { "v": "m", "who": "Philipp", "t": "Ach richtig, im Reisebüro! Wie läuft es denn?" },
+              { "v": "f", "who": "Katrin", "t": "Sehr gut, die Kollegen sind nett. Nur die Arbeitszeiten sind nicht ideal, ich muss jeden zweiten Samstag arbeiten." },
+              { "v": "m", "who": "Philipp", "t": "Dann sollten wir uns mal unter der Woche treffen. Hast du am Donnerstag Zeit? Ich koche etwas, und du erzählst mir von deiner Arbeit." },
+              { "v": "f", "who": "Katrin", "t": "Donnerstags habe ich Chor. Geht es auch am Freitag?" },
+              { "v": "m", "who": "Philipp", "t": "Freitag passt mir auch. Um sieben bei mir?" },
+              { "v": "f", "who": "Katrin", "t": "Gern! Ich bringe den Nachtisch mit. Oh, da kommt mein Bus. Bis Freitag!" },
+              { "v": "m", "who": "Philipp", "t": "Bis Freitag, tschüss!" }
+            ],
+            "items": [
+              { "q": "Philipp ist früher nach Hause gekommen, weil jemand krank wurde.", "a": false, "e": "Everybody was healthy. They came home early because of the bad weather.", "ev": "Aber das Wetter war so schlecht, dass wir keine Lust mehr hatten." },
+              { "q": "Philipp hat sich auf der Reise gut mit seiner Schwester verstanden.", "a": true, "e": "They used to argue, but this time they laughed a lot together.", "ev": "Aber diesmal haben wir viel zusammen gelacht" },
+              { "q": "Philipp ist im Urlaub oft früh aufgestanden.", "a": true, "e": "At home he likes to sleep late, but on holiday he often set off early with Olli.", "ev": "Aber im Urlaub bin ich gern früh draußen" },
+              { "q": "Katrin war in Rom den ganzen Tag mit ihren Freundinnen zusammen.", "a": false, "e": "During the day each of them did what she wanted. They only met for dinner.", "ev": "Getroffen haben wir uns erst zum Abendessen." },
+              { "q": "Philipp bekommt noch Fotos von der Reise.", "a": true, "e": "His own camera fell into the water, but Olli is going to send him his pictures.", "ev": "er will mir die Bilder noch schicken" },
+              { "q": "Philipp möchte im nächsten Sommer wieder zelten.", "a": false, "e": "He would go with the same group, but in a house by the sea.", "ev": "Mit der Gruppe schon, aber nicht mehr im Zelt." },
+              { "q": "Philipp kocht am Donnerstag für Katrin.", "a": false, "e": "Katrin has choir on Thursdays, so they are meeting on Friday.", "ev": "Freitag passt mir auch." }
+            ]
+          }
+        ]
+      },
+      {
+        "plays": 2,
+        "prep": 60,
+        "task": "Listen to a radio discussion twice. Who says what? Choose the right person for each statement.",
+        "instr": "Sie hören eine Diskussion im Radio. Die Moderatorin spricht mit Sabine Thoma, Mutter von zwei Söhnen, und mit Timo Reuter, der an Schulen über Medien informiert. Das Thema sind Videospiele. Sie hören die Diskussion zweimal. Wer sagt was?",
+        "people": ["Moderatorin", "Frau Thoma", "Herr Reuter"],
+        "recs": [
+          {
+            "id": "h4",
+            "what": "Diskussion im Radio: Videospiele, Hobby oder Problem?",
+            "lines": [
+              { "v": "f", "who": "Moderatorin", "t": "Guten Abend, liebe Hörerinnen und Hörer, herzlich willkommen zu unserer Sendung „Thema am Abend“. Heute geht es um Videospiele. In sehr vielen Familien gibt es inzwischen eine Konsole oder einen Computer zum Spielen. Ist das ein harmloses Hobby, oder müssen Eltern sich Sorgen machen? Darüber spreche ich heute mit Sabine Thoma. Sie ist Krankenschwester und hat zwei Söhne im Alter von zwölf und fünfzehn Jahren. Und mit Timo Reuter, er arbeitet als Medienpädagoge an mehreren Schulen. Schön, dass Sie da sind!" },
+              { "v": "f", "who": "Frau Thoma", "t": "Guten Abend!" },
+              { "v": "m", "who": "Herr Reuter", "t": "Danke für die Einladung!" },
+              { "v": "f", "who": "Moderatorin", "t": "Frau Thoma, Ihre Söhne spielen beide. Wie sieht das bei Ihnen zu Hause aus?" },
+              { "v": "f", "who": "Frau Thoma", "t": "Na ja, wenn ich nichts sagen würde, würden sie den ganzen Nachmittag vor dem Bildschirm sitzen. Der Große spielt online mit seinen Freunden, und der Kleine macht ihm alles nach. Früher sind die beiden nach der Schule sofort nach draußen gelaufen, heute muss ich sie fast aus dem Haus werfen. Und bei den Nachbarskindern ist es genauso. Das macht mich traurig." },
+              { "v": "f", "who": "Moderatorin", "t": "Herr Reuter, hören Sie so etwas oft von Eltern?" },
+              { "v": "m", "who": "Herr Reuter", "t": "Ja, sehr oft. Und ich verstehe, dass man sich Gedanken macht. Aber man sollte genau hinsehen. Frau Thoma hat gerade gesagt, dass ihr Sohn mit seinen Freunden spielt. Für viele Jugendliche ist das Spiel ein Treffpunkt, so wie früher das Jugendzentrum. Sie reden dabei, sie lachen, sie lösen zusammen Aufgaben. So bleiben sie in Kontakt, auch wenn einer wegzieht." },
+              { "v": "f", "who": "Frau Thoma", "t": "Das stimmt schon, er redet die ganze Zeit. Aber ein Gespräch über Kopfhörer ist für mich nicht dasselbe wie ein echtes Treffen. Man isst nicht zusammen, und man lernt nicht, mit einem Streit umzugehen. Wenn es schwierig wird, macht man das Gerät einfach aus." },
+              { "v": "f", "who": "Moderatorin", "t": "Ich muss zugeben, ich habe als Studentin selbst ganze Nächte lang gespielt und bin dann am nächsten Tag im Hörsaal eingeschlafen. Geschadet hat es mir wohl nicht. Aber wie ist das mit der Schule, Herr Reuter? Werden die Noten schlechter, wenn man viel spielt?" },
+              { "v": "m", "who": "Herr Reuter", "t": "So einfach ist es nicht. Ich kenne Schüler, die viel spielen und sehr gute Noten haben. Schwierig wird es, wenn jemand nicht mehr genug schläft oder den Sport aufgibt, den er immer gern gemacht hat. Dann sollten die Eltern handeln. Es kommt also nicht nur darauf an, wie lange jemand spielt, sondern darauf, was sonst noch in seinem Leben passiert." },
+              { "v": "f", "who": "Frau Thoma", "t": "Bei uns war genau das der Fall. Mein älterer Sohn wollte plötzlich nicht mehr zum Handball. Da habe ich gesagt: Jetzt ist Schluss. Seitdem gibt es bei uns eine feste Regel: unter der Woche höchstens eine Stunde am Tag, und erst nach den Hausaufgaben." },
+              { "v": "f", "who": "Moderatorin", "t": "Und funktioniert das?" },
+              { "v": "f", "who": "Frau Thoma", "t": "Meistens. Am Anfang wurde bei uns viel geschrien. Aber inzwischen stellen sich die beiden sogar selbst den Wecker, und der Große ist wieder in der Mannschaft." },
+              { "v": "m", "who": "Herr Reuter", "t": "Das finde ich gut, vor allem, dass die Regel klar ist. Ich würde nur empfehlen, solche Regeln gemeinsam mit den Kindern zu machen. Wer mitentscheiden darf, hält sich eher daran. Und noch etwas: Viele Spiele kann man nicht nach genau einer Stunde beenden, weil eine Runde länger dauert. Da ist es besser, die Zeit für die ganze Woche festzulegen." },
+              { "v": "f", "who": "Moderatorin", "t": "Also zum Beispiel sieben Stunden in der Woche, und das Kind teilt sie sich selbst ein?" },
+              { "v": "m", "who": "Herr Reuter", "t": "Genau." },
+              { "v": "f", "who": "Frau Thoma", "t": "Hm, ich weiß nicht. Dann wären bei uns am Mittwoch schon alle Stunden weg, und den Rest der Woche hätten wir schlechte Laune im Haus." },
+              { "v": "f", "who": "Moderatorin", "t": "Kommen wir zu einem anderen Punkt: Geld. Viele Spiele sind am Anfang kostenlos, aber dann soll man für neue Figuren oder Kleidung bezahlen. Meine Nichte hat auf diese Weise in einem Monat achtzig Euro ausgegeben, und ihre Eltern haben es erst auf der Rechnung gesehen." },
+              { "v": "f", "who": "Frau Thoma", "t": "Darüber ärgere ich mich am meisten! Mein Kleiner gibt sein ganzes Taschengeld dafür aus, und am nächsten Tag ist die Figur schon wieder langweilig. So etwas dürfte man Kindern gar nicht verkaufen. Da müsste es ein Gesetz geben." },
+              { "v": "m", "who": "Herr Reuter", "t": "Ein Gesetz halte ich für schwierig, weil viele Firmen im Ausland sitzen. Aber Eltern können das Gerät so einstellen, dass man ohne Passwort nichts kaufen kann. Das dauert fünf Minuten, und die wenigsten wissen es. An meinen Elternabenden ist das immer das Erste, was ich zeige." },
+              { "v": "f", "who": "Moderatorin", "t": "Spielen Sie eigentlich auch selbst, Herr Reuter?" },
+              { "v": "m", "who": "Herr Reuter", "t": "Natürlich! Wenn ich mit Jugendlichen arbeite, muss ich wissen, wovon sie reden. Und das rate ich auch allen Eltern: Setzen Sie sich dazu und spielen Sie einmal mit. Dann sehen Sie auch, ob das Spiel für das Alter Ihres Kindes passt." },
+              { "v": "f", "who": "Frau Thoma", "t": "Das habe ich versucht. Ich war so schlecht, dass meine Söhne Tränen gelacht haben. Aber es war ein schöner Abend, und seitdem verstehe ich besser, warum sie nicht sofort aufhören können." },
+              { "v": "f", "who": "Moderatorin", "t": "Das ist doch ein schönes Schlusswort! Liebe Hörerinnen und Hörer, wie machen Sie das zu Hause? Schreiben Sie uns! Vielen Dank an meine Gäste, und Ihnen noch einen schönen Abend." }
+            ],
+            "items": [
+              { "q": "Kinder sind heute weniger im Freien als früher.", "a": 1, "e": "Her sons used to run outside straight after school. Now she almost has to throw them out of the house.", "ev": "Früher sind die beiden nach der Schule sofort nach draußen gelaufen, heute muss ich sie fast aus dem Haus werfen." },
+              { "q": "Beim Spielen pflegen Jugendliche ihre Freundschaften.", "a": 2, "e": "He calls the game a meeting place where young people stay in contact.", "ev": "So bleiben sie in Kontakt, auch wenn einer wegzieht." },
+              { "q": "Wegen der Spiele war ich früher tagsüber manchmal müde.", "a": 0, "e": "As a student she played all night and then fell asleep in the lecture hall.", "ev": "ich habe als Studentin selbst ganze Nächte lang gespielt und bin dann am nächsten Tag im Hörsaal eingeschlafen" },
+              { "q": "Die Zahl der Stunden allein sagt nicht genug aus.", "a": 2, "e": "For him it is just as important what else is happening in the young person's life.", "ev": "Es kommt also nicht nur darauf an, wie lange jemand spielt" },
+              { "q": "Nach anfänglichem Streit halten sich die Kinder jetzt an die Zeiten.", "a": 1, "e": "There was a lot of shouting at first, but now her sons set the alarm themselves.", "ev": "Aber inzwischen stellen sich die beiden sogar selbst den Wecker" },
+              { "q": "Kinder sollten bei den Regeln mitreden dürfen.", "a": 2, "e": "He recommends making the rules together, because children are then more likely to follow them.", "ev": "Ich würde nur empfehlen, solche Regeln gemeinsam mit den Kindern zu machen." },
+              { "q": "Bei meinen Verwandten hat ein Kind viel Geld ausgegeben, ohne dass die Eltern es wussten.", "a": 0, "e": "Her niece spent 80 euros in one month, and the parents only saw it on the bill.", "ev": "Meine Nichte hat auf diese Weise in einem Monat achtzig Euro ausgegeben, und ihre Eltern haben es erst auf der Rechnung gesehen." },
+              { "q": "Der Staat sollte verbieten, dass Kinder in Spielen etwas kaufen können.", "a": 1, "e": "She would like a law. Mr Reuter finds a law difficult and prefers the password.", "ev": "So etwas dürfte man Kindern gar nicht verkaufen. Da müsste es ein Gesetz geben." }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "min": 60,
+    "tasks": [
+      {
+        "kind": "informal",
+        "min": 20,
+        "words": 80,
+        "points": 40,
+        "task": "Write an informal e-mail to a friend. Say something about all three points.",
+        "situation": "Sie haben vor einem Monat einen Nebenjob angefangen. Ihre Freundin Miriam wohnt in einer anderen Stadt und möchte wissen, wie es Ihnen geht.",
+        "list": [
+          "Beschreiben Sie: Was machen Sie bei Ihrer Arbeit?",
+          "Begründen Sie: Was gefällt Ihnen dort besonders gut und warum?",
+          "Machen Sie einen Vorschlag für ein Treffen."
+        ],
+        "instr": "Schreiben Sie eine E-Mail mit circa 80 Wörtern. Gehen Sie auf alle drei Punkte ein. Denken Sie auch an die Anrede, eine kurze Einleitung und den Schluss.",
+        "model": "Liebe Miriam,\n\nvielen Dank für deine E-Mail! Mir geht es sehr gut, denn ich habe seit einem Monat einen Nebenjob. Ich arbeite zweimal pro Woche in einem kleinen Café in der Altstadt. Dort bediene ich die Gäste und helfe manchmal auch in der Küche.\n\nBesonders gut gefällt mir, dass ich den ganzen Tag Deutsch sprechen muss. Dadurch werde ich immer sicherer. Außerdem sind meine Kolleginnen sehr nett.\n\nHast du Lust, mich bald zu besuchen? Am letzten Wochenende im Mai habe ich frei. Wir könnten zuerst in meinem Café frühstücken und danach ins Museum gehen. Was meinst du?\n\nIch freue mich auf deine Antwort!\n\nViele Grüße\nAlex",
+        "phrases": [
+          ["Vielen Dank für deine E-Mail.", "Thank you for your e-mail."],
+          ["Ich habe mich sehr über deine Nachricht gefreut.", "I was very happy about your message."],
+          ["Besonders gut gefällt mir, dass …", "What I like most is that …"],
+          ["Der Grund dafür ist, dass …", "The reason for this is that …"],
+          ["Hast du Lust, … zu …?", "Would you like to …?"],
+          ["Wie wäre es, wenn wir …?", "How about if we …?"]
+        ]
+      },
+      {
+        "kind": "opinion",
+        "min": 25,
+        "words": 80,
+        "points": 40,
+        "task": "Write your opinion for an online discussion. Give reasons and an example.",
+        "situation": "Im Fernsehen haben Sie eine Sendung über Schönheit in den sozialen Medien gesehen. Im Internet finden Sie dazu diesen Kommentar:",
+        "quote": { "who": "Vera, 14:20 Uhr", "text": "Meine Tochter ist 14 und vergleicht sich jeden Tag mit den perfekten Gesichtern im Internet. Fast alle diese Bilder sind bearbeitet, aber das vergisst sie. Ich finde, man sollte bearbeitete Fotos verbieten!" },
+        "instr": "Was denken Sie darüber? Schreiben Sie Ihre Meinung mit circa 80 Wörtern.",
+        "model": "Ich kann Vera gut verstehen. Viele Jugendliche vergleichen sich mit Bildern, die gar nicht echt sind. Dann finden sie sich hässlich und werden unglücklich.\n\nTrotzdem bin ich gegen ein Verbot, weil man nicht jedes Foto kontrollieren kann. Meiner Meinung nach sollte man bearbeitete Bilder deutlich markieren. Außerdem sollten Eltern und Lehrer mit den Jugendlichen über das Thema sprechen. In meiner Schule haben wir zum Beispiel einmal selbst Fotos bearbeitet. Seitdem sehe ich Werbung mit ganz anderen Augen.\n\nFür mich hat Schönheit nicht nur mit dem Aussehen zu tun. Wichtiger ist, wie man mit anderen Menschen umgeht.",
+        "phrases": [
+          ["Meiner Meinung nach …", "In my opinion …"],
+          ["Ich bin dafür / dagegen, dass …", "I am in favour of / against …"],
+          ["Einerseits …, andererseits …", "On the one hand …, on the other hand …"],
+          ["Ein gutes Beispiel dafür ist …", "A good example of this is …"],
+          ["Trotzdem finde ich, dass …", "All the same I think that …"],
+          ["Deshalb sollte man …", "That is why people should …"]
+        ]
+      },
+      {
+        "kind": "formal",
+        "min": 15,
+        "words": 40,
+        "points": 20,
+        "task": "Write a short formal e-mail. Apologise politely, give the reason and ask for a new appointment.",
+        "situation": "Ihre Kursleiterin, Frau Lorenz, hat Sie zu einem Gespräch über Ihre Prüfung eingeladen. An diesem Tag können Sie aber nicht.",
+        "list": [],
+        "instr": "Schreiben Sie Frau Lorenz. Entschuldigen Sie sich höflich, nennen Sie den Grund und bitten Sie um einen neuen Termin. Schreiben Sie circa 40 Wörter mit Anrede und Gruß.",
+        "model": "Sehr geehrte Frau Lorenz,\n\nvielen Dank für die Einladung zu dem Gespräch. Leider kann ich am Dienstag nicht kommen, weil ich zur gleichen Zeit einen wichtigen Arzttermin habe. Das tut mir sehr leid. Wäre es möglich, dass wir uns am Mittwoch oder am Donnerstag treffen?\n\nMit freundlichen Grüßen\nAlex Osei",
+        "phrases": [
+          ["Leider kann ich am … nicht kommen, weil …", "Unfortunately I cannot come on … because …"],
+          ["Das tut mir sehr leid.", "I am very sorry about that."],
+          ["Ich bitte um Ihr Verständnis.", "I ask for your understanding."],
+          ["Wäre es möglich, dass …?", "Would it be possible that …?"],
+          ["Könnten wir einen neuen Termin vereinbaren?", "Could we arrange a new appointment?"]
+        ]
+      }
+    ]
+  },
+  "speaking": {
+    "prep": 15,
+    "plan": {
+      "min": 3,
+      "task": "Plan something together with your partner. Talk about the four points, make suggestions and react to your partner's ideas.",
+      "situation": "Lena aus Ihrem Deutschkurs geht für ein Jahr nach Spanien. Sie möchten zusammen mit Ihrem Partner Erik eine Abschiedsfeier für sie planen.",
+      "instr": "Sprechen Sie über die Punkte. Machen Sie Vorschläge und reagieren Sie auf die Vorschläge Ihres Partners. Entscheiden Sie am Ende gemeinsam.",
+      "list": ["Wann und wo feiern?", "Essen und Getränke?", "Welches Geschenk?", "Wer macht was?"],
+      "turns": [
+        { "id": "s1-1", "t": "Hallo! Du, Lena geht ja bald nach Spanien. Ich finde, wir sollten eine kleine Feier für sie machen. Wann hast du denn Zeit, und wo könnten wir feiern?", "cue": "Suggest a day and a place. Give a reason.", "model": "Ja, das ist eine schöne Idee! Wie wäre es mit nächstem Freitag? Am Samstag haben wir keinen Kurs, da können alle lange bleiben. Wir könnten im Park feiern." },
+        { "id": "s1-2", "t": "Hm, an dem Tag muss ich leider bis achtzehn Uhr arbeiten. Geht es auch etwas später? Und was machen wir, wenn es regnet?", "cue": "Agree on a time and say what you will do if it rains.", "model": "Kein Problem, dann fangen wir erst um 19 Uhr an. Wenn das Wetter schlecht ist, können wir bei mir feiern. Meine Wohnung ist groß genug." },
+        { "id": "s1-3", "t": "Gut, das passt mir. Dann müssen wir noch über das Essen sprechen. Ich würde einfach Pizza bestellen. Was hältst du davon?", "cue": "Say what you think of the pizza. Suggest something else or add something.", "model": "Pizza ist lecker, aber für so viele Leute ziemlich teuer. Ich schlage vor, dass jeder etwas zu essen mitbringt. Dann probieren wir Gerichte aus verschiedenen Ländern." },
+        { "id": "s1-4", "t": "Einverstanden, so machen wir das. Und was schenken wir ihr? Ein Buch vielleicht?", "cue": "You do not like the idea. Say so politely and suggest another present.", "model": "Ich weiß nicht, Bücher sind im Koffer so schwer. Was hältst du von einem kleinen Album mit Fotos aus unserem Kurs? Das ist persönlicher." },
+        { "id": "s1-5", "t": "Stimmt, das gefällt ihr sicher besser. Wie viel soll denn jeder bezahlen, und wer kümmert sich um das Geschenk?", "cue": "Suggest an amount and share out the tasks.", "model": "Ich denke, fünf Euro pro Person sind genug. Ich besorge das Geschenk, und du könntest das Geld einsammeln. Ist das in Ordnung?" },
+        { "id": "s1-6", "t": "Ja, gern. Dann kaufe ich auch die Getränke und sage den anderen Bescheid. Haben wir noch etwas vergessen?", "cue": "Sum up what you have decided and end the conversation.", "model": "Nein, ich glaube, wir haben alles. Also: Wir treffen uns am Freitag um 19 Uhr im Park, jeder bringt etwas zu essen mit, und ich besorge das Geschenk. Das wird bestimmt ein schöner Abend!" }
+      ]
+    },
+    "talk": {
+      "min": 3,
+      "task": "Choose one topic and present it with the five slides. Speak freely for about three minutes.",
+      "instr": "Wählen Sie ein Thema. Sprechen Sie zu allen fünf Folien.",
+      "slides": [
+        ["Einleitung", "Stellen Sie das Thema vor. Sagen Sie auch, worüber Sie nacheinander sprechen."],
+        ["Eigene Erfahrungen", "Erzählen Sie von sich: Was haben Sie zu diesem Thema erlebt?"],
+        ["In meinem Heimatland", "Beschreiben Sie, wie es in Ihrem Heimatland ist. Nennen Sie Beispiele."],
+        ["Vorteile, Nachteile, Meinung", "Was spricht dafür, was spricht dagegen? Was denken Sie selbst?"],
+        ["Schluss", "Beenden Sie Ihre Präsentation und bedanken Sie sich bei den Zuhörern."]
+      ],
+      "topics": [
+        {
+          "title": "Sollen Schülerinnen und Schüler neben der Schule arbeiten?",
+          "model": [
+            "Guten Tag! Ich möchte heute über das Thema „Arbeiten neben der Schule“ sprechen. Zuerst erzähle ich von meinen eigenen Erfahrungen. Danach beschreibe ich die Situation in meinem Heimatland. Dann nenne ich Vorteile und Nachteile und sage meine Meinung.",
+            "Mit 16 Jahren habe ich selbst in einer Bäckerei geholfen, immer samstags von sechs bis elf Uhr. Das frühe Aufstehen war hart, aber ich war stolz auf mein erstes eigenes Geld. Davon habe ich mir ein Fahrrad gekauft.",
+            "In meinem Heimatland ist es anders als in Deutschland. Dort helfen viele Jugendliche im Geschäft der Familie, aber sie bekommen dafür meistens kein Geld. Richtige Schülerjobs gibt es selten, weil die Schule bis zum späten Nachmittag dauert.",
+            "Ein Vorteil ist, dass man lernt, pünktlich zu sein und mit Geld umzugehen. Außerdem lernt man verschiedene Berufe kennen. Ein Nachteil ist, dass man weniger Zeit zum Lernen und für Freunde hat. Ich bin der Meinung, dass ein Job in Ordnung ist, wenn er nur wenige Stunden pro Woche dauert.",
+            "Zum Schluss möchte ich sagen: Arbeit neben der Schule kann eine gute Erfahrung sein, aber die Schule bleibt am wichtigsten. Das war meine Präsentation. Vielen Dank fürs Zuhören! Haben Sie Fragen?"
+          ],
+          "ask": [
+            { "id": "s3-1a", "who": "Erik", "v": "m", "t": "Danke für deine Präsentation, das Thema finde ich sehr interessant. Ich selbst habe als Schüler leider nie gearbeitet. Meine Frage ist: Würdest du deinen eigenen Kindern einen Job neben der Schule erlauben?", "cue": "Thank your partner and answer the question with a reason.", "model": "Danke, das freut mich! Ja, ich würde es erlauben, aber erst ab 15 oder 16 Jahren. Und wenn die Noten schlechter werden, müssten sie eine Pause machen." },
+            { "id": "s3-1b", "who": "Prüferin", "v": "f", "t": "Vielen Dank. Ich habe auch noch eine Frage: Welche Arbeiten sind Ihrer Meinung nach für Jugendliche nicht geeignet?", "cue": "Answer the examiner's question. Use the polite form.", "model": "Das ist eine gute Frage. Ich finde, Jugendliche sollten nicht nachts arbeiten, weil sie genug Schlaf brauchen. Auch gefährliche Arbeiten, zum Beispiel auf einer Baustelle, sind nichts für sie." }
+          ]
+        },
+        {
+          "title": "Ist das Aussehen heute zu wichtig?",
+          "model": [
+            "Guten Tag! Mein Thema heißt „Ist das Aussehen heute zu wichtig?“. Ich spreche zuerst über meine persönlichen Erlebnisse und dann über die Situation in meinem Heimatland. Danach geht es um Vorteile und Nachteile, und am Ende fasse ich alles kurz zusammen.",
+            "Als ich 15 war, wollte ich unbedingt so aussehen wie die Stars im Internet. Ich habe viel Geld für Kleidung und Kosmetik ausgegeben. Erst meine beste Freundin hat mir gesagt, dass ich mich dadurch verändert habe, und zwar nicht zum Guten.",
+            "In meinem Heimatland ist gutes Aussehen sehr wichtig, vor allem bei Festen. Zu einer Hochzeit tragen alle neue Kleider, und viele gehen vorher zum Friseur. Meine Großmutter erzählt aber, dass man früher ganz andere Menschen schön fand als heute. Schönheitsideale ändern sich also.",
+            "Natürlich hat es Vorteile, wenn man auf sein Aussehen achtet: Man fühlt sich wohl und macht einen guten Eindruck, zum Beispiel bei einem Vorstellungsgespräch. Der Nachteil ist, dass viele Menschen mit ihrem Körper unzufrieden sind. Deshalb finde ich, dass der Charakter wichtiger ist als ein perfektes Gesicht.",
+            "Zusammenfassend kann man sagen, dass Schönheit etwas Angenehmes ist, aber unser Leben nicht bestimmen sollte. Damit bin ich am Ende. Ich danke Ihnen für Ihre Aufmerksamkeit und beantworte gern Ihre Fragen."
+          ],
+          "ask": [
+            { "id": "s3-2a", "who": "Erik", "v": "m", "t": "Danke für deine Präsentation, darüber habe ich auch schon oft nachgedacht. Meine Frage ist: Was sagst du zu einem Freund, der mit seinem Aussehen unzufrieden ist?", "cue": "Thank your partner and answer the question with an example.", "model": "Danke! Ich würde ihm zuerst zuhören. Dann würde ich ihm sagen, was ich an ihm mag, zum Beispiel, dass er immer so lustig ist. Das hilft mehr als ein Tipp für eine neue Frisur." },
+            { "id": "s3-2b", "who": "Prüferin", "v": "f", "t": "Vielen Dank. Mich interessiert noch: Sollte man in der Schule über Schönheitsideale sprechen?", "cue": "Answer the examiner's question. Use the polite form.", "model": "Ja, auf jeden Fall. Viele Schüler glauben, dass die Bilder im Internet echt sind. Wenn Sie als Lehrerin zeigen, wie man solche Fotos bearbeitet, denken die Jugendlichen anders darüber." }
+          ]
+        }
+      ]
+    },
+    "react": {
+      "min": 2,
+      "task": "Listen to your partner's presentation. Then say how you liked it and ask a question.",
+      "instr": "Hören Sie die Präsentation Ihres Partners. Sagen Sie danach, wie Sie die Präsentation fanden, und stellen Sie eine Frage dazu.",
+      "title": "Brauchen wir noch Bargeld?",
+      "rec": {
+        "id": "s3-0",
+        "what": "Präsentation von Erik",
+        "lines": [
+          { "v": "m", "who": "Erik", "t": "Hallo! Ich spreche heute über das Thema „Brauchen wir noch Bargeld?“. Zuerst berichte ich, wie ich selbst bezahle, und dann erzähle ich von meinem Heimatland. Danach nenne ich Vorteile und Nachteile, und zum Schluss sage ich meine Meinung." },
+          { "v": "m", "who": "Erik", "t": "Ich bezahle fast alles mit dem Handy, sogar ein Brötchen. Aber im letzten Urlaub war mein Akku leer, und ich konnte nicht einmal die Toilette am Bahnhof bezahlen. Seitdem habe ich immer zwanzig Euro in der Tasche." },
+          { "v": "m", "who": "Erik", "t": "Ich komme aus Schweden. Dort nehmen viele Geschäfte gar kein Bargeld mehr an. Für junge Leute ist das normal, aber meine Großmutter findet es schwierig." },
+          { "v": "m", "who": "Erik", "t": "Ein Vorteil von Karte und Handy ist, dass es schnell geht. Außerdem braucht man keine Münzen zu suchen. Andererseits gibt man leichter zu viel Geld aus, und die Bank weiß genau, was man kauft. Ich denke, beides sollte möglich bleiben." },
+          { "v": "m", "who": "Erik", "t": "Das war mein Thema. Vielen Dank für eure Aufmerksamkeit!" }
+        ]
+      },
+      "cue": "Say what you liked or what was new for you. Then ask one question about the topic.",
+      "model": "Vielen Dank für deine interessante Präsentation! Besonders gut hat mir das Beispiel mit dem leeren Akku gefallen, weil mir das auch schon passiert ist. Ich wusste nicht, dass viele Geschäfte in Schweden kein Bargeld mehr nehmen. Eine Frage habe ich noch: Wie bezahlt deine Großmutter jetzt, wenn sie einkaufen geht?"
+    }
+  }
+}

@@ -4,6 +4,7 @@ import { useState, useEffect, useMemo } from 'react';
 import { useAuth } from '@/context/AuthContext';
 import { useProgress } from '@/hooks/useProgress';
 import { UbLayout } from '@/components/layout/UbLayout';
+import { shuffleOptions } from '@/lib/shuffleOptions';
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
 
@@ -56,8 +57,10 @@ export function LesenClient() {
     [exercises, levelFilter]
   );
 
+  /* The options come in a new order each time a text is opened */
   const openExercise = (ex: ReadingExercise) => {
-    setSelected(ex); setAnswers({}); setFinished(false); setScore(0);
+    setSelected({ ...ex, questions: ex.questions.map(q => (q.type === 'MCQ' ? shuffleOptions(q) : q)) });
+    setAnswers({}); setFinished(false); setScore(0);
   };
 
   const answerQuestion = (qIdx: number, answer: boolean | number) => {

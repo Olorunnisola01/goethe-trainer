@@ -67,6 +67,7 @@ const navGroups: { labelKey: string; items: NavItem[] }[] = [
     labelKey: 'nav.group.practice',
     items: [
       { href: '/pruefungsinfo',         labelKey: 'nav.examInfo',      icon: '📋' },
+      { href: '/ueben/pruefung',        labelKey: 'nav.modelExam',     icon: '🎓', protected: true },
       { href: '/lernplan',              labelKey: 'nav.lernplan',      icon: '📅', protected: true },
       { href: '/ueben/karteikarten',    labelKey: 'nav.flashcards',    icon: '🃏', protected: true },
       { href: '/ueben/quiz',             labelKey: 'nav.vocabQuiz',     icon: '🎯' },  // open without sign-in; progress is kept on the device

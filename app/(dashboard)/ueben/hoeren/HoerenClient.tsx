@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, useMemo } from 'react';
 import { UbLayout } from '@/components/layout/UbLayout';
 import { warmUpVoices, speakDE } from '@/lib/cloudVoice';
 import { DictationPanel } from '@/components/dictation/DictationPanel';
+import { shuffleOptions } from '@/lib/shuffleOptions';
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
 
@@ -45,7 +46,22 @@ interface ListenItem {
   questions: { q: string; opts: string[]; a: number; exp: string }[];
 }
 
+/* The A2 and B1 sets come without a play limit: they may be heard twice. */
+const withPlayLimit = (exam: ListenExam): ListenExam => ({
+  ...exam,
+  teile: exam.teile.map(teil => ({ ...teil, maxPlays: teil.maxPlays ?? 2 })),
+});
+
 const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed' };
+
+const shuffleExam = (exam: ListenExam): ListenExam => ({
+  ...exam,
+  teile: exam.teile.map(teil => ({
+    ...teil,
+    dialogs: teil.dialogs?.map(d => ('opts' in d ? shuffleOptions(d) : d)),
+    questions: teil.questions?.map(shuffleOptions),
+  })),
+});
 
 export function HoerenClient() {
   const [exams, setExams] = useState<ListenExam[]>([]);
@@ -73,7 +89,7 @@ export function HoerenClient() {
       fetch('/data/listen_exams.json').then(r => r.json()),
       fetch('/data/listen.json').then(r => r.json()),
     ]).then(([ex, bas]) => {
-      setExams(ex);
+      setExams((ex as ListenExam[]).map(withPlayLimit));
       setBasics(bas);
       setLoading(false);
     }).catch(() => setLoading(false));
@@ -87,6 +103,18 @@ export function HoerenClient() {
     () => levelFilter === 'ALL' ? basics : basics.filter(b => b.level === levelFilter),
     [basics, levelFilter]
   );
+
+  /* The options come in a new order when a set is opened. Answers stay while the
+     page is open, so a set that has been started keeps the order they refer to. */
+  const openExam = (exam: ListenExam) => {
+    const set = answers[exam.id] ? exam : shuffleExam(exam);
+    setExams(prev => prev.map(e => (e.id === set.id ? set : e)));
+    setSelectedExam(set); setSelectedBasic(null);
+  };
+  const openBasic = (item: ListenItem) => {
+    setSelectedBasic({ ...item, questions: item.questions.map(shuffleOptions) });
+    setSelectedExam(null); setBasicAnswers({}); setBasicChecked(false);
+  };
 
   const getAnswer = (examId: string, teilNum: number, dIdx: number) =>
     answers[examId]?.[teilNum]?.[dIdx];
@@ -180,7 +208,7 @@ export function HoerenClient() {
               <div
                 key={exam.id}
                 className={`ub-item${selectedExam?.id === exam.id ? ' active' : ''}`}
-                onClick={() => { setSelectedExam(exam); setSelectedBasic(null); close(); }}
+                onClick={() => { openExam(exam); close(); }}
               >
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start' }}>
                   <div>
@@ -205,7 +233,7 @@ export function HoerenClient() {
               <div
                 key={item.id}
                 className={`ub-item${selectedBasic?.id === item.id ? ' active' : ''}`}
-                onClick={() => { setSelectedBasic(item); setSelectedExam(null); setBasicAnswers({}); setBasicChecked(false); close(); }}
+                onClick={() => { openBasic(item); close(); }}
               >
                 <div className="ub-item-t">{item.title}</div>
                 <div className="ub-item-s">

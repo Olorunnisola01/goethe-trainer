@@ -378,10 +378,10 @@ const EXAMS = [
             num: 'Teil 3',
             title: 'Match the ads',
             type: 'Matching · "0" = no matching ad',
-            count: '7 tasks (10 situations · 7 ads)',
+            count: '7 tasks (7 situations · 10 ads)',
             playback: null,
             themes: ['Course and holiday offers', 'Job offers', 'Services'],
-            tip: '⚠️ Important: there are more situations (10) than ads (7). For at least one situation there is no matching ad → enter "0" on the answer sheet.',
+            tip: '⚠️ Important: there are 7 situations and 10 ads, so some ads are left over. For one situation there is no matching ad → enter "0" on the answer sheet.',
           },
           {
             num: 'Teil 4',
@@ -711,7 +711,7 @@ export default function PruefungsinfoPage() {
   return (
     <>
       <Topbar title="Exam Info" />
-      <div className="pruef-page" style={{ maxWidth: 880, margin: '0 auto', overflowX: 'hidden' }}>
+      <div className="pruef-page" style={{ width: '100%', maxWidth: 880, margin: '0 auto', overflowX: 'hidden' }}>
 
         {/* Hero */}
         <div style={{ marginBottom: 20 }}>
@@ -725,10 +725,11 @@ export default function PruefungsinfoPage() {
 
         {/* Pass banner */}
         <div style={{ marginBottom: 20, padding: '14px 18px', borderRadius: 10, background: 'var(--amber-bg)', border: '1px solid var(--amber-bd)' }}>
-          <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--amber)', marginBottom: 4 }}>📌 Passing criteria (all levels)</div>
+          <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--amber)', marginBottom: 4 }}>📌 Passing criteria</div>
           <div style={{ fontSize: 13, color: 'var(--ink2)', lineHeight: 1.7 }}>
-            At least <strong>60 of 100 points</strong> overall <em>and</em> at least <strong>45&nbsp;%</strong> in each individual exam part (Lesen, Hören, Schreiben, Sprechen).
-            A poor result in just one part can cause you to fail overall.
+            <div><strong style={{ color: '#15803d' }}>A1:</strong> at least <strong>60 of 100 points</strong> in total. You must take all parts.</div>
+            <div><strong style={{ color: '#1d4ed8' }}>A2:</strong> at least <strong>60 of 100 points</strong> in total, with at least <strong>45 of 75</strong> in the written parts and <strong>15 of 25</strong> in Sprechen.</div>
+            <div><strong style={{ color: '#7c3aed' }}>B1:</strong> at least <strong>60 of 100 points in each module</strong>. Every module is passed on its own, and you only repeat a module you did not pass.</div>
           </div>
         </div>
 
