@@ -77,7 +77,7 @@ export function GrammatikClient() {
   const [loading, setLoading] = useState(true);
   const [levels, setLevels] = useState<Set<Level>>(new Set(['A1']));
   const [activeChapter, setActiveChapter] = useState<string>('');
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(true); // Hide by default
+  const [sidebarCollapsed, setSidebarCollapsed] = useState(false); // Chapter list open by default
   const [start, setStart] = useState<Start | undefined>();
   const { filterOpen, setFilterOpen, isMobile } = useMobileFilter();
   const openVideo = (no: string, t = 0) => setStart(s => ({ no, t, key: (s?.key ?? 0) + 1 }));

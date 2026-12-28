@@ -23,7 +23,7 @@ export interface LessonVideo extends FilmInfo {
 }
 
 const VIDEOS = data as unknown as Record<string, LessonVideo>;
-const VERSION = 2;   // raise it when a video file is replaced: browsers keep the old one for a year
+const VERSION = 3;   // raise it when a video file is replaced: browsers keep the old one for a year
 
 export function lessonVideoOf(title: string): LessonVideo | undefined {
   return VIDEOS[/^\d+\.\d+/.exec(title)?.[0] ?? ''];

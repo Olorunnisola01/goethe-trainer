@@ -107,7 +107,7 @@
   "no": "3.3",
   "title": "Reflexive pronouns",
   "file": "3-3-reflexive-pronouns",
-  "sec": 512,
+  "sec": 529,
   "steps": [
    [
     "Idea",
@@ -127,24 +127,24 @@
    ],
    [
     "Tips",
-    391.1
+    407.7
    ],
    [
     "Quiz",
-    439.2
+    455.8
    ],
    [
     "Recap",
-    489.9
+    506.5
    ]
   ],
   "at": {
    "ich wasche mich": 237.5,
    "du rasierst dich": 256.7,
-   "er freut sich über das geschenk": 274.2,
-   "ich wasche mir die hände": 317.1,
-   "er putzt sich die zähne": 341.9,
-   "sie kämmt sich die haare": 367.3,
+   "er freut sich über das geschenk": 274.1,
+   "ich wasche mir die hände": 333.8,
+   "er putzt sich die zähne": 358.5,
+   "sie kämmt sich die haare": 384.0,
    "ich mich mir myself": 41.9,
    "du dich dir yourself": 47.0,
    "er sie es sich sich himself herself itself": 59.1,
@@ -158,7 +158,7 @@
    "sich interessieren für to be interested in sie interessiert sich für musik": 146.8,
    "sich setzen to sit down bitte setzen sie sich": 166.6,
    "sich fühlen to feel ich fühle mich heute nicht gut": 176.3,
-   "sich treffen to meet wir treffen uns um 6 uhr": 190.9,
+   "sich treffen to meet wir treffen uns um 6 uhr": 190.8,
    "sich vorstellen to introduce oneself darf ich mich vorstellen ich bin anna": 202.6,
    "sich beeilen to hurry beeil dich wir sind spät": 220.2
   }
@@ -359,7 +359,7 @@
   "no": "4.1",
   "title": "Adjectives with and without endings",
   "file": "4-1-adjectives-with-and-without-endings",
-  "sec": 323,
+  "sec": 373,
   "steps": [
    [
     "Idea",
@@ -383,11 +383,11 @@
    ],
    [
     "Quiz",
-    256.0
+    306.0
    ],
    [
     "Recap",
-    300.9
+    350.8
    ]
   ],
   "at": {
@@ -449,7 +449,7 @@
   "no": "4.3",
   "title": "Endings after ein, kein, mein",
   "file": "4-3-endings-after-ein-kein-mein",
-  "sec": 339,
+  "sec": 377,
   "steps": [
    [
     "Idea",
@@ -469,15 +469,15 @@
    ],
    [
     "Tip",
-    255.1
+    255.2
    ],
    [
     "Quiz",
-    264.2
+    302.0
    ],
    [
     "Recap",
-    316.5
+    354.3
    ]
   ],
   "at": {
@@ -485,7 +485,7 @@
    "das ist meine kleine schwester": 151.8,
    "wir spielen mit einem kleinen ball": 176.4,
    "sie hat ein neues auto": 205.3,
-   "das ist kein guter plan": 231.0,
+   "das ist kein guter plan": 231.1,
    "nominative ein klein er hund eine klein e katze ein klein es kind meine klein en hunde": 54.1,
    "accusative einen klein en hund eine klein e katze ein klein es kind meine klein en hunde": 66.5,
    "dative einem klein en hund einer klein en katze einem klein en kind meinen klein en hunden": 78.6,
@@ -666,7 +666,7 @@
   "no": "5.1",
   "title": "Present tense: regular verbs",
   "file": "5-1-present-tense-regular-verbs",
-  "sec": 391,
+  "sec": 428,
   "steps": [
    [
     "Idea",
@@ -674,37 +674,37 @@
    ],
    [
     "The endings",
-    28.1
+    64.4
    ],
    [
     "Sentences",
-    118.0
+    154.2
    ],
    [
     "Tips",
-    260.3
+    296.5
    ],
    [
     "Quiz",
-    314.9
+    351.1
    ],
    [
     "Recap",
-    365.4
+    401.6
    ]
   ],
   "at": {
-   "ich wohne in berlin und arbeite in potsdam": 123.2,
-   "spielst du heute fußball": 155.9,
-   "sie wartet auf den bus": 181.5,
-   "wir lernen seit einem jahr deutsch": 202.0,
-   "morgen besuche ich meine oma": 231.6,
-   "ich e mache spiele arbeite öffne": 33.6,
-   "du st machst spielst arbeitest öffnest": 43.0,
-   "er sie es t macht spielt arbeitet öffnet": 52.3,
-   "wir en machen spielen arbeiten öffnen": 60.3,
-   "ihr t macht spielt arbeitet öffnet": 69.7,
-   "sie sie en machen spielen arbeiten öffnen": 78.4
+   "ich wohne in berlin und arbeite in potsdam": 159.5,
+   "spielst du heute fußball": 192.1,
+   "sie wartet auf den bus": 217.7,
+   "wir lernen seit einem jahr deutsch": 238.2,
+   "morgen besuche ich meine oma": 267.9,
+   "ich e mache spiele arbeite öffne": 69.9,
+   "du st machst spielst arbeitest öffnest": 79.2,
+   "er sie es t macht spielt arbeitet öffnet": 88.6,
+   "wir en machen spielen arbeiten öffnen": 96.5,
+   "ihr t macht spielt arbeitet öffnet": 105.9,
+   "sie sie en machen spielen arbeiten öffnen": 114.7
   }
  },
  "5.2": {
@@ -898,19 +898,19 @@
   "no": "5.5",
   "title": "Separable verbs",
   "file": "5-5-separable-verbs",
-  "sec": 513,
+  "sec": 560,
   "steps": [
    [
     "Idea",
-    19.9
+    20.0
    ],
    [
     "10 useful verbs",
-    43.7
+    43.8
    ],
    [
     "When it stays",
-    116.9
+    117.0
    ],
    [
     "Never split",
@@ -918,40 +918,40 @@
    ],
    [
     "Sentences",
-    247.9
+    248.0
    ],
    [
     "Tip",
-    404.7
+    451.6
    ],
    [
     "Quiz",
-    438.3
+    485.1
    ],
    [
     "Recap",
-    492.3
+    539.3
    ]
   ],
   "at": {
-   "der zug fährt um 8 uhr ab": 252.3,
-   "rufst du mich heute abend an": 276.1,
+   "der zug fährt um 8 uhr ab": 252.4,
+   "rufst du mich heute abend an": 276.2,
    "ich kaufe im supermarkt ein": 300.7,
-   "kannst du bitte das fenster zumachen": 326.1,
-   "wir haben gestern eingekauft": 353.3,
-   "ich weiß nicht wann der film anfängt": 378.3,
-   "ab off away abfahren to depart der zug fährt um 8 uhr ab": 51.0,
-   "an on at to ankommen to arrive wann kommst du an": 57.7,
+   "kannst du bitte das fenster zumachen": 373.0,
+   "wir haben gestern eingekauft": 400.1,
+   "ich weiß nicht wann der film anfängt": 425.2,
+   "ab off away abfahren to depart der zug fährt um 8 uhr ab": 51.1,
+   "an on at to ankommen to arrive wann kommst du an": 57.8,
    "auf up open aufstehen to get up ich stehe um 7 uhr auf": 63.1,
    "aus out ausgehen to go out wir gehen heute abend aus": 70.1,
    "ein in into einkaufen to go shopping sie kauft im supermarkt ein": 77.0,
-   "mit along with mitkommen to come along kommst du mit": 86.6,
-   "vor in front before vorstellen to introduce ich stelle mich vor": 91.9,
-   "zu closed to zumachen to close mach bitte die tür zu": 97.8,
-   "zurück back zurückkommen to come back er kommt morgen zurück": 104.1,
-   "an on anrufen to call ich rufe dich morgen an": 110.4,
-   "präsens ich stehe um 7 uhr auf separated at the end": 127.9,
-   "präteritum ich stand um 7 uhr auf separated at the end": 135.3,
+   "mit along with mitkommen to come along kommst du mit": 86.7,
+   "vor in front before vorstellen to introduce ich stelle mich vor": 92.0,
+   "zu closed to zumachen to close mach bitte die tür zu": 97.9,
+   "zurück back zurückkommen to come back er kommt morgen zurück": 104.2,
+   "an on anrufen to call ich rufe dich morgen an": 110.5,
+   "präsens ich stehe um 7 uhr auf separated at the end": 128.0,
+   "präteritum ich stand um 7 uhr auf separated at the end": 135.4,
    "with a modal ich muss um 7 uhr aufstehen together at the end": 142.2,
    "perfekt ich bin um 7 uhr aufgestanden together with ge inside": 149.8,
    "subordinate clause weil ich um 7 uhr aufstehe together at the end": 163.7,
@@ -960,11 +960,11 @@
    "be besuchen hat besucht": 191.4,
    "emp empfehlen hat empfohlen": 197.9,
    "ent entscheiden hat entschieden": 204.6,
-   "er erklären hat erklärt": 210.8,
-   "ge gehören hat gehört": 222.3,
-   "miss missverstehen hat missverstanden": 228.2,
-   "ver verstehen hat verstanden": 235.1,
-   "zer zerstören hat zerstört": 241.6
+   "er erklären hat erklärt": 210.9,
+   "ge gehören hat gehört": 222.4,
+   "miss missverstehen hat missverstanden": 228.3,
+   "ver verstehen hat verstanden": 235.2,
+   "zer zerstören hat zerstört": 241.7
   }
  },
  "5.6": {
@@ -1045,7 +1045,7 @@
   "no": "5.7",
   "title": "Simple past",
   "file": "5-7-simple-past",
-  "sec": 1002,
+  "sec": 1046,
   "steps": [
    [
     "Idea",
@@ -1053,142 +1053,142 @@
    ],
    [
     "was, had, became",
-    37.6
+    81.5
    ],
    [
     "Modal verbs",
-    86.1
+    130.0
    ],
    [
     "Regular",
-    181.6
+    225.6
    ],
    [
     "Strong",
-    236.9
+    280.9
    ],
    [
     "Mixed",
-    288.2
+    332.2
    ],
    [
     "38 verbs",
-    343.6
+    387.4
    ],
    [
     "Sentences",
-    640.7
+    684.7
    ],
    [
     "Tip",
-    898.4
+    942.8
    ],
    [
     "Quiz",
-    928.0
+    972.5
    ],
    [
     "Recap",
-    979.1
+    1023.6
    ]
   ],
   "at": {
-   "ich war gestern sehr müde": 648.8,
-   "wir hatten keine zeit": 660.6,
-   "es wurde schon dunkel": 674.8,
-   "mein bruder wurde 2019 arzt": 687.7,
-   "das haus wurde 1990 gebaut": 708.7,
-   "er konnte nicht kommen weil er krank war": 730.7,
-   "ich musste gestern lange arbeiten": 752.0,
-   "als kind durfte ich nicht allein in die stadt fahren": 770.6,
-   "wir sollten um acht uhr am bahnhof sein": 790.7,
-   "als kind wollte ich astronaut werden": 807.7,
-   "früher mochte ich keinen kaffee": 826.2,
-   "ich wollte einen tee aber es gab keinen mehr": 847.3,
-   "sie machte das fenster auf und sah hinaus": 868.6,
-   "der zug kam pünktlich an": 887.7,
-   "ich war hatte wurde": 46.4,
-   "du warst hattest wurdest": 53.1,
-   "er sie es war hatte wurde": 59.3,
-   "wir waren hatten wurden": 66.0,
-   "ihr wart hattet wurdet": 72.6,
-   "sie sie waren hatten wurden": 79.5,
-   "ich konnte musste durfte": 93.6,
-   "du konntest musstest durftest": 100.5,
-   "er sie es konnte musste durfte": 107.3,
-   "wir konnten mussten durften": 114.6,
-   "ihr konntet musstet durftet": 122.0,
-   "sie sie konnten mussten durften": 128.7,
-   "ich sollte wollte mochte": 141.2,
-   "du solltest wolltest mochtest": 147.6,
-   "er sie es sollte wollte mochte": 154.2,
-   "wir sollten wollten mochten": 160.5,
-   "ihr solltet wolltet mochtet": 167.9,
-   "sie sie sollten wollten mochten": 174.4,
-   "ich te machte spielte arbeitete": 190.7,
-   "du test machtest spieltest arbeitetest": 198.1,
-   "er sie es te machte spielte arbeitete": 205.9,
-   "wir ten machten spielten arbeiteten": 213.3,
-   "ihr tet machtet spieltet arbeitetet": 221.0,
-   "sie sie ten machten spielten arbeiteten": 229.2,
-   "ich no ending ging kam sah fuhr": 243.0,
-   "du st gingst kamst sahst fuhrst": 249.8,
-   "er sie es no ending ging kam sah fuhr": 258.4,
-   "wir en gingen kamen sahen fuhren": 265.1,
-   "ihr t gingt kamt saht fuhrt": 272.7,
-   "sie sie en gingen kamen sahen fuhren": 280.3,
-   "bringen brachte hat gebracht to bring": 296.1,
-   "denken dachte hat gedacht to think": 302.8,
-   "kennen kannte hat gekannt to know": 310.6,
-   "wissen wusste hat gewusst to know": 317.0,
-   "nennen nannte hat genannt to name to call": 323.9,
-   "rennen rannte ist gerannt to run to race": 330.3,
-   "brennen brannte hat gebrannt to burn": 337.0,
-   "beginnen begann hat begonnen to begin": 355.9,
-   "bleiben blieb ist geblieben to stay": 363.5,
-   "essen aß hat gegessen to eat": 370.3,
-   "fahren fuhr ist gefahren to drive to go": 377.5,
-   "fallen fiel ist gefallen to fall": 384.4,
-   "finden fand hat gefunden to find": 391.5,
-   "fliegen flog ist geflogen to fly": 399.7,
-   "geben gab hat gegeben to give": 406.7,
-   "gehen ging ist gegangen to go": 414.0,
-   "gewinnen gewann hat gewonnen to win": 420.6,
-   "halten hielt hat gehalten to hold to stop": 429.4,
-   "heißen hieß hat geheißen to be called": 436.8,
-   "helfen half hat geholfen to help": 446.5,
-   "kommen kam ist gekommen to come": 453.3,
-   "laufen lief ist gelaufen to run to walk": 460.5,
-   "lesen las hat gelesen to read": 467.3,
-   "liegen lag hat gelegen to lie": 474.6,
-   "nehmen nahm hat genommen to take": 482.0,
-   "rufen rief hat gerufen to call to shout": 490.3,
-   "schlafen schlief hat geschlafen to sleep": 497.3,
-   "schließen schloss hat geschlossen to close": 505.3,
-   "schreiben schrieb hat geschrieben to write": 512.3,
-   "schwimmen schwamm ist geschwommen to swim": 519.7,
-   "sehen sah hat gesehen to see": 526.7,
-   "singen sang hat gesungen to sing": 536.0,
-   "sitzen saß hat gesessen to sit": 543.3,
-   "sprechen sprach hat gesprochen to speak": 550.4,
-   "stehen stand hat gestanden to stand": 556.7,
-   "sterben starb ist gestorben to die": 564.1,
-   "tragen trug hat getragen to carry to wear": 571.0,
-   "treffen traf hat getroffen to meet": 579.8,
-   "trinken trank hat getrunken to drink": 586.5,
-   "tun tat hat getan to do": 594.3,
-   "vergessen vergaß hat vergessen to forget": 599.9,
-   "verlieren verlor hat verloren to lose": 608.6,
-   "verstehen verstand hat verstanden to understand": 616.8,
-   "waschen wusch hat gewaschen to wash": 627.4,
-   "ziehen zog hat gezogen to pull": 634.0
+   "ich war gestern sehr müde": 692.8,
+   "wir hatten keine zeit": 704.6,
+   "es wurde schon dunkel": 718.7,
+   "mein bruder wurde 2019 arzt": 731.7,
+   "das haus wurde 1990 gebaut": 752.7,
+   "er konnte nicht kommen weil er krank war": 774.8,
+   "ich musste gestern lange arbeiten": 796.2,
+   "als kind durfte ich nicht allein in die stadt fahren": 814.8,
+   "wir sollten um acht uhr am bahnhof sein": 834.9,
+   "als kind wollte ich astronaut werden": 851.9,
+   "früher mochte ich keinen kaffee": 870.5,
+   "ich wollte einen tee aber es gab keinen mehr": 891.6,
+   "sie machte das fenster auf und sah hinaus": 912.9,
+   "der zug kam pünktlich an": 932.1,
+   "ich war hatte wurde": 90.3,
+   "du warst hattest wurdest": 97.0,
+   "er sie es war hatte wurde": 103.2,
+   "wir waren hatten wurden": 109.9,
+   "ihr wart hattet wurdet": 116.6,
+   "sie sie waren hatten wurden": 123.4,
+   "ich konnte musste durfte": 137.5,
+   "du konntest musstest durftest": 144.4,
+   "er sie es konnte musste durfte": 151.2,
+   "wir konnten mussten durften": 158.5,
+   "ihr konntet musstet durftet": 165.8,
+   "sie sie konnten mussten durften": 172.6,
+   "ich sollte wollte mochte": 185.2,
+   "du solltest wolltest mochtest": 191.6,
+   "er sie es sollte wollte mochte": 198.2,
+   "wir sollten wollten mochten": 204.5,
+   "ihr solltet wolltet mochtet": 211.9,
+   "sie sie sollten wollten mochten": 218.4,
+   "ich te machte spielte arbeitete": 234.7,
+   "du test machtest spieltest arbeitetest": 242.1,
+   "er sie es te machte spielte arbeitete": 250.0,
+   "wir ten machten spielten arbeiteten": 257.3,
+   "ihr tet machtet spieltet arbeitetet": 265.0,
+   "sie sie ten machten spielten arbeiteten": 273.3,
+   "ich no ending ging kam sah fuhr": 287.0,
+   "du st gingst kamst sahst fuhrst": 293.8,
+   "er sie es no ending ging kam sah fuhr": 302.5,
+   "wir en gingen kamen sahen fuhren": 309.1,
+   "ihr t gingt kamt saht fuhrt": 316.8,
+   "sie sie en gingen kamen sahen fuhren": 324.3,
+   "bringen brachte hat gebracht to bring": 340.1,
+   "denken dachte hat gedacht to think": 346.8,
+   "kennen kannte hat gekannt to know": 354.5,
+   "wissen wusste hat gewusst to know": 360.9,
+   "nennen nannte hat genannt to name to call": 367.7,
+   "rennen rannte ist gerannt to run to race": 374.1,
+   "brennen brannte hat gebrannt to burn": 380.8,
+   "beginnen begann hat begonnen to begin": 399.7,
+   "bleiben blieb ist geblieben to stay": 407.4,
+   "essen aß hat gegessen to eat": 414.1,
+   "fahren fuhr ist gefahren to drive to go": 421.5,
+   "fallen fiel ist gefallen to fall": 428.5,
+   "finden fand hat gefunden to find": 435.5,
+   "fliegen flog ist geflogen to fly": 443.8,
+   "geben gab hat gegeben to give": 450.8,
+   "gehen ging ist gegangen to go": 458.2,
+   "gewinnen gewann hat gewonnen to win": 464.9,
+   "halten hielt hat gehalten to hold to stop": 473.6,
+   "heißen hieß hat geheißen to be called": 481.1,
+   "helfen half hat geholfen to help": 490.8,
+   "kommen kam ist gekommen to come": 497.6,
+   "laufen lief ist gelaufen to run to walk": 504.7,
+   "lesen las hat gelesen to read": 511.5,
+   "liegen lag hat gelegen to lie": 518.9,
+   "nehmen nahm hat genommen to take": 526.3,
+   "rufen rief hat gerufen to call to shout": 534.5,
+   "schlafen schlief hat geschlafen to sleep": 541.6,
+   "schließen schloss hat geschlossen to close": 549.5,
+   "schreiben schrieb hat geschrieben to write": 556.5,
+   "schwimmen schwamm ist geschwommen to swim": 564.0,
+   "sehen sah hat gesehen to see": 570.9,
+   "singen sang hat gesungen to sing": 580.2,
+   "sitzen saß hat gesessen to sit": 587.5,
+   "sprechen sprach hat gesprochen to speak": 594.6,
+   "stehen stand hat gestanden to stand": 600.9,
+   "sterben starb ist gestorben to die": 608.3,
+   "tragen trug hat getragen to carry to wear": 615.2,
+   "treffen traf hat getroffen to meet": 624.0,
+   "trinken trank hat getrunken to drink": 630.7,
+   "tun tat hat getan to do": 638.6,
+   "vergessen vergaß hat vergessen to forget": 644.2,
+   "verlieren verlor hat verloren to lose": 652.8,
+   "verstehen verstand hat verstanden to understand": 660.8,
+   "waschen wusch hat gewaschen to wash": 671.3,
+   "ziehen zog hat gezogen to pull": 678.0
   }
  },
  "5.8": {
   "no": "5.8",
   "title": "Commands",
   "file": "5-8-commands",
-  "sec": 399,
+  "sec": 453,
   "steps": [
    [
     "Four forms",
@@ -1196,42 +1196,42 @@
    ],
    [
     "Special forms",
-    79.8
+    133.9
    ],
    [
     "Sentences",
-    209.1
+    263.2
    ],
    [
     "Tip",
-    310.5
+    364.5
    ],
    [
     "Quiz",
-    329.0
+    383.0
    ],
    [
     "Recap",
-    379.5
+    433.4
    ]
   ],
   "at": {
-   "sprich bitte langsamer": 216.7,
-   "nehmen sie bitte platz": 230.4,
-   "seid leise das baby schläft": 243.7,
-   "gehen wir ins kino": 260.3,
-   "komm bitte her": 276.8,
-   "hör mal zu": 289.5,
-   "setz dich doch": 301.6,
-   "du one person verb stem mach komm sei steh auf": 43.0,
-   "ihr several people present tense ihr form macht kommt seid steht auf": 51.0,
-   "sie one or more infinitive sie machen sie kommen sie seien sie stehen sie auf": 59.1,
-   "wir we present tense wir form machen wir kommen wir seien wir stehen wir auf": 69.5,
-   "e i ie verbs keep the change sprechen sprich lesen lies nehmen nimm essen iss geben gib sprich bitte langsam": 88.1,
-   "a ä verbs drop the umlaut fahren fahr schlafen schlaf laufen lauf fahr vorsichtig": 111.6,
-   "stems in t d ig m n add e arbeiten arbeite warten warte entschuldigen entschuldige öffnen öffne warte mal": 133.8,
-   "sein haben werden sei hab werd sei pünktlich hab keine angst werd bald gesund": 160.6,
-   "reflexive verbs keep the pronoun beeil dich beeilt euch beeilen sie sich setz dich bitte": 190.8
+   "sprich bitte langsamer": 270.7,
+   "nehmen sie bitte platz": 284.5,
+   "seid leise das baby schläft": 297.7,
+   "gehen wir ins kino": 75.2,
+   "komm bitte her": 330.8,
+   "hör mal zu": 343.5,
+   "setz dich doch": 355.6,
+   "du one person verb stem mach komm sei steh auf": 97.1,
+   "ihr several people present tense ihr form macht kommt seid steht auf": 105.1,
+   "sie one or more infinitive sie machen sie kommen sie seien sie stehen sie auf": 113.2,
+   "wir we present tense wir form machen wir kommen wir seien wir stehen wir auf": 123.6,
+   "e i ie verbs keep the change sprechen sprich lesen lies nehmen nimm essen iss geben gib sprich bitte langsam": 142.2,
+   "a ä verbs drop the umlaut fahren fahr schlafen schlaf laufen lauf fahr vorsichtig": 165.7,
+   "stems in t d ig m n add e arbeiten arbeite warten warte entschuldigen entschuldige öffnen öffne warte mal": 187.9,
+   "sein haben werden sei hab werd sei pünktlich hab keine angst werd bald gesund": 214.7,
+   "reflexive verbs keep the pronoun beeil dich beeilt euch beeilen sie sich setz dich bitte": 244.8
   }
  },
  "5.9": {
@@ -1523,7 +1523,7 @@
   "no": "6.1",
   "title": "Time adverbs",
   "file": "6-1-time-adverbs",
-  "sec": 503,
+  "sec": 553,
   "steps": [
    [
     "Idea",
@@ -1531,15 +1531,15 @@
    ],
    [
     "Now and today",
-    57.4
+    57.3
    ],
    [
     "The past",
-    91.2
+    91.1
    ],
    [
     "The future",
-    134.2
+    134.1
    ],
    [
     "How often?",
@@ -1547,15 +1547,15 @@
    ],
    [
     "In what order?",
-    224.2
+    224.1
    ],
    [
     "Every Monday",
-    262.5
+    262.4
    ],
    [
     "Sentences",
-    302.7
+    302.6
    ],
    [
     "Tip",
@@ -1563,53 +1563,53 @@
    ],
    [
     "Quiz",
-    429.4
+    479.6
    ],
    [
     "Recap",
-    480.1
+    530.3
    ]
   ],
   "at": {
-   "gestern war ich im kino": 305.0,
-   "ich gehe oft joggen aber nie im winter": 328.5,
-   "zuerst dusche ich dann frühstücke ich": 358.1,
-   "montags habe ich keine zeit": 386.4,
-   "present jetzt now ich gehe jetzt schlafen": 65.5,
-   "present gerade just now right now er isst gerade zu mittag": 71.6,
-   "present heute today heute ist montag": 77.9,
-   "past gestern yesterday gestern war ich im kino": 98.6,
-   "past vorgestern day before yesterday vorgestern haben wir uns getroffen": 104.8,
-   "past neulich recently ich habe ihn neulich gesehen": 112.6,
-   "past damals back then damals wohnte ich in berlin": 119.8,
-   "future morgen tomorrow morgen fahren wir ans meer": 141.5,
-   "future übermorgen day after tomorrow das paket kommt übermorgen": 147.7,
-   "future bald soon er kommt bald zurück": 154.6,
-   "future gleich in a moment ich bin gleich fertig": 160.5,
+   "gestern war ich im kino": 304.9,
+   "ich gehe oft joggen aber nie im winter": 328.3,
+   "zuerst dusche ich dann frühstücke ich": 357.9,
+   "montags habe ich keine zeit": 386.3,
+   "present jetzt now ich gehe jetzt schlafen": 65.4,
+   "present gerade just now right now er isst gerade zu mittag": 71.4,
+   "present heute today heute ist montag": 77.8,
+   "past gestern yesterday gestern war ich im kino": 98.5,
+   "past vorgestern day before yesterday vorgestern haben wir uns getroffen": 104.7,
+   "past neulich recently ich habe ihn neulich gesehen": 112.5,
+   "past damals back then damals wohnte ich in berlin": 119.7,
+   "future morgen tomorrow morgen fahren wir ans meer": 141.4,
+   "future übermorgen day after tomorrow das paket kommt übermorgen": 147.6,
+   "future bald soon er kommt bald zurück": 154.5,
+   "future gleich in a moment ich bin gleich fertig": 160.4,
    "frequency immer always sie ist immer pünktlich": 180.6,
-   "frequency oft often ich gehe oft joggen": 201.3,
-   "frequency manchmal sometimes manchmal esse ich zu viel": 207.0,
-   "frequency selten rarely er ruft selten an": 212.9,
-   "frequency nie never ich trinke nie alkohol": 218.2,
-   "sequence zuerst first zuerst frühstücke ich": 232.3,
-   "sequence dann then dann fahre ich zur arbeit": 238.1,
-   "sequence danach after that danach kaufe ich ein": 244.4,
-   "sequence schließlich finally in the end schließlich gehe ich ins bett": 250.4,
-   "past früher in the past used to früher habe ich in lagos gewohnt": 126.4,
-   "present heutzutage nowadays heutzutage hat jeder ein handy": 83.6,
-   "future später later ich rufe dich später an": 166.1,
+   "frequency oft often ich gehe oft joggen": 201.2,
+   "frequency manchmal sometimes manchmal esse ich zu viel": 206.9,
+   "frequency selten rarely er ruft selten an": 212.8,
+   "frequency nie never ich trinke nie alkohol": 218.1,
+   "sequence zuerst first zuerst frühstücke ich": 232.2,
+   "sequence dann then dann fahre ich zur arbeit": 238.0,
+   "sequence danach after that danach kaufe ich ein": 244.3,
+   "sequence schließlich finally in the end schließlich gehe ich ins bett": 250.3,
+   "past früher in the past used to früher habe ich in lagos gewohnt": 126.3,
+   "present heutzutage nowadays heutzutage hat jeder ein handy": 83.5,
+   "future später later ich rufe dich später an": 166.0,
    "frequency meistens mostly meistens fahre ich mit dem bus": 186.3,
-   "frequency normalerweise usually normalerweise stehe ich um 7 uhr auf": 192.9,
-   "sequence zuletzt last of all zuletzt räume ich auf": 256.5,
-   "regular times morgens mittags abends nachts in the mornings at midday in the evenings at night abends lese ich gern": 270.8,
-   "regular days montags dienstags on mondays montags habe ich deutschkurs": 277.1
+   "frequency normalerweise usually normalerweise stehe ich um 7 uhr auf": 192.8,
+   "sequence zuletzt last of all zuletzt räume ich auf": 256.4,
+   "regular times morgens mittags abends nachts in the mornings at midday in the evenings at night abends lese ich gern": 270.7,
+   "regular days montags dienstags on mondays montags habe ich deutschkurs": 277.0
   }
  },
  "6.2": {
   "no": "6.2",
   "title": "Place adverbs",
   "file": "6-2-place-adverbs",
-  "sec": 384,
+  "sec": 427,
   "steps": [
    [
     "Three questions",
@@ -1617,47 +1617,47 @@
    ],
    [
     "13 places",
-    29.3
+    72.4
    ],
    [
     "hin and her",
-    157.6
+    200.7
    ],
    [
     "Sentences",
-    180.7
+    223.8
    ],
    [
     "Tip",
-    278.1
+    321.2
    ],
    [
     "Quiz",
-    314.4
+    357.5
    ],
    [
     "Recap",
-    359.8
+    402.8
    ]
   ],
   "at": {
-   "das buch liegt dort auf dem tisch": 187.1,
-   "komm bitte hierher": 209.9,
-   "sie kommt von draußen herein": 229.9,
-   "das caf ist oben im dritten stock": 251.9,
-   "hier hierher von hier here": 41.2,
-   "da dort dorthin dahin von dort there": 48.0,
-   "oben nach oben rauf von oben up above upstairs": 56.3,
-   "unten nach unten runter von unten down below downstairs": 64.7,
-   "vorne nach vorne von vorne in front": 73.9,
-   "hinten nach hinten von hinten in the back": 88.3,
-   "links nach links von links left": 95.8,
-   "rechts nach rechts von rechts right": 102.9,
-   "draußen nach draußen raus von draußen outside": 109.9,
-   "drinnen nach drinnen rein von drinnen inside": 119.1,
-   "irgendwo irgendwohin irgendwoher somewhere": 131.4,
-   "nirgendwo nirgendwohin nirgendwoher nowhere": 140.1,
-   "überall überallhin überallher everywhere": 148.8
+   "das buch liegt dort auf dem tisch": 230.2,
+   "komm bitte hierher": 253.0,
+   "sie kommt von draußen herein": 272.9,
+   "das caf ist oben im dritten stock": 295.0,
+   "hier hierher von hier here": 84.3,
+   "da dort dorthin dahin von dort there": 91.1,
+   "oben nach oben rauf von oben up above upstairs": 99.4,
+   "unten nach unten runter von unten down below downstairs": 107.8,
+   "vorne nach vorne von vorne in front": 117.0,
+   "hinten nach hinten von hinten in the back": 131.4,
+   "links nach links von links left": 138.9,
+   "rechts nach rechts von rechts right": 146.0,
+   "draußen nach draußen raus von draußen outside": 153.0,
+   "drinnen nach drinnen rein von drinnen inside": 162.2,
+   "irgendwo irgendwohin irgendwoher somewhere": 174.5,
+   "nirgendwo nirgendwohin nirgendwoher nowhere": 183.2,
+   "überall überallhin überallher everywhere": 191.8
   }
  },
  "6.3": {
@@ -1833,7 +1833,7 @@
   "no": "7.1",
   "title": "Accusative prepositions",
   "file": "7-1-accusative-prepositions",
-  "sec": 335,
+  "sec": 442,
   "steps": [
    [
     "Idea",
@@ -1841,48 +1841,48 @@
    ],
    [
     "10 examples",
-    36.2
+    91.7
    ],
    [
     "Sentences",
-    120.0
+    175.6
    ],
    [
     "Tips",
-    234.7
+    290.4
    ],
    [
     "Quiz",
-    261.0
+    367.7
    ],
    [
     "Recap",
-    314.0
+    420.7
    ]
   ],
   "at": {
-   "wir gehen durch den park": 122.4,
-   "das geschenk ist für dich": 142.6,
-   "ich trinke tee ohne zucker": 163.9,
-   "der kurs beginnt um 9 uhr": 187.8,
-   "er ist gegen den baum gefahren": 209.7,
-   "durch through because of ich gehe durch den park i walk through the park": 43.2,
-   "durch by means of das wurde durch zufall entdeckt that was discovered by chance": 49.5,
-   "für for das geschenk ist für meinen vater the gift is for my father": 56.6,
-   "gegen against around wir spielen gegen die mannschaft we play against the team": 63.6,
-   "gegen around er kommt gegen 8 uhr he is coming around 8 o clock": 70.4,
-   "ohne without ich trinke kaffee ohne zucker i drink coffee without sugar": 84.5,
-   "um around das auto fährt um den block the car drives around the block": 91.9,
-   "um at der zug fährt um 14 35 uhr ab the train departs at 14 35": 98.4,
-   "bis until as far as ich bleibe bis nächsten montag i m staying until next monday": 107.6,
-   "entlang along den fluss entlang along the river": 114.5
+   "wir gehen durch den park": 178.0,
+   "das geschenk ist für dich": 198.3,
+   "ich trinke tee ohne zucker": 219.6,
+   "der kurs beginnt um 9 uhr": 243.4,
+   "er ist gegen den baum gefahren": 265.4,
+   "durch through because of ich gehe durch den park i walk through the park": 98.7,
+   "durch by means of das wurde durch zufall entdeckt that was discovered by chance": 105.0,
+   "für for das geschenk ist für meinen vater the gift is for my father": 112.1,
+   "gegen against around wir spielen gegen die mannschaft we play against the team": 119.3,
+   "gegen around er kommt gegen 8 uhr he is coming around 8 o clock": 126.1,
+   "ohne without ich trinke kaffee ohne zucker i drink coffee without sugar": 140.2,
+   "um around das auto fährt um den block the car drives around the block": 147.6,
+   "um at der zug fährt um 14 35 uhr ab the train departs at 14 35": 154.1,
+   "bis until as far as ich bleibe bis nächsten montag i m staying until next monday": 163.3,
+   "entlang along den fluss entlang along the river": 170.1
   }
  },
  "7.2": {
   "no": "7.2",
   "title": "Dative prepositions",
   "file": "7-2-dative-prepositions",
-  "sec": 401,
+  "sec": 590,
   "steps": [
    [
     "Idea",
@@ -1890,45 +1890,45 @@
    ],
    [
     "10 words",
-    52.4
+    102.6
    ],
    [
     "Short forms",
-    159.1
+    209.3
    ],
    [
     "Sentences",
-    166.2
+    355.9
    ],
    [
     "Tip",
-    303.1
+    492.7
    ],
    [
     "Quiz",
-    332.0
+    521.7
    ],
    [
     "Recap",
-    381.0
+    570.7
    ]
   ],
   "at": {
-   "ich komme aus nigeria": 168.5,
-   "er fährt mit dem bus zur arbeit": 191.7,
-   "nach dem essen trinken wir kaffee": 218.2,
-   "ich wohne seit drei jahren in köln": 245.3,
-   "ich gehe zum arzt ich bin beim arzt": 272.4,
-   "aus out of from ich komme aus der schweiz das haus ist aus holz i come from switzerland the house is made of wood": 59.1,
-   "bei at near with during er wohnt bei seiner mutter beim kochen höre ich musik he lives with his mother while cooking i listen to music": 68.4,
-   "mit with by ich fahre mit dem zug kommst du mit mir i travel by train are you coming with me": 79.1,
-   "nach to after ich fahre nach berlin nach dem essen ruhe ich mich aus i am going to berlin after eating i rest": 88.2,
-   "seit since for ich lerne seit einem jahr deutsch i have been learning german for a year": 98.7,
-   "von from of by das ist ein buch von goethe der brief ist von meiner mutter that is a book by goethe the letter is from my mother": 112.2,
-   "zu to ich gehe zu meinem arzt zum geburtstag schenke ich dir etwas i am going to my doctor for your birthday i am giving you something": 123.3,
-   "außer except apart from außer mir ist niemand da no one is here except me": 135.1,
-   "gegenüber opposite across from das hotel ist dem bahnhof gegenüber the hotel is opposite the station": 142.7,
-   "ab from ab montag habe ich urlaub from monday i m on holiday": 151.2
+   "ich komme aus nigeria": 358.3,
+   "er fährt mit dem bus zur arbeit": 381.5,
+   "nach dem essen trinken wir kaffee": 407.9,
+   "ich wohne seit drei jahren in köln": 435.1,
+   "ich gehe zum arzt ich bin beim arzt": 462.2,
+   "aus out of from ich komme aus der schweiz das haus ist aus holz i come from switzerland the house is made of wood": 109.4,
+   "bei at near with during er wohnt bei seiner mutter beim kochen höre ich musik he lives with his mother while cooking i listen to music": 118.6,
+   "mit with by ich fahre mit dem zug kommst du mit mir i travel by train are you coming with me": 129.3,
+   "nach to after ich fahre nach berlin nach dem essen ruhe ich mich aus i am going to berlin after eating i rest": 138.5,
+   "seit since for ich lerne seit einem jahr deutsch i have been learning german for a year": 148.9,
+   "von from of by das ist ein buch von goethe der brief ist von meiner mutter that is a book by goethe the letter is from my mother": 162.4,
+   "zu to ich gehe zu meinem arzt zum geburtstag schenke ich dir etwas i am going to my doctor for your birthday i am giving you something": 173.5,
+   "außer except apart from außer mir ist niemand da no one is here except me": 185.3,
+   "gegenüber opposite across from das hotel ist dem bahnhof gegenüber the hotel is opposite the station": 192.9,
+   "ab from ab montag habe ich urlaub from monday i m on holiday": 201.4
   }
  },
  "7.3": {
@@ -2035,7 +2035,7 @@
   "no": "7.5",
   "title": "Short forms: im, am, zum",
   "file": "7-5-short-forms-im-am-zum",
-  "sec": 287,
+  "sec": 335,
   "steps": [
    [
     "Idea",
@@ -2043,43 +2043,43 @@
    ],
    [
     "12 short forms",
-    28.9
+    77.0
    ],
    [
     "Sentences",
-    87.5
+    135.5
    ],
    [
     "Tips",
-    172.1
+    220.1
    ],
    [
     "Quiz",
-    218.3
+    266.3
    ],
    [
     "Recap",
-    264.5
+    312.5
    ]
   ],
   "at": {
-   "ich gehe ins kino": 89.8,
-   "wir treffen uns am bahnhof": 112.0,
-   "er kommt vom arzt": 133.7,
-   "fahr zur schule": 153.3,
-   "an dem am an das ans": 37.4,
-   "bei dem beim in dem im": 45.6,
-   "in das ins von dem vom": 53.5,
-   "zu dem zum zu der zur": 62.1,
-   "auf das aufs durch das durchs": 70.0,
-   "für das fürs über das übers": 78.7
+   "ich gehe ins kino": 137.8,
+   "wir treffen uns am bahnhof": 160.0,
+   "er kommt vom arzt": 181.7,
+   "fahr zur schule": 201.3,
+   "an dem am an das ans": 85.5,
+   "bei dem beim in dem im": 93.6,
+   "in das ins von dem vom": 101.6,
+   "zu dem zum zu der zur": 110.2,
+   "auf das aufs durch das durchs": 118.1,
+   "für das fürs über das übers": 126.8
   }
  },
  "7.6": {
   "no": "7.6",
   "title": "Prepositions of time",
   "file": "7-6-prepositions-of-time",
-  "sec": 400,
+  "sec": 435,
   "steps": [
    [
     "Small to big",
@@ -2087,51 +2087,51 @@
    ],
    [
     "Before and after",
-    83.0
+    118.1
    ],
    [
     "How long?",
-    125.0
+    160.1
    ],
    [
     "Sentences",
-    162.5
+    197.7
    ],
    [
     "Tip",
-    307.9
+    343.1
    ],
    [
     "Quiz",
-    331.5
+    366.6
    ],
    [
     "Recap",
-    378.2
+    413.3
    ]
   ],
   "at": {
-   "ich wohne seit zwei jahren in berlin": 167.7,
-   "ich habe vor zwei jahren in berlin gewohnt": 193.1,
-   "ich fahre für zwei wochen nach spanien": 223.6,
-   "am wochenende stehe ich um 10 uhr auf": 249.1,
-   "in einer stunde bin ich fertig": 280.5,
-   "um clock times um 8 uhr at 8 o clock": 37.6,
-   "gegen approximate time gegen 8 uhr around 8": 42.9,
-   "am days dates parts of the day am montag am 3 mai am abend on monday on 3 may in the evening": 48.5,
-   "in der night weeks in der nacht in der nächsten woche at night next week": 57.1,
-   "im months seasons im jahr im juli im winter im jahr 2020 in july in winter in 2020": 64.0,
-   "years ich bin 1995 geboren i was born in 1995": 73.9,
-   "vor dat ago before vor zwei jahren vor dem essen two years ago before the meal": 94.7,
-   "seit dat since for seit einem jahr seit montag for a year since monday": 101.7,
-   "nach dat after nach der arbeit after work": 108.4,
-   "in dat in in einer woche in a week": 113.8,
-   "ab dat from onwards ab nächster woche from next week": 119.3,
-   "für akk for für zwei wochen for two weeks": 133.1,
-   "bis akk until by bis freitag bis morgen until by friday see you tomorrow": 138.5,
-   "von bis from to von 9 bis 17 uhr from 9 to 5": 144.8,
-   "zwischen dat between zwischen 8 und 9 uhr between 8 and 9": 150.8,
-   "während gen during während des kurses during the course": 156.8
+   "ich wohne seit zwei jahren in berlin": 202.9,
+   "ich habe vor zwei jahren in berlin gewohnt": 228.3,
+   "ich fahre für zwei wochen nach spanien": 258.7,
+   "am wochenende stehe ich um 10 uhr auf": 284.2,
+   "in einer stunde bin ich fertig": 315.7,
+   "um clock times um 8 uhr at 8 o clock": 72.7,
+   "gegen approximate time gegen 8 uhr around 8": 78.0,
+   "am days dates parts of the day am montag am 3 mai am abend on monday on 3 may in the evening": 83.6,
+   "in der night weeks in der nacht in der nächsten woche at night next week": 92.3,
+   "im months seasons im jahr im juli im winter im jahr 2020 in july in winter in 2020": 99.2,
+   "years ich bin 1995 geboren i was born in 1995": 109.0,
+   "vor dat ago before vor zwei jahren vor dem essen two years ago before the meal": 129.8,
+   "seit dat since for seit einem jahr seit montag for a year since monday": 136.8,
+   "nach dat after nach der arbeit after work": 143.6,
+   "in dat in in einer woche in a week": 148.9,
+   "ab dat from onwards ab nächster woche from next week": 154.4,
+   "für akk for für zwei wochen for two weeks": 168.2,
+   "bis akk until by bis freitag bis morgen until by friday see you tomorrow": 173.6,
+   "von bis from to von 9 bis 17 uhr from 9 to 5": 179.9,
+   "zwischen dat between zwischen 8 und 9 uhr between 8 and 9": 185.9,
+   "während gen during während des kurses during the course": 192.0
   }
  },
  "7.7": {
@@ -2390,7 +2390,7 @@
   "no": "9.1",
   "title": "Question words",
   "file": "9-1-question-words",
-  "sec": 596,
+  "sec": 632,
   "steps": [
    [
     "Idea",
@@ -2402,7 +2402,7 @@
    ],
    [
     "Things, places",
-    134.6
+    134.7
    ],
    [
     "Time, reason",
@@ -2410,7 +2410,7 @@
    ],
    [
     "How …?",
-    284.9
+    284.8
    ],
    [
     "Which …?",
@@ -2418,19 +2418,19 @@
    ],
    [
     "Sentences",
-    451.5
+    451.6
    ],
    [
     "Quiz",
-    526.3
+    562.1
    ],
    [
     "Recap",
-    572.5
+    608.3
    ]
   ],
   "at": {
-   "wo wohnst du wohin fährst du woher kommst du": 451.5,
+   "wo wohnst du wohin fährst du woher kommst du": 451.6,
    "wie lange lernst du schon deutsch": 490.2,
    "wie viele geschwister hast du": 506.6,
    "was für ein mensch ist er": 428.7,
@@ -2438,18 +2438,18 @@
    "wen whom accusative direct object wen liebst du wen hast du getroffen": 67.0,
    "wem to whom for whom dative indirect object wem gehört das buch wem hilfst du": 89.8,
    "wessen whose genitive possession wessen auto ist das wessen idee war das": 111.0,
-   "was what for things abstract was machst du was ist das": 134.6,
+   "was what for things abstract was machst du was ist das": 134.7,
    "wo where static location wo wohnst du wo ist die toilette": 155.5,
    "wohin where to direction destination wohin gehst du wohin fährst du im urlaub": 185.9,
    "woher where from origin woher kommst du woher hast du das": 210.6,
    "wann when time wann beginnt der unterricht wann bist du geboren": 231.9,
-   "warum why reason warum lernst du deutsch": 257.2,
-   "wieso weshalb why slightly more formal wieso bist du traurig": 269.7,
-   "wie how manner description wie geht es dir wie komme ich zum bahnhof": 284.9,
-   "wie viel how much uncountable wie viel kostet das wie viel uhr ist es": 308.9,
-   "wie viele how many countable wie viele personen kommen": 332.7,
-   "wie lange how long duration wie lange dauert der film": 348.7,
-   "wie oft how often frequency wie oft gehst du ins fitnessstudio": 359.8,
+   "warum why reason warum lernst du deutsch": 257.1,
+   "wieso weshalb why slightly more formal wieso bist du traurig": 269.6,
+   "wie how manner description wie geht es dir wie komme ich zum bahnhof": 284.8,
+   "wie viel how much uncountable wie viel kostet das wie viel uhr ist es": 308.7,
+   "wie viele how many countable wie viele personen kommen": 332.6,
+   "wie lange how long duration wie lange dauert der film": 348.5,
+   "wie oft how often frequency wie oft gehst du ins fitnessstudio": 359.6,
    "wie weit how far distance wie weit ist es bis berlin": 375.3,
    "wie alt how old age wie alt bist du": 387.2,
    "welcher welche welches which declines like dieser welchen bus muss ich nehmen welche sprache sprichst du": 396.4,
@@ -2739,7 +2739,7 @@
   "no": "12.2",
   "title": "Social and communication",
   "file": "12-2-social-and-communication",
-  "sec": 414,
+  "sec": 436,
   "steps": [
    [
     "Idea",
@@ -2747,51 +2747,51 @@
    ],
    [
     "Warn",
-    26.0
+    48.5
    ],
    [
     "Quiet",
-    72.7
+    95.3
    ],
    [
     "Yes",
-    102.8
+    125.3
    ],
    [
     "No",
-    153.6
+    176.1
    ],
    [
     "Go",
-    190.1
+    212.6
    ],
    [
     "Hello",
-    240.1
+    262.6
    ],
    [
     "Sentences",
-    289.1
+    311.7
    ],
    [
     "Quiz",
-    336.5
+    359.0
    ],
    [
     "Recap",
-    393.8
+    416.3
    ]
   ],
   "at": {
-   "vorsicht der boden ist nass": 293.5,
-   "genau das meine ich auch": 308.9,
-   "quatsch das stimmt nicht": 324.9,
-   "warning attention achtung vorsicht halt stopp hey hallo alerting to danger calling attention stopping someone achtung stufe vorsicht das ist heiß": 26.0,
-   "requesting silence psst pst ruhe asking someone to be quiet psst der film beginnt gleich": 72.7,
-   "agreement genau stimmt klar natürlich absolut confirming agreeing genau so ist es natürlich komme ich mit": 102.8,
-   "disagreement quatsch unsinn nein auf keinen fall rejecting an idea firmly quatsch das stimmt doch nicht auf keinen fall": 153.6,
-   "encouragement los komm na los weiter urging someone on los wir haben keine zeit weiter du schaffst das": 190.1,
-   "greeting farewell hallo hi tschüss ciao auf wiedersehen standard greetings and farewells hallo wie geht s tschüss bis morgen": 240.1
+   "vorsicht der boden ist nass": 316.0,
+   "genau das meine ich auch": 331.4,
+   "quatsch das stimmt nicht": 347.4,
+   "warning attention achtung vorsicht halt stopp hey hallo alerting to danger calling attention stopping someone achtung stufe vorsicht das ist heiß": 48.5,
+   "requesting silence psst pst ruhe asking someone to be quiet psst der film beginnt gleich": 95.3,
+   "agreement genau stimmt klar natürlich absolut confirming agreeing genau so ist es natürlich komme ich mit": 125.3,
+   "disagreement quatsch unsinn nein auf keinen fall rejecting an idea firmly quatsch das stimmt doch nicht auf keinen fall": 176.1,
+   "encouragement los komm na los weiter urging someone on los wir haben keine zeit weiter du schaffst das": 212.6,
+   "greeting farewell hallo hi tschüss ciao auf wiedersehen standard greetings and farewells hallo wie geht s tschüss bis morgen": 262.6
   }
  },
  "12.3": {
@@ -3077,7 +3077,7 @@
   "no": "13.5",
   "title": "Relative clauses",
   "file": "13-5-relative-clauses",
-  "sec": 348,
+  "sec": 385,
   "steps": [
    [
     "Idea",
@@ -3093,30 +3093,30 @@
    ],
    [
     "Sentences",
-    142.1
+    179.3
    ],
    [
     "Quiz",
-    276.4
+    313.5
    ],
    [
     "Recap",
-    325.1
+    362.4
    ]
   ],
   "at": {
-   "das buch das ich lese ist sehr interessant": 146.6,
-   "die stadt in der ich wohne heißt hamburg": 178.6,
-   "der mann dessen tochter ärztin ist ist lehrer": 209.9,
-   "die studenten denen ich geholfen habe waren dankbar": 242.8,
+   "das buch das ich lese ist sehr interessant": 183.8,
+   "die stadt in der ich wohne heißt hamburg": 215.7,
+   "der mann dessen tochter ärztin ist ist lehrer": 247.1,
+   "die studenten denen ich geholfen habe waren dankbar": 280.0,
    "nominative der die das die": 55.8,
    "accusative den die das die": 62.6,
    "dative dem der dem denen": 71.0,
    "genitive dessen deren dessen deren": 78.0,
-   "der mann der der mann der dort steht ist mein lehrer subject of rel clause nom": 110.0,
-   "die frau die die frau die ich kenne heißt anna object of rel clause acc": 118.2,
-   "das kind dem das kind dem ich helfe ist nett indirect object dat": 126.0,
-   "der freund dessen der mann dessen auto rot ist wohnt hier possession gen": 134.0
+   "der mann der der mann der dort steht ist mein lehrer subject of rel clause nom": 147.2,
+   "die frau die die frau die ich kenne heißt anna object of rel clause acc": 155.4,
+   "das kind dem das kind dem ich helfe ist nett indirect object dat": 163.3,
+   "der freund dessen der mann dessen auto rot ist wohnt hier possession gen": 171.1
   }
  },
  "13.6": {

@@ -1,0 +1,62 @@
+import type { CSSProperties } from 'react';
+import type { Level } from './GroupPicker';
+import s from './quiz.module.css';
+
+/* Line icons of the vocab quiz: one stroke style, in the colour of the text around them */
+const ICONS = {
+  speaker: 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z M15.5 9a4.2 4.2 0 0 1 0 6 M18 6.5a7.8 7.8 0 0 1 0 11',
+  pause: 'M9 6v12 M15 6v12',
+  play: 'M8 5.5v13l10.5-6.5z',
+  check: 'M5.5 12.5l4 4 9-9.5',
+  cross: 'M7 7l10 10 M17 7L7 17',
+  next: 'M5 12h13.5 M13 6.5l5.5 5.5-5.5 5.5',
+  sliders: 'M4 8h8 M18 8h2 M4 16h2 M12 16h8 M15 5.5v5 M9 13.5v5',
+  share: 'M12 15V4.5 M8 8l4-3.5L16 8 M5 13v6h14v-6',
+  friends: 'M9 11a3.3 3.3 0 1 0 0-6.6A3.3 3.3 0 0 0 9 11z M3 19.5c.5-3.3 2.9-5 6-5s5.5 1.7 6 5 M15.8 4.8a3.3 3.3 0 0 1 0 5.9 M18 15c1.7.7 2.7 2.2 3 4.5',
+} as const;
+
+export function Icon({ name, size = 18 }: { name: keyof typeof ICONS; size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" style={{ flexShrink: 0 }}>
+      <path d={ICONS[name]} />
+    </svg>
+  );
+}
+
+/** "A1", or "A1 · Familie", in the colour of the level */
+export function LevelTag({ level, text }: { level: Level; text?: string }) {
+  const c = level.toLowerCase();
+  return (
+    <span className={s.tag} style={{ '--lv': `var(--${c})`, '--lv-bg': `var(--${c}-bg)`, '--lv-bd': `var(--${c}-bd)` } as CSSProperties}>
+      {level}{text && ` · ${text}`}
+    </span>
+  );
+}
+
+/** Progress of the running quiz: one coloured step per question, or a plain bar when there are many */
+export function QuizProgress({ total, index, results }: { total: number; index: number; results: boolean[] }) {
+  const label = { role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': total, 'aria-valuenow': results.length } as const;
+  if (total > 20) return <div className={s.bar} {...label}><i style={{ width: `${(results.length / total) * 100}%` }} /></div>;
+  return (
+    <div className={s.steps} {...label}>
+      {Array.from({ length: total }, (_, i) => (
+        <i key={i} className={i < results.length ? (results[i] ? s.ok : s.no) : i === index ? s.now : undefined} />
+      ))}
+    </div>
+  );
+}
+
+export function ScoreRing({ score, total }: { score: number; total: number }) {
+  const share = total ? score / total : 0;
+  const around = 2 * Math.PI * 44;
+  const tone = share >= 0.8 ? 'var(--green)' : share >= 0.5 ? 'var(--blue)' : 'var(--amber)';
+  return (
+    <div className={s.ring} style={{ '--tone': tone } as CSSProperties}>
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="44" />
+        {score > 0 && <circle className={s.val} cx="50" cy="50" r="44" strokeDasharray={`${around * share} ${around}`} />}
+      </svg>
+      <div>{score}/{total}<small>{Math.round(share * 100)} %</small></div>
+    </div>
+  );
+}
