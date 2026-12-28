@@ -473,12 +473,12 @@ function buildLevel(level) {
       if (steps.length) lessons.set(stop, { id: `${cid}-${id}`, type, title, min: minutes(steps), ...extra, steps });
     };
     const nth = (name, i) => (i ? `${name}${i + 1}` : name);   // v, v2, v3…
-    const story = id => { const s = stories.get(id); return { title: s.title, titleEn: s.titleEn, de: sentences(s.de), en: s.en.split(/\n\n+/), vocab: s.vocab }; };
+    const story = id => { const s = stories.get(id); return { key: s.id, title: s.title, titleEn: s.titleEn, de: sentences(s.de), en: s.en.split(/\n\n+/), vocab: s.vocab }; };
     const dialogue = id => {
       const d = dialogues.get(id);
       const lines = d.lines.map(l => ({ ...l, speaker: l.speaker ?? d.lines.find(x => x.side === l.side && x.speaker).speaker }));
       const voice = voices(lines.map(l => l.speaker));
-      return { title: d.title, about: d.description, lines: lines.map(l => ({ who: l.speaker, side: l.side, v: voice(l.speaker), de: l.de, en: l.en })) };
+      return { key: `${d.level}-${d.id}`, title: d.title, about: d.description, lines: lines.map(l => ({ who: l.speaker, side: l.side, v: voice(l.speaker), de: l.de, en: l.en })) };
     };
 
     /* How the material is cut into lessons */

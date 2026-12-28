@@ -8,6 +8,7 @@ import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { topWeakWords } from '@/lib/gamification';
 import { lessonVideoOf } from '@/lib/lessonVideos';
+import { useDialogue } from '@/lib/useDialogue';
 import { grammarQuiz, phraseQuiz, reviewQuiz, shuffle, textQuiz, wordQuiz, type QuizItem } from '@/lib/path/quiz';
 import type { ChapterContent, Dialogue, Line, PathWord, Step, Story, Turn, VerbCardData, WritingTask } from '@/lib/path/types';
 import { Frame, Next, PlayButton, useAutoPlay, useReader } from './Frame';
@@ -200,7 +201,7 @@ function Bubble({ line, on, english, onTap }: { line: Line; on: boolean; english
 }
 function Dialog({ d, onDone }: P & { d: Dialogue }) {
   const { t } = useT();
-  const { at, play, say, stop } = useReader();
+  const { at, play, say, stop } = useDialogue();
   const [en, setEn] = useState(false);
   return (
     <Frame foot={<Next onNext={() => onDone()} />}>
@@ -208,10 +209,10 @@ function Dialog({ d, onDone }: P & { d: Dialogue }) {
       <h2 className="lp-h2">{d.title}</h2>
       <p className="lp-sub">{d.about}</p>
       <div className="lp-tools">
-        <PlayButton playing={at >= 0} onPlay={() => play(d.lines)} onStop={stop} label={t('path.playDialog')} />
+        <PlayButton playing={at >= 0} onPlay={() => play(d)} onStop={stop} label={t('path.playDialog')} />
         <Toggle on={en} onChange={setEn} />
       </div>
-      <div className="lp-chat">{d.lines.map((l, i) => <Bubble key={i} line={l} on={at === i} english={en} onTap={() => say(d.lines, i)} />)}</div>
+      <div className="lp-chat">{d.lines.map((l, i) => <Bubble key={i} line={l} on={at === i} english={en} onTap={() => say(d, i)} />)}</div>
     </Frame>
   );
 }
@@ -223,7 +224,7 @@ function Toggle({ on, onChange }: { on: boolean; onChange: (on: boolean) => void
 /* ── Role play: the learner says one side of the dialogue aloud ─────────── */
 function Role({ d, onProgress, onDone }: P & { d: Dialogue }) {
   const { t } = useT();
-  const { at, say } = useReader();
+  const { at, say } = useDialogue();
   const names = useMemo(() => ({ left: d.lines.find(l => l.side === 'left')!.who, right: d.lines.find(l => l.side === 'right')!.who }), [d]);
   const [me, setMe] = useState<Line['side'] | null>(null);
   const [n, setN] = useState(0);              // the line it is about now
@@ -233,7 +234,7 @@ function Role({ d, onProgress, onDone }: P & { d: Dialogue }) {
     if (i >= d.lines.length) { onDone(); return; }
     onProgress(i / d.lines.length);
     setN(i); setShown(false);
-    if (d.lines[i].side !== side) say(d.lines, i);
+    if (d.lines[i].side !== side) say(d, i);
   };
 
   if (!me) return (
@@ -254,14 +255,14 @@ function Role({ d, onProgress, onDone }: P & { d: Dialogue }) {
   const mine = line.side === me;
   return (
     <Frame foot={mine && !shown
-      ? <Next key="show" onNext={() => { setShown(true); say(d.lines, n); }} label={t('path.role.check')} />
+      ? <Next key="show" onNext={() => { setShown(true); say(d, n); }} label={t('path.role.check')} />
       : <Next key={n} onNext={() => go(n + 1, me)} />}>
       <p className="lp-task">{t('path.task.role')} <span className="lp-count">{n + 1} / {d.lines.length}</span></p>
       <div className="lp-chat">
-        {d.lines.slice(0, n).map((l, i) => <Bubble key={i} line={l} on={at === i} english={false} onTap={() => say(d.lines, i)} />)}
+        {d.lines.slice(0, n).map((l, i) => <Bubble key={i} line={l} on={at === i} english={false} onTap={() => say(d, i)} />)}
         {mine && !shown
           ? <div className={`lp-bubble ${line.side} ask`}><small>🎙 {t('path.role.you')}</small><span>{line.en}</span></div>
-          : <Bubble line={line} on={at === n} english onTap={() => say(d.lines, n)} />}
+          : <Bubble line={line} on={at === n} english onTap={() => say(d, n)} />}
       </div>
     </Frame>
   );
@@ -270,19 +271,20 @@ function Role({ d, onProgress, onDone }: P & { d: Dialogue }) {
 /* ── Stories: read along, or listen first ───────────────────────────────── */
 function StoryStep({ s, listen, onDone }: P & { s: Story; listen: boolean }) {
   const { t } = useT();
-  const { at, play, say, stop } = useReader();
+  const { at, play, say, stop } = useDialogue(s.key);
+  const word = useReader();
   const [text, setText] = useState(!listen);
   const [en, setEn] = useState(false);
-  const lines = useMemo(() => s.de.flat().map(de => ({ de })), [s]);
+  const talk = useMemo(() => ({ key: s.key, lines: [s.title, ...s.de.flat()].map(de => ({ de })) }), [s]);   // the title is line 0
   // Where each paragraph starts in the list of all sentences
-  const starts = useMemo(() => s.de.map((_, p) => s.de.slice(0, p).reduce((n, x) => n + x.length, 0)), [s]);
+  const starts = useMemo(() => s.de.map((_, p) => s.de.slice(0, p).reduce((n, x) => n + x.length, 1)), [s]);
   return (
     <Frame foot={<Next onNext={() => onDone()} />}>
       <p className="lp-task">{listen ? t('path.task.storyListen') : t('path.task.story')}</p>
       <h2 className="lp-h2">{s.title}</h2>
       <p className="lp-sub">{s.titleEn}</p>
       <div className="lp-tools">
-        <PlayButton playing={at >= 0} onPlay={() => play(lines)} onStop={stop} label={t('path.playStory')} />
+        <PlayButton playing={at >= 0} onPlay={() => play(talk)} onStop={stop} label={t('path.playStory')} />
         {text ? <Toggle on={en} onChange={setEn} /> : <button type="button" className="lp-play soft" onClick={() => setText(true)}>📄 {t('path.showText')}</button>}
       </div>
       {text && (
@@ -291,7 +293,7 @@ function StoryStep({ s, listen, onDone }: P & { s: Story; listen: boolean }) {
             <div key={p}>
               <p lang="de">{par.map((x, i) => {
                 const k = starts[p] + i;
-                return <span key={i} className={at === k ? 'on' : ''} onClick={() => say(lines, k)}>{x} </span>;
+                return <span key={i} className={at === k ? 'on' : ''} onClick={() => say(talk, k)}>{x} </span>;
               })}</p>
               {en && <p className="en">{s.en[p]}</p>}
             </div>
@@ -299,7 +301,7 @@ function StoryStep({ s, listen, onDone }: P & { s: Story; listen: boolean }) {
         </section>
       )}
       <h3 className="lp-h3">{t('path.newWords')}</h3>
-      <div className="lp-gloss">{s.vocab.map(v => <button key={v.de} type="button" onClick={() => play([{ de: v.de }])}><b>{v.de}</b> {v.en}</button>)}</div>
+      <div className="lp-gloss">{s.vocab.map(v => <button key={v.de} type="button" onClick={() => { stop(); void word.play([{ de: v.de }]); }}><b>{v.de}</b> {v.en}</button>)}</div>
     </Frame>
   );
 }

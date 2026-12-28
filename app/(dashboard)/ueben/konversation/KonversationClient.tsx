@@ -1,8 +1,9 @@
 'use client';
 
-import { useState, useEffect, useMemo, useRef } from 'react';
+import { useState, useEffect, useMemo } from 'react';
 import { UbLayout } from '@/components/layout/UbLayout';
-import { warmUpVoices, speakDE, speakDEMale, speakAwait, stopAll } from '@/lib/cloudVoice';
+import { warmUpVoices } from '@/lib/cloudVoice';
+import { useDialogue } from '@/lib/useDialogue';
 import { RolePlay } from '@/components/ai/RolePlay';
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
@@ -24,25 +25,22 @@ interface ConvoItem {
 
 const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed', B2: '#b45309' };
 
-/** Rate per dialogue side — left speaker (female/Seraphina) vs right (male/Florian). */
-const LINE_RATE: Record<ConvoLine['side'], number> = { left: 0.88, right: 0.85 };
-
-const sleep = (ms: number) => new Promise<void>(r => setTimeout(r, ms));
+const keyOf = (item: ConvoItem) => `${item.level}-${item.id}`;   // some ids exist in two levels
 
 export function KonversationClient() {
   const [items, setItems] = useState<ConvoItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [levelFilter, setLevelFilter] = useState<Level | 'ALL'>('ALL');
   const [selected, setSelected] = useState<ConvoItem | null>(null);
-  const [playingIdx, setPlayingIdx] = useState<number | null>(null);
-  const [autoPlaying, setAutoPlaying] = useState(false);
-  const autoRef = useRef(false);
+  const [whole, setWhole] = useState(false);     // the whole dialogue is playing, not one line
+  const { at: playingIdx, play, say, stop } = useDialogue();
+  const autoPlaying = whole && playingIdx >= 0;
 
   // Warm up voices early so online/neural voices are ready before first play
   useEffect(() => { warmUpVoices(); }, []);
 
   useEffect(() => {
-    fetch('/data/convo.json?v=2')
+    fetch('/data/convo.json?v=3')
       .then(r => r.json())
       .then((d: ConvoItem[]) => { setItems(d); setLoading(false); })
       .catch(() => setLoading(false));
@@ -54,50 +52,21 @@ export function KonversationClient() {
   );
 
   const selectItem = (item: ConvoItem) => {
-    autoRef.current = false;
-    setAutoPlaying(false);
+    stop();
     setSelected(item);
-    setPlayingIdx(null);
-    stopAll();
   };
 
+  const talk = (item: ConvoItem) => ({ key: keyOf(item), lines: item.lines });
   const speakLine = (idx: number, item: ConvoItem) => {
-    stopAll();
-    setPlayingIdx(idx);
-    const line = item.lines[idx];
-    const opts = { clips: false, onEnd: () => setPlayingIdx(null), onError: () => setPlayingIdx(null) };
-    if (line.side === 'left') speakDE(line.de, LINE_RATE.left, opts);
-    else speakDEMale(line.de, LINE_RATE.right, opts);
+    if (!whole && playingIdx === idx) { stop(); return; }
+    setWhole(false);
+    say(talk(item), idx);
   };
-
-  // Auto-play the full dialogue sequentially with distinct male/female voices.
-  const playAll = async (item: ConvoItem) => {
-    if (autoPlaying) {
-      autoRef.current = false;
-      setAutoPlaying(false);
-      stopAll();
-      setPlayingIdx(null);
-      return;
-    }
-
-    autoRef.current = true;
-    setAutoPlaying(true);
-
-    for (let idx = 0; idx < item.lines.length; idx++) {
-      if (!autoRef.current) break;
-      setPlayingIdx(idx);
-      const line = item.lines[idx];
-      await speakAwait(line.de, { lang: 'de', voice: line.side === 'left' ? 'female' : 'male', rate: LINE_RATE[line.side], clips: false });
-      if (!autoRef.current) break;
-      await sleep(500);
-    }
-
-    autoRef.current = false;
-    setAutoPlaying(false);
-    setPlayingIdx(null);
+  const playAll = (item: ConvoItem) => {
+    if (autoPlaying) { stop(); return; }
+    setWhole(true);
+    play(talk(item));
   };
-
-  useEffect(() => () => { autoRef.current = false; stopAll(); }, []);
 
   if (loading) {
     return (
@@ -132,7 +101,7 @@ export function KonversationClient() {
             <p className="ub-empty">Keine Dialoge</p>
           ) : filtered.map(item => (
             <div
-              key={`${item.level}-${item.id}`}  // some ids exist in two levels
+              key={keyOf(item)}
               className={`ub-item${selected === item ? ' active' : ''}`}
               onClick={() => { selectItem(item); close(); }}
             >

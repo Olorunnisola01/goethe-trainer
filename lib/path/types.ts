@@ -41,8 +41,8 @@ export interface Question {
 export interface WordOrder { a: string[]; end?: string; e?: string }
 export type Voice = 'f' | 'm';
 export interface Line { who: string; side: 'left' | 'right'; v: Voice; de: string; en: string }
-export interface Dialogue { title: string; about: string; lines: Line[] }
-export interface Story { title: string; titleEn: string; de: string[][]; en: string[]; vocab: { de: string; en: string }[] }
+export interface Dialogue { key: string /* its recording, see lib/useDialogue.ts */; title: string; about: string; lines: Line[] }
+export interface Story { key: string /* its recording, see lib/storyVoice.ts */; title: string; titleEn: string; de: string[][]; en: string[]; vocab: { de: string; en: string }[] }
 export interface PhraseSet { en: string; de: string; phrases: { de: string; en: string }[] }
 export interface VerbCardData { verb: string; meaning: string; irregular: boolean; present: Record<string, string>; perfekt: string; praet?: string /* from B1 on */ }
 export interface Turn { who?: string; v: Voice; de: string }

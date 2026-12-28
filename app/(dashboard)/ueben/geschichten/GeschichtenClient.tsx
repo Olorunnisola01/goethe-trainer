@@ -4,6 +4,9 @@ import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
 import { UbLayout } from '@/components/layout/UbLayout';
 import { warmUpVoices, warmUpEnglishVoice, speakAwait, speakDE, stopAll, pauseSpeaking, resumeSpeaking } from '@/lib/cloudVoice';
 import { translateDEtoEN } from '@/lib/translate';
+import { storySentences } from '@/lib/storySentences';
+import { storyVoice } from '@/lib/storyVoice';
+import { timesOf, useRecording } from '@/lib/useRecording';
 
 type Level = 'A1' | 'A2' | 'B1' | 'B2';
 
@@ -17,6 +20,8 @@ interface Story {
 }
 
 type PlayMode = 'de' | 'en' | 'both';
+/** Where the slider starts: the recordings are then heard at the pace of their narrator */
+const NORMAL_SPEED = 0.85;
 type PlayState = 'idle' | 'playing' | 'paused';
 interface Playing { scope: 'story' | 'all'; mode: PlayMode; storyId: string; }
 
@@ -29,11 +34,6 @@ const LEVEL_BD:    Record<string, string> = { A1: '#bbf7d0', A2: '#bfdbfe', B1: 
    ══════════════════════════════════════════════════════════════════════════ */
 
 function sleep(ms: number) { return new Promise<void>(r => setTimeout(r, ms)); }
-
-function splitSentences(text: string): string[] {
-  const parts = text.replace(/\s+/g, ' ').match(/[^.!?…]+[.!?…]+["»"")\]]*|\S[^.!?…]*$/g);
-  return (parts || [text]).map(s => s.trim()).filter(Boolean);
-}
 
 /** Speak a chunk and resolve when it ENDS (or errors / safety timeout). */
 function speakChunk(text: string, lang: 'de' | 'en', rate: number): Promise<void> {
@@ -350,6 +350,7 @@ interface StoryReaderProps {
   onPause: () => void;
   onResume: () => void;
   onWordClick: (clean: string, displayWord: string, el: HTMLElement) => void;
+  onSpeak: (text: string) => void;
   tipVisible: boolean;
 }
 
@@ -357,14 +358,14 @@ function StoryReader({
   story, activeMode, playState, activeSentDE, activeSentEN,
   titleReadingDE, titleReadingEN,
   speed, onSpeedChange,
-  onPlay, onStop, onPause, onResume, onWordClick, tipVisible,
+  onPlay, onStop, onPause, onResume, onWordClick, onSpeak, tipVisible,
 }: StoryReaderProps) {
   const [showVocab, setShowVocab] = useState(false);
   const [showEn, setShowEn]   = useState(false);    // hidden by default
   const color = LEVEL_COLOR[story.level] ?? '#15803d';
 
-  const deSents = useMemo(() => splitSentences(story.de), [story.de]);
-  const enSents = useMemo(() => splitSentences(story.en), [story.en]);
+  const deSents = useMemo(() => storySentences(story.de), [story.de]);
+  const enSents = useMemo(() => storySentences(story.en), [story.en]);
 
   const sentRefsDE = useRef<(HTMLSpanElement | null)[]>([]);
   const sentRefsEN = useRef<(HTMLSpanElement | null)[]>([]);
@@ -584,7 +585,7 @@ function StoryReader({
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8, marginTop: 10 }}>
             {story.vocab.map((v, i) => (
               <div key={i} style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '10px 14px', borderRadius: 10, background: 'var(--bg)', border: '1px solid var(--border)' }}>
-                <button onClick={() => speakWord(v.de)} title="Vorlesen"
+                <button onClick={() => onSpeak(v.de)} title="Vorlesen"
                   style={{ width: 22, height: 22, borderRadius: '50%', border: '1px solid var(--blue-bd)', background: 'var(--blue-bg)', color: 'var(--blue)', cursor: 'pointer', fontSize: 10, flexShrink: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                   🔊
                 </button>
@@ -621,7 +622,7 @@ export function GeschichtenClient() {
   const [titleReadingDE, setTitleReadingDE] = useState(false);
   const [titleReadingEN, setTitleReadingEN] = useState(false);
   // Playback speed — controlled by slider, applies to next sentence
-  const [speed, setSpeed] = useState(0.85);
+  const [speed, setSpeed] = useState(NORMAL_SPEED);
   const speedRef = useRef(speed);
   useEffect(() => { speedRef.current = speed; }, [speed]);
 
@@ -631,11 +632,16 @@ export function GeschichtenClient() {
 
   const stopRef     = useRef(false);
   const pausedRef   = useRef(false);   // mirror of `paused` state for use inside async loops
+  const { play: playRecording, stop: stopRecording, pause: pauseRecording, resume: resumeRecording } = useRecording();
+
+  // The times of a level's recordings, ready before the first tap
+  const level = selected?.level;
+  useEffect(() => { if (level) void timesOf(storyVoice(level, 'de').times); }, [level]);
 
   useEffect(() => {
     warmUpVoices();
     warmUpEnglishVoice();
-    fetch('/data/stories.json')
+    fetch('/data/stories.json?v=1')
       .then(r => r.json())
       .then((d: Story[]) => { setAllStories(d); setLoading(false); })
       .catch(() => setLoading(false));
@@ -658,6 +664,7 @@ export function GeschichtenClient() {
   const stop = useCallback(() => {
     stopRef.current = true;
     pausedRef.current = false;
+    stopRecording();
     stopAll();
     setPlaying(null);
     setPaused(false);
@@ -665,19 +672,27 @@ export function GeschichtenClient() {
     setActiveSentEN(-1);
     setTitleReadingDE(false);
     setTitleReadingEN(false);
-  }, []);
+  }, [stopRecording]);
 
   const pause = useCallback(() => {
+    pauseRecording();
     pauseSpeaking();
     pausedRef.current = true;
     setPaused(true);
-  }, []);
+  }, [pauseRecording]);
 
   const resume = useCallback(() => {
+    resumeRecording();
     resumeSpeaking();
     pausedRef.current = false;
     setPaused(false);
-  }, []);
+  }, [resumeRecording]);
+
+  /** A single word: a recording that is playing waits for the listener to go on */
+  const sayWord = useCallback((text: string) => {
+    if (pauseRecording()) { pausedRef.current = true; setPaused(true); }
+    speakWord(text);
+  }, [pauseRecording]);
 
   /* ── Core reading engine — emits sentence index for highlight ────────── */
   const readStoryContent = useCallback(async (
@@ -686,61 +701,38 @@ export function GeschichtenClient() {
     onSentIdx?: (lang: 'de' | 'en', idx: number) => void,
     onTitle?: (lang: 'de' | 'en', reading: boolean) => void,
   ) => {
-    // Read rates derived from the user's slider — titles slightly slower for clarity.
-    const titleRate = () => Math.max(0.4, speedRef.current - 0.05);
-    const bodyRate  = () => speedRef.current;
+    /** One language: the narrator's recording, or the voice of the device where there is none.
+        Line 0 is the title, the sentences follow. False when it was stopped. */
+    const readPart = async (lang: 'de' | 'en'): Promise<boolean> => {
+      const lines = [lang === 'de' ? story.title : story.titleEn, ...storySentences(lang === 'de' ? story.de : story.en)];
+      const mark = (at: number) => { onTitle?.(lang, at === 0); onSentIdx?.(lang, at - 1); };
+      const voice = storyVoice(story.id, lang);
+      const spans = (await timesOf(voice.times))?.[voice.id];
+      if (stopRef.current) return false;
+      let next = 0;
+      if (spans?.length === lines.length) {
+        next = await playRecording(voice.src, spans, { rate: () => speedRef.current / NORMAL_SPEED, onLine: mark });
+        if (stopRef.current) return false;
+      }
+      for (let i = next; i < lines.length; i++) {
+        await waitWhilePaused(pausedRef, stopRef);
+        if (stopRef.current) return false;
+        mark(i);
+        // the title a little slower
+        await speakChunk(lines[i], lang, i ? speedRef.current : Math.max(0.4, speedRef.current - 0.05));
+        if (stopRef.current) return false;
+        await sleep(i ? 110 : 350);
+      }
+      mark(-1);
+      return true;
+    };
 
-    // German section
-    if (mode === 'de' || mode === 'both') {
-      onTitle?.('de', true);
-      await speakChunk(story.title, 'de', titleRate());
-      onTitle?.('de', false);
-      if (stopRef.current) return;
-      await waitWhilePaused(pausedRef, stopRef);
-      if (stopRef.current) return;
-      await sleep(350);
-      const deSents = splitSentences(story.de);
-      for (let i = 0; i < deSents.length; i++) {
-        if (stopRef.current) return;
-        await waitWhilePaused(pausedRef, stopRef);
-        if (stopRef.current) return;
-        onSentIdx?.('de', i);
-        await speakChunk(deSents[i], 'de', bodyRate());
-        if (stopRef.current) return;
-        await waitWhilePaused(pausedRef, stopRef);
-        if (stopRef.current) return;
-        await sleep(110);
-      }
-      onSentIdx?.('de', -1);
-    }
-    // English section
-    if (mode === 'en' || mode === 'both') {
-      if (stopRef.current) return;
-      if (mode === 'both') await sleep(500);
-      await waitWhilePaused(pausedRef, stopRef);
-      if (stopRef.current) return;
-      onTitle?.('en', true);
-      await speakChunk(story.titleEn, 'en', titleRate());
-      onTitle?.('en', false);
-      if (stopRef.current) return;
-      await waitWhilePaused(pausedRef, stopRef);
-      if (stopRef.current) return;
-      await sleep(350);
-      const enSents = splitSentences(story.en);
-      for (let i = 0; i < enSents.length; i++) {
-        if (stopRef.current) return;
-        await waitWhilePaused(pausedRef, stopRef);
-        if (stopRef.current) return;
-        onSentIdx?.('en', i);
-        await speakChunk(enSents[i], 'en', bodyRate());
-        if (stopRef.current) return;
-        await waitWhilePaused(pausedRef, stopRef);
-        if (stopRef.current) return;
-        await sleep(110);
-      }
-      onSentIdx?.('en', -1);
-    }
-  }, []);
+    if (mode !== 'en' && !await readPart('de')) return;
+    if (mode === 'both') await sleep(500);
+    await waitWhilePaused(pausedRef, stopRef);
+    if (stopRef.current) return;
+    if (mode !== 'de') await readPart('en');
+  }, [playRecording]);
 
   const playStory = useCallback(async (story: Story, mode: PlayMode) => {
     stop();
@@ -947,6 +939,7 @@ export function GeschichtenClient() {
             onPause={pause}
             onResume={resume}
             onWordClick={handleWordClick}
+            onSpeak={sayWord}
             tipVisible={tip?.visible ?? false}
           />
         )}
@@ -957,7 +950,7 @@ export function GeschichtenClient() {
         <WordTip
           tip={tip}
           onClose={() => setTip(t => t ? { ...t, visible: false } : null)}
-          onSpeak={speakWord}
+          onSpeak={sayWord}
         />
       )}
     </UbLayout>

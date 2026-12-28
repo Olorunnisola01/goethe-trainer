@@ -648,7 +648,7 @@
       {
         "speaker": "Eva",
         "side": "right",
-        "de": "Am Samstag gehe ich mit meiner Mutter einkaufen. Am Sonntag bin ich frei.",
+        "de": "Am Samstag gehe ich mit meiner Mutter einkaufen. Am Sonntag habe ich frei.",
         "en": "On Saturday I am going shopping with my mother. On Sunday I am free."
       },
       {
@@ -1074,8 +1074,8 @@
       {
         "speaker": "Servicekraft Maria",
         "side": "right",
-        "de": "Ich versuche es. Darf ich Ihren Namen?",
-        "en": "I will try. May I have your name?"
+        "de": "Ich versuche es. Wie ist Ihr Name, bitte?",
+        "en": "I'll try. What is your name, please?"
       },
       {
         "speaker": "Herr Braun",
@@ -1518,7 +1518,7 @@
       {
         "speaker": "Sekretärin Frau Huber",
         "side": "right",
-        "de": "Dann empfehle ich Ihnen den A1 Kurs. Er beginnt nächsten Montag.",
+        "de": "Dann empfehle ich Ihnen den A1-Kurs. Er beginnt nächsten Montag.",
         "en": "Then I recommend the A1 course to you. It starts next Monday."
       },
       {
@@ -1623,7 +1623,7 @@
     "id": "CONV022",
     "level": "A1",
     "title": "Im Restaurant",
-    "description": "Eine Familie bestellt im Restaurant.",
+    "description": "Eine Frau bestellt im Restaurant.",
     "speakers": [
       {
         "name": "Tom",
@@ -1803,7 +1803,7 @@
     "id": "CONV025",
     "level": "A1",
     "title": "Beim Arzt",
-    "description": "Ein Patient spricht mit dem Arzt.",
+    "description": "Eine Patientin spricht mit dem Arzt.",
     "speakers": [
       {
         "name": "David",
@@ -1842,24 +1842,18 @@
       {
         "speaker": "David",
         "side": "left",
-        "de": "Ich schaue kurz nach. Öffnen Sie bitte den Mund.",
-        "en": "Let me take a quick look. Please open your mouth."
+        "de": "Ich schaue kurz nach. Öffnen Sie bitte den Mund. Der Hals ist etwas rot. Sie brauchen Ruhe und viel Wasser.",
+        "en": "I will take a quick look. Please open your mouth. Your throat is a little red. You need rest and plenty of water."
       },
       {
         "speaker": "Nina",
         "side": "right",
-        "de": "Der Hals ist etwas rot. Sie brauchen Ruhe und viel Wasser.",
-        "en": "Your throat is a bit red. You need rest and lots of water."
-      },
-      {
-        "speaker": "David",
-        "side": "left",
         "de": "Brauche ich Medikamente?",
         "en": "Do I need medication?"
       },
       {
-        "speaker": "Nina",
-        "side": "right",
+        "speaker": "David",
+        "side": "left",
         "de": "Ja, ich gebe Ihnen ein Rezept.",
         "en": "Yes, I will give you a prescription."
       }
@@ -2028,14 +2022,14 @@
       {
         "speaker": "Hans",
         "side": "left",
-        "de": "Zwei Karten, bitte. Was kostet das?",
-        "en": "Two tickets, please. How much does that cost?"
+        "de": "Gut. Weißt du, was die Karten kosten?",
+        "en": "Good. Do you know how much the tickets cost?"
       },
       {
         "speaker": "Emma",
         "side": "right",
-        "de": "Das macht 18 Euro zusammen.",
-        "en": "That comes to 18 euros in total."
+        "de": "Neun Euro pro Person. Das macht 18 Euro zusammen.",
+        "en": "Nine euros per person. That's 18 euros altogether."
       },
       {
         "speaker": "Hans",
@@ -2049,7 +2043,7 @@
     "id": "CONV029",
     "level": "A1",
     "title": "Im Park",
-    "description": "Eine Mutter spricht mit ihrer Tochter im Park.",
+    "description": "Ein Vater spricht mit seiner Tochter im Park.",
     "speakers": [
       {
         "name": "Max",
@@ -2070,8 +2064,8 @@
       {
         "speaker": "Lena",
         "side": "right",
-        "de": "Ja, Mama! Ich spiele am liebsten auf der Schaukel.",
-        "en": "Yes, Mum! I like playing on the swing most."
+        "de": "Ja, Papa! Ich spiele am liebsten auf der Schaukel.",
+        "en": "Yes, Dad! I like playing on the swing best."
       },
       {
         "speaker": "Max",
@@ -2124,14 +2118,14 @@
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Hallo Tom! Wie geht es dir?",
-        "en": "Hello Tom! How are you?"
+        "de": "Hallo Anna! Wie geht es dir?",
+        "en": "Hello Anna! How are you?"
       },
       {
         "speaker": "Anna",
         "side": "right",
-        "de": "Hallo Anna! Danke, gut. Und dir?",
-        "en": "Hello Anna! Thanks, good. And you?"
+        "de": "Hallo Tom! Danke, gut. Und dir?",
+        "en": "Hello Tom! Fine, thanks. And you?"
       },
       {
         "speaker": "Tom",
@@ -2142,8 +2136,8 @@
       {
         "speaker": "Anna",
         "side": "right",
-        "de": "Ja, ich bin frei. Was möchtest du machen?",
-        "en": "Yes, I am free. What would you like to do?"
+        "de": "Ja, ich habe Zeit. Was möchtest du machen?",
+        "en": "Yes, I'm free. What would you like to do?"
       },
       {
         "speaker": "Tom",
@@ -2169,7 +2163,7 @@
     "id": "CONV031",
     "level": "A1",
     "title": "In der Schule",
-    "description": "Ein Schüler spricht mit seinem Lehrer.",
+    "description": "Ein Schüler spricht mit seiner Lehrerin.",
     "speakers": [
       {
         "name": "Felix",
@@ -2184,8 +2178,8 @@
       {
         "speaker": "Felix",
         "side": "left",
-        "de": "Guten Morgen, Herr Müller. Darf ich etwas fragen?",
-        "en": "Good morning, Mr Müller. May I ask something?"
+        "de": "Guten Morgen, Frau Müller. Darf ich etwas fragen?",
+        "en": "Good morning, Mrs Müller. May I ask something?"
       },
       {
         "speaker": "Sara",
@@ -2220,8 +2214,8 @@
       {
         "speaker": "Felix",
         "side": "left",
-        "de": "Danke, Herr Müller. Das ist sehr nett von Ihnen.",
-        "en": "Thank you, Mr Müller. That is very kind of you."
+        "de": "Danke, Frau Müller. Das ist sehr nett von Ihnen.",
+        "en": "Thank you, Mrs Müller. That's very kind of you."
       }
     ]
   },
@@ -2454,14 +2448,14 @@
       {
         "speaker": "Lisa",
         "side": "right",
-        "de": "Danke. Brauche ich noch eine Tüte?",
-        "en": "Thank you. Do I also need a bag?"
+        "de": "Fertig. Ich brauche noch eine Tüte.",
+        "en": "Done. I also need a bag."
       },
       {
         "speaker": "Paul",
         "side": "left",
-        "de": "Ja bitte. Die Tüten kosten 20 Cent.",
-        "en": "Yes please. The bags cost 20 cents."
+        "de": "Gerne. Die Tüten kosten 20 Cent.",
+        "en": "Of course. The bags cost 20 cents."
       }
     ]
   },
@@ -2469,7 +2463,7 @@
     "id": "CONV036",
     "level": "A1",
     "title": "Am Flughafen",
-    "description": "Eine Reisende fragt am Flughafen nach.",
+    "description": "Ein Reisender fragt am Flughafen nach.",
     "speakers": [
       {
         "name": "Hans",
@@ -2484,7 +2478,7 @@
       {
         "speaker": "Hans",
         "side": "left",
-        "de": "Entschuldigung, wo ist der Gate B7?",
+        "de": "Entschuldigung, wo ist das Gate B7?",
         "en": "Excuse me, where is Gate B7?"
       },
       {
@@ -2622,26 +2616,32 @@
       {
         "speaker": "Anna",
         "side": "right",
-        "de": "Bitte setzen Sie sich. Der Doktor kommt gleich.",
-        "en": "Please sit down. The doctor will come shortly."
+        "de": "Bitte setzen Sie sich. Welcher Zahn schmerzt?",
+        "en": "Please take a seat. Which tooth hurts?"
       },
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Öffnen Sie bitte den Mund. Welcher Zahn schmerzt?",
-        "en": "Please open your mouth. Which tooth hurts?"
-      },
-      {
-        "speaker": "Anna",
-        "side": "right",
         "de": "Der hintere Zahn rechts oben.",
         "en": "The back tooth, top right."
       },
       {
+        "speaker": "Anna",
+        "side": "right",
+        "de": "Öffnen Sie bitte den Mund. Ich sehe das Problem.",
+        "en": "Please open your mouth. I can see the problem."
+      },
+      {
         "speaker": "Tom",
         "side": "left",
-        "de": "Ich sehe das Problem. Sie brauchen eine kleine Füllung.",
-        "en": "I can see the problem. You need a small filling."
+        "de": "Ist es schlimm?",
+        "en": "Is it bad?"
+      },
+      {
+        "speaker": "Anna",
+        "side": "right",
+        "de": "Nein. Sie brauchen nur eine kleine Füllung.",
+        "en": "No. You only need a small filling."
       }
     ]
   },
@@ -2649,7 +2649,7 @@
     "id": "CONV039",
     "level": "A1",
     "title": "Im Museum",
-    "description": "Eine Besucherin fragt im Museum nach.",
+    "description": "Ein Besucher fragt im Museum nach.",
     "speakers": [
       {
         "name": "Felix",
@@ -2856,7 +2856,7 @@
       {
         "speaker": "Erik",
         "side": "left",
-        "de": "Nur im Sommer. Wir machen jeden Jahr Urlaub hier.",
+        "de": "Nur im Sommer. Wir machen jedes Jahr Urlaub hier.",
         "en": "Only in summer. We go on holiday here every year."
       },
       {
@@ -2949,7 +2949,7 @@
     "id": "CONV044",
     "level": "A1",
     "title": "In der Post",
-    "description": "Eine Kundin schickt ein Paket.",
+    "description": "Ein Kunde schickt ein Paket.",
     "speakers": [
       {
         "name": "Hans",
@@ -2994,14 +2994,14 @@
       {
         "speaker": "Emma",
         "side": "right",
-        "de": "Etwa fünf bis sieben Werktage.",
-        "en": "About five to seven working days."
+        "de": "Etwa fünf bis sieben Werktage. Das kostet 12 Euro. Brauchen Sie eine Quittung?",
+        "en": "About five to seven working days. That costs 12 euros. Do you need a receipt?"
       },
       {
         "speaker": "Hans",
         "side": "left",
-        "de": "Das kostet 12 Euro. Brauchen Sie eine Quittung?",
-        "en": "That costs 12 euros. Do you need a receipt?"
+        "de": "Ja, bitte. Vielen Dank!",
+        "en": "Yes, please. Thank you very much!"
       }
     ]
   },
@@ -3009,7 +3009,7 @@
     "id": "CONV045",
     "level": "A1",
     "title": "Im Kaufhaus",
-    "description": "Eine Frau sucht ein Geschenk im Kaufhaus.",
+    "description": "Ein Mann sucht ein Geschenk im Kaufhaus.",
     "speakers": [
       {
         "name": "Max",
@@ -3042,8 +3042,8 @@
       {
         "speaker": "Lena",
         "side": "right",
-        "de": "Ja, die Buchhandlung ist im dritten Stock.",
-        "en": "Yes, the bookshop is on the third floor."
+        "de": "Ja, die Buchabteilung ist im dritten Stock.",
+        "en": "Yes, the book department is on the third floor."
       },
       {
         "speaker": "Max",
@@ -3168,8 +3168,8 @@
       {
         "speaker": "Felix",
         "side": "left",
-        "de": "Ja, alle haben heute eine Pause zur gleichen Zeit.",
-        "en": "Yes, everyone has a break at the same time today."
+        "de": "Ja, alle haben zur gleichen Zeit Pause.",
+        "en": "Yes, everyone has their break at the same time."
       },
       {
         "speaker": "Sara",
@@ -3594,7 +3594,7 @@
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Perfekt. Das ist genau, wo ich hinmöchte.",
+        "de": "Perfekt. Genau da möchte ich hin.",
         "en": "Perfect. That is exactly where I want to go."
       },
       {
@@ -3606,7 +3606,7 @@
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Ich bin neu hier. Ich lerne noch die Stadt kennen.",
+        "de": "Ich bin neu hier. Ich lerne die Stadt noch kennen.",
         "en": "I am new here. I am still getting to know the city."
       }
     ]
@@ -3735,7 +3735,7 @@
     "id": "CONV057",
     "level": "A1",
     "title": "Beim Optiker",
-    "description": "Eine Kundin kauft eine neue Brille.",
+    "description": "Ein Kunde kauft eine neue Brille.",
     "speakers": [
       {
         "name": "David",
@@ -3768,7 +3768,7 @@
       {
         "speaker": "Nina",
         "side": "right",
-        "de": "Ich sehe. Schauen Sie sich die Fassungen an. Was gefällt Ihnen?",
+        "de": "Ich verstehe. Schauen Sie sich die Fassungen an. Was gefällt Ihnen?",
         "en": "I see. Have a look at the frames. What do you like?"
       },
       {
@@ -3915,7 +3915,7 @@
     "id": "CONV060",
     "level": "A1",
     "title": "Im Kindergarten",
-    "description": "Eine Mutter bringt ihr Kind in den Kindergarten.",
+    "description": "Ein Vater bringt sein Kind in den Kindergarten.",
     "speakers": [
       {
         "name": "Hans",
@@ -3936,8 +3936,8 @@
       {
         "speaker": "Emma",
         "side": "right",
-        "de": "Kein Problem. Leo, möchtest du malen oder draußen spielen?",
-        "en": "No problem. Leo, would you like to paint or play outside?"
+        "de": "Kein Problem. Möchte er malen oder draußen spielen?",
+        "en": "No problem. Would he like to paint or play outside?"
       },
       {
         "speaker": "Hans",
@@ -3948,8 +3948,8 @@
       {
         "speaker": "Emma",
         "side": "right",
-        "de": "Super! Deine Freunde sind schon im Garten.",
-        "en": "Great! Your friends are already in the garden."
+        "de": "Super! Seine Freunde sind schon im Garten.",
+        "en": "Great! His friends are already in the garden."
       },
       {
         "speaker": "Hans",
@@ -4026,8 +4026,8 @@
       {
         "speaker": "Max",
         "side": "left",
-        "de": "Ein Musikstück. Ich glaube, du wirst es mögen.",
-        "en": "A musical. I think you will like it."
+        "de": "Ein Musical. Ich glaube, du wirst es mögen.",
+        "en": "A musical. I think you'll like it."
       }
     ]
   },
@@ -4080,14 +4080,14 @@
       {
         "speaker": "Anna",
         "side": "right",
-        "de": "Am Automat dort vorne. Er akzeptiert Münzen und Karte.",
+        "de": "Am Automaten dort vorne. Er akzeptiert Münzen und Karte.",
         "en": "At the machine over there. It accepts coins and card."
       },
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Danke! Wie gut das Auto jetzt aussehen wird!",
-        "en": "Thank you! How good the car will look now!"
+        "de": "Danke! Dann ist das Auto bald wieder sauber.",
+        "en": "Thanks! Then the car will soon be clean again."
       }
     ]
   },
@@ -4128,7 +4128,7 @@
       {
         "speaker": "Sara",
         "side": "right",
-        "de": "Ja, ich bin ein Schulfreund des Bräutigams.",
+        "de": "Ja, ich bin eine Schulfreundin des Bräutigams.",
         "en": "Yes, I am a school friend of the groom."
       },
       {
@@ -4170,8 +4170,8 @@
       {
         "speaker": "Klaus",
         "side": "left",
-        "de": "Puh! Das war ein langer Aufstieg. Machst du eine Pause?",
-        "en": "Phew! That was a long climb. Are you having a rest?"
+        "de": "Puh! Das war ein langer Aufstieg. Machen wir eine Pause?",
+        "en": "Phew! That was a long climb. Shall we take a break?"
       },
       {
         "speaker": "Maria",
@@ -4542,7 +4542,7 @@
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Was ist die Dokumentation über?",
+        "de": "Worüber ist die Dokumentation?",
         "en": "What is the documentary about?"
       },
       {
@@ -4566,8 +4566,8 @@
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Eine Komödie. Die sollen sehr lustig sein.",
-        "en": "A comedy. They are supposed to be very funny."
+        "de": "Eine Komödie. Sie soll sehr lustig sein.",
+        "en": "A comedy. It's supposed to be very funny."
       }
     ]
   },
@@ -4716,8 +4716,8 @@
       {
         "speaker": "Nina",
         "side": "right",
-        "de": "Ja! Ich liebe tanzen. Wohin möchtest du gehen?",
-        "en": "Yes! I love dancing. Where do you want to go?"
+        "de": "Ja! Ich tanze sehr gerne. Wohin möchtest du gehen?",
+        "en": "Yes! I really like dancing. Where would you like to go?"
       },
       {
         "speaker": "David",
@@ -4776,7 +4776,7 @@
       {
         "speaker": "Julia",
         "side": "right",
-        "de": "Ja, ich bin frei. Was hast du geplant?",
+        "de": "Ja, ich habe Zeit. Was hast du geplant?",
         "en": "Yes, I am free. What have you planned?"
       },
       {
@@ -4956,7 +4956,7 @@
       {
         "speaker": "Lena",
         "side": "right",
-        "de": "Ja, aber passt auf. Das Wasser ist noch etwas kalt.",
+        "de": "Ja, aber pass auf. Das Wasser ist noch etwas kalt.",
         "en": "Yes, but be careful. The water is still a bit cold."
       },
       {
@@ -5094,7 +5094,7 @@
       {
         "speaker": "Felix",
         "side": "left",
-        "de": "Möchtest du auch mal Zirkusartist werden?",
+        "de": "Möchtest du auch mal Zirkusartistin werden?",
         "en": "Would you also like to become a circus artist?"
       },
       {
@@ -5136,8 +5136,8 @@
       {
         "speaker": "Maria",
         "side": "right",
-        "de": "Wirklich? Das ist toll! Haben wir noch Karten?",
-        "en": "Really? That is great! Do we still have tickets?"
+        "de": "Wirklich? Das ist toll! Gibt es noch Karten?",
+        "en": "Really? That's great! Are there still tickets?"
       },
       {
         "speaker": "Klaus",
@@ -5235,7 +5235,7 @@
     "id": "CONV082",
     "level": "A1",
     "title": "Im Supermarkt – Hilfe finden",
-    "description": "Eine Kundin sucht Hilfe im Supermarkt.",
+    "description": "Ein Kunde sucht Hilfe im Supermarkt.",
     "speakers": [
       {
         "name": "Erik",
@@ -5274,7 +5274,7 @@
       {
         "speaker": "Erik",
         "side": "left",
-        "de": "Und was ist das Angebot diese Woche?",
+        "de": "Und was ist diese Woche im Angebot?",
         "en": "And what is on offer this week?"
       },
       {
@@ -5622,14 +5622,14 @@
       {
         "speaker": "Klaus",
         "side": "left",
-        "de": "Ich bin zum ersten Mal hier. Mein Name ist Kevin.",
-        "en": "I am here for the first time. My name is Kevin."
+        "de": "Ich bin zum ersten Mal hier. Mein Name ist Klaus.",
+        "en": "It's my first time here. My name is Klaus."
       },
       {
         "speaker": "Maria",
         "side": "right",
-        "de": "Hallo Kevin! Ich bin Sandra. Woher kommst du?",
-        "en": "Hello Kevin! I am Sandra. Where are you from?"
+        "de": "Hallo Klaus! Ich bin Maria. Woher kommst du?",
+        "en": "Hello Klaus! I'm Maria. Where are you from?"
       },
       {
         "speaker": "Klaus",
@@ -5714,7 +5714,7 @@
   {
     "id": "CONV090",
     "level": "A1",
-    "title": "In der Tankstelle",
+    "title": "An der Tankstelle",
     "description": "Ein Fahrer tankt sein Auto.",
     "speakers": [
       {
@@ -5766,8 +5766,8 @@
       {
         "speaker": "Erik",
         "side": "left",
-        "de": "Super. Das Öl war schon lange nicht geprüft.",
-        "en": "Great. The oil has not been checked for a long time."
+        "de": "Super. Das habe ich schon lange nicht gemacht.",
+        "en": "Great. I haven't done that for a long time."
       }
     ]
   },
@@ -5796,7 +5796,7 @@
       {
         "speaker": "Lisa",
         "side": "right",
-        "de": "Natürlich! Setzen Sie sich so hin und greifen Sie die Griffe.",
+        "de": "Natürlich! Setzen Sie sich so hin und halten Sie die Griffe fest.",
         "en": "Of course! Sit like this and grip the handles."
       },
       {
@@ -5886,7 +5886,7 @@
       {
         "speaker": "Hans",
         "side": "left",
-        "de": "Ich werde es versuchen. Danke, Herr Doktor!",
+        "de": "Ich werde es versuchen. Danke, Frau Doktor!",
         "en": "I will try. Thank you, Doctor!"
       }
     ]
@@ -5895,7 +5895,7 @@
     "id": "CONV093",
     "level": "A1",
     "title": "In der Metzgerei",
-    "description": "Ein Kunde kauft Fleisch.",
+    "description": "Eine Kundin kauft Fleisch.",
     "speakers": [
       {
         "name": "Max",
@@ -5954,7 +5954,7 @@
   {
     "id": "CONV094",
     "level": "A1",
-    "title": "An der Rezeption – Hotel Problem",
+    "title": "An der Rezeption – Problem im Hotel",
     "description": "Ein Gast hat ein Problem im Hotel.",
     "speakers": [
       {
@@ -6000,8 +6000,8 @@
       {
         "speaker": "Anna",
         "side": "right",
-        "de": "In zehn Minuten. Möchten Sie warten oder sollen Sie ein anderes Zimmer bekommen?",
-        "en": "In ten minutes. Would you like to wait or shall you get another room?"
+        "de": "In zehn Minuten. Möchten Sie warten oder möchten Sie ein anderes Zimmer?",
+        "en": "In ten minutes. Would you like to wait or would you like a different room?"
       },
       {
         "speaker": "Tom",
@@ -6096,7 +6096,7 @@
       {
         "speaker": "Maria",
         "side": "right",
-        "de": "Fast. Dreimal pro Woche. Du bist neu hier?",
+        "de": "Fast. Dreimal pro Woche. Bist du neu hier?",
         "en": "Almost. Three times a week. Are you new here?"
       },
       {
@@ -6168,8 +6168,8 @@
       {
         "speaker": "Nina",
         "side": "right",
-        "de": "Nein, das sind freiverkäufliche Mittel.",
-        "en": "No, those are over-the-counter medicines."
+        "de": "Nein, die bekommen Sie ohne Rezept.",
+        "en": "No, you can get them without a prescription."
       },
       {
         "speaker": "David",
@@ -6222,7 +6222,7 @@
       {
         "speaker": "Erik",
         "side": "left",
-        "de": "Ich bin Anfängerin. Ist es schwierig?",
+        "de": "Ich bin Anfänger. Ist es schwierig?",
         "en": "I am a beginner. Is it difficult?"
       },
       {
@@ -6450,7 +6450,7 @@
       {
         "speaker": "Frau Yilmaz",
         "side": "left",
-        "de": "Ab dem ersten nächsten Monats wäre ich verfügbar.",
+        "de": "Ab dem Ersten des nächsten Monats wäre ich verfügbar.",
         "en": "I would be available from the first of next month."
       },
       {
@@ -6528,7 +6528,7 @@
       {
         "speaker": "Lena",
         "side": "left",
-        "de": "Ist Haustier erlaubt? Ich habe eine kleine Katze.",
+        "de": "Sind Haustiere erlaubt? Ich habe eine kleine Katze.",
         "en": "Are pets allowed? I have a small cat."
       },
       {
@@ -6546,7 +6546,7 @@
       {
         "speaker": "Vermieter Herr Wagner",
         "side": "right",
-        "de": "Ab dem ersten des nächsten Monats. Haben Sie Interesse?",
+        "de": "Ab dem Ersten des nächsten Monats. Haben Sie Interesse?",
         "en": "From the first of next month. Are you interested?"
       }
     ]
@@ -6644,7 +6644,7 @@
   {
     "id": "CONV024",
     "level": "A2",
-    "title": "Beim Arzt — Termin vereinbaren",
+    "title": "Beim Arzt – Termin vereinbaren",
     "description": "Frau Berg ruft in der Arztpraxis an.",
     "speakers": [
       {
@@ -6978,8 +6978,8 @@
       {
         "speaker": "Stadtführer Thomas",
         "side": "right",
-        "de": "Hier fand früher jeden Mittwoch ein großer Markt statt. Das ist seit dem Mittelalter so.",
-        "en": "A large market used to take place here every Wednesday. It has been like this since the Middle Ages."
+        "de": "Hier findet jeden Mittwoch ein großer Markt statt. Das ist seit dem Mittelalter so.",
+        "en": "A big market takes place here every Wednesday. It has been like that since the Middle Ages."
       },
       {
         "speaker": "Touristin Sophie",
@@ -6990,7 +6990,7 @@
       {
         "speaker": "Stadtführer Thomas",
         "side": "right",
-        "de": "Ja, viele! Nach der Führung empfehle ich das Restaurant „Zum alten Keller\".",
+        "de": "Ja, viele! Nach der Führung empfehle ich das Restaurant „Zum alten Keller“.",
         "en": "Yes, many! After the tour I recommend the restaurant \"Zum alten Keller\"."
       },
       {
@@ -7080,7 +7080,7 @@
       {
         "speaker": "Aiko",
         "side": "left",
-        "de": "Klingt lecker! Das wichtigste ist, die Eier nicht zu erhitzen, oder?",
+        "de": "Klingt lecker! Das Wichtigste ist, die Eier nicht zu erhitzen, oder?",
         "en": "Sounds delicious! The most important thing is not to heat the eggs, right?"
       },
       {
@@ -7128,8 +7128,8 @@
       {
         "speaker": "Mitarbeiterin Lisa",
         "side": "right",
-        "de": "Dann empfehle ich unser Premium-Paket — Gym plus Schwimmbad.",
-        "en": "Then I recommend our Premium package — gym plus swimming pool."
+        "de": "Dann empfehle ich unser Premium-Paket – Gym plus Schwimmbad.",
+        "en": "Then I recommend our Premium package – gym plus swimming pool."
       },
       {
         "speaker": "Kai",
@@ -7164,7 +7164,7 @@
       {
         "speaker": "Mitarbeiterin Lisa",
         "side": "right",
-        "de": "Ja, eine Woche kostenlos Probe-Training ist möglich.",
+        "de": "Ja, eine Woche kostenloses Probetraining ist möglich.",
         "en": "Yes, one week of free trial training is possible."
       },
       {
@@ -7254,8 +7254,8 @@
       {
         "speaker": "Ben",
         "side": "right",
-        "de": "Lass mal noch Marco fragen. Zu dritt geht es schneller.",
-        "en": "Let's also ask Marco. Three people will be faster."
+        "de": "Frag doch noch Marco. Zu dritt geht es schneller.",
+        "en": "Why don't you ask Marco too? It's quicker with three people."
       },
       {
         "speaker": "Paula",
@@ -7266,8 +7266,8 @@
       {
         "speaker": "Ben",
         "side": "right",
-        "de": "Und danach gehen wir alle Pizza essen — als Dankeschön!",
-        "en": "And afterwards we all go for pizza — as a thank-you!"
+        "de": "Und danach gehen wir alle Pizza essen – als Dankeschön!",
+        "en": "And afterwards we all go for pizza – as a thank-you!"
       }
     ]
   },
@@ -7290,7 +7290,7 @@
       {
         "speaker": "Herr Richter",
         "side": "left",
-        "de": "Entschuldigung, wissen Sie warum der Zug nach Frankfurt noch nicht da ist?",
+        "de": "Entschuldigung, wissen Sie, warum der Zug nach Frankfurt noch nicht da ist?",
         "en": "Excuse me, do you know why the train to Frankfurt has not arrived yet?"
       },
       {
@@ -7302,8 +7302,8 @@
       {
         "speaker": "Herr Richter",
         "side": "left",
-        "de": "Das ist ärgerlich. Ich habe eine Anschlussbahn um siebzehn Uhr.",
-        "en": "That is annoying. I have a connecting train at five o'clock."
+        "de": "Das ist ärgerlich. Mein Anschlusszug fährt um siebzehn Uhr.",
+        "en": "That is annoying. My connecting train leaves at 5 p.m."
       },
       {
         "speaker": "Frau Osei",
@@ -7338,7 +7338,7 @@
       {
         "speaker": "Herr Richter",
         "side": "left",
-        "de": "Stimmt, ab sechzig Minuten Verspätung gibt es Erstattung.",
+        "de": "Stimmt, ab sechzig Minuten Verspätung gibt es eine Erstattung.",
         "en": "True, from sixty minutes delay you get reimbursement."
       },
       {
@@ -7440,14 +7440,14 @@
       {
         "speaker": "Frau Klein",
         "side": "left",
-        "de": "Kein Problem. Guten Abend noch.",
-        "en": "No problem. Good evening."
+        "de": "Kein Problem. Schönen Abend noch.",
+        "en": "No problem. Have a nice evening."
       },
       {
         "speaker": "Herr Braun",
         "side": "right",
-        "de": "Guten Abend, Frau Klein. Und danke für Ihr Verständnis.",
-        "en": "Good evening, Ms Klein. And thank you for your understanding."
+        "de": "Ihnen auch, Frau Klein. Und danke für Ihr Verständnis.",
+        "en": "You too, Mrs Klein. And thank you for your understanding."
       }
     ]
   },
@@ -7524,8 +7524,8 @@
       {
         "speaker": "Bibliothekarin Frau Engel",
         "side": "right",
-        "de": "Vier Wochen, mit einmaliger Verlängerung möglich.",
-        "en": "Four weeks, with one renewal possible."
+        "de": "Vier Wochen. Sie können einmal verlängern.",
+        "en": "Four weeks. You can extend once."
       },
       {
         "speaker": "Student Malik",
@@ -7634,7 +7634,7 @@
   {
     "id": "CONV035",
     "level": "A2",
-    "title": "Sprachkurs — Diskussion",
+    "title": "Sprachkurs – Diskussion",
     "description": "Zwei Kursteilnehmer sprechen über Lernmethoden.",
     "speakers": [
       {
@@ -7680,13 +7680,13 @@
       {
         "speaker": "Carlos",
         "side": "right",
-        "de": "Mir auch. Die Grammatik finde ich noch schwierig — besonders der Genitiv.",
-        "en": "Me too. I still find the grammar difficult — especially the genitive."
+        "de": "Mir auch. Die Grammatik finde ich noch schwierig – besonders der Genitiv.",
+        "en": "Me too. I still find the grammar difficult – especially the genitive."
       },
       {
         "speaker": "Priya",
         "side": "left",
-        "de": "Ja, das ist komplex. Ich empfehle das Buch „Deutsche Grammatik für Ausländer\".",
+        "de": "Ja, das ist komplex. Ich empfehle das Buch „Deutsche Grammatik für Ausländer“.",
         "en": "Yes, that is complex. I recommend the book \"Deutsche Grammatik für Ausländer\"."
       },
       {
@@ -7698,7 +7698,7 @@
       {
         "speaker": "Priya",
         "side": "left",
-        "de": "Ja, „Slow German\" ist perfekt für unser Niveau. Sehr empfehlenswert.",
+        "de": "Ja, „Slow German“ ist perfekt für unser Niveau. Sehr empfehlenswert.",
         "en": "Yes, \"Slow German\" is perfect for our level. Highly recommended."
       },
       {
@@ -7710,7 +7710,7 @@
       {
         "speaker": "Priya",
         "side": "left",
-        "de": "Vielleicht können wir zusammen einen Tandemparter suchen?",
+        "de": "Vielleicht können wir zusammen einen Tandempartner suchen?",
         "en": "Maybe we can look for a tandem partner together?"
       },
       {
@@ -7724,7 +7724,7 @@
   {
     "id": "CONV036",
     "level": "A2",
-    "title": "Telefonat — Termin verschieben",
+    "title": "Telefonat – Termin verschieben",
     "description": "Herr Meier muss seinen Termin absagen.",
     "speakers": [
       {
@@ -7814,7 +7814,7 @@
   {
     "id": "CONV037",
     "level": "A2",
-    "title": "Einen Brief schreiben — Hilfe",
+    "title": "Einen Brief schreiben – Hilfe",
     "description": "Fatima braucht Hilfe bei einem offiziellen Brief.",
     "speakers": [
       {
@@ -7848,13 +7848,13 @@
       {
         "speaker": "Berater Herr Wolf",
         "side": "right",
-        "de": "Gut. Als erstes kommt die Anschrift des Amtes, dann Ihre Adresse.",
-        "en": "Good. First comes the address of the office, then your address."
+        "de": "Gut. Als Erstes kommt Ihre Adresse, darunter die Anschrift des Amtes.",
+        "en": "Good. First comes your address, and below it the address of the office."
       },
       {
         "speaker": "Fatima",
         "side": "left",
-        "de": "Schreibe ich „Sehr geehrte Damen und Herren\"?",
+        "de": "Schreibe ich „Sehr geehrte Damen und Herren“?",
         "en": "Do I write \"Sehr geehrte Damen und Herren\"?"
       },
       {
@@ -7872,13 +7872,13 @@
       {
         "speaker": "Berater Herr Wolf",
         "side": "right",
-        "de": "„Hiermit beantrage ich die Verlängerung meiner Aufenthaltserlaubnis…\"",
+        "de": "„Hiermit beantrage ich die Verlängerung meiner Aufenthaltserlaubnis…“",
         "en": "\"Hereby I apply for the extension of my residence permit…\""
       },
       {
         "speaker": "Fatima",
         "side": "left",
-        "de": "Und am Ende? „Mit freundlichen Grüßen\"?",
+        "de": "Und am Ende? „Mit freundlichen Grüßen“?",
         "en": "And at the end? \"Mit freundlichen Grüßen\"?"
       },
       {
@@ -7904,7 +7904,7 @@
   {
     "id": "CONV038",
     "level": "A2",
-    "title": "Am Fundbüro",
+    "title": "Im Fundbüro",
     "description": "Jemand sucht sein verlorenes Portemonnaie.",
     "speakers": [
       {
@@ -7944,8 +7944,8 @@
       {
         "speaker": "Herr Santos",
         "side": "left",
-        "de": "Es war schwarz aus Leder, mit einem roten Reißverschluss.",
-        "en": "It was black leather, with a red zip."
+        "de": "Es ist schwarz und aus Leder, mit einem roten Reißverschluss.",
+        "en": "It is black and made of leather, with a red zip."
       },
       {
         "speaker": "Fundbüro-Mitarbeiterin",
@@ -7980,7 +7980,7 @@
       {
         "speaker": "Herr Santos",
         "side": "left",
-        "de": "Das ist meins! Oh, wie erleichtert bin ich!",
+        "de": "Das ist meins! Oh, bin ich erleichtert!",
         "en": "That is mine! Oh, how relieved I am!"
       },
       {
@@ -8022,14 +8022,14 @@
       {
         "speaker": "Yuki",
         "side": "left",
-        "de": "Ich war im Supermarkt und habe einfach nur gegrinst, aber die Leute haben mich seltsam angeschaut.",
-        "en": "I was in the supermarket and simply smiled, but people looked at me strangely."
+        "de": "Ich war im Supermarkt und habe einfach nur gelächelt, aber die Leute haben mich seltsam angeschaut.",
+        "en": "I was in the supermarket and just smiled, but people looked at me strangely."
       },
       {
         "speaker": "Kommilitonin Sophie",
         "side": "right",
-        "de": "Ha, das kenne ich! Deutsche lächeln Fremde nicht so oft an wie in anderen Kulturen.",
-        "en": "Ha, I know that! Germans do not smile at strangers as often as in other cultures."
+        "de": "Ha, das kenne ich! Deutsche lächeln Fremde nicht so oft an wie Menschen in anderen Kulturen.",
+        "en": "Ha, I know that! Germans don't smile at strangers as often as people in other cultures."
       },
       {
         "speaker": "Yuki",
@@ -8040,8 +8040,8 @@
       {
         "speaker": "Kommilitonin Sophie",
         "side": "right",
-        "de": "Hier bedeutet ein Lächeln zu Fremden manchmal, dass man etwas will.",
-        "en": "Here a smile at strangers sometimes means you want something."
+        "de": "Hier bedeutet ein Lächeln manchmal, dass man etwas will.",
+        "en": "Here a smile sometimes means that you want something."
       },
       {
         "speaker": "Yuki",
@@ -8232,8 +8232,8 @@
       {
         "speaker": "Dr. Braun",
         "side": "right",
-        "de": "Ich empfehle mehr trinken, mehr Pausen machen und diese Tabletten nehmen.",
-        "en": "I recommend drinking more, taking more breaks and taking these tablets."
+        "de": "Trinken Sie mehr, machen Sie mehr Pausen und nehmen Sie diese Tabletten.",
+        "en": "Drink more, take more breaks and take these tablets."
       },
       {
         "speaker": "Maria",
@@ -8256,8 +8256,8 @@
       {
         "speaker": "Dr. Braun",
         "side": "right",
-        "de": "Leichter Sport ist gut. Aber keinen starken Stress. Gute Besserung!",
-        "en": "Light exercise is fine. But no heavy stress. Get well soon!"
+        "de": "Leichter Sport ist gut. Aber strengen Sie sich nicht zu sehr an. Gute Besserung!",
+        "en": "Light exercise is good. But don't strain yourself too much. Get well soon!"
       }
     ]
   },
@@ -8412,7 +8412,7 @@
       {
         "speaker": "Passantin",
         "side": "right",
-        "de": "Jeden zehn Minuten. Der nächste kommt in fünf Minuten.",
+        "de": "Alle zehn Minuten. Der nächste kommt in fünf Minuten.",
         "en": "Every ten minutes. The next one comes in five minutes."
       },
       {
@@ -8424,20 +8424,20 @@
       {
         "speaker": "Passantin",
         "side": "right",
-        "de": "Nein, der Bus Zwölf fährt direkt zum Bahnhof.",
-        "en": "No, bus twelve goes directly to the station."
+        "de": "Nein, die Linie zwölf fährt direkt zum Bahnhof.",
+        "en": "No, line twelve goes directly to the station."
       },
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Kann ich mit Karte zahlen im Bus?",
+        "de": "Kann ich im Bus mit Karte zahlen?",
         "en": "Can I pay by card on the bus?"
       },
       {
         "speaker": "Passantin",
         "side": "right",
-        "de": "Ja, die meisten Busse haben einen Kartenleser. Viel Erfolg!",
-        "en": "Yes, most buses have a card reader. Good luck!"
+        "de": "Ja, die meisten Busse haben einen Kartenleser. Gute Fahrt!",
+        "en": "Yes, most buses have a card reader. Have a good trip!"
       }
     ]
   },
@@ -8562,7 +8562,7 @@
       {
         "speaker": "David",
         "side": "left",
-        "de": "Danke. Ich möchte die Haare kürzer oben und an den Seiten.",
+        "de": "Danke. Ich möchte die Haare oben und an den Seiten kürzer.",
         "en": "Thank you. I would like the hair shorter on top and on the sides."
       },
       {
@@ -8604,8 +8604,8 @@
       {
         "speaker": "Friseurin",
         "side": "right",
-        "de": "Möchten Sie auch die Augenbrauen trimmen?",
-        "en": "Would you like the eyebrows trimmed too?"
+        "de": "Soll ich auch die Augenbrauen trimmen?",
+        "en": "Shall I trim your eyebrows too?"
       },
       {
         "speaker": "David",
@@ -8796,7 +8796,7 @@
       {
         "speaker": "Kellner",
         "side": "right",
-        "de": "Haben Sie Allergien, die wir wissen sollten?",
+        "de": "Haben Sie Allergien, von denen wir wissen sollten?",
         "en": "Do you have any allergies we should know about?"
       },
       {
@@ -9426,8 +9426,8 @@
       {
         "speaker": "Herr Roth",
         "side": "right",
-        "de": "Natürlich. Fahren Sie gern auf dem Hof dahinter.",
-        "en": "Of course. Please ride in the yard at the back."
+        "de": "Natürlich. Fahren Sie gern eine Runde im Hof hinter dem Laden.",
+        "en": "Of course. Feel free to ride a lap in the yard behind the shop."
       },
       {
         "speaker": "Lisa",
@@ -9660,7 +9660,7 @@
       {
         "speaker": "Elisa",
         "side": "left",
-        "de": "Hier, aber ich glaube er ist abgelaufen.",
+        "de": "Hier, aber ich glaube, er ist abgelaufen.",
         "en": "Here, but I think it has expired."
       },
       {
@@ -9690,30 +9690,36 @@
       {
         "speaker": "Bibliothekarin",
         "side": "right",
-        "de": "Danke. Wie lange darf ich das Buch behalten?",
-        "en": "Thank you. How long may I keep the book?"
+        "de": "Danke. Ihr Bibliotheksausweis ist jetzt wieder gültig.",
+        "en": "Thank you. Your library card is valid again now."
       },
       {
         "speaker": "Elisa",
         "side": "left",
+        "de": "Wie lange darf ich das Buch behalten?",
+        "en": "How long may I keep the book?"
+      },
+      {
+        "speaker": "Bibliothekarin",
+        "side": "right",
         "de": "Vier Wochen. Sie können es auch zweimal verlängern.",
         "en": "Four weeks. You can also renew it twice."
       },
       {
-        "speaker": "Bibliothekarin",
-        "side": "right",
-        "de": "Kann ich das auch online verlängern?",
-        "en": "Can I also renew it online?"
-      },
-      {
         "speaker": "Elisa",
         "side": "left",
+        "de": "Kann ich das auch online machen?",
+        "en": "Can I also do that online?"
+      },
+      {
+        "speaker": "Bibliothekarin",
+        "side": "right",
         "de": "Ja, auf unserer Webseite oder mit unserer App.",
         "en": "Yes, on our website or with our app."
       },
       {
-        "speaker": "Bibliothekarin",
-        "side": "right",
+        "speaker": "Elisa",
+        "side": "left",
         "de": "Super. Danke für Ihre Hilfe!",
         "en": "Great. Thank you for your help!"
       }
@@ -9792,8 +9798,8 @@
       {
         "speaker": "Zahnarztassistentin",
         "side": "right",
-        "de": "Ja, das ist kein Problem. Nur bitte vorher Zähne putzen.",
-        "en": "Yes, that is no problem. Just please brush your teeth beforehand."
+        "de": "Ja, das ist kein Problem. Putzen Sie danach bitte die Zähne.",
+        "en": "Yes, that's no problem. Please brush your teeth afterwards."
       },
       {
         "speaker": "Felix",
@@ -9858,8 +9864,8 @@
       {
         "speaker": "Mitarbeiter",
         "side": "right",
-        "de": "Vierhundertachtzig Euro im Jahr. Das spart Ihnen sechzig Euro.",
-        "en": "Four hundred and eighty euros a year. That saves you sixty euros."
+        "de": "Vierhundertachtzig Euro im Jahr. Das spart Ihnen hundertzwanzig Euro.",
+        "en": "480 euros a year. That saves you 120 euros."
       },
       {
         "speaker": "Sara",
@@ -9930,37 +9936,37 @@
       {
         "speaker": "Jonas",
         "side": "left",
-        "de": "Ich möchte mich bei einer Wohnung bewerben.",
+        "de": "Ich möchte mich um eine Wohnung bewerben.",
         "en": "I want to apply for a flat."
       },
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Du beginnst mit der Adresse des Empfängers oben rechts.",
-        "en": "You start with the recipient's address at the top right."
+        "de": "Du beginnst mit deiner eigenen Adresse oben links.",
+        "en": "You start with your own address at the top left."
       },
       {
         "speaker": "Jonas",
         "side": "left",
-        "de": "Und meine eigene Adresse?",
-        "en": "And my own address?"
+        "de": "Und die Adresse des Empfängers?",
+        "en": "And the recipient's address?"
       },
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Die kommt links oben. Dann folgt das Datum.",
-        "en": "That goes at the top left. Then comes the date."
+        "de": "Die kommt darunter. Rechts steht dann das Datum.",
+        "en": "That goes below it. The date is then on the right."
       },
       {
         "speaker": "Jonas",
         "side": "left",
-        "de": "Wie fange ich an? Mit „Sehr geehrte Damen und Herren\"?",
+        "de": "Wie fange ich an? Mit „Sehr geehrte Damen und Herren“?",
         "en": "How do I start? With \"Sehr geehrte Damen und Herren\"?"
       },
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Wenn du den Namen kennst, schreib besser „Sehr geehrter Herr Krause\".",
+        "de": "Wenn du den Namen kennst, schreib besser „Sehr geehrter Herr Krause“.",
         "en": "If you know the name, it is better to write \"Sehr geehrter Herr Krause\"."
       },
       {
@@ -9972,7 +9978,7 @@
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Dann schreib: „Sehr geehrter Herr Krause, ich bewerbe mich um die Wohnung in der Gartenstraße 5.\"",
+        "de": "Dann schreib: „Sehr geehrter Herr Krause, ich bewerbe mich um die Wohnung in der Gartenstraße 5.“",
         "en": "Then write: \"Dear Mr Krause, I am applying for the flat at Gartenstraße 5.\""
       },
       {
@@ -9984,8 +9990,8 @@
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Mit „Mit freundlichen Grüßen\" und dann deinen vollen Namen.",
-        "en": "With \"Mit freundlichen Grüßen\" and then your full name."
+        "de": "Du schreibst „Mit freundlichen Grüßen“ und dann deinen vollen Namen.",
+        "en": "You write \"Mit freundlichen Grüßen\" (kind regards) and then your full name."
       }
     ]
   },
@@ -10083,7 +10089,7 @@
     "id": "CONV122",
     "level": "A2",
     "title": "Im Kino",
-    "description": "Zwei Freunde kaufen Karten und snacks im Kino.",
+    "description": "Rico kauft Karten und Snacks im Kino.",
     "speakers": [
       {
         "name": "Rico",
@@ -10116,7 +10122,7 @@
       {
         "speaker": "Kassiererin",
         "side": "right",
-        "de": "„Sternenreise\"? Der läuft in Saal drei.",
+        "de": "„Sternenreise“? Der läuft in Saal drei.",
         "en": "\"Sternenreise\"? That is showing in screen three."
       },
       {
@@ -10254,7 +10260,7 @@
       {
         "speaker": "Vermieter",
         "side": "right",
-        "de": "Ab dem ersten nächsten Monats.",
+        "de": "Ab dem Ersten des nächsten Monats.",
         "en": "From the first of next month."
       }
     ]
@@ -10488,7 +10494,7 @@
       {
         "speaker": "Selin",
         "side": "left",
-        "de": "Die Artikel. Ich vergesse immer, ob es der, die oder das ist.",
+        "de": "Die Artikel. Ich vergesse immer, ob es der, die oder das heißt.",
         "en": "The articles. I always forget whether it is der, die or das."
       },
       {
@@ -10512,7 +10518,7 @@
       {
         "speaker": "Selin",
         "side": "left",
-        "de": "„Dark\" und „Babylon Berlin\". Die sind sehr spannend.",
+        "de": "„Dark“ und „Babylon Berlin“. Die sind sehr spannend.",
         "en": "\"Dark\" and \"Babylon Berlin\". They are very exciting."
       },
       {
@@ -10680,7 +10686,7 @@
       {
         "speaker": "Stefan",
         "side": "right",
-        "de": "Das ist sehr passend. Weißt du schon, wer dein Chef ist?",
+        "de": "Das passt sehr gut. Weißt du schon, wer dein Chef ist?",
         "en": "That is very suitable. Do you already know who your boss is?"
       },
       {
@@ -10704,7 +10710,7 @@
       {
         "speaker": "Stefan",
         "side": "right",
-        "de": "Im Erdgeschoss, links vom Aufzug. Heute Mittag zeige ich es dir.",
+        "de": "Im Erdgeschoss, links vom Aufzug. Heute Mittag zeige ich sie dir.",
         "en": "On the ground floor, to the left of the lift. I will show you at lunchtime today."
       }
     ]
@@ -10734,8 +10740,8 @@
       {
         "speaker": "Frau Vogel",
         "side": "right",
-        "de": "Oh, herzlichen Glückwunsch zum Geburtstag! Wann ist die Party?",
-        "en": "Oh, happy birthday! When is the party?"
+        "de": "Oh, vielen Dank für die Einladung! Wann ist die Party?",
+        "en": "Oh, thank you very much for the invitation! When is the party?"
       },
       {
         "speaker": "Paula",
@@ -10746,8 +10752,8 @@
       {
         "speaker": "Frau Vogel",
         "side": "right",
-        "de": "Das klingt wunderschön. Wo findet es statt?",
-        "en": "That sounds wonderful. Where will it take place?"
+        "de": "Das klingt schön. Wo findet sie statt?",
+        "en": "That sounds nice. Where does it take place?"
       },
       {
         "speaker": "Paula",
@@ -10764,7 +10770,7 @@
       {
         "speaker": "Paula",
         "side": "left",
-        "de": "Das wäre nett! Vielleicht eine Kleinigkeit zu essen oder trinken.",
+        "de": "Das wäre nett! Vielleicht eine Kleinigkeit zu essen oder zu trinken.",
         "en": "That would be nice! Perhaps something small to eat or drink."
       },
       {
@@ -10938,7 +10944,7 @@
       {
         "speaker": "Julia",
         "side": "right",
-        "de": "Du brauchst zuerst einen gemeinsamen Nenner. Was ist das Kleinste gemeinsame Vielfache von zwei und drei?",
+        "de": "Du brauchst zuerst einen gemeinsamen Nenner. Was ist das kleinste gemeinsame Vielfache von zwei und drei?",
         "en": "You first need a common denominator. What is the lowest common multiple of two and three?"
       },
       {
@@ -10983,7 +10989,7 @@
     "id": "CONV132",
     "level": "A2",
     "title": "Im Café",
-    "description": "Zwei Freunde treffen sich im Café zum Kaffee.",
+    "description": "Marc bestellt etwas im Café.",
     "speakers": [
       {
         "name": "Marc",
@@ -11232,8 +11238,8 @@
       {
         "speaker": "Florian",
         "side": "right",
-        "de": "Perfekt. Und den Müll raustragen?",
-        "en": "Perfect. And taking out the rubbish?"
+        "de": "Perfekt. Und wer trägt den Müll raus?",
+        "en": "Perfect. And who takes out the rubbish?"
       },
       {
         "speaker": "Nina",
@@ -11556,14 +11562,14 @@
       {
         "speaker": "Lars",
         "side": "right",
-        "de": "Das mache ich manchmal vergessen. Ich pass besser auf.",
+        "de": "Das vergesse ich manchmal. Ich passe besser auf.",
         "en": "I sometimes forget that. I will be more careful."
       },
       {
         "speaker": "Kerim",
         "side": "left",
-        "de": "Und das Handy nicht die ganze Nacht laden. Das braucht viel Strom.",
-        "en": "And do not charge the phone all night. That uses a lot of electricity."
+        "de": "Und lade das Handy nicht die ganze Nacht. Das kostet unnötig Strom.",
+        "en": "And don't charge your phone all night. That wastes electricity."
       },
       {
         "speaker": "Lars",
@@ -11580,7 +11586,7 @@
       {
         "speaker": "Lars",
         "side": "right",
-        "de": "Das tue ich immer. Ich finde Standby sinnlos.",
+        "de": "Das mache ich immer. Ich finde Standby sinnlos.",
         "en": "I always do that. I find standby pointless."
       },
       {
@@ -11664,14 +11670,14 @@
       {
         "speaker": "Marta",
         "side": "left",
-        "de": "Oh wie süß! Was für einen Kuchen?",
-        "en": "Oh how sweet! What kind of cake?"
+        "de": "Oh, wie lieb! Was für ein Kuchen ist es?",
+        "en": "Oh, how kind! What kind of cake is it?"
       },
       {
         "speaker": "Sabine",
         "side": "right",
-        "de": "Apfelkuchen, mit Zimt. Dein Lieblingsrezept.",
-        "en": "Apple cake, with cinnamon. Your favourite recipe."
+        "de": "Apfelkuchen, mit Zimt. Dein Lieblingskuchen.",
+        "en": "Apple cake with cinnamon. Your favourite cake."
       },
       {
         "speaker": "Marta",
@@ -11694,8 +11700,8 @@
       {
         "speaker": "Sabine",
         "side": "right",
-        "de": "Ich habe einen Tisch im Lieblingsrestaurant reserviert. Das wirst du lieben.",
-        "en": "I have reserved a table at my favourite restaurant. You will love it."
+        "de": "Ich habe einen Tisch in meinem Lieblingsrestaurant reserviert. Das wirst du lieben.",
+        "en": "I've booked a table at my favourite restaurant. You'll love it."
       }
     ]
   },
@@ -11730,7 +11736,7 @@
       {
         "speaker": "Georg",
         "side": "left",
-        "de": "Ich glaube Beton.",
+        "de": "Ich glaube, Beton.",
         "en": "I think concrete."
       },
       {
@@ -11826,7 +11832,7 @@
       {
         "speaker": "Herr Bauer",
         "side": "right",
-        "de": "Das tut mir leid. Hat der Arzt Ihnen krankgeschrieben?",
+        "de": "Das tut mir leid. Hat der Arzt Sie krankgeschrieben?",
         "en": "I am sorry to hear that. Did the doctor write you a sick note?"
       },
       {
@@ -11928,8 +11934,8 @@
       {
         "speaker": "Verkäuferin",
         "side": "right",
-        "de": "Dann hätte ich dieses Mitternachtsblau für Sie. Sehr elegant.",
-        "en": "Then I would have this midnight blue for you. Very elegant."
+        "de": "Dann hätte ich dieses Kleid in Mitternachtsblau für Sie. Sehr elegant.",
+        "en": "Then I have this dress in midnight blue for you. Very elegant."
       },
       {
         "speaker": "Emma",
@@ -12144,7 +12150,7 @@
       {
         "speaker": "Bibliothekar",
         "side": "right",
-        "de": "Ja! Mit der App \"onleihe\" können Sie alles digital ausleihen.",
+        "de": "Ja! Mit der App „Onleihe“ können Sie alles digital ausleihen.",
         "en": "Yes! With the \"onleihe\" app you can borrow everything digitally."
       }
     ]
@@ -12186,8 +12192,8 @@
       {
         "speaker": "Fotograf",
         "side": "right",
-        "de": "Keine dunklen Hemden bitte. Ein heller Hintergrund ist besser.",
-        "en": "No dark shirts please. A light background is better."
+        "de": "Am besten keine weiße Kleidung. Der Hintergrund ist nämlich hell.",
+        "en": "Preferably no white clothes, because the background is light."
       },
       {
         "speaker": "Sandra",
@@ -12198,8 +12204,8 @@
       {
         "speaker": "Fotograf",
         "side": "right",
-        "de": "Perfekt. Bitte schauen Sie direkt in die Kamera und lächeln Sie neutral.",
-        "en": "Perfect. Please look directly into the camera and smile neutrally."
+        "de": "Ja, das geht. Bitte schauen Sie direkt in die Kamera und machen Sie ein neutrales Gesicht.",
+        "en": "Yes, that works. Please look straight into the camera and keep a neutral expression."
       },
       {
         "speaker": "Sandra",
@@ -12216,14 +12222,14 @@
       {
         "speaker": "Sandra",
         "side": "left",
-        "de": "In Ordnung. Wie viele Fotos mache ich?",
+        "de": "In Ordnung. Wie viele Fotos machen Sie?",
         "en": "All right. How many photos will you take?"
       },
       {
         "speaker": "Fotograf",
         "side": "right",
-        "de": "Ich mache mehrere und Sie wählen das Beste. Drei Abzüge sind im Preis.",
-        "en": "I will take several and you choose the best one. Three prints are included in the price."
+        "de": "Ich mache mehrere und Sie wählen das beste aus. Vier Abzüge sind im Preis enthalten.",
+        "en": "I'll take several and you choose the best one. Four prints are included in the price."
       },
       {
         "speaker": "Sandra",
@@ -12286,7 +12292,7 @@
         "en": "Six weeks would be ideal. I have time in August and September."
       },
       {
-        "parameter": "Personalchefin",
+        "speaker": "Personalchefin",
         "side": "right",
         "de": "Wir nehmen normalerweise Praktikanten für sechs bis acht Wochen.",
         "en": "We normally take interns for six to eight weeks."
@@ -12498,14 +12504,14 @@
       {
         "speaker": "Herr Koch",
         "side": "left",
-        "de": "Auf keinen Fall! Ich komme morgen Abend vorbei.",
-        "en": "Not at all! I will come by tomorrow evening."
+        "de": "Doch, das mache ich gern! Ich komme morgen Abend vorbei.",
+        "en": "Yes, I'm happy to! I'll come by tomorrow evening."
       },
       {
         "speaker": "Frau Renz",
         "side": "right",
-        "de": "Dann freue ich mich. Gute Arbeit heute!",
-        "en": "Then I look forward to it. Have a good day at work!"
+        "de": "Dann freue ich mich. Einen schönen Arbeitstag heute!",
+        "en": "Then I look forward to it. Have a good day at work today!"
       }
     ]
   },
@@ -12540,7 +12546,7 @@
       {
         "speaker": "Jana",
         "side": "left",
-        "de": "Ich habe eine neue Serie auf Netflix entdeckt. Sie heißt \"The Crown\".",
+        "de": "Ich habe eine neue Serie auf Netflix entdeckt. Sie heißt „The Crown“.",
         "en": "I have discovered a new series on Netflix. It is called \"The Crown\"."
       },
       {
@@ -12624,7 +12630,7 @@
       {
         "speaker": "Herr Wolf",
         "side": "right",
-        "de": "Vielen Dank! Ich arbeite jeden Wochenend daran.",
+        "de": "Vielen Dank! Ich arbeite jedes Wochenende daran.",
         "en": "Many thanks! I work on it every weekend."
       },
       {
@@ -12828,7 +12834,7 @@
       {
         "speaker": "Tim",
         "side": "right",
-        "de": "Klick auf „Neue E-Mail\" oder „Verfassen\". Der Knopf ist oben links.",
+        "de": "Klick auf „Neue E-Mail“ oder „Verfassen“. Der Knopf ist oben links.",
         "en": "Click on \"New email\" or \"Compose\". The button is at the top left."
       },
       {
@@ -12840,7 +12846,7 @@
       {
         "speaker": "Tim",
         "side": "right",
-        "de": "In das Feld „An:\" ganz oben.",
+        "de": "In das Feld „An:“ ganz oben.",
         "en": "In the \"To:\" field right at the top."
       },
       {
@@ -12852,7 +12858,7 @@
       {
         "speaker": "Tim",
         "side": "right",
-        "de": "In das große weiße Feld darunter. Dann auf „Senden\" klicken.",
+        "de": "In das große weiße Feld darunter. Dann auf „Senden“ klicken.",
         "en": "In the large white field below. Then click \"Send\"."
       },
       {
@@ -13110,7 +13116,7 @@
       {
         "speaker": "Lea",
         "side": "right",
-        "de": "Ich mache Karteikarten und erkläre den Stoff jemandem. Das hilft sehr.",
+        "de": "Ich mache Karteikarten und erkläre jemandem den Stoff. Das hilft sehr.",
         "en": "I make flashcards and explain the material to someone. That helps a lot."
       },
       {
@@ -13170,8 +13176,8 @@
       {
         "speaker": "Felix",
         "side": "right",
-        "de": "Haben sie auch eine Wasserrutsche?",
-        "en": "Do they also have a water slide?"
+        "de": "Gibt es da auch eine Wasserrutsche?",
+        "en": "Is there a water slide there too?"
       },
       {
         "speaker": "Mama",
@@ -13194,7 +13200,7 @@
       {
         "speaker": "Felix",
         "side": "right",
-        "de": "Schade. Was brauche ich mit?",
+        "de": "Schade. Was muss ich mitnehmen?",
         "en": "What a shame. What do I need to bring?"
       },
       {
@@ -13266,7 +13272,7 @@
       {
         "speaker": "Techniker",
         "side": "right",
-        "de": "Das Display-Austausch kostet bei dem Modell circa hundertdreißig Euro.",
+        "de": "Der Display-Austausch kostet bei dem Modell circa hundertdreißig Euro.",
         "en": "The display replacement for that model costs around one hundred and thirty euros."
       },
       {
@@ -13338,7 +13344,7 @@
       {
         "speaker": "Stadtführer",
         "side": "right",
-        "de": "Willkommen zur Stadtführung! Ich bin Ihr Führer, mein Name ist Herr Schneider.",
+        "de": "Willkommen zur Stadtführung! Ich bin Ihr Stadtführer, mein Name ist Herr Schneider.",
         "en": "Welcome to the city tour! I am your guide, my name is Mr Schneider."
       },
       {
@@ -13386,8 +13392,8 @@
       {
         "speaker": "Stadtführer",
         "side": "right",
-        "de": "Natürlich! Hier draußen immer. Einige Museen haben Fotoverbote.",
-        "en": "Of course! Outside always. Some museums have photography bans."
+        "de": "Natürlich! Hier draußen immer. In manchen Museen ist es verboten.",
+        "en": "Of course! Always out here. In some museums it is forbidden."
       },
       {
         "speaker": "Clara",
@@ -13434,19 +13440,19 @@
       {
         "speaker": "Bahnmitarbeiterin",
         "side": "right",
-        "de": "Das ist ärgerlich. Wann wäre der nächste Zug?",
-        "en": "That is annoying. When would the next train be?"
+        "de": "Das ist ärgerlich. Haben Sie schon nach dem nächsten Zug geschaut?",
+        "en": "That's annoying. Have you already looked up the next train?"
       },
       {
         "speaker": "Markus",
         "side": "left",
-        "de": "Das weiß ich nicht. Können Sie nachschauen?",
-        "en": "I do not know. Can you check?"
+        "de": "Nein. Können Sie bitte nachschauen?",
+        "en": "No. Could you please check?"
       },
       {
         "speaker": "Bahnmitarbeiterin",
         "side": "right",
-        "de": "Natürlich. Der nächste Zug nach Hamburg fährt um 14:45 ab Gleis zwei.",
+        "de": "Natürlich. Der nächste Zug nach Hamburg fährt um 14:45 Uhr ab Gleis zwei.",
         "en": "Of course. The next train to Hamburg leaves at 14:45 from platform two."
       },
       {
@@ -13482,7 +13488,7 @@
       {
         "speaker": "Bahnmitarbeiterin",
         "side": "right",
-        "de": "Mit dem Regionalexpress dauert es länger, aber kostet fünfundzwanzig Euro.",
+        "de": "Mit dem Regionalexpress dauert es länger, aber das kostet nur fünfundzwanzig Euro.",
         "en": "With the regional express it takes longer, but costs twenty-five euros."
       },
       {
@@ -13494,7 +13500,7 @@
       {
         "speaker": "Bahnmitarbeiterin",
         "side": "right",
-        "de": "Etwa zwei Stunden mehr. Ankunft um 18:30 statt 16:15.",
+        "de": "Etwa zwei Stunden mehr. Ankunft um 18:30 Uhr statt um 16:15 Uhr.",
         "en": "About two hours more. Arrival at 18:30 instead of 16:15."
       }
     ]
@@ -13536,8 +13542,8 @@
       {
         "speaker": "Dr. Frank",
         "side": "right",
-        "de": "Ist sie auch träge oder nur beim Fressen?",
-        "en": "Is she also lethargic or just with eating?"
+        "de": "Ist sie auch sehr müde, oder frisst sie nur wenig?",
+        "en": "Is she also very tired, or is she just eating little?"
       },
       {
         "speaker": "Anna",
@@ -13620,7 +13626,7 @@
       {
         "speaker": "Mia",
         "side": "left",
-        "de": "Yay! Und darf ich auch Zuckerwatte haben?",
+        "de": "Juhu! Und darf ich auch Zuckerwatte haben?",
         "en": "Yay! And may I also have candy floss?"
       },
       {
@@ -13854,7 +13860,7 @@
       {
         "speaker": "Vereinsleiter",
         "side": "right",
-        "de": "Nur Fußballschuhe und Schienbeinschoner. Trikots bekommen Sie vom Verein.",
+        "de": "Nur Fußballschuhe und Schienbeinschoner. Trikots bekommst du vom Verein.",
         "en": "Just football boots and shin pads. The club provides the kits."
       }
     ]
@@ -13896,7 +13902,7 @@
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Ja, ich fange nächste Woche bei einer neuen Stelle an. In München.",
+        "de": "Ja, ich fange nächste Woche eine neue Stelle an. In München.",
         "en": "Yes, I am starting a new job next week. In Munich."
       },
       {
@@ -14034,7 +14040,7 @@
       {
         "speaker": "Sara",
         "side": "right",
-        "de": "Gute Besserung! Melde dich wenn du wieder gesund bist.",
+        "de": "Gute Besserung! Melde dich, wenn du wieder gesund bist.",
         "en": "Get well soon! Let me know when you are well again."
       }
     ]
@@ -14082,8 +14088,8 @@
       {
         "speaker": "Klaus",
         "side": "left",
-        "de": "Also dreiundzwanzig Euro pro Nacht. Gut.",
-        "en": "So twenty-three euros per night. Good."
+        "de": "Also siebenundzwanzig Euro pro Nacht. Gut.",
+        "en": "So 27 euros per night. Good."
       },
       {
         "speaker": "Campingplatzbetreiber",
@@ -14124,7 +14130,7 @@
       {
         "speaker": "Campingplatzbetreiber",
         "side": "right",
-        "de": "Überall auf den Stellplätzen. Aber kein offenem Feuer bitte.",
+        "de": "Überall auf den Stellplätzen. Aber bitte kein offenes Feuer.",
         "en": "Anywhere on the pitches. But no open fire please."
       }
     ]
@@ -14184,14 +14190,14 @@
       {
         "speaker": "Anja",
         "side": "left",
-        "de": "Das klingt fantastisch. Und du Anja, was hast du gemacht?",
-        "en": "That sounds fantastic. And you Anja, what did you do?"
+        "de": "Das klingt fantastisch. Da möchte ich auch mal hin.",
+        "en": "That sounds fantastic. I'd like to go there too some time."
       },
       {
         "speaker": "Peter",
         "side": "right",
-        "de": "Ich meine, was hast du gemacht?",
-        "en": "I mean, what did you do?"
+        "de": "Und du, Anja? Was hast du gemacht?",
+        "en": "And you, Anja? What did you do?"
       },
       {
         "speaker": "Anja",
@@ -14346,13 +14352,13 @@
       {
         "speaker": "Koordinatorin",
         "side": "right",
-        "de": "Das ist wunderbar. Welche Zeit haben Sie pro Woche?",
+        "de": "Das ist wunderbar. Wie viel Zeit haben Sie pro Woche?",
         "en": "That is wonderful. How much time do you have per week?"
       },
       {
         "speaker": "Sara",
         "side": "left",
-        "de": "Samstags bin ich frei. Vier bis sechs Stunden könnte ich helfen.",
+        "de": "Samstags habe ich frei. Vier bis sechs Stunden könnte ich helfen.",
         "en": "I am free on Saturdays. I could help for four to six hours."
       },
       {
@@ -14448,7 +14454,7 @@
       {
         "speaker": "Mei",
         "side": "left",
-        "de": "Die Pünktlichkeit. Wenn jemand sagt „um drei Uhr\", dann kommt er auch um drei.",
+        "de": "Die Pünktlichkeit. Wenn jemand sagt „um drei Uhr“, dann kommt er auch um drei.",
         "en": "The punctuality. If someone says \"at three o'clock\", they arrive at three."
       },
       {
@@ -14532,7 +14538,7 @@
       {
         "speaker": "Frau Klein",
         "side": "left",
-        "de": "Nein, ich weiß nicht wie das geht.",
+        "de": "Nein, ich weiß nicht, wie das geht.",
         "en": "No, I do not know how to do that."
       },
       {
@@ -14562,7 +14568,7 @@
       {
         "speaker": "Elektriker",
         "side": "right",
-        "de": "Der Anfahrt kostet fünfzig Euro. Die Arbeit wird nach Zeit berechnet.",
+        "de": "Die Anfahrt kostet fünfzig Euro. Die Arbeit wird nach Zeit berechnet.",
         "en": "The call-out costs fifty euros. The work is calculated by time."
       },
       {
@@ -14658,8 +14664,8 @@
       {
         "speaker": "Tim",
         "side": "left",
-        "de": "Ich bringe meine eigenen mit. Spar das Geld.",
-        "en": "I will bring my own. Save the money."
+        "de": "Ich bringe meine eigenen mit. Dann spare ich das Geld.",
+        "en": "I'll bring my own. Then I'll save the money."
       },
       {
         "speaker": "Alex",
@@ -14778,8 +14784,8 @@
       {
         "speaker": "Karin",
         "side": "left",
-        "de": "Guten Tag. Ich habe online Lebensmittel bestellt, aber eine Bestellung fehlt.",
-        "en": "Good day. I ordered groceries online, but one item is missing."
+        "de": "Guten Tag. Ich habe online Lebensmittel bestellt, aber ein Produkt fehlt.",
+        "en": "Hello. I ordered groceries online, but one product is missing."
       },
       {
         "speaker": "Kundenservice",
@@ -14796,14 +14802,14 @@
       {
         "speaker": "Kundenservice",
         "side": "right",
-        "de": "Darf ich Ihre Bestellnummer?",
-        "en": "May I have your order number?"
+        "de": "Wie ist Ihre Bestellnummer?",
+        "en": "What is your order number?"
       },
       {
         "speaker": "Karin",
         "side": "left",
-        "de": "Ja, die Nummer ist 87654.",
-        "en": "Yes, the number is 87654."
+        "de": "Die Nummer ist 87654.",
+        "en": "The number is 87654."
       },
       {
         "speaker": "Kundenservice",
@@ -14844,8 +14850,8 @@
       {
         "speaker": "Kundenservice",
         "side": "right",
-        "de": "Gern! Es tut uns leid für den Fehler. Guten Appetit!",
-        "en": "You are welcome! We are sorry for the mistake. Enjoy your meal!"
+        "de": "Gern! Entschuldigen Sie bitte den Fehler. Guten Appetit!",
+        "en": "You're welcome! Please excuse the mistake. Enjoy your meal!"
       }
     ]
   },
@@ -14976,8 +14982,8 @@
       {
         "speaker": "Sekretärin",
         "side": "right",
-        "de": "Der zuständige Mitarbeiter ist leider gerade nicht erreichbar. Soll ich eine Nachricht nehmen?",
-        "en": "The person in charge is unfortunately not available at the moment. Shall I take a message?"
+        "de": "Der zuständige Mitarbeiter ist leider gerade nicht erreichbar. Möchten Sie eine Nachricht hinterlassen?",
+        "en": "The person responsible is unfortunately not available right now. Would you like to leave a message?"
       },
       {
         "speaker": "Lukas",
@@ -15078,8 +15084,8 @@
       {
         "speaker": "Mitarbeiterin",
         "side": "right",
-        "de": "Ja, der Dom hat keinen Eintritt. Das Museum kostet acht Euro.",
-        "en": "Yes, the cathedral is free. The museum costs eight euros."
+        "de": "Ja, der Dom kostet nichts. Das Museum kostet acht Euro.",
+        "en": "Yes, the cathedral costs nothing. The museum costs eight euros."
       },
       {
         "speaker": "Marco",
@@ -15138,8 +15144,8 @@
       {
         "speaker": "Frau Huber",
         "side": "right",
-        "de": "Guten Morgen, Frau Jana Kranz. Bitte setzen Sie sich.",
-        "en": "Good morning, Ms Jana Kranz. Please sit down."
+        "de": "Guten Morgen, Frau Kranz. Bitte setzen Sie sich.",
+        "en": "Good morning, Ms Kranz. Please take a seat."
       },
       {
         "speaker": "Jana",
@@ -15180,7 +15186,7 @@
       {
         "speaker": "Jana",
         "side": "left",
-        "de": "Fünfzehn bis zwanzig Stunden. Wochenenden bin ich immer frei.",
+        "de": "Fünfzehn bis zwanzig Stunden. Am Wochenende habe ich immer Zeit.",
         "en": "Fifteen to twenty hours. I am always free at weekends."
       },
       {
@@ -15198,7 +15204,7 @@
       {
         "speaker": "Frau Huber",
         "side": "right",
-        "de": "Können Sie auch manchmal unter der Woche, wenn jemand krank ist?",
+        "de": "Können Sie auch manchmal unter der Woche arbeiten, wenn jemand krank ist?",
         "en": "Can you also come in during the week sometimes if someone is ill?"
       },
       {
@@ -15264,7 +15270,7 @@
       {
         "speaker": "Daniel",
         "side": "left",
-        "de": "Am ersten nächsten Monats, wenn ich mein Gehalt bekomme.",
+        "de": "Am Ersten des nächsten Monats, wenn ich mein Gehalt bekomme.",
         "en": "On the first of next month, when I get my salary."
       },
       {
@@ -15294,8 +15300,8 @@
       {
         "speaker": "Max",
         "side": "right",
-        "de": "Gut. Und das nächste Mal – Ersparnisse bilden!",
-        "en": "Good. And next time – build up some savings!"
+        "de": "Gut. Und leg nächstes Mal ein bisschen Geld zurück!",
+        "en": "Good. And put a little money aside next time!"
       }
     ]
   },
@@ -15372,7 +15378,7 @@
       {
         "speaker": "Mitfahrer",
         "side": "right",
-        "de": "An der Haltestelle „Universität\". Die Ansage sagt es auch an.",
+        "de": "An der Haltestelle „Universität“. Das hören Sie auch in der Ansage.",
         "en": "At the \"Universität\" stop. The announcement says it too."
       },
       {
@@ -15438,8 +15444,8 @@
       {
         "speaker": "Tobias",
         "side": "right",
-        "de": "Da hast du einen Punkt. Ich habe tatsächlich überlegt, weniger zu fliegen. Letztes Jahr war ich fünfmal im Ausland.",
-        "en": "You have a point there. I have actually been thinking about flying less. Last year I was abroad five times."
+        "de": "Da hast du recht. Ich habe tatsächlich überlegt, weniger zu fliegen. Letztes Jahr war ich fünfmal im Ausland.",
+        "en": "You're right there. I have actually been thinking about flying less. Last year I was abroad five times."
       },
       {
         "speaker": "Leila",
@@ -15474,7 +15480,7 @@
       {
         "speaker": "Tobias",
         "side": "right",
-        "de": "Du hast mich überzeugt. Vielleicht kommen wir demnächst zusammen zur Fridays-for-Future-Demo?",
+        "de": "Du hast mich überzeugt. Vielleicht gehen wir demnächst zusammen zur Fridays-for-Future-Demo?",
         "en": "You have convinced me. Maybe we could go to the Fridays for Future demo together soon?"
       },
       {
@@ -15624,7 +15630,7 @@
       {
         "speaker": "Amira",
         "side": "left",
-        "de": "Ich bin im dritten Semester Betriebswirtschaft. Ich würde gerne ab dem fünften Semester ins Ausland.",
+        "de": "Ich bin im dritten Semester Betriebswirtschaft. Ich würde gerne ab dem fünften Semester ins Ausland gehen.",
         "en": "I am in my third semester of business studies. I would like to go abroad from the fifth semester."
       },
       {
@@ -15636,7 +15642,7 @@
       {
         "speaker": "Amira",
         "side": "left",
-        "de": "Am liebsten würde ich nach Spanien oder Argentinien, um mein Spanisch zu verbessern.",
+        "de": "Am liebsten würde ich nach Spanien oder Argentinien gehen, um mein Spanisch zu verbessern.",
         "en": "I would most like to go to Spain or Argentina to improve my Spanish."
       },
       {
@@ -15690,7 +15696,7 @@
       {
         "speaker": "Beraterin Frau Jung",
         "side": "right",
-        "de": "Die Bewerbungsfrist ist im November für das folgende Wintersemester. Ich empfehle frühzeitig anzufangen.",
+        "de": "Die Bewerbungsfrist ist im November für das folgende Wintersemester. Ich empfehle, frühzeitig anzufangen.",
         "en": "The application deadline is in November for the following winter semester. I recommend starting early."
       }
     ]
@@ -15800,7 +15806,7 @@
   {
     "id": "CONV045",
     "level": "B1",
-    "title": "Gesundheitssystem — Erfahrungen",
+    "title": "Gesundheitssystem – Erfahrungen",
     "description": "Zwei Bekannte vergleichen das Gesundheitssystem in verschiedenen Ländern.",
     "speakers": [
       {
@@ -15882,8 +15888,8 @@
       {
         "speaker": "Thomas",
         "side": "right",
-        "de": "Viele junge Ärzte wollen lieber in Städten arbeiten. Außerdem ist die Ausbildung sehr lang und teuer.",
-        "en": "Many young doctors prefer to work in cities. Also the training is very long and expensive."
+        "de": "Viele junge Ärzte wollen lieber in Städten arbeiten. Außerdem ist die Ausbildung sehr lang und anstrengend.",
+        "en": "Many young doctors prefer to work in cities. Also, the training is very long and demanding."
       },
       {
         "speaker": "Giulia",
@@ -15966,8 +15972,8 @@
       {
         "speaker": "Nadia",
         "side": "left",
-        "de": "Genau. In Wien funktioniert das gut. Fast die Hälfte der Bevölkerung wohnt dort in Gemeindebauten.",
-        "en": "Exactly. In Vienna that works well. Almost half the population lives in council housing there."
+        "de": "Genau. In Wien funktioniert das gut. Rund die Hälfte der Bevölkerung wohnt dort in geförderten Wohnungen.",
+        "en": "Exactly. It works well in Vienna. Around half the population there lives in subsidised housing."
       },
       {
         "speaker": "Fabian",
@@ -16004,7 +16010,7 @@
   {
     "id": "CONV047",
     "level": "B1",
-    "title": "Soziale Medien — Fluch oder Segen?",
+    "title": "Soziale Medien – Fluch oder Segen?",
     "description": "Zwei Freunde diskutieren über den Einfluss sozialer Medien.",
     "speakers": [
       {
@@ -16020,7 +16026,7 @@
       {
         "speaker": "Rania",
         "side": "left",
-        "de": "Erik, ich habe Instagram für einen Monat gelöscht. Ich fühle mich viel besser seitdem.",
+        "de": "Erik, ich habe Instagram für einen Monat gelöscht. Seitdem fühle ich mich viel besser.",
         "en": "Erik, I deleted Instagram for a month. I feel much better since then."
       },
       {
@@ -16080,7 +16086,7 @@
       {
         "speaker": "Rania",
         "side": "left",
-        "de": "Ja, aber die verdienen so viel Geld mit unserem Aufmerksamkeit, dass sie wenig Anreiz haben, etwas zu ändern.",
+        "de": "Ja, aber die verdienen so viel Geld mit unserer Aufmerksamkeit, dass sie wenig Anreiz haben, etwas zu ändern.",
         "en": "Yes, but they earn so much money from our attention that they have little incentive to change anything."
       },
       {
@@ -16164,13 +16170,13 @@
       {
         "speaker": "Kemal",
         "side": "right",
-        "de": "Kommt drauf an. Wildfang aus überfischten Gebieten ist ein Problem. Am besten mit Nachhaltigkeitslabel kaufen.",
-        "en": "It depends. Wild catch from overfished areas is a problem. Best to buy with a sustainability label."
+        "de": "Kommt drauf an. Wildfang aus überfischten Gebieten ist ein Problem. Am besten kauft man Fisch mit einem Nachhaltigkeitssiegel, zum Beispiel MSC.",
+        "en": "It depends. Wild catch from overfished areas is a problem. It is best to buy fish with a sustainability label, for example MSC."
       },
       {
         "speaker": "Sarah",
         "side": "left",
-        "de": "Ah, ich kannte das MSC-Siegel noch nicht. Ich werde darauf achten.",
+        "de": "Ah, das MSC-Siegel kannte ich noch nicht. Ich werde darauf achten.",
         "en": "Ah, I didn't know the MSC label yet. I will pay attention to that."
       },
       {
@@ -16350,7 +16356,7 @@
       {
         "speaker": "Mei",
         "side": "left",
-        "de": "Ja, ich gehe manchmal in ein chinesisches Kulturzentrum. Aber ich will auch wirklich ankommen hier.",
+        "de": "Ja, ich gehe manchmal in ein chinesisches Kulturzentrum. Aber ich will auch hier wirklich ankommen.",
         "en": "Yes, I sometimes go to a Chinese cultural centre. But I also really want to settle here."
       },
       {
@@ -16434,7 +16440,7 @@
       {
         "speaker": "David",
         "side": "right",
-        "de": "Ja, ich helfe seit einem Jahr bei der Tafeln mit – das ist eine Organisation, die Lebensmittel an Bedürftige verteilt.",
+        "de": "Ja, ich helfe seit einem Jahr bei der Tafel mit – das ist eine Organisation, die Lebensmittel an Bedürftige verteilt.",
         "en": "Yes, I have been helping at the Tafel for a year – that is an organisation that distributes food to those in need."
       },
       {
@@ -16464,8 +16470,8 @@
       {
         "speaker": "Anna",
         "side": "left",
-        "de": "Was bekommst du persönlich daraus?",
-        "en": "What do you personally get out of it?"
+        "de": "Was gibt dir das persönlich?",
+        "en": "What does it give you personally?"
       },
       {
         "speaker": "David",
@@ -16482,8 +16488,8 @@
       {
         "speaker": "David",
         "side": "right",
-        "de": "Am einfachsten ist es, auf der Plattform ehrenamt.de zu suchen. Dort findet man alles in der Nähe.",
-        "en": "The easiest way is to search on the platform ehrenamt.de. You can find everything nearby there."
+        "de": "Am einfachsten ist es, im Internet nach einer Freiwilligenagentur zu suchen. Dort findet man alles in der Nähe.",
+        "en": "The easiest way is to search online for a volunteer agency. There you can find everything nearby."
       },
       {
         "speaker": "Anna",
@@ -16506,8 +16512,8 @@
       {
         "speaker": "David",
         "side": "right",
-        "de": "Super! Es gibt auch NABU und andere Naturschutzorganisationen. Da kann ich dir Kontakte geben.",
-        "en": "Great! There is also NABU and other nature conservation organisations. I can give you contacts there."
+        "de": "Super! Es gibt den NABU und andere Naturschutzorganisationen. Da kann ich dir Kontakte geben.",
+        "en": "Great! There is NABU and other nature conservation organisations. I can give you contacts there."
       }
     ]
   },
@@ -16662,7 +16668,7 @@
       {
         "speaker": "Sozialarbeiterin Frau Koch",
         "side": "right",
-        "de": "Dann haben Sie gute Chancen. Die Ingenieurskammer prüft ausländische Abschlüsse.",
+        "de": "Dann haben Sie gute Chancen. Die Ingenieurkammer prüft ausländische Abschlüsse.",
         "en": "Then you have good chances. The engineers' association examines foreign qualifications."
       },
       {
@@ -16836,8 +16842,8 @@
       {
         "speaker": "Julia",
         "side": "left",
-        "de": "Hannah, du warst doch letztes Jahr sechs Monate in Südamerika. Was war die prägende Erfahrung?",
-        "en": "Hannah, you were in South America for six months last year, weren't you. What was the formative experience?"
+        "de": "Hannah, du warst doch letztes Jahr sechs Monate in Südamerika. Was war die prägendste Erfahrung?",
+        "en": "Hannah, you were in South America for six months last year, weren't you? What was the most formative experience?"
       },
       {
         "speaker": "Hannah",
@@ -16884,8 +16890,8 @@
       {
         "speaker": "Julia",
         "side": "left",
-        "de": "Ich habe ähnliches nach meiner Reise nach Japan erfahren. Die Ruhe dort hat mich fasziniert.",
-        "en": "I experienced something similar after my trip to Japan. The calm there fascinated me."
+        "de": "Ich habe auf meiner Reise nach Japan Ähnliches erlebt. Die Ruhe dort hat mich fasziniert.",
+        "en": "I experienced something similar on my trip to Japan. The calm there fascinated me."
       },
       {
         "speaker": "Hannah",
@@ -16896,7 +16902,7 @@
       {
         "speaker": "Julia",
         "side": "left",
-        "de": "Die Pünktlichkeit und das Respektverhalten. Alles läuft so geordnet ab.",
+        "de": "Die Pünktlichkeit und der respektvolle Umgang. Alles läuft so geordnet ab.",
         "en": "The punctuality and respectful behaviour. Everything runs so orderly."
       },
       {
@@ -16914,8 +16920,8 @@
       {
         "speaker": "Hannah",
         "side": "right",
-        "de": "Ha! Dafür hast du jetzt Grundkenntnisse in Japanisch. Ich neidlose dich dafür.",
-        "en": "Ha! At least you now have basic knowledge of Japanese. I envy you for that."
+        "de": "Ha! Dafür hast du jetzt Grundkenntnisse in Japanisch. Da bin ich fast ein bisschen neidisch.",
+        "en": "Ha! But now you have basic Japanese. I'm almost a little jealous."
       }
     ]
   },
@@ -16968,7 +16974,7 @@
       {
         "speaker": "Maria",
         "side": "right",
-        "de": "Ja, „Die Gedanken sind frei\" – das alte deutsche Volkslied. Es steht für Freiheit.",
+        "de": "Ja, „Die Gedanken sind frei“ – das alte deutsche Volkslied. Es steht für Freiheit.",
         "en": "Yes, \"Die Gedanken sind frei\" – the old German folk song. It stands for freedom."
       },
       {
@@ -16992,8 +16998,8 @@
       {
         "speaker": "Maria",
         "side": "right",
-        "de": "Da stimme ich dir zu. Wenn man kein gemeinsames Wort hat, kann man zusammen singen.",
-        "en": "I agree with you there. When you don't share a common word, you can sing together."
+        "de": "Da stimme ich dir zu. Auch ohne gemeinsame Sprache kann man zusammen singen.",
+        "en": "I agree with you. Even without a common language, you can sing together."
       },
       {
         "speaker": "Leo",
@@ -17100,7 +17106,7 @@
       {
         "speaker": "Hanna",
         "side": "left",
-        "de": "Es hängt davon ab, wie wichtig dir deine Privatsphäre ist. Ich finde es den Aufwand wert.",
+        "de": "Es hängt davon ab, wie wichtig dir deine Privatsphäre ist. Ich finde, es ist den Aufwand wert.",
         "en": "It depends on how important your privacy is to you. I think it is worth the effort."
       },
       {
@@ -17262,7 +17268,7 @@
       {
         "speaker": "Alex",
         "side": "right",
-        "de": "Das Thema Eigentum bereitet mir auch Kopfzerbrechen. Immobilienpreise sind explodiert.",
+        "de": "Das Thema Eigentum bereitet mir auch Kopfzerbrechen. Die Immobilienpreise sind explodiert.",
         "en": "The topic of property gives me a headache too. Real estate prices have exploded."
       },
       {
@@ -17346,7 +17352,7 @@
       {
         "speaker": "Schülerin Ayse",
         "side": "left",
-        "de": "Frau Berg, ich habe „Der Vorleser\" jetzt zu Ende gelesen. Es hat mich sehr bewegt.",
+        "de": "Frau Berg, ich habe „Der Vorleser“ jetzt zu Ende gelesen. Es hat mich sehr bewegt.",
         "en": "Ms Berg, I have now finished reading \"The Reader\". It moved me deeply."
       },
       {
@@ -17400,19 +17406,19 @@
       {
         "speaker": "Lehrerin Frau Berg",
         "side": "right",
-        "de": "Wunderschön beobachtet. Literatur ist manchmal das einzige, was Menschen verbindet.",
+        "de": "Wunderschön beobachtet. Literatur ist manchmal das Einzige, was Menschen verbindet.",
         "en": "Beautifully observed. Literature is sometimes the only thing that connects people."
       },
       {
         "speaker": "Schülerin Ayse",
         "side": "left",
-        "de": "Können Sie mir andere Bücher empfehlen, die ähnlich denken lassen?",
-        "en": "Can you recommend other books that make you think similarly?"
+        "de": "Können Sie mir andere Bücher empfehlen, die auch so zum Nachdenken anregen?",
+        "en": "Can you recommend other books that are just as thought-provoking?"
       },
       {
         "speaker": "Lehrerin Frau Berg",
         "side": "right",
-        "de": "„Effi Briest\" von Fontane oder „Die Blechtrommel\" von Grass – beides große deutsche Romane.",
+        "de": "„Effi Briest“ von Fontane oder „Die Blechtrommel“ von Grass – beides große deutsche Romane.",
         "en": "\"Effi Briest\" by Fontane or \"The Tin Drum\" by Grass – both great German novels."
       },
       {
@@ -17466,8 +17472,8 @@
       {
         "speaker": "Lukas",
         "side": "right",
-        "de": "Da hast du einen Punkt. Ich merke auch, dass ich zu oft gedankenlos durch den Feed scrolle.",
-        "en": "You have a point there. I also notice that I scroll through the feed too often without thinking."
+        "de": "Da hast du recht. Ich merke auch, dass ich zu oft gedankenlos durch den Feed scrolle.",
+        "en": "You're right there. I also notice that I scroll through the feed too often without thinking."
       },
       {
         "speaker": "Hannah",
@@ -17562,7 +17568,7 @@
       {
         "speaker": "Fatima",
         "side": "left",
-        "de": "Ich habe mich sogar für einen geförderten Wohnungsplatz beworben. Aber die Warteliste ist endlos.",
+        "de": "Ich habe mich sogar für eine geförderte Wohnung beworben. Aber die Warteliste ist endlos.",
         "en": "I have even applied for a subsidised housing place. But the waiting list is endless."
       },
       {
@@ -17592,7 +17598,7 @@
       {
         "speaker": "Inge",
         "side": "right",
-        "de": "Ich verstehe. Vielleicht wäre ein Stadtrand eine Option? Die Verbindungen sind oft gut.",
+        "de": "Ich verstehe. Vielleicht wäre der Stadtrand eine Option? Die Verbindungen sind oft gut.",
         "en": "I understand. Perhaps the outskirts of the city would be an option? The connections are often good."
       },
       {
@@ -17682,7 +17688,7 @@
       {
         "speaker": "Herr Vogt",
         "side": "left",
-        "de": "Wie lange braucht es, bis sich die Werte verbessern?",
+        "de": "Wie lange dauert es, bis sich die Werte verbessern?",
         "en": "How long does it take for the values to improve?"
       },
       {
@@ -18006,8 +18012,8 @@
       {
         "speaker": "Frau Lenz",
         "side": "right",
-        "de": "Studien zeigen, dass Fußgängerzonen den Einzelhandel oft ankurbeln, nicht schaden.",
-        "en": "Studies show that pedestrian zones often boost retail trade, they do not harm it."
+        "de": "Studien zeigen, dass Fußgängerzonen dem Einzelhandel oft helfen und nicht schaden.",
+        "en": "Studies show that pedestrian zones often help retail and do not harm it."
       },
       {
         "speaker": "Herr Kretschmer",
@@ -18024,8 +18030,8 @@
       {
         "speaker": "Herr Kretschmer",
         "side": "left",
-        "de": "Damit stimme ich zu. Aber die Busse und Bahnen sind doch bereits überfüllt.",
-        "en": "I agree with that. But the buses and trains are already overcrowded."
+        "de": "Da stimme ich Ihnen zu. Aber die Busse und Bahnen sind doch bereits überfüllt.",
+        "en": "I agree with you. But the buses and trains are already overcrowded."
       },
       {
         "speaker": "Frau Lenz",
@@ -18114,7 +18120,7 @@
       {
         "speaker": "Alina",
         "side": "left",
-        "de": "Du hast recht. Ich weiß das rational. Aber emotional ist es schwer.",
+        "de": "Du hast recht. Rational weiß ich das. Aber emotional ist es schwer.",
         "en": "You are right. I know that rationally. But emotionally it is difficult."
       },
       {
@@ -18282,7 +18288,7 @@
       {
         "speaker": "Carla",
         "side": "left",
-        "de": "Das ist schwieriger als es klingt. Selbst erfahrene Leser werden manchmal getäuscht.",
+        "de": "Das ist schwieriger, als es klingt. Selbst erfahrene Leser werden manchmal getäuscht.",
         "en": "That is more difficult than it sounds. Even experienced readers are sometimes deceived."
       },
       {
@@ -18366,8 +18372,8 @@
       {
         "speaker": "Oma Elisabeth",
         "side": "right",
-        "de": "Aber Kinder brauchen doch Stabilität. Ist eine Ehe nicht stabilisierender?",
-        "en": "But children need stability. Is a marriage not more stabilising?"
+        "de": "Aber Kinder brauchen doch Stabilität. Gibt eine Ehe nicht mehr Sicherheit?",
+        "en": "But children need stability. Doesn't a marriage give more security?"
       },
       {
         "speaker": "Mia",
@@ -18396,8 +18402,8 @@
       {
         "speaker": "Mia",
         "side": "left",
-        "de": "Es geht mehr darum, ob man glücklich ist, als ob man Papiere hat.",
-        "en": "It is more about whether you are happy than whether you have papers."
+        "de": "Es geht mehr darum, ob man glücklich ist, als darum, ob man verheiratet ist.",
+        "en": "It is more about whether you are happy than whether you are married."
       },
       {
         "speaker": "Oma Elisabeth",
@@ -18498,7 +18504,7 @@
       {
         "speaker": "Oliver",
         "side": "left",
-        "de": "Das ist komplex. Aber der erste Schritt ist Bewusstsein schaffen.",
+        "de": "Das ist komplex. Aber der erste Schritt ist, Bewusstsein zu schaffen.",
         "en": "That is complex. But the first step is raising awareness."
       },
       {
@@ -18540,7 +18546,7 @@
       {
         "speaker": "Felix",
         "side": "left",
-        "de": "Aber was ist der Sinn, wenn niemand es versteht?",
+        "de": "Aber was ist der Sinn, wenn niemand sie versteht?",
         "en": "But what is the point if nobody understands it?"
       },
       {
@@ -18714,7 +18720,7 @@
       {
         "speaker": "Markus",
         "side": "right",
-        "de": "Das klingt interessant. Hast du schon eine Idee wohin?",
+        "de": "Das klingt interessant. Hast du schon eine Idee, wohin?",
         "en": "That sounds interesting. Do you already have an idea where?"
       },
       {
@@ -18732,7 +18738,7 @@
       {
         "speaker": "Janine",
         "side": "left",
-        "de": "Und viel nachhaltiger als fliegen. Der CO₂-Ausstoß ist wesentlich geringer.",
+        "de": "Und viel nachhaltiger als Fliegen. Der CO₂-Ausstoß ist wesentlich geringer.",
         "en": "And much more sustainable than flying. The CO₂ emissions are considerably lower."
       },
       {
@@ -18744,7 +18750,7 @@
       {
         "speaker": "Janine",
         "side": "left",
-        "de": "Am liebsten in kleinen Pensionen oder bei Locals über Couchsurfing.",
+        "de": "Am liebsten in kleinen Pensionen oder über Couchsurfing bei Einheimischen.",
         "en": "I would prefer small guesthouses or with locals via Couchsurfing."
       },
       {
@@ -18762,7 +18768,7 @@
       {
         "speaker": "Markus",
         "side": "right",
-        "de": "Das ist mir auch wichtig. Wann wärst du frei?",
+        "de": "Das ist mir auch wichtig. Wann hättest du Zeit?",
         "en": "That is also important to me. When would you be free?"
       },
       {
@@ -18828,8 +18834,8 @@
       {
         "speaker": "Frau Torres",
         "side": "right",
-        "de": "Absolute ja. Sprache ist mehr als Kommunikation. Sie öffnet Denkweisen und Kulturen.",
-        "en": "Absolutely yes. Language is more than communication. It opens up ways of thinking and cultures."
+        "de": "Auf jeden Fall! Sprache ist mehr als Kommunikation. Sie öffnet Denkweisen und Kulturen.",
+        "en": "Definitely! Language is more than communication. It opens up ways of thinking and cultures."
       },
       {
         "speaker": "Frau Meyer",
@@ -18840,8 +18846,8 @@
       {
         "speaker": "Frau Torres",
         "side": "right",
-        "de": "Genau. Und Mehrsprachigkeit schützt auch vor Demenz im Alter.",
-        "en": "Exactly. And multilingualism also protects against dementia in old age."
+        "de": "Genau. Und Mehrsprachigkeit kann im Alter vielleicht sogar vor Demenz schützen.",
+        "en": "Exactly. And multilingualism may even protect against dementia in old age."
       },
       {
         "speaker": "Frau Meyer",
@@ -19074,7 +19080,7 @@
       {
         "speaker": "Rolf",
         "side": "right",
-        "de": "Ich male. Öl auf Leinwand. Das tue ich schon seit zwanzig Jahren.",
+        "de": "Ich male. Öl auf Leinwand. Das mache ich schon seit zwanzig Jahren.",
         "en": "I paint. Oil on canvas. I have been doing that for twenty years."
       },
       {
@@ -19128,7 +19134,7 @@
       {
         "speaker": "Petra",
         "side": "left",
-        "de": "Vielleicht Keramik? Ich habe davon gehört, dass es sehr entspannend ist.",
+        "de": "Vielleicht Keramik? Ich habe gehört, dass das sehr entspannend ist.",
         "en": "Perhaps ceramics? I have heard that it is very relaxing."
       },
       {
@@ -19272,13 +19278,13 @@
       {
         "speaker": "Leon",
         "side": "left",
-        "de": "Stimmt. Aber ich finde keine Partei, die meine Werte vertreten.",
+        "de": "Stimmt. Aber ich finde keine Partei, die meine Werte vertritt.",
         "en": "True. But I cannot find a party that represents my values."
       },
       {
         "speaker": "Nele",
         "side": "right",
-        "de": "Das Wahl-O-Mat hilft dabei. Hast du den schon benutzt?",
+        "de": "Der Wahl-O-Mat hilft dabei. Hast du den schon benutzt?",
         "en": "The Wahl-O-Mat helps with that. Have you used it yet?"
       },
       {
@@ -19440,7 +19446,7 @@
       {
         "speaker": "Herr Müller",
         "side": "left",
-        "de": "Ja, das Wartezeiten-Problem ist leider bekannt. Aber die Qualität der Behandlung ist hoch.",
+        "de": "Ja, das Problem mit den Wartezeiten ist leider bekannt. Aber die Qualität der Behandlung ist hoch.",
         "en": "Yes, the waiting time problem is unfortunately well known. But the quality of treatment is high."
       },
       {
@@ -19494,8 +19500,8 @@
       {
         "speaker": "Frau Park",
         "side": "right",
-        "de": "Einverstanden. Aber trotz allem bin ich zufrieden hier.",
-        "en": "Agreed. But despite everything I am satisfied here."
+        "de": "Da haben Sie recht. Aber trotz allem bin ich zufrieden hier.",
+        "en": "You're right. But despite everything, I'm happy here."
       }
     ]
   },
@@ -19554,8 +19560,8 @@
       {
         "speaker": "Sarah",
         "side": "left",
-        "de": "Genau. Bürgergeldsatz reicht nicht für die gestiegenen Mieten.",
-        "en": "Exactly. The citizen's benefit rate is not enough for the increased rents."
+        "de": "Genau. Die Grundsicherung reicht nicht für die gestiegenen Mieten.",
+        "en": "Exactly. Basic income support is not enough for the increased rents."
       },
       {
         "speaker": "Julia",
@@ -19608,7 +19614,7 @@
       {
         "speaker": "Ahmed",
         "side": "left",
-        "de": "Pia, ich fühle mich manchmal wie zwischen zwei Kulturen. Marokkanisch und Deutsch.",
+        "de": "Pia, ich fühle mich manchmal wie zwischen zwei Kulturen. Marokkanisch und deutsch.",
         "en": "Pia, I sometimes feel like I am between two cultures. Moroccan and German."
       },
       {
@@ -19620,7 +19626,7 @@
       {
         "speaker": "Ahmed",
         "side": "left",
-        "de": "Zuhause bei meiner Familie lebe ich marokkanische Traditionen. Auf der Uni bin ich wie alle anderen.",
+        "de": "Zuhause bei meiner Familie lebe ich marokkanische Traditionen. An der Uni bin ich wie alle anderen.",
         "en": "At home with my family I live Moroccan traditions. At university I am like everyone else."
       },
       {
@@ -19644,8 +19650,8 @@
       {
         "speaker": "Ahmed",
         "side": "left",
-        "de": "Die Gastfreundschaft und der Familienzusammenhalt in meiner marokkanischen Seite.",
-        "en": "The hospitality and family cohesion in my Moroccan side."
+        "de": "Die Gastfreundschaft und den Familienzusammenhalt auf meiner marokkanischen Seite.",
+        "en": "The hospitality and family cohesion on my Moroccan side."
       },
       {
         "speaker": "Pia",
@@ -19662,7 +19668,7 @@
       {
         "speaker": "Pia",
         "side": "right",
-        "de": "Interessant. Vielleicht bist du ein Vorteil für beide Kulturen.",
+        "de": "Interessant. Vielleicht bist du ein Gewinn für beide Kulturen.",
         "en": "Interesting. Perhaps you are an asset to both cultures."
       },
       {
@@ -19698,8 +19704,8 @@
       {
         "speaker": "Thomas",
         "side": "left",
-        "de": "Sabine, ich mache mir Sorgen. Unsere Tochter wird bald in die Schule kommen. Welche Schule soll sie besuchen?",
-        "en": "Sabine, I am worried. Our daughter will be starting school soon. Which school should she attend?"
+        "de": "Sabine, ich mache mir Sorgen. Unsere Tochter kommt bald in die fünfte Klasse. Welche Schule soll sie besuchen?",
+        "en": "Sabine, I'm worried. Our daughter will soon start fifth grade. Which school should she attend?"
       },
       {
         "speaker": "Sabine",
@@ -19740,7 +19746,7 @@
       {
         "speaker": "Sabine",
         "side": "right",
-        "de": "Aber wenn unsere Tochter das Tempo nicht mithält, leidet sie.",
+        "de": "Aber wenn unsere Tochter mit dem Tempo nicht mithält, leidet sie.",
         "en": "But if our daughter cannot keep up with the pace, she will suffer."
       },
       {
@@ -19800,8 +19806,8 @@
       {
         "speaker": "Dr. Fischer",
         "side": "right",
-        "de": "Im Gegenteil. Studien zeigen, dass Sport so wirksam sein kann wie Antidepressiva.",
-        "en": "On the contrary. Studies show that exercise can be as effective as antidepressants."
+        "de": "Im Gegenteil. Studien zeigen, dass Sport bei leichten Depressionen ähnlich gut helfen kann wie Medikamente.",
+        "en": "On the contrary. Studies show that for mild depression, exercise can help about as well as medication."
       },
       {
         "speaker": "Herr Weber",
@@ -19842,8 +19848,8 @@
       {
         "speaker": "Herr Weber",
         "side": "left",
-        "de": "Ich versuche es. Haben Sie eine bestimmte Sportart empfohlen?",
-        "en": "I will try it. Do you recommend a particular sport?"
+        "de": "Ich versuche es. Können Sie eine bestimmte Sportart empfehlen?",
+        "en": "I'll try. Can you recommend a particular sport?"
       },
       {
         "speaker": "Dr. Fischer",
@@ -19854,7 +19860,7 @@
       {
         "speaker": "Herr Weber",
         "side": "left",
-        "de": "Ich mag Natur. Vielleicht fange ich damit an.",
+        "de": "Ich mag die Natur. Vielleicht fange ich damit an.",
         "en": "I like nature. Perhaps I will start with that."
       }
     ]
@@ -19914,8 +19920,8 @@
       {
         "speaker": "Eva",
         "side": "left",
-        "de": "Mama hat Pflegestufe eins beantragt. Das deckt einen Teil der Kosten.",
-        "en": "Mum has applied for care level one. That covers part of the costs."
+        "de": "Mama hat einen Pflegegrad beantragt. Das deckt einen Teil der Kosten.",
+        "en": "Mum has applied for a care level. That covers part of the costs."
       },
       {
         "speaker": "Klaus",
@@ -20172,7 +20178,7 @@
       {
         "speaker": "Kai",
         "side": "left",
-        "de": "Das macht Sinn. Die Energiedichte von Wasserstoff ist höher.",
+        "de": "Das ergibt Sinn. Die Energiedichte von Wasserstoff ist höher.",
         "en": "That makes sense. The energy density of hydrogen is higher."
       },
       {
@@ -20184,7 +20190,7 @@
       {
         "speaker": "Kai",
         "side": "left",
-        "de": "Das Hauptproblem bleibt die Reichweite bei Elektros im Winter.",
+        "de": "Das Hauptproblem bleibt die Reichweite von Elektroautos im Winter.",
         "en": "The main problem remains the range of electric cars in winter."
       },
       {
@@ -20238,7 +20244,7 @@
       {
         "speaker": "Florian",
         "side": "right",
-        "de": "Herr Koch, ich höre, dass der Verein Freiwillige sucht. Ich würde gerne helfen.",
+        "de": "Herr Koch, ich habe gehört, dass der Verein Freiwillige sucht. Ich würde gerne helfen.",
         "en": "Mr Koch, I hear the club is looking for volunteers. I would like to help."
       },
       {
@@ -20280,8 +20286,8 @@
       {
         "speaker": "Herr Koch",
         "side": "left",
-        "de": "Rund zehn bis fünfzehn Stunden vor und während jedem Turnier.",
-        "en": "Around ten to fifteen hours before and during each tournament."
+        "de": "Rund zehn bis fünfzehn Stunden pro Turnier.",
+        "en": "Around ten to fifteen hours per tournament."
       },
       {
         "speaker": "Florian",
@@ -20340,14 +20346,14 @@
       {
         "speaker": "Sophia",
         "side": "left",
-        "de": "Wirklich? Ich finde das klassische Fernsehen hat auch Vorteile.",
+        "de": "Wirklich? Ich finde, das klassische Fernsehen hat auch Vorteile.",
         "en": "Really? I find classic television has advantages too."
       },
       {
         "speaker": "Ben",
         "side": "right",
-        "de": "Welche denn? Man kann nichts selbst bestimmen, wann was läuft.",
-        "en": "Which ones? You cannot determine anything yourself about when things are on."
+        "de": "Welche denn? Man kann doch gar nicht selbst bestimmen, wann was läuft.",
+        "en": "Which ones? You can't decide for yourself when things are on."
       },
       {
         "speaker": "Sophia",
@@ -20376,8 +20382,8 @@
       {
         "speaker": "Sophia",
         "side": "left",
-        "de": "Die öffentlich-rechtlichen Sender haben auch gute Inhalte. Ohne Werbung.",
-        "en": "The public broadcasters also have good content. Without adverts."
+        "de": "Die öffentlich-rechtlichen Sender haben auch gute Inhalte. Und fast ohne Werbung.",
+        "en": "The public broadcasters also have good content. And almost without adverts."
       },
       {
         "speaker": "Ben",
@@ -20532,8 +20538,8 @@
       {
         "speaker": "Tim",
         "side": "left",
-        "de": "Das habe ich nicht. Ich spare direkt in ETFs.",
-        "en": "I do not have that. I save directly in ETFs."
+        "de": "Das habe ich nicht. Ich wollte direkt in ETFs investieren.",
+        "en": "I do not have that. I wanted to invest directly in ETFs."
       },
       {
         "speaker": "Herr Reich",
@@ -20712,13 +20718,13 @@
       {
         "speaker": "Jonas",
         "side": "left",
-        "de": "Das stimmt leider. Wir nennen das auch selbst ironisch „German Efficiency\".",
+        "de": "Das stimmt leider. Wir nennen das auch selbst ironisch „German Efficiency“.",
         "en": "That is unfortunately true. We also call it ironically \"German Efficiency\" ourselves."
       },
       {
         "speaker": "Celine",
         "side": "right",
-        "de": "Und das Bier – viel vielfältiger als ich dachte. Nicht nur Helles!",
+        "de": "Und das Bier – viel vielfältiger, als ich dachte. Nicht nur Helles!",
         "en": "And the beer – much more varied than I thought. Not just lager!"
       },
       {
@@ -20730,7 +20736,7 @@
       {
         "speaker": "Celine",
         "side": "right",
-        "de": "Das Essen ehrlich gesagt. Die Baguettes, die Käsesorten.",
+        "de": "Das Essen, ehrlich gesagt. Die Baguettes, die Käsesorten.",
         "en": "The food honestly. The baguettes, the cheeses."
       },
       {
@@ -20778,8 +20784,8 @@
       {
         "speaker": "Arjun",
         "side": "left",
-        "de": "Greta, ich lese, dass Deutschland mehr Fachkräfte aus dem Ausland braucht. Was hältst du davon?",
-        "en": "Greta, I am reading that Germany needs more skilled workers from abroad. What do you think of that?"
+        "de": "Greta, ich habe gelesen, dass Deutschland mehr Fachkräfte aus dem Ausland braucht. Was hältst du davon?",
+        "en": "Greta, I have read that Germany needs more skilled workers from abroad. What do you think of that?"
       },
       {
         "speaker": "Greta",
@@ -20874,7 +20880,7 @@
       {
         "speaker": "Peter",
         "side": "right",
-        "de": "Ja! Ich dachte an eine Bühne für Livemusik und Essenstände mit lokalen Händlern.",
+        "de": "Ja! Ich dachte an eine Bühne für Livemusik und Essensstände mit lokalen Händlern.",
         "en": "Yes! I was thinking of a stage for live music and food stalls with local traders."
       },
       {
@@ -20892,7 +20898,7 @@
       {
         "speaker": "Renate",
         "side": "left",
-        "de": "Gut. Und für die Essenstände brauchen wir eine Genehmigung vom Ordnungsamt.",
+        "de": "Gut. Und für die Essensstände brauchen wir eine Genehmigung vom Ordnungsamt.",
         "en": "Good. And for the food stalls we need a permit from the public order office."
       },
       {
@@ -20916,14 +20922,14 @@
       {
         "speaker": "Renate",
         "side": "left",
-        "de": "Ja, beim DRK anfragen. Und Toilettenwagen organisieren.",
-        "en": "Yes, contact the Red Cross. And organise toilet vehicles."
+        "de": "Ja, wir fragen beim DRK an. Und wir müssen Toilettenwagen organisieren.",
+        "en": "Yes, we will ask the Red Cross. And we have to organise toilet trailers."
       },
       {
         "speaker": "Peter",
         "side": "right",
-        "de": "An alles denken. Was ist mit der Finanzierung?",
-        "en": "Think of everything. What about the financing?"
+        "de": "Wir müssen an alles denken. Was ist mit der Finanzierung?",
+        "en": "We have to think of everything. What about the financing?"
       },
       {
         "speaker": "Renate",
@@ -21288,14 +21294,14 @@
       {
         "speaker": "David",
         "side": "left",
-        "de": "Da stimme ich zu. Ein paar Szenen hätten keine Information verloren.",
-        "en": "I agree with that. A few scenes would have lost no information."
+        "de": "Da stimme ich zu. Auf ein paar Szenen hätte man verzichten können.",
+        "en": "I agree. They could have done without a few scenes."
       },
       {
         "speaker": "Lara",
         "side": "right",
-        "de": "Trotzdem – ich gehe ihn nochmal schauen. Das selten für mich.",
-        "en": "Nevertheless – I am going to see it again. That is rare for me."
+        "de": "Trotzdem – ich schaue ihn mir noch einmal an. Das mache ich selten.",
+        "en": "Still – I'm going to watch it again. I rarely do that."
       }
     ]
   },
@@ -21360,7 +21366,7 @@
       {
         "speaker": "Vater",
         "side": "right",
-        "de": "Das ist anspruchsvolle Arbeit emotional. Bist du bereit dafür?",
+        "de": "Das ist emotional anspruchsvolle Arbeit. Bist du bereit dafür?",
         "en": "That is emotionally demanding work. Are you ready for that?"
       },
       {
@@ -21456,8 +21462,8 @@
       {
         "speaker": "Martin",
         "side": "left",
-        "de": "Ich rechne nach. Die Zugtickets kosten mich monatlich fast dreihundert Euro.",
-        "en": "I am doing the maths. The train tickets cost me almost three hundred euros a month."
+        "de": "Ich habe nachgerechnet. Die Zugtickets kosten mich monatlich fast dreihundert Euro.",
+        "en": "I have done the maths. The train tickets cost me almost three hundred euros a month."
       },
       {
         "speaker": "Katja",
@@ -21528,8 +21534,8 @@
       {
         "speaker": "Mia",
         "side": "right",
-        "de": "Das ist ein echtes Problem. Die DSGVO war ein Fortschritt, aber reicht nicht.",
-        "en": "That is a real problem. The GDPR was progress, but is not enough."
+        "de": "Das ist ein echtes Problem. Die DSGVO war ein Fortschritt, aber sie reicht nicht.",
+        "en": "That is a real problem. The GDPR was progress, but it is not enough."
       },
       {
         "speaker": "Leon",
@@ -21588,13 +21594,13 @@
       {
         "speaker": "Ingrid",
         "side": "left",
-        "de": "Bernd, wie hast du das Buch \"Die Wand\" von Marlen Haushofer empfunden?",
+        "de": "Bernd, wie hast du das Buch „Die Wand“ von Marlen Haushofer empfunden?",
         "en": "Bernd, how did you experience the book \"The Wall\" by Marlen Haushofer?"
       },
       {
         "speaker": "Bernd",
         "side": "right",
-        "de": "Ich fand es beklemend, aber faszinierend. Die Isolation der Protagonistin ist sehr präzise beschrieben.",
+        "de": "Ich fand es beklemmend, aber faszinierend. Die Isolation der Protagonistin ist sehr präzise beschrieben.",
         "en": "I found it oppressive, but fascinating. The isolation of the protagonist is described very precisely."
       },
       {
@@ -21654,7 +21660,7 @@
       {
         "speaker": "Bernd",
         "side": "right",
-        "de": "Welches Buch kommt als nächstes?",
+        "de": "Welches Buch kommt als Nächstes?",
         "en": "Which book comes next?"
       }
     ]
@@ -21663,7 +21669,7 @@
     "id": "CONV228",
     "level": "B1",
     "title": "Wohnverhältnisse und Generationen",
-    "description": "Oma und Enkel reden über das Konzept des betreuten Wohnens.",
+    "description": "Opa und Enkelin reden über das Konzept des betreuten Wohnens.",
     "speakers": [
       {
         "name": "Opa Walter",
@@ -21804,7 +21810,7 @@
       {
         "speaker": "Stefan",
         "side": "left",
-        "de": "Leider. Aber da kämpfen viele Vereine dagegen an.",
+        "de": "Leider. Aber viele Vereine kämpfen dagegen an.",
         "en": "Unfortunately. But many clubs are fighting against that."
       },
       {
@@ -21834,7 +21840,7 @@
       {
         "speaker": "Vera",
         "side": "right",
-        "de": "Vielleicht. Wenn du mir erklärst, was offside bedeutet.",
+        "de": "Vielleicht. Wenn du mir erklärst, was Abseits bedeutet.",
         "en": "Maybe. If you explain to me what offside means."
       }
     ]
@@ -21900,7 +21906,7 @@
       {
         "speaker": "Herr Brandt",
         "side": "left",
-        "de": "Ja, aber ein Nicht-Handeln beim Klimawandel kostet noch mehr.",
+        "de": "Ja, aber beim Klimawandel nichts zu tun, kostet noch mehr.",
         "en": "Yes, but not acting on climate change costs even more."
       },
       {
@@ -21972,7 +21978,7 @@
       {
         "speaker": "Klaus",
         "side": "left",
-        "de": "Genau. Was gibt dir deinen Sinn bei der Arbeit?",
+        "de": "Genau. Was gibt dir Sinn bei der Arbeit?",
         "en": "Exactly. What gives you your sense of meaning at work?"
       },
       {
@@ -22074,7 +22080,7 @@
       {
         "speaker": "Dr. Schäfer",
         "side": "left",
-        "de": "Dafür gibt es empirische Belege?",
+        "de": "Gibt es dafür empirische Belege?",
         "en": "Is there empirical evidence for that?"
       },
       {
@@ -22092,7 +22098,7 @@
       {
         "speaker": "Dr. Yildiz",
         "side": "right",
-        "de": "Sprachliche Veränderungen brauchen Zeit. Das war beim \"Sie\" statt \"Ihr\" nicht anders.",
+        "de": "Sprachliche Veränderungen brauchen Zeit. Das war beim „Sie“ statt „Ihr“ nicht anders.",
         "en": "Linguistic changes take time. It was no different with \"Sie\" instead of \"Ihr\"."
       },
       {
@@ -22140,7 +22146,7 @@
       {
         "speaker": "Markus",
         "side": "left",
-        "de": "Das Café, in dem ich dreißig Jahre frühstücke, ist jetzt ein Souvenirladen.",
+        "de": "Das Café, in dem ich dreißig Jahre lang gefrühstückt habe, ist jetzt ein Souvenirladen.",
         "en": "The café where I have had breakfast for thirty years is now a souvenir shop."
       },
       {
@@ -22188,7 +22194,7 @@
       {
         "speaker": "Markus",
         "side": "left",
-        "de": "Tourismus ja, aber mit Maß. Lebensqualität der Einwohner muss Vorrang haben.",
+        "de": "Tourismus ja, aber mit Maß. Die Lebensqualität der Einwohner muss Vorrang haben.",
         "en": "Tourism yes, but in moderation. Quality of life for residents must come first."
       },
       {
@@ -22308,8 +22314,8 @@
       {
         "speaker": "Paula",
         "side": "left",
-        "de": "Maria, meine Mutter wird geschieden. Es fällt ihr schwer, wegen des gesellschaftlichen Drucks.",
-        "en": "Maria, my mother is getting divorced. She is finding it difficult because of the social pressure."
+        "de": "Maria, meine Eltern lassen sich scheiden. Meiner Mutter fällt das schwer, auch wegen des gesellschaftlichen Drucks.",
+        "en": "Maria, my parents are getting divorced. It is hard for my mother, also because of the social pressure."
       },
       {
         "speaker": "Maria",
@@ -22344,8 +22350,8 @@
       {
         "speaker": "Paula",
         "side": "left",
-        "de": "Meine Eltern sind seit Jahren entfremdet. Es gibt keine Liebe mehr.",
-        "en": "My parents have been estranged for years. There is no love anymore."
+        "de": "Meine Eltern haben sich über die Jahre entfremdet. Es gibt keine Liebe mehr.",
+        "en": "My parents have grown apart over the years. There is no love any more."
       },
       {
         "speaker": "Maria",
@@ -22458,7 +22464,7 @@
       {
         "speaker": "Boris",
         "side": "left",
-        "de": "Wasser reicht, oder brauche ich Elektrolyte?",
+        "de": "Reicht Wasser, oder brauche ich Elektrolyte?",
         "en": "Is water enough, or do I need electrolytes?"
       },
       {
@@ -22602,7 +22608,7 @@
       {
         "speaker": "Frau Beck",
         "side": "left",
-        "de": "Direkt ist gut. Aber manchmal wirkt es als abweisend, wenn man Ideen schnell ablehnt.",
+        "de": "Direkt ist gut. Aber manchmal wirkt es abweisend, wenn man Ideen schnell ablehnt.",
         "en": "Direct is good. But sometimes it comes across as dismissive when ideas are quickly rejected."
       },
       {
@@ -22614,8 +22620,8 @@
       {
         "speaker": "Frau Beck",
         "side": "left",
-        "de": "In letzter Woche haben Sie ihren Vorschlag unterbrochen und gesagt: \"Das funktioniert nicht.\"",
-        "en": "Last week you interrupted her proposal and said: \"That won't work.\""
+        "de": "Letzte Woche haben Sie sie bei ihrem Vorschlag unterbrochen und gesagt: „Das funktioniert nicht.“",
+        "en": "Last week you interrupted her during her proposal and said: \"That won't work.\""
       },
       {
         "speaker": "Sven",
@@ -22638,7 +22644,7 @@
       {
         "speaker": "Frau Beck",
         "side": "left",
-        "de": "\"Das ist ein interessanter Ansatz. Ich habe eine Frage zur Umsetzbarkeit.\"",
+        "de": "„Das ist ein interessanter Ansatz. Ich habe eine Frage zur Umsetzbarkeit.“",
         "en": "\"That is an interesting approach. I have a question about its feasibility.\""
       },
       {
@@ -22770,8 +22776,8 @@
       {
         "speaker": "Tom",
         "side": "left",
-        "de": "Ich bin Buchhalter. Die Arbeit ist sicher, aber ich fühle keinen Sinn.",
-        "en": "I am an accountant. The work is safe, but I feel no sense of meaning."
+        "de": "Ich bin Buchhalter. Die Arbeit ist sicher, aber ich sehe keinen Sinn darin.",
+        "en": "I am an accountant. The work is secure, but I see no meaning in it."
       },
       {
         "speaker": "Anja",
@@ -22800,8 +22806,8 @@
       {
         "speaker": "Anja",
         "side": "right",
-        "de": "Das ist verständlich. Aber Zeit vergeht, und Regret ist schwerer als Risiko.",
-        "en": "That is understandable. But time passes, and regret is harder than risk."
+        "de": "Das ist verständlich. Aber die Zeit vergeht, und Reue wiegt schwerer als Risiko.",
+        "en": "That is understandable. But time passes, and regret weighs more than risk."
       },
       {
         "speaker": "Tom",
@@ -22812,8 +22818,8 @@
       {
         "speaker": "Anja",
         "side": "right",
-        "de": "Das ist klug. Austesten ohne alles zu riskieren.",
-        "en": "That is wise. Testing it out without risking everything."
+        "de": "Das ist klug. Ausprobieren, ohne alles zu riskieren.",
+        "en": "That is wise. Trying things out without risking everything."
       },
       {
         "speaker": "Tom",
@@ -22824,7 +22830,7 @@
       {
         "speaker": "Anja",
         "side": "right",
-        "de": "Ganz deiner Entscheidung überlassen. Aber keine Entscheidung ist auch eine Entscheidung.",
+        "de": "Das ist ganz deine Entscheidung. Aber keine Entscheidung ist auch eine Entscheidung.",
         "en": "Entirely your decision. But no decision is also a decision."
       }
     ]
@@ -22872,7 +22878,7 @@
       {
         "speaker": "Max",
         "side": "left",
-        "de": "Keines meiner Freunde macht das. Die haben geregelte Jobs, Urlaub, Stabilität.",
+        "de": "Keiner meiner Freunde macht das. Die haben geregelte Jobs, Urlaub, Stabilität.",
         "en": "None of my friends are doing this. They have regular jobs, holidays, stability."
       },
       {
@@ -22884,8 +22890,8 @@
       {
         "speaker": "Max",
         "side": "left",
-        "de": "Das ist der Unterschied. Wir riskieren viel, aber auch die Chance auf wirkliche Autonomie.",
-        "en": "That is the difference. We risk a lot, but also the chance at real autonomy."
+        "de": "Das ist der Unterschied. Wir riskieren viel, haben aber auch die Chance auf echte Unabhängigkeit.",
+        "en": "That is the difference. We risk a lot, but we also have the chance of real independence."
       },
       {
         "speaker": "Sara",
@@ -22896,7 +22902,7 @@
       {
         "speaker": "Max",
         "side": "left",
-        "de": "Wenn die Investierung klappt, habe ich mehr Zuversicht.",
+        "de": "Wenn die Investition klappt, habe ich mehr Zuversicht.",
         "en": "If the investment works out, I will have more confidence."
       },
       {
@@ -22923,7 +22929,7 @@
     "id": "CONV242",
     "level": "B1",
     "title": "Kulturelle Missverständnisse",
-    "description": "Eine Expertin erklärt interkulturellen Unterschieden in der Kommunikation.",
+    "description": "Eine Expertin erklärt interkulturelle Unterschiede in der Kommunikation.",
     "speakers": [
       {
         "name": "Trainerin Dr. Weber",
@@ -22962,7 +22968,7 @@
       {
         "speaker": "Hana",
         "side": "right",
-        "de": "Das hätte ich gewusst – dann hätte ich es anders interpretiert.",
+        "de": "Hätte ich das gewusst, hätte ich es anders interpretiert.",
         "en": "If I had known that – then I would have interpreted it differently."
       },
       {
@@ -22992,8 +22998,8 @@
       {
         "speaker": "Dr. Weber",
         "side": "left",
-        "de": "Einen Mittelweg finden. Direkt, aber mit Wärme. \"Das fällt mir schwer zu erfüllen\" statt einfach Ja.",
-        "en": "Find a middle way. Direct, but with warmth. \"That is difficult for me to fulfil\" instead of just yes."
+        "de": "Einen Mittelweg finden. Direkt, aber mit Wärme. Zum Beispiel „Das wird leider schwierig“ statt einfach „Ja“.",
+        "en": "Find a middle way. Direct, but with warmth. For example \"That will be difficult, unfortunately\" instead of simply \"Yes\"."
       },
       {
         "speaker": "Hana",
@@ -23004,8 +23010,8 @@
       {
         "speaker": "Dr. Weber",
         "side": "left",
-        "de": "Gut. Und erkläre auch deinen Kollegen, wie deine Kultur kommuniziert.",
-        "en": "Good. And also explain to your colleagues how your culture communicates."
+        "de": "Gut. Und erklären Sie auch Ihren Kollegen, wie man in Ihrer Kultur kommuniziert.",
+        "en": "Good. And also explain to your colleagues how people communicate in your culture."
       }
     ]
   },
@@ -23058,7 +23064,7 @@
       {
         "speaker": "Moritz",
         "side": "right",
-        "de": "Und die schlechten?",
+        "de": "Und die Schlechten?",
         "en": "And the bad ones?"
       },
       {
@@ -23124,7 +23130,7 @@
       {
         "speaker": "Frau Wolff",
         "side": "right",
-        "de": "Willkommen in der Selbstständigkeit! Das erste, was Sie brauchen, ist eine Steuernummer beim Finanzamt.",
+        "de": "Willkommen in der Selbstständigkeit! Das Erste, was Sie brauchen, ist eine Steuernummer beim Finanzamt.",
         "en": "Welcome to self-employment! The first thing you need is a tax number from the tax office."
       },
       {
@@ -23160,8 +23166,8 @@
       {
         "speaker": "Frau Wolff",
         "side": "right",
-        "de": "Unter zwanzigtausend Euro Jahresumsatz gilt die Kleinunternehmerregelung – keine Umsatzsteuer.",
-        "en": "Under twenty thousand euros annual turnover the small business rule applies – no VAT."
+        "de": "Bis fünfundzwanzigtausend Euro Jahresumsatz gilt die Kleinunternehmerregelung – keine Umsatzsteuer.",
+        "en": "Up to 25,000 euros annual turnover, the small business rule applies – no VAT."
       },
       {
         "speaker": "Herr Simon",
@@ -23178,14 +23184,14 @@
       {
         "speaker": "Herr Simon",
         "side": "left",
-        "de": "Das ist mehr als ich dachte. Soll ich alles dokumentieren?",
+        "de": "Das ist mehr, als ich dachte. Soll ich alles dokumentieren?",
         "en": "That is more than I thought. Should I document everything?"
       },
       {
         "speaker": "Frau Wolff",
         "side": "right",
-        "de": "Ja, unbedingt. Belege aufbewahren – zehn Jahre.",
-        "en": "Yes, definitely. Keep receipts – for ten years."
+        "de": "Ja, unbedingt. Bewahren Sie alle Belege gut auf, am besten zehn Jahre lang.",
+        "en": "Yes, definitely. Keep all receipts safe, ideally for ten years."
       }
     ]
   },
@@ -23298,8 +23304,8 @@
       {
         "speaker": "Erik",
         "side": "left",
-        "de": "Sofie, gibt es ein Stück, das du spielst und jedes Mal Gänsehaut bekommst?",
-        "en": "Sofie, is there a piece you play and get goosebumps every time?"
+        "de": "Sofie, gibt es ein Stück, bei dem du jedes Mal Gänsehaut bekommst, wenn du es spielst?",
+        "en": "Sofie, is there a piece that gives you goosebumps every time you play it?"
       },
       {
         "speaker": "Sofie",
@@ -23340,8 +23346,8 @@
       {
         "speaker": "Sofie",
         "side": "right",
-        "de": "Das ist tief. Musik hält Erinnerungen fest.",
-        "en": "That is profound. Music preserves memories."
+        "de": "Das berührt mich. Musik hält Erinnerungen fest.",
+        "en": "That touches me. Music preserves memories."
       },
       {
         "speaker": "Erik",
@@ -23406,8 +23412,8 @@
       {
         "speaker": "Frau Karim",
         "side": "right",
-        "de": "Kinder aus einkommensschwachen Haushalten haben weniger Bücher, weniger ruhigen Lernraum, weniger Unterstützung zuhause.",
-        "en": "Children from low-income households have fewer books, less quiet study space, less support at home."
+        "de": "Kinder aus einkommensschwachen Haushalten haben weniger Bücher, seltener einen ruhigen Platz zum Lernen und weniger Unterstützung zuhause.",
+        "en": "Children from low-income households have fewer books, less often a quiet place to study and less support at home."
       },
       {
         "speaker": "Frau Dittrich",
@@ -23418,7 +23424,7 @@
       {
         "speaker": "Frau Karim",
         "side": "right",
-        "de": "Genau. Mehr Ressourcen für Schulen in benachteiligten Gebieten wäre ein erster Schritt.",
+        "de": "Genau. Mehr Ressourcen für Schulen in benachteiligten Gebieten wären ein erster Schritt.",
         "en": "Exactly. More resources for schools in disadvantaged areas would be a first step."
       },
       {
@@ -23676,8 +23682,8 @@
       {
         "speaker": "Frau Roth",
         "side": "right",
-        "de": "Das nennt man Zugehörigkeitsgefühl. Es kommt mit der Zeit, aber es braucht Orte und Menschen.",
-        "en": "That is called a sense of belonging. It comes with time, but it needs places and people."
+        "de": "Das Gefühl der Zugehörigkeit kommt mit der Zeit, aber es braucht Orte und Menschen.",
+        "en": "The sense of belonging comes with time, but it needs places and people."
       },
       {
         "speaker": "Yuki",
@@ -23700,7 +23706,7 @@
       {
         "speaker": "Frau Roth",
         "side": "right",
-        "de": "Fragen Sie ruhig nach. \"Können Sie das bitte wiederholen?\" ist kein Zeichen von Schwäche.",
+        "de": "Fragen Sie ruhig nach. „Können Sie das bitte wiederholen?“ ist kein Zeichen von Schwäche.",
         "en": "Do ask for clarification. \"Could you please repeat that?\" is not a sign of weakness."
       },
       {
@@ -23796,8 +23802,8 @@
       {
         "speaker": "Dr. Holm",
         "side": "left",
-        "de": "Peer-Review-Prozesse müssen auch stärker sein.",
-        "en": "Peer review processes also need to be stronger."
+        "de": "Auch die Peer-Review-Verfahren müssen strenger werden.",
+        "en": "The peer review procedures must also become stricter."
       },
       {
         "speaker": "Dr. Brenner",
@@ -23844,7 +23850,7 @@
       {
         "speaker": "Georg",
         "side": "left",
-        "de": "Wir löschen Brände, retten Menschen aus Unfällen und helfen bei Katastrophen.",
+        "de": "Wir löschen Brände, retten Menschen bei Unfällen und helfen bei Katastrophen.",
         "en": "We extinguish fires, rescue people from accidents and help in disasters."
       },
       {
@@ -23982,7 +23988,7 @@
       {
         "speaker": "Mira",
         "side": "right",
-        "de": "Warum macht das Deutschland nicht?",
+        "de": "Warum macht Deutschland das nicht?",
         "en": "Why does Germany not do that?"
       },
       {
@@ -24036,7 +24042,7 @@
       {
         "speaker": "Hildegard",
         "side": "left",
-        "de": "Wie man sicher im Internet surft und Enkeln per Video telefoniert.",
+        "de": "Wie man sicher im Internet surft und mit den Enkeln per Video telefoniert.",
         "en": "How to surf the internet safely and make video calls to grandchildren."
       },
       {
@@ -24114,14 +24120,14 @@
       {
         "speaker": "Sabine",
         "side": "left",
-        "de": "Philipp, ich habe jetzt einen E-Reader. Das ist praktischer als ich dachte.",
+        "de": "Philipp, ich habe jetzt einen E-Reader. Das ist praktischer, als ich dachte.",
         "en": "Philipp, I now have an e-reader. It is more practical than I thought."
       },
       {
         "speaker": "Philipp",
         "side": "right",
-        "de": "Wirklich? Ich bin überzeugter Buchfan. Ich vermisse das Papier.",
-        "en": "Really? I am a committed book fan. I miss the paper."
+        "de": "Wirklich? Ich bin überzeugter Buchfan. Ich würde das Papier vermissen.",
+        "en": "Really? I'm a convinced book fan. I would miss the paper."
       },
       {
         "speaker": "Sabine",
@@ -24174,7 +24180,7 @@
       {
         "speaker": "Sabine",
         "side": "left",
-        "de": "Ich leihe dir meinen! Probier es für eine Woche.",
+        "de": "Ich leihe dir meinen! Probier ihn eine Woche lang aus.",
         "en": "I will lend you mine! Try it for a week."
       },
       {
@@ -24189,7 +24195,7 @@
     "id": "CONV256",
     "level": "B1",
     "title": "Burnout und Prävention",
-    "description": "Ein Betriebspsychologe hält einen Vortrag über Burnout-Prävention.",
+    "description": "Eine Betriebspsychologin spricht über Burnout-Prävention.",
     "speakers": [
       {
         "name": "Psychologin Dr. Sommer",
@@ -24204,7 +24210,7 @@
       {
         "speaker": "Frau Riedel",
         "side": "right",
-        "de": "Dr. Sommer, ich fühle mich überlastet. Wie weiß ich, ob das Burnout ist?",
+        "de": "Dr. Sommer, ich fühle mich überlastet. Woher weiß ich, ob das Burnout ist?",
         "en": "Dr Sommer, I feel overloaded. How do I know whether it is burnout?"
       },
       {
@@ -24234,7 +24240,7 @@
       {
         "speaker": "Dr. Sommer",
         "side": "left",
-        "de": "Dann sollten Sie zum Arzt. Das ist keine Schwäche, das ist Selbstfürsorge.",
+        "de": "Dann sollten Sie zum Arzt gehen. Das ist keine Schwäche, das ist Selbstfürsorge.",
         "en": "Then you should see a doctor. That is not weakness, that is self-care."
       },
       {
@@ -24270,7 +24276,7 @@
       {
         "speaker": "Dr. Sommer",
         "side": "left",
-        "de": "Sehr gut. Der erste Schritt ist das Wichtigste.",
+        "de": "Sehr gut. Der erste Schritt ist der wichtigste.",
         "en": "Very good. The first step is the most important."
       }
     ]
@@ -24300,13 +24306,13 @@
       {
         "speaker": "Petra",
         "side": "right",
-        "de": "Oh nein! Weiß ich davon heute Morgen nichts. Wie geht es ihr?",
-        "en": "Oh no! I did not know about that this morning. How is she?"
+        "de": "Oh nein! Davon wusste ich gar nichts. Wie geht es ihr?",
+        "en": "Oh no! I didn't know anything about that. How is she?"
       },
       {
         "speaker": "Gudrun",
         "side": "left",
-        "de": "Sie hat sich das Handgelenk gebrochen. Sie kommt übermorgen nach Hause, aber sie kann nicht alleine klar.",
+        "de": "Sie hat sich das Handgelenk gebrochen. Sie kommt übermorgen nach Hause, aber alleine kommt sie nicht klar.",
         "en": "She has broken her wrist. She is coming home the day after tomorrow, but she cannot manage alone."
       },
       {
@@ -24318,7 +24324,7 @@
       {
         "speaker": "Gudrun",
         "side": "left",
-        "de": "Jemand, der Einkäufe macht und die Post holt.",
+        "de": "Jemanden, der einkauft und die Post holt.",
         "en": "Someone to do the shopping and collect the post."
       },
       {
@@ -24330,7 +24336,7 @@
       {
         "speaker": "Gudrun",
         "side": "left",
-        "de": "Ich kümmere mich ums Kochen die erste Woche.",
+        "de": "In der ersten Woche kümmere ich mich ums Kochen.",
         "en": "I will take care of the cooking for the first week."
       },
       {
@@ -24522,14 +24528,14 @@
       {
         "speaker": "Camille",
         "side": "left",
-        "de": "Was sind die besten Städte für Deutsch lernen?",
+        "de": "Welche Städte sind am besten zum Deutschlernen?",
         "en": "What are the best cities for learning German?"
       },
       {
         "speaker": "Herr Fink",
         "side": "right",
-        "de": "Berlin ist sehr international. München hat schönes Bairisch, aber auch gutes Hochdeutsch.",
-        "en": "Berlin is very international. Munich has lovely Bavarian, but also good High German."
+        "de": "Berlin ist sehr international. In München hört man Bairisch, aber auch gutes Hochdeutsch.",
+        "en": "Berlin is very international. In Munich you hear Bavarian, but also good standard German."
       },
       {
         "speaker": "Camille",
@@ -24582,14 +24588,14 @@
       {
         "speaker": "Dieter",
         "side": "right",
-        "de": "Was vermisst du? Was hätte ich anders gemacht?",
-        "en": "What do you miss? What would you have done differently?"
+        "de": "Und was hättest du gern anders gemacht?",
+        "en": "And what would you have liked to do differently?"
       },
       {
         "speaker": "Werner",
         "side": "left",
-        "de": "Ich hätte mehr gereist, als die Kinder klein waren. Das haben wir verschoben und verschoben.",
-        "en": "I would have travelled more when the children were small. We kept putting it off."
+        "de": "Ich wäre gern mehr gereist, als die Kinder klein waren. Das haben wir verschoben und verschoben.",
+        "en": "I would have liked to travel more when the children were small. We kept putting it off."
       },
       {
         "speaker": "Dieter",
@@ -24612,8 +24618,8 @@
       {
         "speaker": "Werner",
         "side": "left",
-        "de": "Das klingt wunderschön. Ich möchte einen Garten anlegen und Enkeln etwas hinterlassen.",
-        "en": "That sounds wonderful. I want to create a garden and leave something behind for the grandchildren."
+        "de": "Das klingt wunderschön. Ich möchte einen Garten anlegen und meinen Enkeln etwas hinterlassen.",
+        "en": "That sounds wonderful. I want to create a garden and leave something for my grandchildren."
       },
       {
         "speaker": "Dieter",
