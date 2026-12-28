@@ -6,9 +6,10 @@ import { GrammarBody, type GrammarSection } from '@/components/grammar/GrammarBo
 import { VideoChapters, VideoRow } from '@/components/grammar/LessonVideo';
 import { PrefixFilms } from '@/components/grammar/PrefixFilms';
 import { clock, lessonVideoOf, type LessonVideo } from '@/lib/lessonVideos';
+import { markedLevels, withoutLevels, type Level } from '@/lib/grammarLevels';
 
 /* ─── Chapter → level mapping (from index.html GRAM_CH_LEVELS) ─── */
-const GRAM_CH_LEVELS: Record<string, 'A1' | 'A2' | 'B1' | 'B2'> = {
+const GRAM_CH_LEVELS: Record<string, Level> = {
   Alphabet: 'A1', Nouns: 'A1', Articles: 'A1', Pronouns: 'A1',
   Adjectives: 'A2', Verbs: 'A2', Adverbs: 'A2', Prepositions: 'A2',
   Conjunctions: 'A2', 'Question Words': 'A1', Particles: 'B1',
@@ -23,7 +24,12 @@ const GRAM_CH_LEVELS: Record<string, 'A1' | 'A2' | 'B1' | 'B2'> = {
   'Quick Reference & Study Guide': 'A1',
 };
 
-type Level = 'A1' | 'A2' | 'B1' | 'B2';
+/* A chapter shows up under its own level and under the levels its sections are marked with */
+const sectionLevels = (ch: GrammarChapter, s: GrammarSection): Level[] => {
+  const marked = markedLevels(s.title);
+  return marked.length ? marked : [GRAM_CH_LEVELS[ch.ch] ?? 'A1'];
+};
+const chapterLevels = (ch: GrammarChapter): Level[] => [...new Set(ch.sections.flatMap(s => sectionLevels(ch, s)))].sort();
 
 interface GrammarChapter {
   ch: string;
@@ -56,7 +62,10 @@ function GSection({ section, defaultOpen, start, next, onNext }: {
   return (
     <div ref={box} className={`gsec${open ? ' open' : ''}`}>
       <button className="gsec-hd" onClick={() => setOpen(o => !o)}>
-        <span className="gsec-hd-t">{section.title}</span>
+        <span className="gsec-hd-t">
+          {withoutLevels(section.title)}
+          {markedLevels(section.title).map(lv => <span key={lv} className={`lvl lvl-${lv.toLowerCase()} gsec-lvl`}>{lv}</span>)}
+        </span>
         {video && <span className="gsec-video">▶ {clock(video.sec)}{video.no === PREFIX_LESSON && ' + 14 films'}</span>}
         <svg className="gsec-chev" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" strokeWidth="2">
           <path d="M2 4.5l4.5 4.5 4.5-4.5" />
@@ -83,7 +92,7 @@ export function GrammatikClient() {
   const openVideo = (no: string, t = 0) => setStart(s => ({ no, t, key: (s?.key ?? 0) + 1 }));
 
   useEffect(() => {
-    fetch('/data/grammar.json?v=6')
+    fetch('/data/grammar.json?v=7')
       .then(r => r.json())
       .then((data: GrammarChapter[]) => {
         setChapters(data);
@@ -93,13 +102,14 @@ export function GrammatikClient() {
         const lesson = q.get('lesson');
         const linked = lesson && data.find(ch => ch.sections.some(s => lessonVideoOf(s.title)?.no === lessonNo(lesson)));
         if (lesson && linked) {
-          setLevels(new Set([GRAM_CH_LEVELS[linked.ch] ?? 'A1']));
+          const section = linked.sections.find(s => lessonVideoOf(s.title)?.no === lessonNo(lesson));
+          setLevels(new Set([section ? sectionLevels(linked, section)[0] : chapterLevels(linked)[0]]));
           setActiveChapter(linked.ch);
           setStart({ no: lesson, t: Math.max(0, Number(q.get('t')) || 0), key: 1 });
           return;
         }
         // Auto-select first chapter
-        const first = data.find(ch => levels.has(GRAM_CH_LEVELS[ch.ch] ?? 'A1'));
+        const first = data.find(ch => chapterLevels(ch).some(lv => levels.has(lv)));
         if (first) setActiveChapter(first.ch);
       })
       .catch(() => setLoading(false));
@@ -115,7 +125,7 @@ export function GrammatikClient() {
     });
   };
 
-  const visible = chapters.filter(ch => levels.has(GRAM_CH_LEVELS[ch.ch] ?? 'A1'));
+  const visible = chapters.filter(ch => chapterLevels(ch).some(lv => levels.has(lv)));
 
   // Auto-select first visible chapter when level changes
   useEffect(() => {
@@ -126,6 +136,8 @@ export function GrammatikClient() {
   }, [levels]);
 
   const current = visible.find(ch => ch.ch === activeChapter);
+  // Open at the start: the first section for one of the chosen levels
+  const openFirst = Math.max(0, current?.sections.findIndex(s => sectionLevels(current, s).some(lv => levels.has(lv))) ?? 0);
   const videosOf = (ch?: GrammarChapter) => (ch?.sections ?? []).map(s => lessonVideoOf(s.title)).filter((v): v is LessonVideo => !!v);
   const videos = videosOf(current);
   const withVideos = visible.map(ch => ({ name: ch.ch, icon: ch.icon, count: videosOf(ch).length })).filter(c => c.count > 0);
@@ -163,14 +175,14 @@ export function GrammatikClient() {
         {!isMobile && !sidebarCollapsed && (
           <aside className="gram-toc">
             {visible.map((ch) => {
-              const lv = GRAM_CH_LEVELS[ch.ch] ?? 'A1';
+              const own = chapterLevels(ch).filter(lv => levels.has(lv));
               return (
                 <button
                   key={ch.ch}
                   className={`gtoc-it${ch.ch === activeChapter ? ' active' : ''}`}
                   onClick={() => setActiveChapter(ch.ch)}
                 >
-                  <span className={`lvl lvl-${lv.toLowerCase()}`} style={{ fontSize: 8, padding: '1px 4px' }}>{lv}</span>
+                  {own.map(lv => <span key={lv} className={`lvl lvl-${lv.toLowerCase()}`} style={{ fontSize: 8, padding: '1px 4px' }}>{lv}</span>)}
                   <span>{ch.icon}</span>
                   <span>{ch.ch}</span>
                 </button>
@@ -183,14 +195,14 @@ export function GrammatikClient() {
         {isMobile && (
           <MobileFilterDrawer open={filterOpen} onClose={() => setFilterOpen(false)} title="Kapitel">
             {visible.map((ch) => {
-              const lv = GRAM_CH_LEVELS[ch.ch] ?? 'A1';
+              const own = chapterLevels(ch).filter(lv => levels.has(lv));
               return (
                 <button
                   key={ch.ch}
                   className={`gtoc-it${ch.ch === activeChapter ? ' active' : ''}`}
                   onClick={() => { setActiveChapter(ch.ch); setFilterOpen(false); }}
                 >
-                  <span className={`lvl lvl-${lv.toLowerCase()}`} style={{ fontSize: 8, padding: '1px 4px' }}>{lv}</span>
+                  {own.map(lv => <span key={lv} className={`lvl lvl-${lv.toLowerCase()}`} style={{ fontSize: 8, padding: '1px 4px' }}>{lv}</span>)}
                   <span>{ch.icon}</span>
                   <span>{ch.ch}</span>
                 </button>
@@ -206,9 +218,7 @@ export function GrammatikClient() {
               <div className="gch-title" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 8 }}>
                 <span>
                   {current.icon} {current.ch}
-                  <span className={`lvl lvl-${(GRAM_CH_LEVELS[current.ch] ?? 'A1').toLowerCase()}`} style={{ marginLeft: 8 }}>
-                    {GRAM_CH_LEVELS[current.ch] ?? 'A1'}
-                  </span>
+                  {chapterLevels(current).map(lv => <span key={lv} className={`lvl lvl-${lv.toLowerCase()}`} style={{ marginLeft: 8 }}>{lv}</span>)}
                 </span>
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
                   {!isMobile && (
@@ -229,7 +239,7 @@ export function GrammatikClient() {
                 </div>
               </div>
               <div className="gch-sub">
-                Level {GRAM_CH_LEVELS[current.ch] ?? 'A1'} · {current.sections.length} Abschnitte
+                Level {chapterLevels(current).join(', ')} · {current.sections.length} Abschnitte
               </div>
               {withVideos.length > 1 && <VideoChapters chapters={withVideos} active={current.ch} onPick={setActiveChapter} />}
               {videos.length > 1 && <VideoRow key={current.ch} videos={videos} onPick={v => openVideo(v.no)} />}
@@ -238,7 +248,7 @@ export function GrammatikClient() {
                 const next = video && videos[videos.indexOf(video) + 1];
                 return (
                   <GSection
-                    key={sec.title} section={sec} defaultOpen={si === 0}
+                    key={`${openFirst} ${sec.title}`} section={sec} defaultOpen={si === openFirst}
                     start={video && start && lessonNo(start.no) === video.no ? start : undefined}
                     next={next} onNext={next && (() => openVideo(next.no))}
                   />

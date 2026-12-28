@@ -4,13 +4,13 @@
   "en": "Elementary A2",
   "de": "Grundlagen A2"
  },
- "v": "202c8b5200",
+ "v": "0b494fc15e",
  "counts": {
   "words": 842,
-  "grammar": 43,
+  "grammar": 46,
   "dialogues": 100,
   "stories": 100,
-  "lessons": 298
+  "lessons": 301
  },
  "chapters": [
   {
@@ -458,6 +458,16 @@
      "steps": 4
     },
     {
+     "id": "a2-03-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
      "id": "a2-03-w4",
      "type": "words",
      "title": {
@@ -469,14 +479,14 @@
      "steps": 3
     },
     {
-     "id": "a2-03-ws",
-     "type": "speaking",
+     "id": "a2-03-g3",
+     "type": "grammar",
      "title": {
-      "en": "Speak and write",
-      "de": "Sprechen und schreiben"
+      "en": "Put it there, it is there: stellen and stehen",
+      "de": "Stellen oder stehen?"
      },
      "min": 8,
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "a2-03-ws2",
@@ -1889,6 +1899,16 @@
      "steps": 4
     },
     {
+     "id": "a2-12-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Ein Wochenende in Hamburg",
+      "de": "Lesen: Ein Wochenende in Hamburg"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
      "id": "a2-12-w2",
      "type": "words",
      "title": {
@@ -1900,16 +1920,6 @@
      "steps": 3
     },
     {
-     "id": "a2-12-rd",
-     "type": "reading",
-     "title": {
-      "en": "Reading: Ein Wochenende in Hamburg",
-      "de": "Lesen: Ein Wochenende in Hamburg"
-     },
-     "min": 7,
-     "steps": 3
-    },
-    {
      "id": "a2-12-p",
      "type": "phrases",
      "title": {
@@ -1917,6 +1927,16 @@
       "de": "Redemittel: Fahrkarten & Tickets kaufen, Pläne machen und Vorschläge"
      },
      "min": 6,
+     "steps": 2
+    },
+    {
+     "id": "a2-12-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 4,
      "steps": 2
     },
     {
@@ -1941,16 +1961,6 @@
      "steps": 3
     },
     {
-     "id": "a2-12-l",
-     "type": "listening",
-     "title": {
-      "en": "Listening practice",
-      "de": "Hören"
-     },
-     "min": 4,
-     "steps": 2
-    },
-    {
      "id": "a2-12-g2",
      "type": "grammar",
      "title": {
@@ -1959,17 +1969,6 @@
      },
      "min": 18,
      "videos": 2,
-     "steps": 3
-    },
-    {
-     "id": "a2-12-w4",
-     "type": "words",
-     "title": {
-      "en": "Countries and languages",
-      "de": "Länder und Sprachen"
-     },
-     "min": 7,
-     "img": "/img/vocab/a2/a2-0279-deutschland.webp",
      "steps": 3
     },
     {
@@ -1983,6 +1982,17 @@
      "steps": 4
     },
     {
+     "id": "a2-12-w4",
+     "type": "words",
+     "title": {
+      "en": "Countries and languages",
+      "de": "Länder und Sprachen"
+     },
+     "min": 7,
+     "img": "/img/vocab/a2/a2-0279-deutschland.webp",
+     "steps": 3
+    },
+    {
      "id": "a2-12-ws",
      "type": "speaking",
      "title": {
@@ -1991,6 +2001,16 @@
      },
      "min": 8,
      "steps": 3
+    },
+    {
+     "id": "a2-12-rd2",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Fragen zur Ticket-App",
+      "de": "Lesen: Fragen zur Ticket-App"
+     },
+     "min": 5,
+     "steps": 2
     },
     {
      "id": "a2-12-w5",
@@ -2004,13 +2024,13 @@
      "steps": 3
     },
     {
-     "id": "a2-12-rd2",
-     "type": "reading",
+     "id": "a2-12-g3",
+     "type": "grammar",
      "title": {
-      "en": "Reading: Fragen zur Ticket-App",
-      "de": "Lesen: Fragen zur Ticket-App"
+      "en": "Already or not until: schon and erst",
+      "de": "Schon oder erst?"
      },
-     "min": 5,
+     "min": 8,
      "steps": 2
     },
     {
@@ -2740,6 +2760,16 @@
      "steps": 4
     },
     {
+     "id": "a2-17-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Ein Abonnement kündigen",
+      "de": "Lesen: Ein Abonnement kündigen"
+     },
+     "min": 6,
+     "steps": 3
+    },
+    {
      "id": "a2-17-w2",
      "type": "words",
      "title": {
@@ -2751,16 +2781,6 @@
      "steps": 3
     },
     {
-     "id": "a2-17-rd",
-     "type": "reading",
-     "title": {
-      "en": "Reading: Ein Abonnement kündigen",
-      "de": "Lesen: Ein Abonnement kündigen"
-     },
-     "min": 6,
-     "steps": 3
-    },
-    {
      "id": "a2-17-p",
      "type": "phrases",
      "title": {
@@ -2768,6 +2788,17 @@
       "de": "Redemittel für die Prüfung"
      },
      "min": 7,
+     "steps": 3
+    },
+    {
+     "id": "a2-17-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Gladly, well, together: how?",
+      "de": "Modaladverbien"
+     },
+     "min": 20,
+     "videos": 2,
      "steps": 3
     },
     {
@@ -2792,17 +2823,6 @@
      "steps": 3
     },
     {
-     "id": "a2-17-g2",
-     "type": "grammar",
-     "title": {
-      "en": "Gladly, well, together: how?",
-      "de": "Modaladverbien"
-     },
-     "min": 20,
-     "videos": 2,
-     "steps": 3
-    },
-    {
      "id": "a2-17-v2",
      "type": "verbs",
      "title": {
@@ -2811,6 +2831,16 @@
      },
      "min": 6,
      "steps": 4
+    },
+    {
+     "id": "a2-17-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
     },
     {
      "id": "a2-17-w4",
@@ -2824,14 +2854,14 @@
      "steps": 3
     },
     {
-     "id": "a2-17-ws",
-     "type": "speaking",
+     "id": "a2-17-g3",
+     "type": "grammar",
      "title": {
-      "en": "Speak and write",
-      "de": "Sprechen und schreiben"
+      "en": "Have it repaired: lassen",
+      "de": "Etwas machen lassen"
      },
      "min": 8,
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "a2-17-ws2",

@@ -14,7 +14,8 @@
    plan or used twice, so the path always covers the whole level.
 
    A grammar lesson with "later": true came to the plan when the path was already live.
-   It gets its own random numbers, so the other lessons keep their questions.
+   It gets its own random numbers, and only the questions that "pick" or "questions" give
+   it, so the other lessons keep theirs.
 
    Besides the plan each level has scripts/path/<level>.extra.json:
      questions  hand-written grammar questions: section → [question, [right, wrong…], why, what to do?];
@@ -24,6 +25,8 @@
      pick       [pattern, lesson(s)]: which grammar lesson ("3.2" = chapter 3, second topic)
                 a question belongs to; the first pattern that fits decides
      strict     questions without a pattern stay out (no guessing by text match)
+     orders     hand-written word order: section → [parts of the sentence, why]; such a lesson
+                takes nothing from the bank of its "order" topics
      voices     listening texts without names: one f or m per sentence */
 
 import { readFileSync, writeFileSync, mkdirSync, rmSync, readdirSync } from 'node:fs';
@@ -307,10 +310,10 @@ function buildLevel(level) {
   };
 
   const extraOf = l => JSON.parse(readFileSync(path.join(ROOT, `scripts/path/${l.toLowerCase()}.extra.json`), 'utf8'));
-  const { questions: extra, skip = [], pick = [], strict = false, voices: voicePlan = {} } = extraOf(level);
+  const { questions: extra, orders: ownOrders = {}, skip = [], pick = [], strict = false, voices: voicePlan = {} } = extraOf(level);
 
   /* Grammar questions: each question goes to the topic of the path it fits best */
-  const topics = ch.flatMap((c, ci) => c.grammar.map((g, gi) => ({ key: `${ci}-${gi}`, pos: `${ci + 1}.${gi + 1}`, sections: g.sections.map(section), qs: [], rand: g.later ? rng(`path-${level}-${g.sections[0]}`) : rand })));
+  const topics = ch.flatMap((c, ci) => c.grammar.map((g, gi) => ({ key: `${ci}-${gi}`, pos: `${ci + 1}.${gi + 1}`, sections: g.sections.map(section), later: !!g.later, qs: [], rand: g.later ? rng(`path-${level}-${g.sections[0]}`) : rand })));
   const tokens = s => (plain(s).toLowerCase().match(/[\p{L}0-9]+/gu) ?? []).filter(t => t.length > 1 && !STOP.has(t));
   for (const t of topics) {
     t.names = new Set(t.sections.map(s => s.chapter));
@@ -324,7 +327,8 @@ function buildLevel(level) {
     });
   }
   const seenIn = new Map();
-  topics.forEach(t => t.bag.forEach((_, k) => seenIn.set(k, (seenIn.get(k) ?? 0) + 1)));
+  const first = topics.filter(t => !t.later);
+  first.forEach(t => t.bag.forEach((_, k) => seenIn.set(k, (seenIn.get(k) ?? 0) + 1)));
   const left = [];
   /** Without doubles among the answers and without numbering in front */
   const tidy = q => {
@@ -355,13 +359,13 @@ function buildLevel(level) {
     }
     if (strict) { left.push(item); continue; }
     const pin = PINS.find(([re]) => re.test(item.q))?.[1](item.q);
-    const home = pin && topics.find(t => t.sections.some(s => s.ref === pin));
+    const home = pin && first.find(t => t.sections.some(s => s.ref === pin));
     if (home) { home.qs.push({ ...item, score: 1 }); continue; }
-    const possible = topics.filter(t => t.names.has(q.ch));
+    const possible = first.filter(t => t.names.has(q.ch));
     const words = [...tokens(q.q), ...tokens(q.opts[q.ans]), ...tokens(q.opts[q.ans]), ...tokens(q.tip ?? '')];
     let best = null, top = 0;
     for (const t of possible) {
-      const score = words.reduce((n, k) => n + (t.bag.has(k) ? Math.log(1 + t.bag.get(k)) * Math.log(1 + topics.length / seenIn.get(k)) : 0), 0) / Math.sqrt(1 + t.bag.size);
+      const score = words.reduce((n, k) => n + (t.bag.has(k) ? Math.log(1 + t.bag.get(k)) * Math.log(1 + first.length / seenIn.get(k)) : 0), 0) / Math.sqrt(1 + t.bag.size);
       if (score > top || (best && score === top && t.qs.length < best.qs.length)) { top = score; best = t; }
     }
     if (best) best.qs.push({ ...item, score: top }); else left.push(item);
@@ -420,6 +424,17 @@ function buildLevel(level) {
       out.push({ a, ...(end ? { end } : {}), ...(s.tip ? { e: plain(s.tip) } : {}) });
     }
     return out;
+  };
+
+  /* Word order of a lesson: its own sentences, or some from the bank */
+  Object.keys(ownOrders).forEach(ref => { if (!topics.some(t => t.sections.some(s => s.ref === ref))) throw new Error(`Learning path: no grammar lesson for the word order of ${ref}`); });
+  const ordersOf = g => {
+    const own = g.sections.flatMap(ref => ownOrders[ref] ?? []);
+    if (!own.length) return orders(g.order, 5, g.later);
+    return own.map(([parts, e]) => {
+      const end = /[.?!]$/.test(parts.at(-1)) ? parts.at(-1).at(-1) : '';
+      return { a: end ? [...parts.slice(0, -1), parts.at(-1).slice(0, -1)] : parts, ...(end ? { end } : {}), ...(e ? { e } : {}) };
+    });
   };
 
   /* Listening: answers without their "a) " prefix */
@@ -505,7 +520,8 @@ function buildLevel(level) {
     const talk = c.dialogues.slice(slots.length);   // still to place: listening and speaking lessons take one each
     const reviews = !a1 && c.words.length > 5 ? 2 : 1;
     const taleAt = new Map();
-    const taleSlots = [...c.grammar.map((_, i) => `g${i}`), ...(!a1 || readParts.length ? ['rd0'] : []), ...(c.listening.length ? ['l0'] : []), ...(readParts.length > 1 ? ['rd1'] : [])];
+    // A lesson with its own word order (added later) takes no story, so that the stories stay where they are
+    const taleSlots = [...c.grammar.flatMap((g, i) => (g.sections.some(ref => ownOrders[ref]) ? [] : [`g${i}`])), ...(!a1 || readParts.length ? ['rd0'] : []), ...(c.listening.length ? ['l0'] : []), ...(readParts.length > 1 ? ['rd1'] : [])];
     c.stories.forEach((id, k) => {
       const slot = taleSlots[k] ?? `r${(k - taleSlots.length) % reviews}`;
       taleAt.set(slot, [...(taleAt.get(slot) ?? []), id]);
@@ -541,7 +557,7 @@ function buildLevel(level) {
       const videos = t.sections.filter(videoSec).length;
       add(stop, `g${i + 1}`, 'grammar', g.title, [
         { k: 'grammar', sections: t.sections.map(({ title, intro, tables, examples, notes }) => ({ title, intro, tables, examples, notes })) },
-        { k: 'quiz', qs, ord: orders(g.order, 5, g.later) },
+        { k: 'quiz', qs, ord: ordersOf(g) },
         ...tale(stop),
       ], videos ? { videos } : {});
     };

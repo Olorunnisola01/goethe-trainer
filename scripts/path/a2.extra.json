@@ -13,6 +13,9 @@
  },
  "skip": [],
  "pick": [
+  ["^(Ich ___ die Flasche in den Kühlschrank\\. \\| stelle \\||Das Buch ___ auf dem Tisch\\. \\| liegt \\||Er ___ das Handy neben das Bett\\. \\| legt \\||Die Lampe ___ neben dem Sofa\\. \\| steht \\||Die Katze ___ auf dem Stuhl\\. \\| sitzt \\||Guten Tag! Bitte ___ Sie sich! \\| setzen \\||Wir ___ das Bild an die Wand\\. \\| hängen \\||Der Schlüssel ___ noch in der Tür\\. \\| steckt \\||Ich habe den Brief auf deinen Schreibtisch ___\\. \\| gelegt \\||Die Gläser haben gestern noch im Schrank ___\\. \\| gestanden \\||Ich stelle die Blumen ___ Tisch\\. \\| auf den \\||Frankfurt ___ am Main\\. \\| liegt \\||Which sentence answers \"Wo ist mein Mantel\\?\" \\| Er hängt im Schrank\\. \\||Which sentence is correct\\? \\| Sie setzt das Kind auf den Stuhl\\. \\|)", "3.3"],
+  ["^(Der Film beginnt ___ um 22 Uhr\\. Das ist mir zu spät\\. \\| erst \\||Was, es ist ___ Mitternacht\\? Ich muss schnell ins Bett! \\| schon \\||Mein Sohn ist ___ drei Jahre alt\\. Er geht noch nicht in die Schule\\. \\| erst \\||Hast du ___ gegessen\\? Nein, noch nicht\\. \\| schon \\||Ist Paul schon zu Hause\\? Nein, ___\\. \\| noch nicht \\||Wohnst du noch bei deinen Eltern\\? Nein, ___\\. \\| nicht mehr \\||Ich habe keine Geschwister, ___ einen Cousin\\. \\| nur \\||Ich bin noch ganz am Anfang\\. Ich lerne ___ seit zwei Wochen Deutsch\\. \\| erst \\||What does \"Er kommt erst am Freitag\" mean\\? \\| He is not coming before Friday\\. \\||What does \"Mia kann schon lesen\" tell you\\? \\| She learned it earlier than expected\\. \\||Warst du schon einmal in Berlin\\? Nein, ___\\. \\| noch nie \\||Which sentence is correct\\? \\| Der Supermarkt öffnet erst um neun\\. \\||Ich warte ___ zwei Stunden auf dich! Wo bleibst du\\? \\| schon \\|)", "12.3"],
+  ["^(Ich ___ mein Auto in der Werkstatt reparieren\\. \\| lasse \\||Meine Mutter ___ mich nicht allein reisen\\. \\| lässt \\||Wo lässt du deine Haare ___\\? \\| schneiden \\||What does \"Sie lässt ihr Kleid ändern\" mean\\? \\| Somebody alters her dress for her\\. \\||Heute scheint die Sonne\\. Ich ___ den Schirm zu Hause\\. \\| lasse \\||Lisa ist sehr müde\\. ___ sie bitte schlafen! \\| Lass \\||Which sentence says that another person does the work\\? \\| Wir lassen die Wohnung streichen\\. \\||Oh nein, ich habe mein Handy im Büro ___\\. \\| gelassen \\||Which sentence is correct\\? \\| Er lässt seine Kinder lange spielen\\. \\||Die Waschmaschine ist kaputt\\. Wir müssen sie ___\\. \\| reparieren lassen \\||___ ihr eure Fahrräder hier\\? \\| Lasst \\||What does \"Lass uns tanzen!\" mean\\? \\| Let's dance! \\|)", "17.3"],
   ["^(Which sentence uses a separable verb correctly\\?)", "2.2"],
   ["^(Which sentence has the right word order\\? \\| Darf ich hier rauchen\\? \\||Where does the infinitive go when there is a modal verb\\?)", "8.1"],
   ["^(Which sentence is correct when both objects are pronouns\\? \\| Ich gebe es ihm\\. \\||Which sentence is correct when both objects are pronouns\\? \\| Er hat es ihr erklärt\\. \\||Which sentence has the right word order\\? \\| Er hat ihr das Geld zurückgegeben\\. \\|)", "8.2"],
@@ -76,6 +79,29 @@
   ["Ich sehe ihn\\. \\|","3.2"],
   ["say the year","18.3"]
  ],
+ "orders": {
+  "7.9": [
+   [["Ich", "stelle", "die Vase", "auf den Tisch."], "First what you move, then where you put it (accusative)."],
+   [["Die Vase", "steht", "jetzt", "auf dem Tisch."], "The result: stehen + dative."],
+   [["Er", "hat", "das Buch", "ins Regal", "gestellt."], "hat is in position 2, the participle goes to the end."],
+   [["Wohin", "soll", "ich", "den Koffer", "stellen?"], "Question word, modal verb, subject, and the infinitive at the end."],
+   [["Deine Brille", "liegt", "neben", "dem Bett."], "Where is it? neben + dative."]
+  ],
+  "10.6": [
+   [["Der Kurs", "beginnt", "erst", "im September."], "erst stands directly before the time."],
+   [["Wir", "sind", "schon", "fertig."], "schon stands before the adjective."],
+   [["Hast", "du", "schon", "gegessen?"], "A yes or no question begins with the verb, and the participle goes to the end."],
+   [["Ich", "habe", "noch", "keine", "Antwort."], "noch comes before kein: noch keine Antwort."],
+   [["Sie", "ist", "noch", "nicht", "da."], "The order is always noch nicht."]
+  ],
+  "5.15": [
+   [["Ich", "lasse", "mein Auto", "waschen."], "lasse is in position 2, and the infinitive goes to the end without zu."],
+   [["Meine Eltern", "lassen", "mich", "nicht allein", "reisen."], "lassen is in position 2, reisen goes to the end."],
+   [["Er", "muss", "seinen Pass", "verlängern", "lassen."], "Two infinitives at the end: lassen comes last."],
+   [["Sie", "lässt", "sich", "die Haare", "schneiden."], "sich shows for whom it is done. The infinitive goes to the end."],
+   [["Bitte", "lass", "mich", "in Ruhe!"], "The imperative lass, then the pronoun."]
+  ]
+ },
  "questions": {
   "5.7": [
    ["Gestern ___ ich krank und blieb im Bett.",["war","bin","wäre","waren"],"gestern = past. ich war (I was)."],

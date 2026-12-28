@@ -129,7 +129,7 @@ export function GramQuizClient() {
   }, [storageKey]);
 
   useEffect(() => {
-    fetch('/data/gramquiz.json?v=5')
+    fetch('/data/gramquiz.json?v=6')
       .then(r => r.json())
       .then((data: GramQuizItem[]) => { setAllItems(data); setLoading(false); })
       .catch(() => setLoading(false));

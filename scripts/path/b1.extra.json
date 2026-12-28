@@ -11,6 +11,15 @@
  },
  "skip": [],
  "pick": [
+  ["^(Ich brauche einen Stift\\. Hast du ___\\? \\| einen \\||Gibt es hier ein Café\\? Ja, da vorne ist ___\\. \\| eins \\||Dein Koffer ist schwarz, ___ ist blau\\. \\| meiner \\||Mein Fahrrad ist kaputt\\. Kann ich ___ nehmen\\? \\| deins \\||Wir haben keine Eier mehr\\. Kannst du bitte ___ kaufen\\? \\| welche \\||Milch für den Tee\\? Im Kühlschrank ist noch ___\\. \\| welche \\||Ich habe alle gefragt, aber ___ wusste die Antwort\\. \\| keiner \\||Tom hat ein Auto, aber ich habe ___\\. \\| keins \\||Unser Garten ist klein, aber ___ ist groß\\. \\| eurer \\||Which sentence is correct\\? \\| Das ist nicht dein Buch, das ist meins\\. \\||\"Brauchst du Batterien\\?\" \"Nein, ich habe noch welche\\.\" What does the answer mean\\? \\| I still have some\\. \\||Mein Handy ist leer\\. Darf ich mit ___ telefonieren\\? \\| deinem \\|)", "7.2"],
+  ["^(___ ist im ganzen Krankenhaus verboten\\. \\| Das Rauchen \\||___ ist mir ein Teller aus der Hand gefallen\\. \\| Beim Abwaschen \\||Ich brauche meine Brille ___\\. \\| zum Lesen \\||Nach der Wanderung tun mir die Füße ___ weh\\. \\| vom Laufen \\||Which sentence means the same as \"Während ich arbeite, trinke ich viel Tee\"\\? \\| Beim Arbeiten trinke ich viel Tee\\. \\||Which sentence is correct\\? \\| Das Schwimmen macht mir Spaß\\. \\||Hast du Lust, heute Abend ___\\? \\| zu tanzen \\||___ lernt man viele nette Leute kennen\\. \\| Beim Reisen \\||Der Garten ist ein guter Platz ___\\. \\| zum Spielen \\||What is the noun made from \"aufräumen\"\\? \\| das Aufräumen \\||Nach dem Konzert war sie ganz müde ___\\. \\| vom Tanzen \\||\"Er ist gerade beim Essen\\.\" What does this mean\\? \\| He is eating right now\\. \\|)", "9.2"],
+  ["^(Ruf bitte später an\\. Wir essen ___\\. \\| gerade \\||Einen Moment noch, ich bin ___ fertig\\. \\| gleich \\||Der Bus ist ___ abgefahren\\. Da hinten sieht man ihn noch\\. \\| gerade \\||What does \"Sie ist gerade gegangen\" mean\\? \\| She left a moment ago\\. \\||What does \"Ich rufe dich gleich an\" mean\\? \\| I'll call you in a few minutes\\. \\||Which sentence is about this very moment\\? \\| Er duscht gerade\\. \\||\"Ich wollte gerade gehen, als du kamst\\.\" When did you come\\? \\| when I was about to leave \\||Das Kino ist ___ um die Ecke, nur zwei Minuten zu Fuß\\. \\| gleich \\||Meine Schwester und ich sind ___ groß, beide 1,70 Meter\\. \\| gleich \\||Es brennt! Rufen Sie ___ die Feuerwehr! \\| sofort \\||Wir ziehen ___ um, wahrscheinlich im Frühling\\. \\| bald \\||Which sentence answers \"Was machst du gerade\\?\" \\| Ich räume die Küche auf\\. \\|)", "10.2"],
+  ["^(\"Auch Lena lernt Arabisch\\.\" What does this mean\\? \\| Other people learn Arabic, and Lena does too\\. \\||Er spielt Gitarre und ___ Klavier\\. \\| auch \\||\"Ich habe keinen Hunger\\.\" \\| Ich auch nicht\\. \\||\"Mir ist kalt\\.\" \\| Mir auch\\. \\||\"Ich freue mich auf den Urlaub\\.\" \\| Ich auch\\. \\||Which sentence is correct\\? \\| Ich möchte auch mitkommen\\. \\||Which sentence says that the shop is open on Sundays and on other days\\? \\| Der Laden ist auch am Sonntag offen\\. \\||Kennst du Herrn Weber\\? Ja, ich kenne ___\\. \\| ihn auch \\||Auch am Abend ___ noch sehr warm\\. \\| war es \\||Ich habe Paul heute nicht gesehen, und meine Frau hat ihn ___ gesehen\\. \\| auch nicht \\||Wir haben kein Auto, und unsere Nachbarn haben ___ Auto\\. \\| auch kein \\||Which sentence says that she speaks more than one language\\? \\| Sie spricht auch Polnisch\\. \\|)", "12.2"],
+  ["^(___ starkem Regen fällt das Konzert aus\\. \\| Bei \\||Bei ___ Wetter essen wir im Garten\\. \\| schönem \\||Which sentence means the same as \"Wenn Sie Fragen haben, rufen Sie an\"\\? \\| Bei Fragen rufen Sie an\\. \\||Which sentence means the same as \"Bei Schnee fahren wir mit dem Zug\"\\? \\| Wenn es schneit, fahren wir mit dem Zug\\. \\||Bei ___ Hitze soll man viel trinken\\. \\| großer \\||Bei ___ hilft Ihnen unser Service\\. \\| Problemen \\||Which sentence is correct\\? \\| Bei Nebel fahren wir langsam\\. \\||A sign says: \"Bei Feuer Treppe benutzen!\" What should you do\\? \\| Take the stairs if there is a fire\\. \\||Which sentence means the same as \"Wenn man erkältet ist, hilft heißer Tee\"\\? \\| Bei einer Erkältung hilft heißer Tee\\. \\||Bei ___ Schmerzen gehen Sie bitte sofort zum Arzt\\. \\| starken \\||Bei gutem Wetter ___ auf der Terrasse\\. \\| frühstücken wir \\||\"Bei Verspätung bekommen Sie einen Teil des Geldes zurück\\.\" When do you get money back\\? \\| if there is a delay \\|)", "13.2"],
+  ["^(Man kann Geld sparen, ___ man selbst kocht\\. \\| indem \\||Er lernt neue Wörter, indem er sie jeden Tag ___\\. \\| wiederholt \\||\"Sie beruhigt das Baby, indem sie singt\\.\" What does this mean\\? \\| She calms the baby by singing\\. \\||Which question does a clause with \"indem\" answer\\? \\| Wie\\? \\||Which sentence means the same as \"Durch regelmäßiges Üben wird man besser\"\\? \\| Man wird besser, indem man regelmäßig übt\\. \\||Which sentence is correct\\? \\| Du hilfst mir, indem du mir zuhörst\\. \\||Das ist das Haus, ___ ich aufgewachsen bin\\. \\| in dem \\||Indem wir weniger Auto fahren, ___ die Umwelt\\. \\| schützen wir \\||Ich spreche langsam, ___ du mich verstehst\\. \\| damit \\||Sie hat die Stelle bekommen, indem sie ___\\. \\| direkt beim Chef angerufen hat \\||Wie bleibt man gesund\\? Which answer is correct\\? \\| Indem man sich viel bewegt\\. \\||Man meldet sich an, ___ man das Formular ausfüllt\\. \\| indem \\|)", "16.2"],
+  ["^(Viele Haustiere, ___ Hunde und Katzen, brauchen viel Pflege\\. \\| z\\. B\\. \\||Auf dem Markt gibt es Obst, Gemüse, Käse, Blumen ___ \\| usw\\. \\||Der Laden macht Urlaub, ___ er ist zwei Wochen geschlossen\\. \\| d\\. h\\. \\||In dem Dorf wohnen ___ 900 Menschen\\. \\| ca\\. \\||Das Zimmer kostet 80 Euro ___ Frühstück\\. \\| inkl\\. \\||How do you say \"z\\. B\\.\" when you read it aloud\\? \\| zum Beispiel \\||What does \"d\\. h\\.\" stand for\\? \\| das heißt \\||What does \"evtl\\.\" mean\\? \\| possibly \\||Meine Söhne sind 12 ___ 15 Jahre alt\\. \\| bzw\\. \\||\"Das Museum ist tgl\\. von 10 bis 18 Uhr geöffnet\\.\" When can you go there\\? \\| every day \\||Sie spricht fünf Sprachen, ___ Russisch und Arabisch\\. \\| u\\. a\\. \\||What does \"bzw\\.\" stand for\\? \\| beziehungsweise \\|)", "22.2"],
+  ["^(___ ich mehr Zeit, würde ich öfter kochen\\. \\| Hätte \\||___ Sie noch Fragen haben, schreiben Sie mir bitte\\. \\| Sollten \\||___ ich das gewusst, wäre ich zu Hause geblieben\\. \\| Hätte \\||___ er pünktlich gewesen, hätte er den Zug bekommen\\. \\| Wäre \\||Wärst du gestern gekommen, ___ Anna getroffen\\. \\| hättest du \\||Which sentence means the same as \"Wenn ich reich wäre, würde ich viel reisen\"\\? \\| Wäre ich reich, würde ich viel reisen\\. \\||Which sentence is correct\\? \\| Hätte ich ein Auto, würde ich dich abholen\\. \\||\"Hätte ich doch mehr geschlafen!\" What does the speaker mean\\? \\| I'm sorry that I slept so little\\. \\||\"Sollte es regnen, feiern wir drinnen\\.\" What does this mean\\? \\| If it rains, we'll celebrate inside\\. \\||___ du mich gefragt, hätte ich dir geholfen\\. \\| Hättest \\||Which part completes the sentence \"Würdest du weniger arbeiten, …\"\\? \\| … hättest du mehr Zeit für uns\\. \\||Which sentence fits best at the end of a formal email\\? \\| Sollten Sie noch Fragen haben, rufen Sie mich bitte an\\. \\|)", "33.2"],
+  ["^(\"Da ich Hunger habe, koche ich etwas\\.\" What does \"da\" mean here\\? \\| because \\||\"Da hinten ist ein Parkplatz\\.\" What does \"da\" mean here\\? \\| there \\||\"Ich machte das Licht aus\\. Da hörte ich ein Geräusch\\.\" What does \"da\" mean here\\? \\| at that moment \\||\"Ist Frau Kaya heute da\\?\" What does the speaker want to know\\? \\| if she is in today \\||Da er krank ist, ___\\. \\| bleibt er im Bett \\||Warum lernst du Deutsch\\? ___ ich in Österreich arbeiten möchte\\. \\| Weil \\||Which sentence gives a reason\\? \\| Da es schon dunkel war, nahmen wir ein Taxi\\. \\||Das ist mein neuer Computer\\. ___ kann ich viel schneller arbeiten\\. \\| Damit \\||Ihr geht morgen schwimmen\\? ___ komme ich gern mit! \\| Da \\||Which sentence is correct\\? \\| Da wir wenig Zeit haben, fahren wir mit dem Taxi\\. \\||Which sentence means the same as \"Da das Wetter schlecht war, blieben wir im Hotel\"\\? \\| Wir blieben im Hotel, weil das Wetter schlecht war\\. \\||\"Ich bin gleich wieder da!\" What does the speaker promise\\? \\| to come back soon \\|)", "34.2"],
   ["^(Wir haben ___ Lehrer wie letztes Jahr\\. \\| denselben \\||Sie trägt heute ___ Kleid wie gestern\\. \\| dasselbe \\||Wir wohnen in ___ Straße\\. \\| derselben \\||Meine Schwester und ich haben ___ Eltern\\. \\| dieselben \\||Er macht immer ___ Fehler: Er vergisst den Artikel\\. \\| denselben \\||Which sentence is correct\\? \\| Sie sind am selben Tag geboren\\. \\||\"Tom und ich haben das gleiche Handy\\.\" What does this mean\\? \\| We each have a phone, and both are the same model\\. \\|)", "17.2"],
   ["^(Die beiden Kollegen reden oft ___\\. \\| miteinander \\||Wir haben lange nichts ___ gehört\\. \\| voneinander \\||Im Kino sitzen wir immer ___\\. \\| nebeneinander \\||In einer Familie sollte man ___ da sein\\. \\| füreinander \\||Im Straßenverkehr müssen alle ___ achten\\. \\| aufeinander \\||Bitte kommen Sie ___ herein, nicht alle auf einmal! \\| nacheinander \\||Which sentence means the same as \"Sie helfen einander\"\\? \\| Sie helfen sich gegenseitig\\. \\|)", "29.2"],
   ["^(Hamburg ist ___ schönsten Städte Deutschlands\\. \\| eine der \\||Das ist ___ besten Filme des Jahres\\. \\| einer der \\||Lärm ist ___ größten Probleme in der Stadt\\. \\| eins der \\||Sie ist eine der bekanntesten ___ in Deutschland\\. \\| Sängerinnen \\||Das war einer der ___ Tage meines Lebens\\. \\| schönsten \\||Ich habe gestern ___ besten Freunde getroffen\\. \\| einen meiner \\||Which sentence is correct\\? \\| Berlin ist eine der größten Städte Europas\\. \\|)", "11.2"],
@@ -82,6 +91,70 @@
   ["\\| Particles$",["24.1","35.1"]],
   ["TeKaMoLo|vorangestellten Nebensatz","36.1"]
  ],
+ "orders": {
+  "3.10": [
+   [["Mein Auto", "ist", "alt,", "deins", "ist", "neu."], "deins stands for dein Auto and is the subject of the second part."],
+   [["Leider", "haben", "wir", "keine", "mehr."], "Leider takes position 1, then come the verb and the subject. mehr goes to the end."],
+   [["Im Kühlschrank", "sind", "noch", "welche."], "welche is the subject, and the verb is in position 2."],
+   [["Kann", "ich", "deins", "benutzen?"], "A yes or no question begins with the verb, and the infinitive goes to the end."],
+   [["Das", "ist", "leider", "nicht", "meiner."], "nicht stands directly before the word it negates."]
+  ],
+  "1.6": [
+   [["Beim Kochen", "höre", "ich", "gern", "Musik."], "Beim Kochen takes position 1, so the verb follows directly."],
+   [["Das frühe Aufstehen", "fällt", "mir", "schwer."], "Das Aufstehen is the subject, so the verb is in the singular: fällt."],
+   [["Zum Lernen", "brauche", "ich", "absolute Ruhe."], "Zum Lernen takes position 1, then come the verb and the subject."],
+   [["Beim Aufräumen", "habe", "ich", "deinen Ring", "gefunden."], "habe is in position 2 and the participle gefunden goes to the end."],
+   [["Vom vielen Sitzen", "bekommt", "man", "Rückenschmerzen."], "Vom Sitzen names the cause. The verb stays in position 2."]
+  ],
+  "6.6": [
+   [["Wir", "essen", "gerade", "zu Mittag."], "gerade stands after the verb, before the rest of the sentence."],
+   [["Das Essen", "ist", "gleich", "fertig."], "gleich stands before the adjective."],
+   [["Der Zug", "ist", "gerade", "abgefahren."], "gerade stands between ist and the participle at the end."],
+   [["Was", "machst", "du", "gerade?"], "Question word, verb, subject, then gerade."],
+   [["Gleich", "nach dem Essen", "gehen", "wir", "spazieren."], "Gleich nach dem Essen is one unit in position 1. The verb follows."]
+  ],
+  "10.5": [
+   [["Ich", "möchte", "auch", "mitkommen."], "auch stands before the infinitive at the end."],
+   [["Auch", "am Sonntag", "ist", "das Museum", "geöffnet."], "Auch am Sonntag is one unit in position 1. The verb comes next."],
+   [["Wir", "haben", "auch", "keine Zeit."], "auch stands before keine Zeit."],
+   [["Er", "kennt", "mich", "auch", "nicht."], "The pronoun comes first, then auch nicht in this order."],
+   [["Auch", "meine Eltern", "sprechen", "gut", "Deutsch."], "auch stands directly before the people it adds."]
+  ],
+  "7.8": [
+   [["Bei Regen", "bleiben", "wir", "zu Hause."], "Bei Regen takes position 1, then the verb, then the subject."],
+   [["Bei Fragen", "können", "Sie", "uns", "anrufen."], "können is in position 2 and the infinitive goes to the end."],
+   [["Bei gutem Wetter", "fahre", "ich", "mit dem Rad."], "No comma after the bei phrase. The verb follows directly."],
+   [["Bei Fieber", "sollte", "man", "viel", "trinken."], "sollte is in position 2, trinken goes to the end."],
+   [["Bei Problemen", "helfen", "wir", "Ihnen", "gern."], "helfen takes the dative: Ihnen."]
+  ],
+  "17.6": [
+   [["Man", "bleibt", "gesund,", "indem", "man", "Sport", "treibt."], "After indem comes the subject, and the verb goes to the end."],
+   [["Indem", "du", "früh", "buchst,", "sparst", "du", "Geld."], "Two verbs meet at the comma: buchst, sparst."],
+   [["Sie", "hilft", "uns,", "indem", "sie", "alles", "übersetzt."], "The main clause names the result, indem names the way."],
+   [["Er", "entspannt", "sich,", "indem", "er", "Musik", "hört."], "hört goes to the end of the indem clause."],
+   [["Wir", "sparen", "Strom,", "indem", "wir", "das Licht", "ausmachen."], "ausmachen stays in one piece at the end."]
+  ],
+  "0.5": [
+   [["Viele Sportarten,", "z. B.", "Tennis,", "sind", "teuer."], "The example with z. B. stands between two commas, right after the word it explains."],
+   [["Die Fahrt", "dauert", "ca.", "drei Stunden."], "ca. stands directly before the number."],
+   [["Morgen", "ist", "Feiertag,", "d. h.", "wir", "haben", "frei."], "After d. h. comes a normal main clause: subject, then verb."],
+   [["Bitte", "bringen", "Sie", "Ihren Pass", "bzw. Ausweis", "mit."], "mitbringen is separable: mit goes to the end."]
+  ],
+  "15.5": [
+   [["Hätte", "ich", "mehr Geld,", "würde", "ich", "weniger", "arbeiten."], "Both parts begin with their verb. The infinitive goes to the end."],
+   [["Sollten", "Sie", "Hilfe", "brauchen,", "rufen", "Sie", "mich", "an."], "Sollten opens the condition, and the request begins with rufen."],
+   [["Hätte", "ich", "das", "gewusst,", "wäre", "ich", "gekommen."], "The participles stand at the end of each part."],
+   [["Wäre", "das Wetter", "besser,", "könnten", "wir", "wandern."], "Wäre replaces wenn at the beginning."],
+   [["Hättest", "du", "mich", "gefragt,", "hätte", "ich", "dir", "geholfen."], "Hättest opens the condition, the second part begins with hätte."]
+  ],
+  "6.7": [
+   [["Da", "ich", "müde", "bin,", "gehe", "ich", "ins Bett."], "Reason with da: the verb bin goes to the end, then the main clause starts with gehe."],
+   [["Wir", "wollten", "gerade", "gehen,", "da", "klingelte", "das Telefon."], "da = at that moment. The verb follows it directly."],
+   [["Da", "es", "regnet,", "bleiben", "wir", "zu Hause."], "Two verbs meet at the comma: regnet, bleiben."],
+   [["Ist", "Herr Braun", "noch", "da?"], "A yes or no question begins with the verb. da stands at the end."],
+   [["Da", "drüben", "wohnt", "meine Tante."], "Da drüben is one unit in position 1. The verb comes next."]
+  ]
+ },
  "questions": {
   "4.3": [
    ["Wir suchen einen neu___ Mitarbeiter für das Büro.",["en","er","e","em"],"Accusative masculine after ein: einen neuen."],

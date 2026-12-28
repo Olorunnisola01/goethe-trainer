@@ -4,13 +4,13 @@
   "en": "Intermediate B1",
   "de": "Mittelstufe B1"
  },
- "v": "d8aaa3f576",
+ "v": "41f079aa1a",
  "counts": {
   "words": 2638,
-  "grammar": 53,
+  "grammar": 62,
   "dialogues": 100,
   "stories": 100,
-  "lessons": 592
+  "lessons": 601
  },
  "chapters": [
   {
@@ -1268,6 +1268,16 @@
      "steps": 1
     },
     {
+     "id": "b1-07-g2",
+     "type": "grammar",
+     "title": {
+      "en": "I'll take one: einer, keins, welche, meiner",
+      "de": "Einer, keins, welche"
+     },
+     "min": 8,
+     "steps": 2
+    },
+    {
      "id": "b1-07-r2",
      "type": "review",
      "title": {
@@ -1572,6 +1582,16 @@
      "steps": 3
     },
     {
+     "id": "b1-09-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: abnehmen, sich anstrengen, atmen …",
+      "de": "Verben: abnehmen, sich anstrengen, atmen …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
      "id": "b1-09-w2",
      "type": "words",
      "title": {
@@ -1583,14 +1603,14 @@
      "steps": 2
     },
     {
-     "id": "b1-09-v",
-     "type": "verbs",
+     "id": "b1-09-rd",
+     "type": "reading",
      "title": {
-      "en": "Verbs: abnehmen, sich anstrengen, atmen …",
-      "de": "Verben: abnehmen, sich anstrengen, atmen …"
+      "en": "Reading: Warum Schlaf so wichtig ist",
+      "de": "Lesen: Warum Schlaf so wichtig ist"
      },
-     "min": 6,
-     "steps": 4
+     "min": 8,
+     "steps": 3
     },
     {
      "id": "b1-09-r",
@@ -1614,14 +1634,14 @@
      "steps": 2
     },
     {
-     "id": "b1-09-rd",
-     "type": "reading",
+     "id": "b1-09-p",
+     "type": "phrases",
      "title": {
-      "en": "Reading: Warum Schlaf so wichtig ist",
-      "de": "Lesen: Warum Schlaf so wichtig ist"
+      "en": "Useful phrases: Giving Advice",
+      "de": "Redemittel: Ratschläge geben"
      },
-     "min": 8,
-     "steps": 3
+     "min": 3,
+     "steps": 2
     },
     {
      "id": "b1-09-w4",
@@ -1635,14 +1655,14 @@
      "steps": 3
     },
     {
-     "id": "b1-09-p",
-     "type": "phrases",
+     "id": "b1-09-l",
+     "type": "listening",
      "title": {
-      "en": "Useful phrases: Giving Advice",
-      "de": "Redemittel: Ratschläge geben"
+      "en": "Listening practice",
+      "de": "Hören"
      },
      "min": 3,
-     "steps": 2
+     "steps": 1
     },
     {
      "id": "b1-09-w5",
@@ -1656,14 +1676,14 @@
      "steps": 2
     },
     {
-     "id": "b1-09-l",
-     "type": "listening",
+     "id": "b1-09-g2",
+     "type": "grammar",
      "title": {
-      "en": "Listening practice",
-      "de": "Hören"
+      "en": "While running, for relaxing: verbs as nouns",
+      "de": "Beim Laufen, zum Lernen"
      },
-     "min": 3,
-     "steps": 1
+     "min": 8,
+     "steps": 2
     },
     {
      "id": "b1-09-r2",
@@ -1841,6 +1861,16 @@
      },
      "min": 3,
      "steps": 1
+    },
+    {
+     "id": "b1-10-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Right now or in a moment: gerade and gleich",
+      "de": "Gerade oder gleich?"
+     },
+     "min": 8,
+     "steps": 2
     },
     {
      "id": "b1-10-r2",
@@ -2208,14 +2238,14 @@
      "steps": 2
     },
     {
-     "id": "b1-12-v2",
-     "type": "verbs",
+     "id": "b1-12-g2",
+     "type": "grammar",
      "title": {
-      "en": "Verbs: kommentieren, wiederholen, beantworten …",
-      "de": "Verben: kommentieren, wiederholen, beantworten …"
+      "en": "Me too: the place of auch",
+      "de": "Wo steht „auch“?"
      },
-     "min": 5,
-     "steps": 4
+     "min": 8,
+     "steps": 2
     },
     {
      "id": "b1-12-r2",
@@ -2239,14 +2269,14 @@
      "steps": 3
     },
     {
-     "id": "b1-12-ws",
-     "type": "speaking",
+     "id": "b1-12-v2",
+     "type": "verbs",
      "title": {
-      "en": "Speak and write",
-      "de": "Sprechen und schreiben"
+      "en": "Verbs: kommentieren, wiederholen, beantworten …",
+      "de": "Verben: kommentieren, wiederholen, beantworten …"
      },
-     "min": 7,
-     "steps": 3
+     "min": 5,
+     "steps": 4
     },
     {
      "id": "b1-12-w7",
@@ -2258,6 +2288,16 @@
      "min": 5,
      "img": "/img/vocab/b1/b1-2552-das-camping.webp",
      "steps": 2
+    },
+    {
+     "id": "b1-12-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 7,
+     "steps": 3
     },
     {
      "id": "b1-12-x1",
@@ -2393,6 +2433,16 @@
      },
      "min": 3,
      "steps": 1
+    },
+    {
+     "id": "b1-13-g2",
+     "type": "grammar",
+     "title": {
+      "en": "When it rains: conditions with bei",
+      "de": "Bei Regen, bei Schnee"
+     },
+     "min": 8,
+     "steps": 2
     },
     {
      "id": "b1-13-r2",
@@ -2917,6 +2967,16 @@
      "steps": 1
     },
     {
+     "id": "b1-16-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Discussion and Reacting – Extensions",
+      "de": "Redemittel: Diskussion und Reagieren – Erweiterungen"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
      "id": "b1-16-r",
      "type": "review",
      "title": {
@@ -2938,16 +2998,6 @@
      "steps": 2
     },
     {
-     "id": "b1-16-p",
-     "type": "phrases",
-     "title": {
-      "en": "Useful phrases: Discussion and Reacting – Extensions",
-      "de": "Redemittel: Diskussion und Reagieren – Erweiterungen"
-     },
-     "min": 3,
-     "steps": 2
-    },
-    {
      "id": "b1-16-l",
      "type": "listening",
      "title": {
@@ -2966,6 +3016,16 @@
      },
      "min": 5,
      "img": "/img/vocab/b1/b1-1943-entstehen.webp",
+     "steps": 2
+    },
+    {
+     "id": "b1-16-g2",
+     "type": "grammar",
+     "title": {
+      "en": "Save energy by …: indem",
+      "de": "Wie macht man das? indem"
+     },
+     "min": 8,
      "steps": 2
     },
     {
@@ -4064,6 +4124,16 @@
      "steps": 2
     },
     {
+     "id": "b1-22-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 5,
+     "steps": 2
+    },
+    {
      "id": "b1-22-w4",
      "type": "words",
      "title": {
@@ -4075,24 +4145,14 @@
      "steps": 2
     },
     {
-     "id": "b1-22-l",
-     "type": "listening",
+     "id": "b1-22-g2",
+     "type": "grammar",
      "title": {
-      "en": "Listening practice",
-      "de": "Hören"
+      "en": "z. B., usw., d. h.: short forms",
+      "de": "Abkürzungen"
      },
-     "min": 5,
+     "min": 7,
      "steps": 2
-    },
-    {
-     "id": "b1-22-v2",
-     "type": "verbs",
-     "title": {
-      "en": "Verbs: testen, trocknen, sich umdrehen …",
-      "de": "Verben: testen, trocknen, sich umdrehen …"
-     },
-     "min": 5,
-     "steps": 4
     },
     {
      "id": "b1-22-r2",
@@ -4114,6 +4174,16 @@
      "min": 6,
      "img": "/img/vocab/b1/b1-1152-das-amt.webp",
      "steps": 2
+    },
+    {
+     "id": "b1-22-v2",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: testen, trocknen, sich umdrehen …",
+      "de": "Verben: testen, trocknen, sich umdrehen …"
+     },
+     "min": 5,
+     "steps": 4
     },
     {
      "id": "b1-22-ws",
@@ -5956,14 +6026,14 @@
      "steps": 3
     },
     {
-     "id": "b1-33-ws",
-     "type": "speaking",
+     "id": "b1-33-g2",
+     "type": "grammar",
      "title": {
-      "en": "Speak and write",
-      "de": "Sprechen und schreiben"
+      "en": "Had I known: leaving out wenn",
+      "de": "Hätte ich das gewusst: ohne „wenn“"
      },
      "min": 8,
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "b1-33-w5",
@@ -5975,6 +6045,16 @@
      "min": 5,
      "img": "/img/vocab/b1/b1-0941-allgemein.webp",
      "steps": 2
+    },
+    {
+     "id": "b1-33-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 8,
+     "steps": 3
     },
     {
      "id": "b1-33-t",
@@ -6103,14 +6183,14 @@
      "steps": 3
     },
     {
-     "id": "b1-34-v2",
-     "type": "verbs",
+     "id": "b1-34-g2",
+     "type": "grammar",
      "title": {
-      "en": "Verbs: entwickeln, überarbeiten, ausschließen …",
-      "de": "Verben: entwickeln, überarbeiten, ausschließen …"
+      "en": "One word, four jobs: da",
+      "de": "Ein Wort, vier Aufgaben: da"
      },
-     "min": 5,
-     "steps": 4
+     "min": 8,
+     "steps": 2
     },
     {
      "id": "b1-34-r2",
@@ -6134,14 +6214,14 @@
      "steps": 2
     },
     {
-     "id": "b1-34-ws",
-     "type": "speaking",
+     "id": "b1-34-v2",
+     "type": "verbs",
      "title": {
-      "en": "Speak and write",
-      "de": "Sprechen und schreiben"
+      "en": "Verbs: entwickeln, überarbeiten, ausschließen …",
+      "de": "Verben: entwickeln, überarbeiten, ausschließen …"
      },
      "min": 5,
-     "steps": 2
+     "steps": 4
     },
     {
      "id": "b1-34-w7",
@@ -6152,6 +6232,16 @@
      },
      "min": 3,
      "img": "/img/vocab/b1/b1-2277-intensiv.webp",
+     "steps": 2
+    },
+    {
+     "id": "b1-34-ws",
+     "type": "speaking",
+     "title": {
+      "en": "Speak and write",
+      "de": "Sprechen und schreiben"
+     },
+     "min": 5,
      "steps": 2
     },
     {

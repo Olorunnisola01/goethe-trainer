@@ -1427,6 +1427,7 @@ body:has(.lp-player) .toast-host { display: none; }   /* pop-ups would cover the
 .gsec { scroll-margin-top: 112px; }
 @media (max-width: 768px) { .gsec { scroll-margin-top: 146px; } }   /* the level bar has two lines there */
 .gsec-hd-t { flex: 1; }
+.gsec-lvl { font-size: 9px; padding: 1px 6px; margin-left: 7px; vertical-align: 1px; }
 .gsec-video { font-size: 11px; font-weight: 700; color: var(--blue); background: var(--blue-bg); border: 1px solid var(--blue-bd); border-radius: 99px; padding: 2px 9px; margin: 0 12px 0 8px; white-space: nowrap; }
 .gsec.open .gsec-video { color: #fff; background: rgba(255,255,255,.18); border-color: transparent; }
 
