@@ -102,7 +102,7 @@
       "de": "Wie oft und wann?"
      },
      "icon": "🔁",
-     "words": ["manchmal", "meistens", "wieder", "mal / das Mal", "erst", "fast", "übermorgen", "vorgestern", "vorher", "vorbei"]
+     "words": ["manchmal", "meistens", "wieder", "mal / das Mal", "erst", "fast", "übermorgen", "vorgestern", "vorher", "vorbei", "täglich", "vormittags", "nachmittags"]
     },
     {
      "title": {
@@ -306,7 +306,7 @@
       "de": "Lebensmittel"
      },
      "icon": "🧀",
-     "words": ["der Käse", "die Wurst", "die Nudel", "die Suppe", "die Pizza", "der Hamburger", "die Bohne", "die Zitrone", "die Orange", "das Mineralwasser", "frisch"]
+     "words": ["der Käse", "die Wurst", "die Nudel", "die Suppe", "die Pizza", "der Hamburger", "die Bohne", "die Zitrone", "die Orange", "das Mineralwasser", "frisch", "die Cola"]
     },
     {
      "title": {
@@ -646,7 +646,7 @@
       "de": "Feste"
      },
      "icon": "🎄",
-     "words": ["Weihnachten", "Ostern", "Silvester", "das Fest", "glückwünschen", "der Toast", "schenken", "wünschen", "der Wunsch", "stattfinden", "der Besuch"]
+     "words": ["Weihnachten", "Ostern", "Silvester", "das Fest", "glückwünschen", "der Toast", "schenken", "wünschen", "der Wunsch", "stattfinden", "der Besuch", "Neujahr"]
     },
     {
      "title": {
@@ -790,7 +790,7 @@
       "de": "Die Unterkunft"
      },
      "icon": "🛎️",
-     "words": ["die Unterkunft", "ein Zimmer buchen", "buchen", "einzeln / Einzel- (zum Beispiel das Einzelzimmer)", "die Zimmernummer", "einchecken", "auschecken", "die Vollpension", "die Jugendherberge", "sich informieren über"]
+     "words": ["die Unterkunft", "ein Zimmer buchen", "buchen", "einzeln / Einzel- (zum Beispiel das Einzelzimmer)", "die Zimmernummer", "einchecken", "auschecken", "die Vollpension", "die Jugendherberge", "sich informieren über", "das WC"]
     },
     {
      "title": {
@@ -807,6 +807,14 @@
      },
      "icon": "🌍",
      "words": ["Deutschland", "Europa", "Frankreich", "England", "die Türkei", "China", "die USA", "Afrika", "Französisch", "Arabisch", "die Hauptstadt", "die Zeitzone", "das Inland"]
+    },
+    {
+     "title": {
+      "en": "Austria, Switzerland and languages",
+      "de": "Österreich, die Schweiz und Sprachen"
+     },
+     "icon": "🏔️",
+     "words": ["Österreich", "der Österreicher / die Österreicherin", "österreichisch", "der Schweizer / die Schweizerin", "Spanisch", "Italienisch", "Russisch"]
     }
    ],
    "grammar": [
@@ -918,7 +926,7 @@
       "de": "Schulen und Fächer"
      },
      "icon": "🎒",
-     "words": ["die Grundschule", "die Hauptschule", "das Gymnasium", "die Berufsschule", "die Universität", "das Fach", "Erdkunde", "Geschichte", "Kunst", "der Stundenplan", "das Lehrbuch"]
+     "words": ["die Grundschule", "die Hauptschule", "das Gymnasium", "die Berufsschule", "die Universität", "das Fach", "Erdkunde", "Geschichte", "Kunst", "der Stundenplan", "das Lehrbuch", "die Geografie", "die Sozialkunde"]
     },
     {
      "title": {
@@ -994,7 +1002,7 @@
       "de": "Papiere an der Uni"
      },
      "icon": "🗂️",
-     "words": ["die Prüfungsanmeldung", "der Semesterbeitrag", "das Transcript", "das Studienkolleg", "die Mensacard", "sich exmatrikulieren", "eintragen", "die Erlaubnis", "der Bescheid", "schriftlich"]
+     "words": ["die Prüfungsanmeldung", "der Semesterbeitrag", "das Transcript", "das Studienkolleg", "die Mensacard", "sich exmatrikulieren", "eintragen", "die Erlaubnis", "der Bescheid", "schriftlich", "das Sekretariat"]
     },
     {
      "title": {
@@ -1010,7 +1018,7 @@
       "de": "Dafür, dagegen und warum"
      },
      "icon": "⚖️",
-     "words": ["die Meinung", "meinen", "denken", "dafür sein / dagegen sein", "einverstanden sein", "dass", "weil", "wenn", "als", "wegen", "deshalb"]
+     "words": ["die Meinung", "meinen", "denken", "dafür sein / dagegen sein", "einverstanden sein", "dass", "weil", "wenn", "als", "wegen", "deshalb", "erstens, zweitens, drittens"]
     }
    ],
    "grammar": [
@@ -1122,7 +1130,7 @@
       "de": "Telefon und Briefe"
      },
      "icon": "☎️",
-     "words": ["das Mobiltelefon", "die Mailbox", "zurückrufen", "wählen", "beantworten", "weiterleiten", "bestätigen", "Sehr geehrte / Sehr geehrter", "die Grußformel", "die Postkarte", "sich bedanken", "tschüs / tschüss"]
+     "words": ["das Mobiltelefon", "die Mailbox", "zurückrufen", "wählen", "beantworten", "weiterleiten", "bestätigen", "Sehr geehrte / Sehr geehrter", "die Grußformel", "die Postkarte", "sich bedanken", "tschüs / tschüss", "die SMS"]
     },
     {
      "title": {
@@ -1138,7 +1146,7 @@
       "de": "Im Internet"
      },
      "icon": "💻",
-     "words": ["online", "surfen", "die Webseite", "die Homepage", "das soziale Netzwerk", "der Link", "das Passwort", "das Programm", "die Datei", "herunterladen", "speichern", "teilen"]
+     "words": ["online", "surfen", "die Webseite", "die Homepage", "das soziale Netzwerk", "der Link", "das Passwort", "das Programm", "die Datei", "herunterladen", "speichern", "teilen", "der PC", "der Laptop"]
     },
     {
      "title": {
@@ -1146,7 +1154,7 @@
       "de": "Nachrichten und Unterhaltung"
      },
      "icon": "📺",
-     "words": ["die Nachricht", "der Artikel", "die Zeitschrift", "das Radio", "der Rundfunk", "der Fernseher", "die Sendung", "das Interview", "der Krimi", "ansehen", "aktuell"]
+     "words": ["die Nachricht", "der Artikel", "die Zeitschrift", "das Radio", "der Rundfunk", "der Fernseher", "die Sendung", "das Interview", "der Krimi", "ansehen", "aktuell", "der Comic"]
     }
    ],
    "grammar": [
@@ -1190,7 +1198,7 @@
       "de": "Auf der Bank"
      },
      "icon": "💶",
-     "words": ["der Kontostand", "der Kontoauszug", "Geld abheben", "Geld einzahlen", "der Kredit", "das Taschengeld", "der Dollar", "wechseln", "leihen", "reich", "pro"]
+     "words": ["der Kontostand", "der Kontoauszug", "Geld abheben", "Geld einzahlen", "der Kredit", "das Taschengeld", "der Dollar", "wechseln", "leihen", "reich", "pro", "der Franken", "der Rappen"]
     },
     {
      "title": {

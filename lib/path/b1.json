@@ -4,13 +4,13 @@
   "en": "Intermediate B1",
   "de": "Mittelstufe B1"
  },
- "v": "743ca6fb7a",
+ "v": "b3b3e688ee",
  "counts": {
-  "words": 2471,
-  "grammar": 47,
+  "words": 2638,
+  "grammar": 53,
   "dialogues": 100,
   "stories": 100,
-  "lessons": 577
+  "lessons": 592
  },
  "chapters": [
   {
@@ -91,7 +91,7 @@
       "en": "What are they like?",
       "de": "Der Charakter"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-2204-ehrlich.webp",
      "steps": 2
     },
@@ -395,7 +395,7 @@
       "en": "Family life",
       "de": "Familienleben"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0156-die-scheidung.webp",
      "steps": 3
     },
@@ -619,16 +619,6 @@
      "steps": 4
     },
     {
-     "id": "b1-04-r",
-     "type": "review",
-     "title": {
-      "en": "Look back and practise",
-      "de": "Zurückblicken und üben"
-     },
-     "min": 6,
-     "steps": 1
-    },
-    {
      "id": "b1-04-w3",
      "type": "words",
      "title": {
@@ -650,15 +640,25 @@
      "steps": 2
     },
     {
+     "id": "b1-04-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
      "id": "b1-04-w4",
      "type": "words",
      "title": {
       "en": "Decide, find out, say goodbye",
       "de": "Sich entscheiden, herausfinden"
      },
-     "min": 5,
+     "min": 4,
      "img": "/img/vocab/b1/b1-0341-herausfinden.webp",
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "b1-04-p",
@@ -677,8 +677,19 @@
       "en": "Cleaning up",
       "de": "Putzen und aufräumen"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1854-abwaschen.webp",
+     "steps": 3
+    },
+    {
+     "id": "b1-04-w6",
+     "type": "words",
+     "title": {
+      "en": "Movements",
+      "de": "Bewegungen"
+     },
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1208-die-bewegung.webp",
      "steps": 2
     },
     {
@@ -703,14 +714,14 @@
      "steps": 1
     },
     {
-     "id": "b1-04-w6",
+     "id": "b1-04-w7",
      "type": "words",
      "title": {
-      "en": "Movements",
-      "de": "Bewegungen"
+      "en": "Hurry!",
+      "de": "Schnell, schnell!"
      },
-     "min": 6,
-     "img": "/img/vocab/b1/b1-1208-die-bewegung.webp",
+     "min": 5,
+     "img": "/img/vocab/b1/b1-1258-die-eile.webp",
      "steps": 2
     },
     {
@@ -724,14 +735,14 @@
      "steps": 4
     },
     {
-     "id": "b1-04-w7",
+     "id": "b1-04-w8",
      "type": "words",
      "title": {
-      "en": "Hurry!",
-      "de": "Schnell, schnell!"
+      "en": "How often?",
+      "de": "Wie oft?"
      },
-     "min": 5,
-     "img": "/img/vocab/b1/b1-1258-die-eile.webp",
+     "min": 3,
+     "img": "/img/vocab/b1/b1-2472-stuendlich.webp",
      "steps": 2
     },
     {
@@ -742,6 +753,17 @@
       "de": "Sprechen und schreiben"
      },
      "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b1-04-w9",
+     "type": "words",
+     "title": {
+      "en": "What are you waiting for?",
+      "de": "Worauf wartest du?"
+     },
+     "min": 3,
+     "img": "/img/vocab/b1/b1-2564-worauf.webp",
      "steps": 2
     },
     {
@@ -771,7 +793,7 @@
       "en": "Renting a flat",
       "de": "Eine Wohnung mieten"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0103-der-mieter.webp",
      "steps": 3
     },
@@ -803,7 +825,7 @@
       "en": "The housing market",
       "de": "Der Wohnungsmarkt"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0569-der-wohnungsmarkt.webp",
      "steps": 3
     },
@@ -1340,6 +1362,17 @@
      "steps": 3
     },
     {
+     "id": "b1-08-w2",
+     "type": "words",
+     "title": {
+      "en": "In the kitchen 2",
+      "de": "In der Küche 2"
+     },
+     "min": 3,
+     "img": "/img/vocab/b1/b1-0247-das-muesli.webp",
+     "steps": 2
+    },
+    {
      "id": "b1-08-v",
      "type": "verbs",
      "title": {
@@ -1350,15 +1383,15 @@
      "steps": 4
     },
     {
-     "id": "b1-08-w2",
+     "id": "b1-08-w3",
      "type": "words",
      "title": {
-      "en": "In the kitchen 2",
-      "de": "In der Küche 2"
+      "en": "Ingredients",
+      "de": "Zutaten"
      },
-     "min": 3,
-     "img": "/img/vocab/b1/b1-0247-das-muesli.webp",
-     "steps": 2
+     "min": 7,
+     "img": "/img/vocab/b1/b1-1848-die-zutaten-plural.webp",
+     "steps": 3
     },
     {
      "id": "b1-08-rd",
@@ -1381,15 +1414,15 @@
      "steps": 1
     },
     {
-     "id": "b1-08-w3",
+     "id": "b1-08-w4",
      "type": "words",
      "title": {
-      "en": "Ingredients",
-      "de": "Zutaten"
+      "en": "Typical dishes",
+      "de": "Typische Gerichte"
      },
-     "min": 7,
-     "img": "/img/vocab/b1/b1-1848-die-zutaten-plural.webp",
-     "steps": 3
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1646-das-schnitzel.webp",
+     "steps": 2
     },
     {
      "id": "b1-08-p",
@@ -1402,14 +1435,14 @@
      "steps": 2
     },
     {
-     "id": "b1-08-w4",
+     "id": "b1-08-w5",
      "type": "words",
      "title": {
-      "en": "Typical dishes",
-      "de": "Typische Gerichte"
+      "en": "Fruit and drinks",
+      "de": "Obst und Getränke"
      },
      "min": 6,
-     "img": "/img/vocab/b1/b1-1646-das-schnitzel.webp",
+     "img": "/img/vocab/b1/b1-1332-die-frucht.webp",
      "steps": 2
     },
     {
@@ -1422,27 +1455,6 @@
      "min": 13,
      "videos": 1,
      "steps": 3
-    },
-    {
-     "id": "b1-08-w5",
-     "type": "words",
-     "title": {
-      "en": "Fruit and drinks",
-      "de": "Obst und Getränke"
-     },
-     "min": 7,
-     "img": "/img/vocab/b1/b1-1332-die-frucht.webp",
-     "steps": 3
-    },
-    {
-     "id": "b1-08-v2",
-     "type": "verbs",
-     "title": {
-      "en": "Verbs: diskutieren, organisieren, informieren …",
-      "de": "Verben: diskutieren, organisieren, informieren …"
-     },
-     "min": 5,
-     "steps": 4
     },
     {
      "id": "b1-08-r2",
@@ -1461,8 +1473,29 @@
       "en": "Preparing food",
       "de": "Zubereiten"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-2147-zubereiten.webp",
+     "steps": 3
+    },
+    {
+     "id": "b1-08-v2",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: diskutieren, organisieren, informieren …",
+      "de": "Verben: diskutieren, organisieren, informieren …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b1-08-w7",
+     "type": "words",
+     "title": {
+      "en": "Eating out",
+      "de": "Essen gehen"
+     },
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1340-die-gaststaette.webp",
      "steps": 2
     },
     {
@@ -1476,14 +1509,14 @@
      "steps": 3
     },
     {
-     "id": "b1-08-w7",
+     "id": "b1-08-w8",
      "type": "words",
      "title": {
-      "en": "Eating out",
-      "de": "Essen gehen"
+      "en": "More good food",
+      "de": "Noch mehr Leckeres"
      },
-     "min": 6,
-     "img": "/img/vocab/b1/b1-1340-die-gaststaette.webp",
+     "min": 3,
+     "img": "/img/vocab/b1/b1-2545-das-steak.webp",
      "steps": 2
     },
     {
@@ -1545,7 +1578,7 @@
       "en": "Healthy living 2",
       "de": "Gesund leben 2"
      },
-     "min": 3,
+     "min": 4,
      "img": "/img/vocab/b1/b1-0198-ausgewogen.webp",
      "steps": 2
     },
@@ -1576,7 +1609,7 @@
       "en": "The body",
       "de": "Der Körper"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1224-die-brust.webp",
      "steps": 2
     },
@@ -1649,7 +1682,7 @@
       "en": "Knowing yourself",
       "de": "Sich selbst kennen"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0781-die-persoenlichkeit.webp",
      "steps": 2
     },
@@ -1983,8 +2016,18 @@
       "en": "Listening practice",
       "de": "Hören"
      },
-     "min": 5,
-     "steps": 2
+     "min": 3,
+     "steps": 1
+    },
+    {
+     "id": "b1-11-g2",
+     "type": "grammar",
+     "title": {
+      "en": "One of the best players",
+      "de": "Einer der besten Spieler"
+     },
+     "min": 9,
+     "steps": 3
     },
     {
      "id": "b1-11-r2",
@@ -2087,7 +2130,7 @@
       "en": "At the airport",
       "de": "Am Flughafen"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0301-die-boarding-karte.webp",
      "steps": 3
     },
@@ -2154,25 +2197,15 @@
      "steps": 2
     },
     {
-     "id": "b1-12-r2",
-     "type": "review",
-     "title": {
-      "en": "Look back and practise",
-      "de": "Zurückblicken und üben"
-     },
-     "min": 6,
-     "steps": 1
-    },
-    {
      "id": "b1-12-w5",
      "type": "words",
      "title": {
       "en": "Weather report",
       "de": "Der Wetterbericht"
      },
-     "min": 7,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1814-der-wetterbericht.webp",
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "b1-12-v2",
@@ -2185,15 +2218,25 @@
      "steps": 4
     },
     {
+     "id": "b1-12-r2",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
      "id": "b1-12-w6",
      "type": "words",
      "title": {
       "en": "There and back",
       "de": "Hin und zurück"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-2195-dorthin.webp",
-     "steps": 2
+     "steps": 3
     },
     {
      "id": "b1-12-ws",
@@ -2204,6 +2247,17 @@
      },
      "min": 7,
      "steps": 3
+    },
+    {
+     "id": "b1-12-w7",
+     "type": "words",
+     "title": {
+      "en": "Camping and mountains",
+      "de": "Camping und Berge"
+     },
+     "min": 5,
+     "img": "/img/vocab/b1/b1-2552-das-camping.webp",
+     "steps": 2
     },
     {
      "id": "b1-12-x1",
@@ -2435,6 +2489,17 @@
      "steps": 3
     },
     {
+     "id": "b1-14-w2",
+     "type": "words",
+     "title": {
+      "en": "Mountains, coasts, regions 2",
+      "de": "Berge, Küsten, Regionen 2"
+     },
+     "min": 4,
+     "img": "/img/vocab/b1/b1-0900-der-ballungsraum.webp",
+     "steps": 2
+    },
+    {
      "id": "b1-14-v",
      "type": "verbs",
      "title": {
@@ -2445,14 +2510,14 @@
      "steps": 4
     },
     {
-     "id": "b1-14-w2",
+     "id": "b1-14-w3",
      "type": "words",
      "title": {
-      "en": "Mountains, coasts, regions 2",
-      "de": "Berge, Küsten, Regionen 2"
+      "en": "Where is it?",
+      "de": "Wo liegt das?"
      },
-     "min": 4,
-     "img": "/img/vocab/b1/b1-0900-der-ballungsraum.webp",
+     "min": 6,
+     "img": "/img/vocab/b1/b1-0839-sich-befinden-in.webp",
      "steps": 2
     },
     {
@@ -2476,14 +2541,14 @@
      "steps": 1
     },
     {
-     "id": "b1-14-w3",
+     "id": "b1-14-w4",
      "type": "words",
      "title": {
-      "en": "Where is it?",
-      "de": "Wo liegt das?"
+      "en": "Outdoors",
+      "de": "Draußen"
      },
-     "min": 5,
-     "img": "/img/vocab/b1/b1-0839-sich-befinden-in.webp",
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1710-das-tal.webp",
      "steps": 2
     },
     {
@@ -2497,14 +2562,14 @@
      "steps": 2
     },
     {
-     "id": "b1-14-w4",
+     "id": "b1-14-w5",
      "type": "words",
      "title": {
-      "en": "Outdoors",
-      "de": "Draußen"
+      "en": "Animals and plants",
+      "de": "Tiere und Pflanzen"
      },
-     "min": 7,
-     "img": "/img/vocab/b1/b1-1710-das-tal.webp",
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1385-das-haustier.webp",
      "steps": 3
     },
     {
@@ -2516,28 +2581,6 @@
      },
      "min": 3,
      "steps": 1
-    },
-    {
-     "id": "b1-14-w5",
-     "type": "words",
-     "title": {
-      "en": "Animals and plants",
-      "de": "Tiere und Pflanzen"
-     },
-     "min": 5,
-     "img": "/img/vocab/b1/b1-1385-das-haustier.webp",
-     "steps": 2
-    },
-    {
-     "id": "b1-14-g2",
-     "type": "grammar",
-     "title": {
-      "en": "The boy, the hero, the name: n-declension",
-      "de": "Die n-Deklination"
-     },
-     "min": 17,
-     "videos": 1,
-     "steps": 3
     },
     {
      "id": "b1-14-r2",
@@ -2561,14 +2604,15 @@
      "steps": 2
     },
     {
-     "id": "b1-14-v2",
-     "type": "verbs",
+     "id": "b1-14-g2",
+     "type": "grammar",
      "title": {
-      "en": "Verbs: profitieren, investieren, tolerieren …",
-      "de": "Verben: profitieren, investieren, tolerieren …"
+      "en": "The boy, the hero, the name: n-declension",
+      "de": "Die n-Deklination"
      },
-     "min": 5,
-     "steps": 4
+     "min": 17,
+     "videos": 1,
+     "steps": 3
     },
     {
      "id": "b1-14-w7",
@@ -2579,6 +2623,27 @@
      },
      "min": 6,
      "img": "/img/vocab/b1/b1-1997-innen.webp",
+     "steps": 2
+    },
+    {
+     "id": "b1-14-v2",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: profitieren, investieren, tolerieren …",
+      "de": "Verben: profitieren, investieren, tolerieren …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b1-14-w8",
+     "type": "words",
+     "title": {
+      "en": "More animals",
+      "de": "Noch mehr Tiere"
+     },
+     "min": 5,
+     "img": "/img/vocab/b1/b1-2480-der-baer.webp",
      "steps": 2
     },
     {
@@ -2993,7 +3058,7 @@
       "en": "Homes for everyone",
       "de": "Wohnraum für alle"
      },
-     "min": 4,
+     "min": 5,
      "img": "/img/vocab/b1/b1-0857-der-soziale-wohnungsbau.webp",
      "steps": 2
     },
@@ -3005,6 +3070,16 @@
       "de": "Lesen: Hund in der Stadtwohnung?"
      },
      "min": 5,
+     "steps": 2
+    },
+    {
+     "id": "b1-17-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Making Suggestions & Proposals",
+      "de": "Redemittel: Vorschläge machen"
+     },
+     "min": 3,
      "steps": 2
     },
     {
@@ -3029,24 +3104,14 @@
      "steps": 3
     },
     {
-     "id": "b1-17-p",
-     "type": "phrases",
-     "title": {
-      "en": "Useful phrases: Making Suggestions & Proposals",
-      "de": "Redemittel: Vorschläge machen"
-     },
-     "min": 3,
-     "steps": 2
-    },
-    {
      "id": "b1-17-l",
      "type": "listening",
      "title": {
       "en": "Listening practice",
       "de": "Hören"
      },
-     "min": 5,
-     "steps": 2
+     "min": 3,
+     "steps": 1
     },
     {
      "id": "b1-17-w4",
@@ -3058,6 +3123,16 @@
      "min": 5,
      "img": "/img/vocab/b1/b1-1243-der-dienst.webp",
      "steps": 2
+    },
+    {
+     "id": "b1-17-g2",
+     "type": "grammar",
+     "title": {
+      "en": "The same street: derselbe, dieselbe, dasselbe",
+      "de": "Derselbe, dieselbe, dasselbe"
+     },
+     "min": 9,
+     "steps": 3
     },
     {
      "id": "b1-17-v2",
@@ -3117,7 +3192,7 @@
       "en": "In the exam",
       "de": "In der Prüfung"
      },
-     "min": 5,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0001-zuordnen.webp",
      "steps": 3
     },
@@ -3139,7 +3214,7 @@
       "en": "The education system",
       "de": "Das Bildungssystem"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0617-die-bildungspolitik.webp",
      "steps": 2
     },
@@ -3202,7 +3277,7 @@
       "en": "Goals and results",
       "de": "Ziele und Ergebnisse"
      },
-     "min": 4,
+     "min": 5,
      "img": "/img/vocab/b1/b1-1144-der-abschluss.webp",
      "steps": 2
     },
@@ -3521,6 +3596,17 @@
      "steps": 3
     },
     {
+     "id": "b1-20-w2",
+     "type": "words",
+     "title": {
+      "en": "The world of work 2",
+      "de": "Die Arbeitswelt 2"
+     },
+     "min": 4,
+     "img": "/img/vocab/b1/b1-0063-die-konkurrenz.webp",
+     "steps": 2
+    },
+    {
      "id": "b1-20-v",
      "type": "verbs",
      "title": {
@@ -3531,15 +3617,15 @@
      "steps": 4
     },
     {
-     "id": "b1-20-w2",
+     "id": "b1-20-w3",
      "type": "words",
      "title": {
-      "en": "The world of work 2",
-      "de": "Die Arbeitswelt 2"
+      "en": "Looking for work",
+      "de": "Arbeit suchen"
      },
-     "min": 4,
-     "img": "/img/vocab/b1/b1-0063-die-konkurrenz.webp",
-     "steps": 2
+     "min": 7,
+     "img": "/img/vocab/b1/b1-1165-die-arbeitsstelle.webp",
+     "steps": 3
     },
     {
      "id": "b1-20-rd",
@@ -3562,15 +3648,15 @@
      "steps": 1
     },
     {
-     "id": "b1-20-w3",
+     "id": "b1-20-w4",
      "type": "words",
      "title": {
-      "en": "Looking for work",
-      "de": "Arbeit suchen"
+      "en": "Conditions",
+      "de": "Bedingungen"
      },
-     "min": 7,
-     "img": "/img/vocab/b1/b1-1165-die-arbeitsstelle.webp",
-     "steps": 3
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1193-die-bedingung.webp",
+     "steps": 2
     },
     {
      "id": "b1-20-p",
@@ -3583,14 +3669,14 @@
      "steps": 2
     },
     {
-     "id": "b1-20-w4",
+     "id": "b1-20-w5",
      "type": "words",
      "title": {
-      "en": "Conditions",
-      "de": "Bedingungen"
+      "en": "Professions",
+      "de": "Berufe"
      },
      "min": 6,
-     "img": "/img/vocab/b1/b1-1193-die-bedingung.webp",
+     "img": "/img/vocab/b1/b1-1163-der-arbeiter.webp",
      "steps": 2
     },
     {
@@ -3602,27 +3688,6 @@
      },
      "min": 4,
      "steps": 2
-    },
-    {
-     "id": "b1-20-w5",
-     "type": "words",
-     "title": {
-      "en": "Professions",
-      "de": "Berufe"
-     },
-     "min": 7,
-     "img": "/img/vocab/b1/b1-1163-der-arbeiter.webp",
-     "steps": 3
-    },
-    {
-     "id": "b1-20-v2",
-     "type": "verbs",
-     "title": {
-      "en": "Verbs: runterwerfen, sich schminken, schütteln …",
-      "de": "Verben: runterwerfen, sich schminken, schütteln …"
-     },
-     "min": 5,
-     "steps": 4
     },
     {
      "id": "b1-20-r2",
@@ -3641,8 +3706,29 @@
       "en": "What I can do",
       "de": "Was ich kann"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-2240-geeignet.webp",
+     "steps": 3
+    },
+    {
+     "id": "b1-20-v2",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: runterwerfen, sich schminken, schütteln …",
+      "de": "Verben: runterwerfen, sich schminken, schütteln …"
+     },
+     "min": 5,
+     "steps": 4
+    },
+    {
+     "id": "b1-20-w7",
+     "type": "words",
+     "title": {
+      "en": "Would, could, should",
+      "de": "Würde, könnte, sollte"
+     },
+     "min": 5,
+     "img": "/img/vocab/b1/b1-0351-wuerde.webp",
      "steps": 2
     },
     {
@@ -3656,14 +3742,14 @@
      "steps": 3
     },
     {
-     "id": "b1-20-w7",
+     "id": "b1-20-w8",
      "type": "words",
      "title": {
-      "en": "Would, could, should",
-      "de": "Würde, könnte, sollte"
+      "en": "Good at your job",
+      "de": "Gut im Beruf"
      },
-     "min": 5,
-     "img": "/img/vocab/b1/b1-0351-wuerde.webp",
+     "min": 3,
+     "img": "/img/vocab/b1/b1-2521-die-fachfrau.webp",
      "steps": 2
     },
     {
@@ -3719,6 +3805,16 @@
      "steps": 3
     },
     {
+     "id": "b1-21-v",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: besprechen, annehmen, wahrnehmen …",
+      "de": "Verben: besprechen, annehmen, wahrnehmen …"
+     },
+     "min": 6,
+     "steps": 4
+    },
+    {
      "id": "b1-21-w2",
      "type": "words",
      "title": {
@@ -3730,14 +3826,14 @@
      "steps": 2
     },
     {
-     "id": "b1-21-v",
-     "type": "verbs",
+     "id": "b1-21-rd",
+     "type": "reading",
      "title": {
-      "en": "Verbs: besprechen, annehmen, wahrnehmen …",
-      "de": "Verben: besprechen, annehmen, wahrnehmen …"
+      "en": "Reading: Homeoffice – Trend oder Dauerlösung?",
+      "de": "Lesen: Homeoffice – Trend oder Dauerlösung?"
      },
-     "min": 6,
-     "steps": 4
+     "min": 9,
+     "steps": 3
     },
     {
      "id": "b1-21-r",
@@ -3761,14 +3857,14 @@
      "steps": 2
     },
     {
-     "id": "b1-21-rd",
-     "type": "reading",
+     "id": "b1-21-p",
+     "type": "phrases",
      "title": {
-      "en": "Reading: Homeoffice – Trend oder Dauerlösung?",
-      "de": "Lesen: Homeoffice – Trend oder Dauerlösung?"
+      "en": "Useful phrases: Asking for Opinions & Responding to Others",
+      "de": "Redemittel: Meinung einholen & auf andere eingehen"
      },
-     "min": 9,
-     "steps": 3
+     "min": 3,
+     "steps": 2
     },
     {
      "id": "b1-21-w4",
@@ -3782,14 +3878,14 @@
      "steps": 3
     },
     {
-     "id": "b1-21-p",
-     "type": "phrases",
+     "id": "b1-21-l",
+     "type": "listening",
      "title": {
-      "en": "Useful phrases: Asking for Opinions & Responding to Others",
-      "de": "Redemittel: Meinung einholen & auf andere eingehen"
+      "en": "Listening practice",
+      "de": "Hören"
      },
      "min": 3,
-     "steps": 2
+     "steps": 1
     },
     {
      "id": "b1-21-w5",
@@ -3803,14 +3899,14 @@
      "steps": 2
     },
     {
-     "id": "b1-21-l",
-     "type": "listening",
+     "id": "b1-21-g2",
+     "type": "grammar",
      "title": {
-      "en": "Listening practice",
-      "de": "Hören"
+      "en": "You don't need to come: brauchen, sein and haben with zu",
+      "de": "Nicht brauchen zu, sein zu, haben zu"
      },
-     "min": 5,
-     "steps": 2
+     "min": 8,
+     "steps": 3
     },
     {
      "id": "b1-21-r2",
@@ -3891,7 +3987,7 @@
       "en": "At the bank",
       "de": "Auf der Bank"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0114-der-zinssatz.webp",
      "steps": 3
     },
@@ -3922,7 +4018,7 @@
       "en": "Post and registration",
       "de": "Post und Anmeldung"
      },
-     "min": 3,
+     "min": 4,
      "img": "/img/vocab/b1/b1-0124-das-paket-aufgeben.webp",
      "steps": 2
     },
@@ -4172,7 +4268,7 @@
       "en": "Companies",
       "de": "Firmen"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1986-gruenden.webp",
      "steps": 2
     },
@@ -4287,9 +4383,9 @@
       "en": "Life online",
       "de": "Leben im Netz"
      },
-     "min": 6,
+     "min": 5,
      "img": "/img/vocab/b1/b1-0754-das-profil.webp",
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "b1-24-v",
@@ -4302,25 +4398,15 @@
      "steps": 4
     },
     {
-     "id": "b1-24-r",
-     "type": "review",
-     "title": {
-      "en": "Look back and practise",
-      "de": "Zurückblicken und üben"
-     },
-     "min": 6,
-     "steps": 1
-    },
-    {
      "id": "b1-24-w3",
      "type": "words",
      "title": {
       "en": "English words and short forms",
       "de": "Englische Wörter und Abkürzungen"
      },
-     "min": 4,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0010-bloggen.webp",
-     "steps": 2
+     "steps": 3
     },
     {
      "id": "b1-24-rd",
@@ -4333,14 +4419,35 @@
      "steps": 1
     },
     {
+     "id": "b1-24-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
      "id": "b1-24-w4",
      "type": "words",
      "title": {
       "en": "TV and radio",
       "de": "Fernsehen und Radio"
      },
-     "min": 7,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1659-der-sender.webp",
+     "steps": 2
+    },
+    {
+     "id": "b1-24-w5",
+     "type": "words",
+     "title": {
+      "en": "In the press",
+      "de": "In der Presse"
+     },
+     "min": 7,
+     "img": "/img/vocab/b1/b1-1589-die-presse.webp",
      "steps": 3
     },
     {
@@ -4364,15 +4471,15 @@
      "steps": 1
     },
     {
-     "id": "b1-24-w5",
+     "id": "b1-24-w6",
      "type": "words",
      "title": {
-      "en": "In the press",
-      "de": "In der Presse"
+      "en": "True or not?",
+      "de": "Wahr oder nicht?"
      },
-     "min": 7,
-     "img": "/img/vocab/b1/b1-1589-die-presse.webp",
-     "steps": 3
+     "min": 6,
+     "img": "/img/vocab/b1/b1-1721-die-tatsache.webp",
+     "steps": 2
     },
     {
      "id": "b1-24-v2",
@@ -4385,15 +4492,15 @@
      "steps": 4
     },
     {
-     "id": "b1-24-w6",
+     "id": "b1-24-w7",
      "type": "words",
      "title": {
-      "en": "True or not?",
-      "de": "Wahr oder nicht?"
+      "en": "English words in German 1",
+      "de": "Englische Wörter im Deutschen 1"
      },
      "min": 6,
-     "img": "/img/vocab/b1/b1-1721-die-tatsache.webp",
-     "steps": 2
+     "img": "/img/vocab/b1/b1-2522-okay.webp",
+     "steps": 3
     },
     {
      "id": "b1-24-ws",
@@ -4404,6 +4511,17 @@
      },
      "min": 10,
      "steps": 4
+    },
+    {
+     "id": "b1-24-w8",
+     "type": "words",
+     "title": {
+      "en": "English words in German 2",
+      "de": "Englische Wörter im Deutschen 2"
+     },
+     "min": 5,
+     "img": "/img/vocab/b1/b1-2533-die-show.webp",
+     "steps": 2
     },
     {
      "id": "b1-24-t",
@@ -4621,7 +4739,7 @@
       "en": "Research 2",
       "de": "Forschung 2"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0230-die-chemie.webp",
      "steps": 3
     },
@@ -4819,7 +4937,7 @@
       "en": "Design and art",
       "de": "Design und Kunst"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1110-das-design.webp",
      "steps": 3
     },
@@ -4944,7 +5062,7 @@
       "en": "Festivals 1",
       "de": "Feste 1"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0698-der-karneval.webp",
      "steps": 3
     },
@@ -5028,7 +5146,7 @@
       "en": "Celebrating",
       "de": "Feiern"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-1736-die-tradition.webp",
      "steps": 3
     },
@@ -5122,7 +5240,7 @@
       "en": "Helping others",
       "de": "Anderen helfen"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0432-das-ehrenamt.webp",
      "steps": 3
     },
@@ -5165,8 +5283,8 @@
       "en": "Look back and practise",
       "de": "Zurückblicken und üben"
      },
-     "min": 11,
-     "steps": 3
+     "min": 9,
+     "steps": 2
     },
     {
      "id": "b1-29-w3",
@@ -5180,6 +5298,16 @@
      "steps": 2
     },
     {
+     "id": "b1-29-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Lohnt sich ein Ehrenamt?",
+      "de": "Lesen: Lohnt sich ein Ehrenamt?"
+     },
+     "min": 8,
+     "steps": 3
+    },
+    {
      "id": "b1-29-w4",
      "type": "words",
      "title": {
@@ -5191,13 +5319,13 @@
      "steps": 3
     },
     {
-     "id": "b1-29-rd",
-     "type": "reading",
+     "id": "b1-29-g2",
+     "type": "grammar",
      "title": {
-      "en": "Reading: Lohnt sich ein Ehrenamt?",
-      "de": "Lesen: Lohnt sich ein Ehrenamt?"
+      "en": "With each other: miteinander, füreinander",
+      "de": "Einander, miteinander, füreinander"
      },
-     "min": 8,
+     "min": 9,
      "steps": 3
     },
     {
@@ -5322,7 +5450,7 @@
       "en": "Government 1",
       "de": "Regierung 1"
      },
-     "min": 3,
+     "min": 5,
      "img": "/img/vocab/b1/b1-0591-die-verfassung.webp",
      "steps": 2
     },
@@ -5343,7 +5471,7 @@
       "en": "Government 2",
       "de": "Regierung 2"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-0598-die-steuerpolitik.webp",
      "steps": 3
     },
@@ -5630,14 +5758,24 @@
      "steps": 2
     },
     {
+     "id": "b1-32-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Hypotheses & Conditional Phrases",
+      "de": "Redemittel: Hypothesen & Bedingungen"
+     },
+     "min": 3,
+     "steps": 2
+    },
+    {
      "id": "b1-32-r",
      "type": "review",
      "title": {
       "en": "Look back and practise",
       "de": "Zurückblicken und üben"
      },
-     "min": 11,
-     "steps": 3
+     "min": 9,
+     "steps": 2
     },
     {
      "id": "b1-32-w3",
@@ -5651,24 +5789,14 @@
      "steps": 3
     },
     {
-     "id": "b1-32-p",
-     "type": "phrases",
+     "id": "b1-32-g2",
+     "type": "grammar",
      "title": {
-      "en": "Useful phrases: Hypotheses & Conditional Phrases",
-      "de": "Redemittel: Hypothesen & Bedingungen"
+      "en": "It depends: je nachdem, soweit, dadurch dass",
+      "de": "Je nachdem, soweit, dadurch dass"
      },
-     "min": 3,
-     "steps": 2
-    },
-    {
-     "id": "b1-32-v2",
-     "type": "verbs",
-     "title": {
-      "en": "Verbs: ausrichten, eintreten, entgegenkommen …",
-      "de": "Verben: ausrichten, eintreten, entgegenkommen …"
-     },
-     "min": 5,
-     "steps": 4
+     "min": 9,
+     "steps": 3
     },
     {
      "id": "b1-32-w4",
@@ -5680,6 +5808,16 @@
      "min": 7,
      "img": "/img/vocab/b1/b1-1217-die-botschaft.webp",
      "steps": 3
+    },
+    {
+     "id": "b1-32-v2",
+     "type": "verbs",
+     "title": {
+      "en": "Verbs: ausrichten, eintreten, entgegenkommen …",
+      "de": "Verben: ausrichten, eintreten, entgegenkommen …"
+     },
+     "min": 5,
+     "steps": 4
     },
     {
      "id": "b1-32-ws",
@@ -5761,7 +5899,7 @@
       "en": "History",
       "de": "Geschichte"
      },
-     "min": 5,
+     "min": 6,
      "img": "/img/vocab/b1/b1-1015-das-jahrhundert.webp",
      "steps": 3
     },
@@ -6080,23 +6218,13 @@
      "steps": 4
     },
     {
-     "id": "b1-35-r",
-     "type": "review",
-     "title": {
-      "en": "Look back and practise",
-      "de": "Zurückblicken und üben"
-     },
-     "min": 6,
-     "steps": 1
-    },
-    {
      "id": "b1-35-w3",
      "type": "words",
      "title": {
       "en": "Praise and criticism",
       "de": "Lob und Kritik"
      },
-     "min": 3,
+     "min": 5,
      "img": "/img/vocab/b1/b1-0850-beurteilen.webp",
      "steps": 2
     },
@@ -6111,15 +6239,25 @@
      "steps": 3
     },
     {
+     "id": "b1-35-r",
+     "type": "review",
+     "title": {
+      "en": "Look back and practise",
+      "de": "Zurückblicken und üben"
+     },
+     "min": 6,
+     "steps": 1
+    },
+    {
      "id": "b1-35-w4",
      "type": "words",
      "title": {
       "en": "Solving problems",
       "de": "Probleme lösen"
      },
-     "min": 5,
+     "min": 4,
      "img": "/img/vocab/b1/b1-0403-ueberpruefen.webp",
-     "steps": 3
+     "steps": 2
     },
     {
      "id": "b1-35-p",
@@ -6138,9 +6276,9 @@
       "en": "On the other hand",
       "de": "Andererseits"
      },
-     "min": 5,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0808-zwar-aber.webp",
-     "steps": 2
+     "steps": 3
     },
     {
      "id": "b1-35-g2",
@@ -6169,7 +6307,7 @@
       "en": "Writing texts",
       "de": "Texte schreiben"
      },
-     "min": 4,
+     "min": 5,
      "img": "/img/vocab/b1/b1-0664-der-aufsatz.webp",
      "steps": 2
     },
@@ -6205,6 +6343,17 @@
      "steps": 3
     },
     {
+     "id": "b1-35-w8",
+     "type": "words",
+     "title": {
+      "en": "So, therefore, otherwise",
+      "de": "Darum, somit, ansonsten"
+     },
+     "min": 4,
+     "img": "/img/vocab/b1/b1-2514-beziehungsweise.webp",
+     "steps": 2
+    },
+    {
      "id": "b1-35-t",
      "type": "test",
      "title": {
@@ -6231,7 +6380,7 @@
       "en": "Plans",
       "de": "Pläne"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/b1/b1-0820-vorhaben.webp",
      "steps": 3
     },
@@ -6253,7 +6402,7 @@
       "en": "Maybe, probably",
       "de": "Vielleicht, wahrscheinlich"
      },
-     "min": 4,
+     "min": 5,
      "img": "/img/vocab/b1/b1-0520-moeglicherweise.webp",
      "steps": 2
     },
@@ -6295,8 +6444,8 @@
       "en": "Look back and practise",
       "de": "Zurückblicken und üben"
      },
-     "min": 9,
-     "steps": 2
+     "min": 6,
+     "steps": 1
     },
     {
      "id": "b1-36-w4",
@@ -6307,6 +6456,16 @@
      },
      "min": 4,
      "img": "/img/vocab/b1/b1-0372-eine-rolle-spielen.webp",
+     "steps": 2
+    },
+    {
+     "id": "b1-36-p",
+     "type": "phrases",
+     "title": {
+      "en": "Useful phrases: Buying Time, Giving Feedback & Asking for Information, Address & Opening",
+      "de": "Redemittel: Zeit gewinnen, Feedback & Informationen erfragen, Anrede & Einleitung"
+     },
+     "min": 3,
      "steps": 2
     },
     {
@@ -6321,14 +6480,14 @@
      "steps": 3
     },
     {
-     "id": "b1-36-p",
-     "type": "phrases",
+     "id": "b1-36-g2",
+     "type": "grammar",
      "title": {
-      "en": "Useful phrases: Buying Time, Giving Feedback & Asking for Information, Address & Opening",
-      "de": "Redemittel: Zeit gewinnen, Feedback & Informationen erfragen, Anrede & Einleitung"
+      "en": "As if nothing had happened: als ob",
+      "de": "Als ob, als wenn"
      },
-     "min": 3,
-     "steps": 2
+     "min": 9,
+     "steps": 3
     },
     {
      "id": "b1-36-r2",

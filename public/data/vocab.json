@@ -294,6 +294,20 @@
         "img": "/img/vocab/a1/a1-0040-die-nationalitaet.webp"
       },
       {
+        "w": "der Europäer",
+        "t": "The European",
+        "de": "Viele Europäer sprechen zwei Sprachen.",
+        "en": "Many Europeans speak two languages.",
+        "img": "/img/vocab/a1/a1-0898-der-europaeer.webp"
+      },
+      {
+        "w": "europäisch",
+        "t": "European",
+        "de": "Berlin ist eine europäische Stadt.",
+        "en": "Berlin is a European city.",
+        "img": "/img/vocab/a1/a1-0899-europaeisch.webp"
+      },
+      {
         "w": "die Sprache",
         "t": "The language",
         "de": "Welche Sprachen sprechen Sie?",
@@ -814,6 +828,20 @@
         "img": "/img/vocab/a1/a1-0112-tausend.webp"
       },
       {
+        "w": "die Million",
+        "t": "The million",
+        "de": "In Köln leben mehr als eine Million Menschen.",
+        "en": "More than one million people live in Cologne.",
+        "img": "/img/vocab/a1/a1-0894-die-million.webp"
+      },
+      {
+        "w": "die Milliarde",
+        "t": "The billion (a thousand million)",
+        "de": "Auf der Erde leben über acht Milliarden Menschen.",
+        "en": "More than eight billion people live on Earth.",
+        "img": "/img/vocab/a1/a1-0895-die-milliarde.webp"
+      },
+      {
         "w": "erste",
         "t": "First",
         "de": "Heute ist der erste Januar.",
@@ -934,6 +962,20 @@
         "img": "/img/vocab/a1/a1-0128-der-tag.webp"
       },
       {
+        "w": "der Vormittag",
+        "t": "The late morning",
+        "de": "Am Vormittag bin ich in der Schule.",
+        "en": "I am at school in the morning.",
+        "img": "/img/vocab/a1/a1-0889-der-vormittag.webp"
+      },
+      {
+        "w": "der Nachmittag",
+        "t": "The afternoon",
+        "de": "Am Nachmittag spiele ich Fußball.",
+        "en": "I play football in the afternoon.",
+        "img": "/img/vocab/a1/a1-0890-der-nachmittag.webp"
+      },
+      {
         "w": "die Woche",
         "t": "The week",
         "de": "Die Woche hat sieben Tage.",
@@ -946,6 +988,13 @@
         "de": "Am Wochenende schlafe ich lang.",
         "en": "I sleep in on the weekend.",
         "img": "/img/vocab/a1/a1-0130-das-wochenende.webp"
+      },
+      {
+        "w": "der Wochentag",
+        "t": "The weekday / the day of the week",
+        "de": "Welcher Wochentag ist heute?",
+        "en": "What day of the week is it today?",
+        "img": "/img/vocab/a1/a1-0891-der-wochentag.webp"
       },
       {
         "w": "der Monat",
@@ -1081,6 +1130,13 @@
         "img": "/img/vocab/a1/a1-0149-samstag.webp"
       },
       {
+        "w": "der Sonnabend",
+        "t": "Saturday (northern and eastern Germany)",
+        "de": "Am Sonnabend gehen wir ins Kino.",
+        "en": "We are going to the cinema on Saturday.",
+        "img": "/img/vocab/a1/a1-0892-der-sonnabend.webp"
+      },
+      {
         "w": "Sonntag",
         "t": "Sunday",
         "de": "Sonntag machen wir einen Ausflug.",
@@ -1177,6 +1233,13 @@
         "de": "Im Frühling blühen die Bäume.",
         "en": "In spring the trees bloom.",
         "img": "/img/vocab/a1/a1-0163-der-fruehling.webp"
+      },
+      {
+        "w": "das Frühjahr",
+        "t": "The spring (another word for der Frühling)",
+        "de": "Im Frühjahr blühen die Blumen.",
+        "en": "The flowers bloom in spring.",
+        "img": "/img/vocab/a1/a1-0893-das-fruehjahr.webp"
       },
       {
         "w": "der Sommer",
@@ -1860,6 +1923,34 @@
         "de": "Gehen Sie immer geradeaus.",
         "en": "Always walk straight ahead.",
         "img": "/img/vocab/a1/a1-0256-geradeaus.webp"
+      },
+      {
+        "w": "der Norden",
+        "t": "The north",
+        "de": "Im Norden regnet es heute.",
+        "en": "It is raining in the north today.",
+        "img": "/img/vocab/a1/a1-0900-der-norden.webp"
+      },
+      {
+        "w": "der Süden",
+        "t": "The south",
+        "de": "Im Süden scheint die Sonne.",
+        "en": "The sun is shining in the south.",
+        "img": "/img/vocab/a1/a1-0901-der-sueden.webp"
+      },
+      {
+        "w": "der Osten",
+        "t": "The east",
+        "de": "Die Sonne kommt aus dem Osten.",
+        "en": "The sun comes from the east.",
+        "img": "/img/vocab/a1/a1-0902-der-osten.webp"
+      },
+      {
+        "w": "der Westen",
+        "t": "The west",
+        "de": "Köln liegt im Westen von Deutschland.",
+        "en": "Cologne is in the west of Germany.",
+        "img": "/img/vocab/a1/a1-0903-der-westen.webp"
       },
       {
         "w": "in der Nähe",
@@ -3228,6 +3319,20 @@
         "de": "Ich brauche ein Kilogramm Mehl.",
         "en": "I need a kilogram of flour.",
         "img": "/img/vocab/a1/a1-0440-das-kilogramm.webp"
+      },
+      {
+        "w": "das Kilo",
+        "t": "The kilo",
+        "de": "Ein Kilo Äpfel, bitte!",
+        "en": "A kilo of apples, please!",
+        "img": "/img/vocab/a1/a1-0896-das-kilo.webp"
+      },
+      {
+        "w": "das Pfund",
+        "t": "The pound (500 grams)",
+        "de": "Ich möchte ein Pfund Tomaten.",
+        "en": "I would like a pound of tomatoes.",
+        "img": "/img/vocab/a1/a1-0897-das-pfund.webp"
       },
       {
         "w": "das Gramm",
@@ -6855,6 +6960,13 @@
         "de": "Mit Vollpension zahlen Sie mehr, aber alles ist inklusive.",
         "en": "With full board you pay more, but everything is included.",
         "img": "/img/vocab/a2/a2-0053-die-vollpension.webp"
+      },
+      {
+        "w": "das WC",
+        "t": "The toilet / the WC",
+        "de": "Das WC ist am Ende des Flurs.",
+        "en": "The toilet is at the end of the corridor.",
+        "img": "/img/vocab/a2/a2-0836-das-wc.webp"
       }
     ]
   },
@@ -6912,6 +7024,13 @@
         "de": "Einen Tisch für zwei Personen, bitte.",
         "en": "A table for two, please.",
         "img": "/img/vocab/a2/a2-0060-der-tisch-fuer-personen.webp"
+      },
+      {
+        "w": "die Cola",
+        "t": "The cola",
+        "de": "Eine Cola mit Eis, bitte!",
+        "en": "A cola with ice, please!",
+        "img": "/img/vocab/a2/a2-0837-die-cola.webp"
       }
     ]
   },
@@ -7025,6 +7144,20 @@
         "de": "Laut Stundenplan haben wir jetzt Mathe.",
         "en": "According to the timetable we now have math.",
         "img": "/img/vocab/a2/a2-0075-der-stundenplan.webp"
+      },
+      {
+        "w": "die Geografie",
+        "t": "Geography",
+        "de": "In Geografie lernen wir die Hauptstädte.",
+        "en": "In geography we learn the capital cities.",
+        "img": "/img/vocab/a2/a2-0838-die-geografie.webp"
+      },
+      {
+        "w": "die Sozialkunde",
+        "t": "Social studies (school subject)",
+        "de": "In Sozialkunde sprechen wir über Politik.",
+        "en": "In social studies we talk about politics.",
+        "img": "/img/vocab/a2/a2-0839-die-sozialkunde.webp"
       }
     ]
   },
@@ -7090,6 +7223,27 @@
         "de": "Ich habe eine Nachricht bekommen.",
         "en": "I got a message.",
         "img": "/img/vocab/a2/a2-0082-die-nachricht.webp"
+      },
+      {
+        "w": "die SMS",
+        "t": "The text message",
+        "de": "Schreib mir eine SMS, wenn du da bist.",
+        "en": "Send me a text message when you are there.",
+        "img": "/img/vocab/a2/a2-0832-die-sms.webp"
+      },
+      {
+        "w": "der PC",
+        "t": "The PC / the personal computer",
+        "de": "Mein PC ist kaputt.",
+        "en": "My PC is broken.",
+        "img": "/img/vocab/a2/a2-0833-der-pc.webp"
+      },
+      {
+        "w": "der Laptop",
+        "t": "The laptop",
+        "de": "Ich nehme meinen Laptop mit in den Zug.",
+        "en": "I take my laptop with me on the train.",
+        "img": "/img/vocab/a2/a2-0834-der-laptop.webp"
       },
       {
         "w": "die Webseite",
@@ -7493,6 +7647,20 @@
         "de": "Sie hat nur 30 Dollar.",
         "en": "She only has 30 dollars.",
         "img": "/img/vocab/a2/a2-0135-der-dollar.webp"
+      },
+      {
+        "w": "der Franken",
+        "t": "The (Swiss) franc",
+        "de": "Der Kaffee kostet in Zürich sechs Franken.",
+        "en": "The coffee costs six francs in Zurich.",
+        "img": "/img/vocab/a2/a2-0841-der-franken.webp"
+      },
+      {
+        "w": "der Rappen",
+        "t": "The Swiss cent / the centime",
+        "de": "Ein Franken hat hundert Rappen.",
+        "en": "One franc has a hundred centimes.",
+        "img": "/img/vocab/a2/a2-0842-der-rappen.webp"
       }
     ]
   },
@@ -8305,6 +8473,13 @@
         "de": "Wir spielen abends Brettspiele.",
         "en": "We play board games in the evenings.",
         "img": "/img/vocab/a2/a2-0235-das-brettspiel.webp"
+      },
+      {
+        "w": "der Comic",
+        "t": "The comic",
+        "de": "Mein Sohn liest gern Comics.",
+        "en": "My son likes reading comics.",
+        "img": "/img/vocab/a2/a2-0835-der-comic.webp"
       }
     ]
   },
@@ -8656,6 +8831,13 @@
     "level": "A2",
     "entries": [
       {
+        "w": "Neujahr",
+        "t": "New Year / New Year's Day",
+        "de": "An Neujahr schlafen wir lange.",
+        "en": "We sleep late on New Year's Day.",
+        "img": "/img/vocab/a2/a2-0831-neujahr.webp"
+      },
+      {
         "w": "Deutschland",
         "t": "Germany",
         "de": "Ich komme aus Deutschland.",
@@ -8668,6 +8850,34 @@
         "de": "Er lebt in Europa.",
         "en": "He lives in Europe.",
         "img": "/img/vocab/a2/a2-0280-europa.webp"
+      },
+      {
+        "w": "Österreich",
+        "t": "Austria",
+        "de": "Wien ist die Hauptstadt von Österreich.",
+        "en": "Vienna is the capital of Austria.",
+        "img": "/img/vocab/a2/a2-0824-oesterreich.webp"
+      },
+      {
+        "w": "der Österreicher / die Österreicherin",
+        "t": "The Austrian (man / woman)",
+        "de": "Mein Nachbar ist Österreicher.",
+        "en": "My neighbour is Austrian.",
+        "img": "/img/vocab/a2/a2-0825-der-oesterreicher-oder-die-oesterreicherin.webp"
+      },
+      {
+        "w": "österreichisch",
+        "t": "Austrian",
+        "de": "Ich mag die österreichische Küche.",
+        "en": "I like Austrian cuisine.",
+        "img": "/img/vocab/a2/a2-0826-oesterreichisch.webp"
+      },
+      {
+        "w": "der Schweizer / die Schweizerin",
+        "t": "The Swiss (man / woman)",
+        "de": "Viele Schweizer sprechen drei Sprachen.",
+        "en": "Many Swiss people speak three languages.",
+        "img": "/img/vocab/a2/a2-0827-der-schweizer-oder-die-schweizerin.webp"
       },
       {
         "w": "Frankreich",
@@ -8724,6 +8934,27 @@
         "de": "Sie spricht fließend Arabisch.",
         "en": "She speaks Arabic fluently.",
         "img": "/img/vocab/a2/a2-0288-arabisch.webp"
+      },
+      {
+        "w": "Spanisch",
+        "t": "Spanish (language)",
+        "de": "Sie spricht Englisch und Spanisch.",
+        "en": "She speaks English and Spanish.",
+        "img": "/img/vocab/a2/a2-0828-spanisch.webp"
+      },
+      {
+        "w": "Italienisch",
+        "t": "Italian (language)",
+        "de": "Ich lerne Italienisch, weil ich gern nach Rom reise.",
+        "en": "I am learning Italian because I like travelling to Rome.",
+        "img": "/img/vocab/a2/a2-0829-italienisch.webp"
+      },
+      {
+        "w": "Russisch",
+        "t": "Russian (language)",
+        "de": "Meine Oma spricht noch Russisch.",
+        "en": "My grandma still speaks Russian.",
+        "img": "/img/vocab/a2/a2-0830-russisch.webp"
       },
       {
         "w": "die Hauptstadt",
@@ -9366,6 +9597,13 @@
     "title": "SCHOOL & UNIVERSITY ADMINISTRATION",
     "level": "A2",
     "entries": [
+      {
+        "w": "das Sekretariat",
+        "t": "The (school) office",
+        "de": "Das Formular bekommen Sie im Sekretariat.",
+        "en": "You can get the form in the office.",
+        "img": "/img/vocab/a2/a2-0840-das-sekretariat.webp"
+      },
       {
         "w": "sich exmatrikulieren",
         "t": "To disenrol",
@@ -11813,6 +12051,13 @@
         "img": "/img/vocab/a2/a2-0713-erst.webp"
       },
       {
+        "w": "erstens, zweitens, drittens",
+        "t": "Firstly, secondly, thirdly",
+        "de": "Erstens ist es billig, zweitens ist es nah und drittens ist es schön.",
+        "en": "Firstly it is cheap, secondly it is close by and thirdly it is nice.",
+        "img": "/img/vocab/a2/a2-0823-erstens-zweitens-drittens.webp"
+      },
+      {
         "w": "etwas",
         "t": "Something",
         "de": "Ich habe etwas gehört.",
@@ -12070,6 +12315,13 @@
         "de": "Ich brauche mindestens eine Stunde.",
         "en": "I need at least an hour.",
         "img": "/img/vocab/a2/a2-0750-mindestens.webp"
+      },
+      {
+        "w": "nachmittags",
+        "t": "In the afternoons",
+        "de": "Nachmittags holt er die Kinder ab.",
+        "en": "He picks the children up in the afternoons.",
+        "img": "/img/vocab/a2/a2-0822-nachmittags.webp"
       },
       {
         "w": "nass",
@@ -12373,6 +12625,13 @@
         "img": "/img/vocab/a2/a2-0793-sympathisch.webp"
       },
       {
+        "w": "täglich",
+        "t": "Daily / every day",
+        "de": "Wir haben täglich von 9 bis 18 Uhr geöffnet.",
+        "en": "We are open daily from 9 a.m. to 6 p.m.",
+        "img": "/img/vocab/a2/a2-0820-taeglich.webp"
+      },
+      {
         "w": "tief",
         "t": "Deep",
         "de": "Der See ist sehr tief.",
@@ -12455,6 +12714,13 @@
         "de": "Ruf mich bitte vorher an.",
         "en": "Please call me beforehand.",
         "img": "/img/vocab/a2/a2-0805-vorher.webp"
+      },
+      {
+        "w": "vormittags",
+        "t": "In the mornings",
+        "de": "Vormittags arbeite ich im Büro.",
+        "en": "I work in the office in the mornings.",
+        "img": "/img/vocab/a2/a2-0821-vormittags.webp"
       },
       {
         "w": "vorn / vorne",
@@ -12563,6 +12829,13 @@
     "level": "B1",
     "entries": [
       {
+        "w": "das Modul",
+        "t": "The module (part of the exam)",
+        "de": "Das Modul Lesen dauert 65 Minuten.",
+        "en": "The reading module lasts 65 minutes.",
+        "img": "/img/vocab/b1/b1-2510-das-modul.webp"
+      },
+      {
         "w": "zuordnen",
         "t": "To match",
         "de": "Ordnen Sie die Wörter den Bildern zu.",
@@ -12582,6 +12855,13 @@
         "de": "Füllen Sie bitte den Antwortbogen vollständig aus.",
         "en": "Please fill out the answer form completely.",
         "img": "/img/vocab/b1/b1-0003-der-antwortbogen.webp"
+      },
+      {
+        "w": "das Hilfsmittel",
+        "t": "The aid / the permitted tool",
+        "de": "Hilfsmittel wie Wörterbücher sind nicht erlaubt.",
+        "en": "Aids such as dictionaries are not allowed.",
+        "img": "/img/vocab/b1/b1-2509-das-hilfsmittel.webp"
       },
       {
         "w": "der Abschnitt",
@@ -12605,6 +12885,13 @@
         "img": "/img/vocab/b1/b1-0006-ergaenzen.webp"
       },
       {
+        "w": "die Lücke",
+        "t": "The gap",
+        "de": "Ergänzen Sie das Wort in der Lücke.",
+        "en": "Fill in the word in the gap.",
+        "img": "/img/vocab/b1/b1-2600-die-luecke.webp"
+      },
+      {
         "w": "das Zertifikat",
         "t": "The certificate",
         "de": "Ich habe das Goethe-Zertifikat B1 bestanden.",
@@ -12624,6 +12911,48 @@
         "de": "Fassen Sie den Text kurz zusammen.",
         "en": "Briefly summarize the text.",
         "img": "/img/vocab/b1/b1-0009-zusammenfassen.webp"
+      },
+      {
+        "w": "der Textaufbau",
+        "t": "The structure of a text",
+        "de": "Achten Sie auf den Textaufbau.",
+        "en": "Pay attention to the structure of your text.",
+        "img": "/img/vocab/b1/b1-2511-der-textaufbau.webp"
+      },
+      {
+        "w": "die Folie",
+        "t": "The slide (presentation)",
+        "de": "Auf der ersten Folie steht das Thema.",
+        "en": "The topic is on the first slide.",
+        "img": "/img/vocab/b1/b1-2512-die-folie.webp"
+      },
+      {
+        "w": "die Rückmeldung",
+        "t": "The feedback",
+        "de": "Nach der Präsentation bekommen Sie eine Rückmeldung.",
+        "en": "You get feedback after the presentation.",
+        "img": "/img/vocab/b1/b1-2513-die-rueckmeldung.webp"
+      },
+      {
+        "w": "mangelhaft",
+        "t": "Poor / unsatisfactory (mark 5)",
+        "de": "Meine Note in Mathe ist leider mangelhaft.",
+        "en": "My mark in maths is poor, unfortunately.",
+        "img": "/img/vocab/b1/b1-2507-mangelhaft.webp"
+      },
+      {
+        "w": "ungenügend",
+        "t": "Failing / insufficient (mark 6)",
+        "de": "Ein leeres Blatt ist ungenügend.",
+        "en": "An empty sheet is a fail.",
+        "img": "/img/vocab/b1/b1-2508-ungenuegend.webp"
+      },
+      {
+        "w": "auswendig",
+        "t": "By heart",
+        "de": "Ich lerne den Text auswendig.",
+        "en": "I am learning the text by heart.",
+        "img": "/img/vocab/b1/b1-2599-auswendig.webp"
       }
     ]
   },
@@ -12633,6 +12962,13 @@
     "title": "ANGLIZISMEN & ABBREVIATIONS",
     "level": "B1",
     "entries": [
+      {
+        "w": "das Abo",
+        "t": "The subscription",
+        "de": "Ich möchte mein Abo kündigen.",
+        "en": "I would like to cancel my subscription.",
+        "img": "/img/vocab/b1/b1-2515-das-abo.webp"
+      },
       {
         "w": "bloggen",
         "t": "To blog",
@@ -12683,11 +13019,172 @@
         "img": "/img/vocab/b1/b1-0016-das-kfz-oder-das-kraftfahrzeug.webp"
       },
       {
+        "w": "der Pkw",
+        "t": "The passenger car",
+        "de": "Diese Straße ist nur für Pkw.",
+        "en": "This road is for cars only.",
+        "img": "/img/vocab/b1/b1-2516-der-pkw.webp"
+      },
+      {
         "w": "die GmbH / die Gesellschaft mit beschränkter Haftung",
         "t": "Limited liability company",
         "de": "Das Unternehmen wurde als GmbH gegründet.",
         "en": "The company was founded as a GmbH.",
         "img": "/img/vocab/b1/b1-0017-die-gmbh-oder-die-gesellschaft-mit-beschraenkter-haftung.webp"
+      },
+      {
+        "w": "beziehungsweise",
+        "t": "Or rather / respectively",
+        "de": "Die Karten kosten 10 beziehungsweise 15 Euro.",
+        "en": "The tickets cost 10 and 15 euros respectively.",
+        "img": "/img/vocab/b1/b1-2514-beziehungsweise.webp"
+      },
+      {
+        "w": "okay",
+        "t": "Okay / all right",
+        "de": "Ist es okay, wenn ich später komme?",
+        "en": "Is it okay if I come later?",
+        "img": "/img/vocab/b1/b1-2522-okay.webp"
+      },
+      {
+        "w": "cool",
+        "t": "Cool (great / calm)",
+        "de": "Deine neue Jacke ist echt cool.",
+        "en": "Your new jacket is really cool.",
+        "img": "/img/vocab/b1/b1-2523-cool.webp"
+      },
+      {
+        "w": "checken",
+        "t": "To check / to get it (informal)",
+        "de": "Ich checke noch schnell meine Mails.",
+        "en": "I'll just quickly check my emails.",
+        "img": "/img/vocab/b1/b1-2524-checken.webp"
+      },
+      {
+        "w": "mailen",
+        "t": "To email",
+        "de": "Ich maile dir die Fotos heute Abend.",
+        "en": "I'll email you the photos this evening.",
+        "img": "/img/vocab/b1/b1-2525-mailen.webp"
+      },
+      {
+        "w": "der Chat",
+        "t": "The chat (online)",
+        "de": "Im Chat kann man schnell Fragen stellen.",
+        "en": "In the chat you can quickly ask questions.",
+        "img": "/img/vocab/b1/b1-2526-der-chat.webp"
+      },
+      {
+        "w": "twittern",
+        "t": "To tweet",
+        "de": "Der Politiker twittert jeden Tag.",
+        "en": "The politician tweets every day.",
+        "img": "/img/vocab/b1/b1-2527-twittern.webp"
+      },
+      {
+        "w": "der User / die Userin",
+        "t": "The user (man / woman)",
+        "de": "Viele User finden die neue App praktisch.",
+        "en": "Many users find the new app practical.",
+        "img": "/img/vocab/b1/b1-2528-der-user-oder-die-userin.webp"
+      },
+      {
+        "w": "das Smartphone",
+        "t": "The smartphone",
+        "de": "Ohne mein Smartphone finde ich den Weg nicht.",
+        "en": "Without my smartphone I can't find the way.",
+        "img": "/img/vocab/b1/b1-2529-das-smartphone.webp"
+      },
+      {
+        "w": "der CD-Player",
+        "t": "The CD player",
+        "de": "Mein alter CD-Player funktioniert noch.",
+        "en": "My old CD player still works.",
+        "img": "/img/vocab/b1/b1-2530-der-cd-player.webp"
+      },
+      {
+        "w": "der Chip",
+        "t": "The computer chip / the crisp",
+        "de": "Auf der Karte ist ein kleiner Chip.",
+        "en": "There is a small chip on the card.",
+        "img": "/img/vocab/b1/b1-2531-der-chip.webp"
+      },
+      {
+        "w": "live",
+        "t": "Live",
+        "de": "Das Konzert wird live im Fernsehen gezeigt.",
+        "en": "The concert is being shown live on television.",
+        "img": "/img/vocab/b1/b1-2532-live.webp"
+      },
+      {
+        "w": "die Show",
+        "t": "The show",
+        "de": "Die Show beginnt um acht Uhr.",
+        "en": "The show starts at eight o'clock.",
+        "img": "/img/vocab/b1/b1-2533-die-show.webp"
+      },
+      {
+        "w": "die Castingshow",
+        "t": "The talent show / the casting show",
+        "de": "Sie singt in einer Castingshow.",
+        "en": "She sings in a talent show.",
+        "img": "/img/vocab/b1/b1-2534-die-castingshow.webp"
+      },
+      {
+        "w": "der Spot",
+        "t": "The commercial / the advert (TV, radio)",
+        "de": "Der Spot für das neue Auto ist lustig.",
+        "en": "The commercial for the new car is funny.",
+        "img": "/img/vocab/b1/b1-2535-der-spot.webp"
+      },
+      {
+        "w": "der Song",
+        "t": "The song",
+        "de": "Dieser Song läuft ständig im Radio.",
+        "en": "This song is on the radio all the time.",
+        "img": "/img/vocab/b1/b1-2536-der-song.webp"
+      },
+      {
+        "w": "der Jazz",
+        "t": "Jazz",
+        "de": "Am Freitag spielt eine Band Jazz.",
+        "en": "A band is playing jazz on Friday.",
+        "img": "/img/vocab/b1/b1-2537-der-jazz.webp"
+      },
+      {
+        "w": "das Puzzle",
+        "t": "The jigsaw puzzle",
+        "de": "Das Puzzle hat tausend Teile.",
+        "en": "The puzzle has a thousand pieces.",
+        "img": "/img/vocab/b1/b1-2538-das-puzzle.webp"
+      },
+      {
+        "w": "der Killer",
+        "t": "The killer",
+        "de": "Im Film sucht die Polizei einen Killer.",
+        "en": "In the film the police are looking for a killer.",
+        "img": "/img/vocab/b1/b1-2539-der-killer.webp"
+      },
+      {
+        "w": "jobben",
+        "t": "To do casual work / to have a side job",
+        "de": "In den Ferien jobbe ich in einem Café.",
+        "en": "I do casual work in a café during the holidays.",
+        "img": "/img/vocab/b1/b1-2540-jobben.webp"
+      },
+      {
+        "w": "die City",
+        "t": "The city centre",
+        "de": "In der City sind die Mieten sehr hoch.",
+        "en": "Rents are very high in the city centre.",
+        "img": "/img/vocab/b1/b1-2541-die-city.webp"
+      },
+      {
+        "w": "angucken",
+        "t": "To look at / to watch (informal)",
+        "de": "Wollen wir uns zusammen einen Film angucken?",
+        "en": "Shall we watch a film together?",
+        "img": "/img/vocab/b1/b1-2542-angucken.webp"
       }
     ]
   },
@@ -12944,6 +13441,13 @@
         "img": "/img/vocab/b1/b1-0051-die-werbung.webp"
       },
       {
+        "w": "werben",
+        "t": "To advertise / to recruit",
+        "de": "Die Firma wirbt im Internet für ihr neues Produkt.",
+        "en": "The company advertises its new product on the internet.",
+        "img": "/img/vocab/b1/b1-2605-werben.webp"
+      },
+      {
         "w": "der Kommentar",
         "t": "The comment",
         "de": "Viele Menschen kommentieren online.",
@@ -13043,6 +13547,41 @@
         "img": "/img/vocab/b1/b1-0064-erfolgreich.webp"
       },
       {
+        "w": "motiviert",
+        "t": "Motivated",
+        "de": "Unser neuer Kollege ist sehr motiviert.",
+        "en": "Our new colleague is very motivated.",
+        "img": "/img/vocab/b1/b1-2591-motiviert.webp"
+      },
+      {
+        "w": "professionell",
+        "t": "Professional",
+        "de": "Die Website sieht sehr professionell aus.",
+        "en": "The website looks very professional.",
+        "img": "/img/vocab/b1/b1-2592-professionell.webp"
+      },
+      {
+        "w": "sorgfältig",
+        "t": "Careful / thorough",
+        "de": "Lesen Sie den Vertrag sorgfältig durch.",
+        "en": "Read the contract through carefully.",
+        "img": "/img/vocab/b1/b1-2593-sorgfaeltig.webp"
+      },
+      {
+        "w": "unabhängig",
+        "t": "Independent",
+        "de": "Sie verdient ihr eigenes Geld und ist unabhängig.",
+        "en": "She earns her own money and is independent.",
+        "img": "/img/vocab/b1/b1-2594-unabhaengig.webp"
+      },
+      {
+        "w": "die Frühschicht",
+        "t": "The early shift",
+        "de": "Diese Woche habe ich Frühschicht.",
+        "en": "I am on the early shift this week.",
+        "img": "/img/vocab/b1/b1-2595-die-fruehschicht.webp"
+      },
+      {
         "w": "die Fähigkeit",
         "t": "The skill",
         "de": "Sie hat die Fähigkeit, gut zuzuhören.",
@@ -13055,6 +13594,13 @@
         "de": "Er leitet einen kleinen Betrieb.",
         "en": "He runs a small business.",
         "img": "/img/vocab/b1/b1-0066-der-betrieb.webp"
+      },
+      {
+        "w": "der Manager / die Managerin",
+        "t": "The manager (man / woman)",
+        "de": "Die Managerin leitet ein Team von zwanzig Leuten.",
+        "en": "The manager leads a team of twenty people.",
+        "img": "/img/vocab/b1/b1-2543-der-manager-oder-die-managerin.webp"
       },
       {
         "w": "die Produktion",
@@ -13119,6 +13665,13 @@
         "de": "Solarenergie ist sauber und erneuerbar.",
         "en": "Solar energy is clean and renewable.",
         "img": "/img/vocab/b1/b1-0074-die-solarenergie.webp"
+      },
+      {
+        "w": "erzeugen",
+        "t": "To generate / to produce",
+        "de": "Die Windräder erzeugen Strom.",
+        "en": "The wind turbines generate electricity.",
+        "img": "/img/vocab/b1/b1-2609-erzeugen.webp"
       },
       {
         "w": "die Luft",
@@ -13403,6 +13956,20 @@
         "img": "/img/vocab/b1/b1-0112-die-etage.webp"
       },
       {
+        "w": "das Obergeschoss",
+        "t": "The upper floor",
+        "de": "Die Schlafzimmer sind im Obergeschoss.",
+        "en": "The bedrooms are on the upper floor.",
+        "img": "/img/vocab/b1/b1-2517-das-obergeschoss.webp"
+      },
+      {
+        "w": "das Untergeschoss",
+        "t": "The basement / the lower floor",
+        "de": "Die Waschmaschine steht im Untergeschoss.",
+        "en": "The washing machine is in the basement.",
+        "img": "/img/vocab/b1/b1-2518-das-untergeschoss.webp"
+      },
+      {
         "w": "die Kiste",
         "t": "box / crate",
         "de": "Darin lag eine kleine schwarze Kiste.",
@@ -13486,6 +14053,13 @@
         "de": "Wir erhalten Kindergeld für unsere Kinder.",
         "en": "We receive child benefit for our children.",
         "img": "/img/vocab/b1/b1-0123-das-kindergeld.webp"
+      },
+      {
+        "w": "die Filiale",
+        "t": "The branch (of a bank or shop)",
+        "de": "Die Bank hat in jeder Stadt eine Filiale.",
+        "en": "The bank has a branch in every town.",
+        "img": "/img/vocab/b1/b1-2603-die-filiale.webp"
       }
     ]
   },
@@ -13529,6 +14103,13 @@
         "de": "Ich muss mich beim Einwohnermeldeamt anmelden.",
         "en": "I have to register at the residents' registration office.",
         "img": "/img/vocab/b1/b1-0128-das-einwohnermeldeamt.webp"
+      },
+      {
+        "w": "der Fingerabdruck",
+        "t": "The fingerprint",
+        "de": "Für den Reisepass braucht man einen Fingerabdruck.",
+        "en": "You need a fingerprint for the passport.",
+        "img": "/img/vocab/b1/b1-2636-der-fingerabdruck.webp"
       },
       {
         "w": "das Standesamt",
@@ -14041,6 +14622,13 @@
         "img": "/img/vocab/b1/b1-0194-die-entspannung.webp"
       },
       {
+        "w": "das/der Yoga",
+        "t": "Yoga",
+        "de": "Yoga hilft mir gegen Stress.",
+        "en": "Yoga helps me against stress.",
+        "img": "/img/vocab/b1/b1-2635-das-yoga-oder-der-yoga.webp"
+      },
+      {
         "w": "die Diät",
         "t": "The diet (weight-loss)",
         "de": "Sie macht eine Diät.",
@@ -14109,6 +14697,13 @@
         "de": "Der Geruch erfüllt den Raum.",
         "en": "The smell fills the room.",
         "img": "/img/vocab/b1/b1-0204-der-geruch.webp"
+      },
+      {
+        "w": "die Hygiene",
+        "t": "The hygiene",
+        "de": "In der Küche ist Hygiene besonders wichtig.",
+        "en": "Hygiene is especially important in the kitchen.",
+        "img": "/img/vocab/b1/b1-2634-die-hygiene.webp"
       }
     ]
   },
@@ -14236,6 +14831,13 @@
         "de": "Sie überprüfte die Kabel und fand das Problem.",
         "en": "She checked the cables and found the problem.",
         "img": "/img/vocab/b1/b1-0221-das-kabel.webp"
+      },
+      {
+        "w": "der Standard",
+        "t": "The standard",
+        "de": "WLAN ist heute in vielen Zügen Standard.",
+        "en": "Wi-Fi is standard on many trains today.",
+        "img": "/img/vocab/b1/b1-2614-der-standard.webp"
       }
     ]
   },
@@ -14356,6 +14958,13 @@
         "de": "Darin ist eine Zeichnung einer Galaxie.",
         "en": "Inside is a drawing of a galaxy.",
         "img": "/img/vocab/b1/b1-0237-die-galaxie.webp"
+      },
+      {
+        "w": "die Philosophie",
+        "t": "Philosophy",
+        "de": "In Philosophie diskutieren wir über das Glück.",
+        "en": "In philosophy we discuss happiness.",
+        "img": "/img/vocab/b1/b1-2506-die-philosophie.webp"
       }
     ]
   },
@@ -14483,6 +15092,55 @@
         "de": "Sie möchte, dass die Soße perfekt wird.",
         "en": "She wants the sauce to be perfect.",
         "img": "/img/vocab/b1/b1-0254-die-sosse.webp"
+      },
+      {
+        "w": "das Steak",
+        "t": "The steak",
+        "de": "Möchten Sie das Steak gut durch?",
+        "en": "Would you like the steak well done?",
+        "img": "/img/vocab/b1/b1-2545-das-steak.webp"
+      },
+      {
+        "w": "der/das Ketchup",
+        "t": "The ketchup",
+        "de": "Die Kinder essen Pommes mit Ketchup.",
+        "en": "The children eat chips with ketchup.",
+        "img": "/img/vocab/b1/b1-2546-der-ketchup-oder-das-ketchup.webp"
+      },
+      {
+        "w": "der Quark",
+        "t": "The quark (soft fresh cheese)",
+        "de": "Zum Frühstück esse ich Quark mit Obst.",
+        "en": "For breakfast I eat quark with fruit.",
+        "img": "/img/vocab/b1/b1-2547-der-quark.webp"
+      },
+      {
+        "w": "der Pudding",
+        "t": "The pudding (like custard)",
+        "de": "Zum Nachtisch gibt es Pudding.",
+        "en": "There is pudding for dessert.",
+        "img": "/img/vocab/b1/b1-2548-der-pudding.webp"
+      },
+      {
+        "w": "das Hörnchen",
+        "t": "The croissant / the crescent roll",
+        "de": "Ich hole uns zwei Hörnchen vom Bäcker.",
+        "en": "I'll get us two croissants from the baker's.",
+        "img": "/img/vocab/b1/b1-2549-das-hoernchen.webp"
+      },
+      {
+        "w": "der Vegetarier / die Vegetarierin",
+        "t": "The vegetarian (man / woman)",
+        "de": "Als Vegetarierin esse ich kein Fleisch.",
+        "en": "As a vegetarian I don't eat meat.",
+        "img": "/img/vocab/b1/b1-2550-der-vegetarier-oder-die-vegetarierin.webp"
+      },
+      {
+        "w": "der Korb",
+        "t": "The basket",
+        "de": "Leg das Brot bitte in den Korb.",
+        "en": "Please put the bread in the basket.",
+        "img": "/img/vocab/b1/b1-2551-der-korb.webp"
       }
     ]
   },
@@ -14554,6 +15212,20 @@
         "de": "Radsport ist in Deutschland sehr beliebt.",
         "en": "Cycling is very popular in Germany.",
         "img": "/img/vocab/b1/b1-0263-das-radfahren.webp"
+      },
+      {
+        "w": "das Mountainbike",
+        "t": "The mountain bike",
+        "de": "Mit dem Mountainbike fahre ich gern im Wald.",
+        "en": "I like riding my mountain bike in the forest.",
+        "img": "/img/vocab/b1/b1-2561-das-mountainbike.webp"
+      },
+      {
+        "w": "der Helm",
+        "t": "The helmet",
+        "de": "Beim Radfahren trage ich immer einen Helm.",
+        "en": "I always wear a helmet when cycling.",
+        "img": "/img/vocab/b1/b1-2562-der-helm.webp"
       },
       {
         "w": "der Wintersport",
@@ -14695,6 +15367,20 @@
         "de": "Der Dachboden war leer.",
         "en": "The attic was empty.",
         "img": "/img/vocab/b1/b1-0282-der-dachboden.webp"
+      },
+      {
+        "w": "der Umbau",
+        "t": "The renovation / the conversion",
+        "de": "Wegen Umbau bleibt das Geschäft geschlossen.",
+        "en": "The shop is closed because of renovation work.",
+        "img": "/img/vocab/b1/b1-2629-der-umbau.webp"
+      },
+      {
+        "w": "der Zaun",
+        "t": "The fence",
+        "de": "Der Zaun um den Garten ist kaputt.",
+        "en": "The fence around the garden is broken.",
+        "img": "/img/vocab/b1/b1-2630-der-zaun.webp"
       }
     ]
   },
@@ -14846,6 +15532,13 @@
         "img": "/img/vocab/b1/b1-0301-die-boarding-karte.webp"
       },
       {
+        "w": "das/der Terminal",
+        "t": "The terminal",
+        "de": "Unser Flug startet von Terminal 2.",
+        "en": "Our flight leaves from terminal 2.",
+        "img": "/img/vocab/b1/b1-2563-das-terminal-oder-der-terminal.webp"
+      },
+      {
         "w": "die Landung",
         "t": "Landing",
         "de": "Das Flugzeug landet pünktlich.",
@@ -14886,6 +15579,13 @@
         "de": "Welche Airline fliegen Sie?",
         "en": "Which airline do you fly?",
         "img": "/img/vocab/b1/b1-0307-die-fluggesellschaft.webp"
+      },
+      {
+        "w": "die Stewardess",
+        "t": "The flight attendant (woman)",
+        "de": "Die Stewardess bringt uns etwas zu trinken.",
+        "en": "The flight attendant brings us something to drink.",
+        "img": "/img/vocab/b1/b1-2520-die-stewardess.webp"
       }
     ]
   },
@@ -15133,6 +15833,48 @@
         "de": "Ich entschuldige mich für die Verspätung.",
         "en": "I apologize for the delay.",
         "img": "/img/vocab/b1/b1-0340-sich-entschuldigen-fuer.webp"
+      },
+      {
+        "w": "worauf",
+        "t": "For what / on what",
+        "de": "Worauf wartest du noch?",
+        "en": "What are you still waiting for?",
+        "img": "/img/vocab/b1/b1-2564-worauf.webp"
+      },
+      {
+        "w": "woran",
+        "t": "Of what / about what",
+        "de": "Woran denkst du gerade?",
+        "en": "What are you thinking about right now?",
+        "img": "/img/vocab/b1/b1-2565-woran.webp"
+      },
+      {
+        "w": "wovon",
+        "t": "About what / from what",
+        "de": "Wovon hast du heute Nacht geträumt?",
+        "en": "What did you dream about last night?",
+        "img": "/img/vocab/b1/b1-2566-wovon.webp"
+      },
+      {
+        "w": "womit",
+        "t": "With what",
+        "de": "Womit bezahlen Sie, bar oder mit Karte?",
+        "en": "How are you paying, cash or card?",
+        "img": "/img/vocab/b1/b1-2567-womit.webp"
+      },
+      {
+        "w": "wofür",
+        "t": "For what",
+        "de": "Wofür gibst du das meiste Geld aus?",
+        "en": "What do you spend the most money on?",
+        "img": "/img/vocab/b1/b1-2568-wofuer.webp"
+      },
+      {
+        "w": "wozu",
+        "t": "What for / for what purpose",
+        "de": "Wozu brauchst du so viele Taschen?",
+        "en": "What do you need so many bags for?",
+        "img": "/img/vocab/b1/b1-2569-wozu.webp"
       }
     ]
   },
@@ -15749,6 +16491,20 @@
         "de": "Der Geruch erfüllte den Raum.",
         "en": "The smell filled the room.",
         "img": "/img/vocab/b1/b1-0420-erfuellen.webp"
+      },
+      {
+        "w": "der Aspekt",
+        "t": "The aspect",
+        "de": "Ein wichtiger Aspekt ist der Preis.",
+        "en": "One important aspect is the price.",
+        "img": "/img/vocab/b1/b1-2580-der-aspekt.webp"
+      },
+      {
+        "w": "der Hauptgrund",
+        "t": "The main reason",
+        "de": "Der Hauptgrund für den Umzug ist mein neuer Job.",
+        "en": "The main reason for the move is my new job.",
+        "img": "/img/vocab/b1/b1-2581-der-hauptgrund.webp"
       }
     ]
   },
@@ -16033,6 +16789,13 @@
         "de": "Die Massenmedien haben großen Einfluss.",
         "en": "The mass media has great influence.",
         "img": "/img/vocab/b1/b1-0456-die-medien.webp"
+      },
+      {
+        "w": "das Medium",
+        "t": "The medium (for news or art)",
+        "de": "Das Radio ist ein altes, aber beliebtes Medium.",
+        "en": "Radio is an old but popular medium.",
+        "img": "/img/vocab/b1/b1-2604-das-medium.webp"
       },
       {
         "w": "der Podcast",
@@ -16538,6 +17301,27 @@
         "img": "/img/vocab/b1/b1-0521-sicherlich.webp"
       },
       {
+        "w": "definitiv",
+        "t": "Definitely",
+        "de": "Ich komme definitiv zu deiner Party.",
+        "en": "I am definitely coming to your party.",
+        "img": "/img/vocab/b1/b1-2584-definitiv.webp"
+      },
+      {
+        "w": "unsicher",
+        "t": "Unsure / unsafe",
+        "de": "Ich bin noch unsicher, welchen Kurs ich nehme.",
+        "en": "I am still unsure which course to take.",
+        "img": "/img/vocab/b1/b1-2585-unsicher.webp"
+      },
+      {
+        "w": "unmöglich",
+        "t": "Impossible",
+        "de": "Es ist unmöglich, alles an einem Tag zu lernen.",
+        "en": "It is impossible to learn everything in one day.",
+        "img": "/img/vocab/b1/b1-2586-unmoeglich.webp"
+      },
+      {
         "w": "kaum",
         "t": "Hardly",
         "de": "Das ist kaum möglich.",
@@ -16656,6 +17440,48 @@
         "de": "Sie ging nach Hause und genoss den Schnee.",
         "en": "She went home and enjoyed the snow.",
         "img": "/img/vocab/b1/b1-0537-geniessen.webp"
+      },
+      {
+        "w": "das Camping",
+        "t": "Camping",
+        "de": "Camping ist billiger als ein Hotel.",
+        "en": "Camping is cheaper than a hotel.",
+        "img": "/img/vocab/b1/b1-2552-das-camping.webp"
+      },
+      {
+        "w": "campen",
+        "t": "To camp",
+        "de": "Wir campen im Sommer am See.",
+        "en": "We camp by the lake in summer.",
+        "img": "/img/vocab/b1/b1-2553-campen.webp"
+      },
+      {
+        "w": "das Camp",
+        "t": "The camp",
+        "de": "Im August fährt meine Tochter in ein Camp.",
+        "en": "My daughter is going to a camp in August.",
+        "img": "/img/vocab/b1/b1-2554-das-camp.webp"
+      },
+      {
+        "w": "der Swimmingpool",
+        "t": "The swimming pool",
+        "de": "Unser Hotel hat einen Swimmingpool.",
+        "en": "Our hotel has a swimming pool.",
+        "img": "/img/vocab/b1/b1-2555-der-swimmingpool.webp"
+      },
+      {
+        "w": "das Becken",
+        "t": "The pool / the pelvis",
+        "de": "Das kleine Becken ist nur für Kinder.",
+        "en": "The small pool is only for children.",
+        "img": "/img/vocab/b1/b1-2556-das-becken.webp"
+      },
+      {
+        "w": "der Bikini",
+        "t": "The bikini",
+        "de": "Vergiss deinen Bikini nicht!",
+        "en": "Don't forget your bikini!",
+        "img": "/img/vocab/b1/b1-2557-der-bikini.webp"
       }
     ]
   },
@@ -16928,6 +17754,20 @@
         "img": "/img/vocab/b1/b1-0571-der-immobilienpreis.webp"
       },
       {
+        "w": "die Immobilie",
+        "t": "The property / the real estate",
+        "de": "Sie sucht eine Immobilie am Stadtrand.",
+        "en": "She is looking for a property on the outskirts.",
+        "img": "/img/vocab/b1/b1-2626-die-immobilie.webp"
+      },
+      {
+        "w": "der Interessent / die Interessentin",
+        "t": "The interested person / the applicant",
+        "de": "Für die Wohnung gibt es viele Interessenten.",
+        "en": "There are many people interested in the flat.",
+        "img": "/img/vocab/b1/b1-2627-der-interessent-oder-die-interessentin.webp"
+      },
+      {
         "w": "barrierefrei",
         "t": "Barrier-free",
         "de": "Das Gebäude ist barrierefrei.",
@@ -17067,6 +17907,13 @@
         "de": "Das Unternehmen hat viel Innovationspotential.",
         "en": "The company has a lot of innovation potential.",
         "img": "/img/vocab/b1/b1-0590-die-innovation.webp"
+      },
+      {
+        "w": "global",
+        "t": "Global / worldwide",
+        "de": "Der Klimawandel ist ein globales Problem.",
+        "en": "Climate change is a global problem.",
+        "img": "/img/vocab/b1/b1-2544-global.webp"
       }
     ]
   },
@@ -17076,6 +17923,41 @@
     "title": "POLITICS & GOVERNANCE",
     "level": "B1",
     "entries": [
+      {
+        "w": "die Regierung",
+        "t": "The government",
+        "de": "Die Regierung plant ein neues Gesetz.",
+        "en": "The government is planning a new law.",
+        "img": "/img/vocab/b1/b1-2492-die-regierung.webp"
+      },
+      {
+        "w": "der Bundeskanzler / die Bundeskanzlerin",
+        "t": "The (Federal) Chancellor",
+        "de": "Der Bundeskanzler hält heute eine Rede.",
+        "en": "The Chancellor is giving a speech today.",
+        "img": "/img/vocab/b1/b1-2493-der-bundeskanzler-oder-die-bundeskanzlerin.webp"
+      },
+      {
+        "w": "der Bundespräsident / die Bundespräsidentin",
+        "t": "The Federal President",
+        "de": "Der Bundespräsident besucht eine Schule.",
+        "en": "The Federal President is visiting a school.",
+        "img": "/img/vocab/b1/b1-2494-der-bundespraesident-oder-die-bundespraesidentin.webp"
+      },
+      {
+        "w": "der Bund",
+        "t": "The federal government / the federation",
+        "de": "Der Bund bezahlt einen Teil der Kosten.",
+        "en": "The federal government pays part of the costs.",
+        "img": "/img/vocab/b1/b1-2495-der-bund.webp"
+      },
+      {
+        "w": "die Bundesrepublik",
+        "t": "The Federal Republic",
+        "de": "Die Bundesrepublik Deutschland hat 16 Bundesländer.",
+        "en": "The Federal Republic of Germany has 16 states.",
+        "img": "/img/vocab/b1/b1-2496-die-bundesrepublik.webp"
+      },
       {
         "w": "die Verfassung",
         "t": "Constitution",
@@ -17173,6 +18055,34 @@
         "de": "Klimaaktivisten demonstrieren für Veränderungen.",
         "en": "Climate activists demonstrate for change.",
         "img": "/img/vocab/b1/b1-0604-der-aktivismus.webp"
+      },
+      {
+        "w": "demokratisch",
+        "t": "Democratic",
+        "de": "Die Klasse hat demokratisch entschieden.",
+        "en": "The class decided democratically.",
+        "img": "/img/vocab/b1/b1-2497-demokratisch.webp"
+      },
+      {
+        "w": "konservativ",
+        "t": "Conservative",
+        "de": "Mein Großvater denkt ziemlich konservativ.",
+        "en": "My grandfather thinks quite conservatively.",
+        "img": "/img/vocab/b1/b1-2498-konservativ.webp"
+      },
+      {
+        "w": "liberal",
+        "t": "Liberal / open-minded",
+        "de": "Ihre Eltern sind sehr liberal.",
+        "en": "Her parents are very liberal.",
+        "img": "/img/vocab/b1/b1-2499-liberal.webp"
+      },
+      {
+        "w": "staatlich",
+        "t": "State / state-run",
+        "de": "Das ist eine staatliche Schule.",
+        "en": "That is a state school.",
+        "img": "/img/vocab/b1/b1-2500-staatlich.webp"
       }
     ]
   },
@@ -17289,11 +18199,46 @@
         "img": "/img/vocab/b1/b1-0618-der-bildungsweg.webp"
       },
       {
+        "w": "die Krippe",
+        "t": "The crèche / the nursery (under 3s)",
+        "de": "Unser Baby geht ab August in die Krippe.",
+        "en": "Our baby will go to the crèche from August.",
+        "img": "/img/vocab/b1/b1-2501-die-krippe.webp"
+      },
+      {
+        "w": "die Kita",
+        "t": "The daycare centre / the nursery",
+        "de": "Ich bringe meine Tochter um acht in die Kita.",
+        "en": "I take my daughter to daycare at eight.",
+        "img": "/img/vocab/b1/b1-2502-die-kita.webp"
+      },
+      {
+        "w": "die Realschule",
+        "t": "The secondary school (up to year 10)",
+        "de": "Nach der Realschule macht er eine Ausbildung.",
+        "en": "After secondary school he is doing an apprenticeship.",
+        "img": "/img/vocab/b1/b1-2503-die-realschule.webp"
+      },
+      {
+        "w": "die Gesamtschule",
+        "t": "The comprehensive school",
+        "de": "An der Gesamtschule lernen alle Kinder zusammen.",
+        "en": "At the comprehensive school all children learn together.",
+        "img": "/img/vocab/b1/b1-2504-die-gesamtschule.webp"
+      },
+      {
         "w": "der Hochschulabschluss",
         "t": "University degree",
         "de": "Für diesen Job braucht man einen Hochschulabschluss.",
         "en": "You need a university degree for this job.",
         "img": "/img/vocab/b1/b1-0619-der-hochschulabschluss.webp"
+      },
+      {
+        "w": "die Hochschule",
+        "t": "The university / the college",
+        "de": "Sie studiert an einer Hochschule in Bremen.",
+        "en": "She studies at a college in Bremen.",
+        "img": "/img/vocab/b1/b1-2505-die-hochschule.webp"
       },
       {
         "w": "der Numerus clausus",
@@ -17626,6 +18571,13 @@
         "de": "Bis 2045 soll Deutschland klimaneutral sein.",
         "en": "Germany should be climate neutral by 2045.",
         "img": "/img/vocab/b1/b1-0663-der-klimaplan.webp"
+      },
+      {
+        "w": "der Brunnen",
+        "t": "The fountain / the well",
+        "de": "Auf dem Marktplatz steht ein alter Brunnen.",
+        "en": "There is an old fountain on the market square.",
+        "img": "/img/vocab/b1/b1-2631-der-brunnen.webp"
       }
     ]
   },
@@ -17676,6 +18628,13 @@
         "de": "Ein guter Text hat Einleitung, Hauptteil und Schluss.",
         "en": "A good text has an introduction, body and conclusion.",
         "img": "/img/vocab/b1/b1-0669-die-einleitung.webp"
+      },
+      {
+        "w": "das Stichwort",
+        "t": "The keyword / the note",
+        "de": "Notieren Sie sich vor dem Sprechen ein paar Stichwörter.",
+        "en": "Write down a few keywords before you speak.",
+        "img": "/img/vocab/b1/b1-2601-das-stichwort.webp"
       },
       {
         "w": "die These",
@@ -17905,6 +18864,13 @@
         "img": "/img/vocab/b1/b1-0698-der-karneval.webp"
       },
       {
+        "w": "Pfingsten",
+        "t": "Pentecost / Whitsun",
+        "de": "An Pfingsten machen viele Familien einen Ausflug.",
+        "en": "Many families go on a trip at Whitsun.",
+        "img": "/img/vocab/b1/b1-2479-pfingsten.webp"
+      },
+      {
         "w": "das Oktoberfest",
         "t": "Oktoberfest",
         "de": "Das Oktoberfest findet in München statt.",
@@ -18008,6 +18974,13 @@
         "de": "Der Schatz ist deine Güte.",
         "en": "The treasure is your kindness.",
         "img": "/img/vocab/b1/b1-0713-der-schatz.webp"
+      },
+      {
+        "w": "der Spruch",
+        "t": "The saying / the short text",
+        "de": "Auf der Karte steht ein lustiger Spruch.",
+        "en": "There is a funny saying on the card.",
+        "img": "/img/vocab/b1/b1-2622-der-spruch.webp"
       }
     ]
   },
@@ -18533,6 +19506,13 @@
         "de": "Ich schreibe Ihnen bezüglich Ihrer Anfrage.",
         "en": "I am writing to you regarding your enquiry.",
         "img": "/img/vocab/b1/b1-0780-bezueglich.webp"
+      },
+      {
+        "w": "das Bedauern",
+        "t": "The regret",
+        "de": "Zu meinem Bedauern muss ich den Termin absagen.",
+        "en": "To my regret I have to cancel the appointment.",
+        "img": "/img/vocab/b1/b1-2618-das-bedauern.webp"
       }
     ]
   },
@@ -18548,6 +19528,13 @@
         "de": "Seine Persönlichkeit ist sehr stark.",
         "en": "His personality is very strong.",
         "img": "/img/vocab/b1/b1-0781-die-persoenlichkeit.webp"
+      },
+      {
+        "w": "die Eigenschaft",
+        "t": "The quality / the characteristic",
+        "de": "Geduld ist eine gute Eigenschaft.",
+        "en": "Patience is a good quality.",
+        "img": "/img/vocab/b1/b1-2617-die-eigenschaft.webp"
       },
       {
         "w": "die Stärke",
@@ -18585,6 +19572,13 @@
         "img": "/img/vocab/b1/b1-0786-die-disziplin.webp"
       },
       {
+        "w": "die Konzentration",
+        "t": "The concentration",
+        "de": "Nach zwei Stunden lässt meine Konzentration nach.",
+        "en": "After two hours my concentration drops.",
+        "img": "/img/vocab/b1/b1-2615-die-konzentration.webp"
+      },
+      {
         "w": "die Resilienz",
         "t": "Resilience",
         "de": "Resilienz hilft bei Rückschlägen.",
@@ -18618,6 +19612,13 @@
         "de": "Ich suche eine bessere Balance.",
         "en": "I'm looking for a better balance.",
         "img": "/img/vocab/b1/b1-0791-die-balance.webp"
+      },
+      {
+        "w": "das Bedürfnis",
+        "t": "The need",
+        "de": "Jeder Mensch hat das Bedürfnis nach Ruhe.",
+        "en": "Everyone has a need for rest.",
+        "img": "/img/vocab/b1/b1-2616-das-beduerfnis.webp"
       }
     ]
   },
@@ -18830,6 +19831,34 @@
         "de": "Das ist gut, zumal es günstig ist.",
         "en": "That's good, especially since it's cheap.",
         "img": "/img/vocab/b1/b1-0819-zumal.webp"
+      },
+      {
+        "w": "dadurch",
+        "t": "As a result / through that",
+        "de": "Er fährt mit dem Rad und spart dadurch viel Geld.",
+        "en": "He cycles and saves a lot of money as a result.",
+        "img": "/img/vocab/b1/b1-2575-dadurch.webp"
+      },
+      {
+        "w": "somit",
+        "t": "Therefore / thus",
+        "de": "Alle sind da, somit können wir anfangen.",
+        "en": "Everyone is here, so we can begin.",
+        "img": "/img/vocab/b1/b1-2576-somit.webp"
+      },
+      {
+        "w": "sowie",
+        "t": "As well as",
+        "de": "Im Preis sind Frühstück sowie Abendessen enthalten.",
+        "en": "Breakfast as well as dinner is included in the price.",
+        "img": "/img/vocab/b1/b1-2577-sowie.webp"
+      },
+      {
+        "w": "ansonsten",
+        "t": "Otherwise / apart from that",
+        "de": "Das Zimmer ist klein, ansonsten gefällt es mir.",
+        "en": "The room is small; apart from that I like it.",
+        "img": "/img/vocab/b1/b1-2578-ansonsten.webp"
       }
     ]
   },
@@ -18908,6 +19937,27 @@
         "de": "Sie beschloss zu helfen.",
         "en": "She decided to help.",
         "img": "/img/vocab/b1/b1-0829-beschliessen.webp"
+      },
+      {
+        "w": "die Option",
+        "t": "The option",
+        "de": "Wir haben zwei Optionen.",
+        "en": "We have two options.",
+        "img": "/img/vocab/b1/b1-2611-die-option.webp"
+      },
+      {
+        "w": "die Variante",
+        "t": "The version / the variant",
+        "de": "Die zweite Variante gefällt mir besser.",
+        "en": "I like the second version better.",
+        "img": "/img/vocab/b1/b1-2612-die-variante.webp"
+      },
+      {
+        "w": "die Perspektive",
+        "t": "The perspective / the prospect",
+        "de": "Aus meiner Perspektive sieht das anders aus.",
+        "en": "From my perspective it looks different.",
+        "img": "/img/vocab/b1/b1-2613-die-perspektive.webp"
       }
     ]
   },
@@ -19064,6 +20114,27 @@
         "de": "Eva betrat die helle Galerie.",
         "en": "Eva entered the bright gallery.",
         "img": "/img/vocab/b1/b1-0849-betreten.webp"
+      },
+      {
+        "w": "davor",
+        "t": "In front of it / before that",
+        "de": "Da ist die Bank, und davor steht ein Brunnen.",
+        "en": "There is the bank, and there is a fountain in front of it.",
+        "img": "/img/vocab/b1/b1-2571-davor.webp"
+      },
+      {
+        "w": "dahinter",
+        "t": "Behind it",
+        "de": "Hier ist das Haus, und dahinter liegt der Garten.",
+        "en": "Here is the house, and the garden is behind it.",
+        "img": "/img/vocab/b1/b1-2572-dahinter.webp"
+      },
+      {
+        "w": "dazwischen",
+        "t": "In between",
+        "de": "Links ist die Post, rechts die Schule, und dazwischen ist ein Park.",
+        "en": "The post office is on the left, the school on the right, and there is a park in between.",
+        "img": "/img/vocab/b1/b1-2573-dazwischen.webp"
       }
     ]
   },
@@ -19079,6 +20150,20 @@
         "de": "Ich beurteile die Situation sachlich.",
         "en": "I assess the situation objectively.",
         "img": "/img/vocab/b1/b1-0850-beurteilen.webp"
+      },
+      {
+        "w": "bewerten",
+        "t": "To rate / to assess",
+        "de": "Zwei Prüfer bewerten den Text.",
+        "en": "Two examiners assess the text.",
+        "img": "/img/vocab/b1/b1-2588-bewerten.webp"
+      },
+      {
+        "w": "äußern",
+        "t": "To express / to voice",
+        "de": "Jeder darf seine Meinung frei äußern.",
+        "en": "Everyone may freely express their opinion.",
+        "img": "/img/vocab/b1/b1-2589-aeussern.webp"
       },
       {
         "w": "abraten",
@@ -19121,6 +20206,20 @@
         "de": "Die Kritik ist berechtigt.",
         "en": "The criticism is justified.",
         "img": "/img/vocab/b1/b1-0856-berechtigt.webp"
+      },
+      {
+        "w": "die Bewertung",
+        "t": "The rating / the assessment / the review",
+        "de": "Das Restaurant hat gute Bewertungen im Internet.",
+        "en": "The restaurant has good reviews on the internet.",
+        "img": "/img/vocab/b1/b1-2587-die-bewertung.webp"
+      },
+      {
+        "w": "unnötig",
+        "t": "Unnecessary",
+        "de": "So viel Verpackung ist unnötig.",
+        "en": "So much packaging is unnecessary.",
+        "img": "/img/vocab/b1/b1-2590-unnoetig.webp"
       }
     ]
   },
@@ -19192,6 +20291,13 @@
         "de": "Ich wende mich an die Hausverwaltung.",
         "en": "I'll contact the property management.",
         "img": "/img/vocab/b1/b1-0865-der-hausverwalter.webp"
+      },
+      {
+        "w": "die Siedlung",
+        "t": "The housing estate / the settlement",
+        "de": "In unserer Siedlung wohnen viele Familien.",
+        "en": "Many families live on our housing estate.",
+        "img": "/img/vocab/b1/b1-2628-die-siedlung.webp"
       }
     ]
   },
@@ -19221,6 +20327,13 @@
         "de": "Ich möchte das Produkt umtauschen.",
         "en": "I would like to exchange the product.",
         "img": "/img/vocab/b1/b1-0868-umtauschen.webp"
+      },
+      {
+        "w": "die Rückgabe",
+        "t": "The return (of goods)",
+        "de": "Die Rückgabe ist nur mit Kassenbon möglich.",
+        "en": "Returns are only possible with a receipt.",
+        "img": "/img/vocab/b1/b1-2637-die-rueckgabe.webp"
       },
       {
         "w": "die Gewährleistung",
@@ -19263,6 +20376,13 @@
         "de": "Der Ombudsmann vermittelt bei Streit.",
         "en": "The ombudsman mediates in disputes.",
         "img": "/img/vocab/b1/b1-0874-der-ombudsmann.webp"
+      },
+      {
+        "w": "die Auktion",
+        "t": "The auction",
+        "de": "Er hat das Bild bei einer Auktion gekauft.",
+        "en": "He bought the picture at an auction.",
+        "img": "/img/vocab/b1/b1-2638-die-auktion.webp"
       }
     ]
   },
@@ -19278,6 +20398,20 @@
         "de": "Höflichkeit ist in Deutschland wichtig.",
         "en": "Politeness is important in Germany.",
         "img": "/img/vocab/b1/b1-0875-die-hoeflichkeit.webp"
+      },
+      {
+        "w": "das Benehmen",
+        "t": "The behaviour / the manners",
+        "de": "Gutes Benehmen ist im Restaurant wichtig.",
+        "en": "Good manners are important in a restaurant.",
+        "img": "/img/vocab/b1/b1-2619-das-benehmen.webp"
+      },
+      {
+        "w": "der Umgang",
+        "t": "The contact / the way of dealing with something",
+        "de": "Der freundliche Umgang mit Kunden ist wichtig.",
+        "en": "Dealing with customers in a friendly way is important.",
+        "img": "/img/vocab/b1/b1-2620-der-umgang.webp"
       },
       {
         "w": "das Duzen",
@@ -19334,6 +20468,13 @@
         "de": "Deutsche mögen Smalltalk über das Wetter.",
         "en": "Germans like small talk about the weather.",
         "img": "/img/vocab/b1/b1-0883-der-smalltalk.webp"
+      },
+      {
+        "w": "das Missgeschick",
+        "t": "The mishap",
+        "de": "Mir ist ein kleines Missgeschick passiert.",
+        "en": "I have had a little mishap.",
+        "img": "/img/vocab/b1/b1-2623-das-missgeschick.webp"
       }
     ]
   },
@@ -19398,6 +20539,20 @@
         "de": "Die beiden Medikamente haben eine gefährliche Wechselwirkung.",
         "en": "The two drugs have a dangerous interaction.",
         "img": "/img/vocab/b1/b1-0891-die-wechselwirkung.webp"
+      },
+      {
+        "w": "das Gelenk",
+        "t": "The joint (body)",
+        "de": "Beim Laufen tun mir die Gelenke weh.",
+        "en": "My joints hurt when I run.",
+        "img": "/img/vocab/b1/b1-2632-das-gelenk.webp"
+      },
+      {
+        "w": "der Daumen",
+        "t": "The thumb",
+        "de": "Ich drücke dir die Daumen!",
+        "en": "I'll keep my fingers crossed for you!",
+        "img": "/img/vocab/b1/b1-2633-der-daumen.webp"
       }
     ]
   },
@@ -19518,6 +20673,27 @@
         "de": "Die Jahreszeiten wechselten dort oft.",
         "en": "The seasons changed often there.",
         "img": "/img/vocab/b1/b1-0907-die-jahreszeit.webp"
+      },
+      {
+        "w": "der Gipfel",
+        "t": "The summit / the peak",
+        "de": "Nach vier Stunden waren wir auf dem Gipfel.",
+        "en": "After four hours we were at the summit.",
+        "img": "/img/vocab/b1/b1-2558-der-gipfel.webp"
+      },
+      {
+        "w": "der Pfad",
+        "t": "The path / the trail",
+        "de": "Ein schmaler Pfad führt durch den Wald.",
+        "en": "A narrow path leads through the forest.",
+        "img": "/img/vocab/b1/b1-2559-der-pfad.webp"
+      },
+      {
+        "w": "der Sonnenaufgang",
+        "t": "The sunrise",
+        "de": "Wir sind früh aufgestanden, um den Sonnenaufgang zu sehen.",
+        "en": "We got up early to see the sunrise.",
+        "img": "/img/vocab/b1/b1-2560-der-sonnenaufgang.webp"
       }
     ]
   },
@@ -19598,6 +20774,13 @@
         "img": "/img/vocab/b1/b1-0917-die-ziege.webp"
       },
       {
+        "w": "das Schaf",
+        "t": "The sheep",
+        "de": "Die Schafe stehen auf der Wiese.",
+        "en": "The sheep are standing in the meadow.",
+        "img": "/img/vocab/b1/b1-2489-das-schaf.webp"
+      },
+      {
         "w": "der Löwe",
         "t": "lion",
         "de": "Der Ballon landete im Gehege der Löwen.",
@@ -19661,6 +20844,76 @@
         "img": "/img/vocab/b1/b1-0926-der-affe.webp"
       },
       {
+        "w": "der Bär",
+        "t": "The bear",
+        "de": "Der Bär frisst gern Honig.",
+        "en": "The bear likes eating honey.",
+        "img": "/img/vocab/b1/b1-2480-der-baer.webp"
+      },
+      {
+        "w": "die Biene",
+        "t": "The bee",
+        "de": "Die Biene fliegt von Blume zu Blume.",
+        "en": "The bee flies from flower to flower.",
+        "img": "/img/vocab/b1/b1-2481-die-biene.webp"
+      },
+      {
+        "w": "der Elefant",
+        "t": "The elephant",
+        "de": "Der Elefant hat große Ohren.",
+        "en": "The elephant has big ears.",
+        "img": "/img/vocab/b1/b1-2482-der-elefant.webp"
+      },
+      {
+        "w": "die Ente",
+        "t": "The duck",
+        "de": "Die Enten schwimmen auf dem See.",
+        "en": "The ducks are swimming on the lake.",
+        "img": "/img/vocab/b1/b1-2483-die-ente.webp"
+      },
+      {
+        "w": "der Hase",
+        "t": "The hare / the rabbit",
+        "de": "Der Hase läuft schnell über das Feld.",
+        "en": "The hare runs quickly across the field.",
+        "img": "/img/vocab/b1/b1-2484-der-hase.webp"
+      },
+      {
+        "w": "das Krokodil",
+        "t": "The crocodile",
+        "de": "Das Krokodil liegt ruhig im Wasser.",
+        "en": "The crocodile is lying calmly in the water.",
+        "img": "/img/vocab/b1/b1-2485-das-krokodil.webp"
+      },
+      {
+        "w": "die Maus",
+        "t": "The mouse",
+        "de": "Die Maus hat ein Stück Käse gefunden.",
+        "en": "The mouse has found a piece of cheese.",
+        "img": "/img/vocab/b1/b1-2486-die-maus.webp"
+      },
+      {
+        "w": "die Mücke",
+        "t": "The mosquito",
+        "de": "Im Sommer stechen mich die Mücken.",
+        "en": "The mosquitoes bite me in summer.",
+        "img": "/img/vocab/b1/b1-2487-die-muecke.webp"
+      },
+      {
+        "w": "der Pinguin",
+        "t": "The penguin",
+        "de": "Der Pinguin kann nicht fliegen, aber gut schwimmen.",
+        "en": "The penguin cannot fly, but it swims well.",
+        "img": "/img/vocab/b1/b1-2488-der-pinguin.webp"
+      },
+      {
+        "w": "die Schildkröte",
+        "t": "The tortoise / the turtle",
+        "de": "Die Schildkröte ist sehr langsam.",
+        "en": "The tortoise is very slow.",
+        "img": "/img/vocab/b1/b1-2490-die-schildkroete.webp"
+      },
+      {
         "w": "der Samen",
         "t": "seed",
         "de": "Priya war da mit Schaufeln und Samen.",
@@ -19673,6 +20926,13 @@
         "de": "Darin ist ein schwarzes Kätzchen.",
         "en": "Inside is a black kitten.",
         "img": "/img/vocab/b1/b1-0928-das-kaetzchen.webp"
+      },
+      {
+        "w": "der Jäger",
+        "t": "The hunter",
+        "de": "Der Jäger geht früh am Morgen in den Wald.",
+        "en": "The hunter goes into the forest early in the morning.",
+        "img": "/img/vocab/b1/b1-2491-der-jaeger.webp"
       }
     ]
   },
@@ -19702,6 +20962,13 @@
         "de": "Ich esse gelegentlich Fleisch.",
         "en": "I eat meat occasionally.",
         "img": "/img/vocab/b1/b1-0931-gelegentlich.webp"
+      },
+      {
+        "w": "momentan",
+        "t": "At the moment / currently",
+        "de": "Momentan habe ich viel Arbeit.",
+        "en": "I have a lot of work at the moment.",
+        "img": "/img/vocab/b1/b1-2582-momentan.webp"
       },
       {
         "w": "regelmäßig",
@@ -19774,11 +21041,25 @@
         "img": "/img/vocab/b1/b1-0941-allgemein.webp"
       },
       {
+        "w": "generell",
+        "t": "Generally / in general",
+        "de": "Generell stehe ich früh auf.",
+        "en": "In general I get up early.",
+        "img": "/img/vocab/b1/b1-2583-generell.webp"
+      },
+      {
         "w": "angenehm",
         "t": "pleasant",
         "de": "Wir wünschen Ihnen eine angenehme Reise.",
         "en": "We wish you a pleasant journey.",
         "img": "/img/vocab/b1/b1-0942-angenehm.webp"
+      },
+      {
+        "w": "attraktiv",
+        "t": "Attractive",
+        "de": "Er ist attraktiv und sehr charmant.",
+        "en": "He is attractive and very charming.",
+        "img": "/img/vocab/b1/b1-2598-attraktiv.webp"
       },
       {
         "w": "ängstlich",
@@ -19821,6 +21102,13 @@
         "de": "Wir haben das Problem gemeinsam gelöst.",
         "en": "We solved the problem together.",
         "img": "/img/vocab/b1/b1-0948-gemeinsam.webp"
+      },
+      {
+        "w": "gegenseitig",
+        "t": "Mutual / each other",
+        "de": "Die Nachbarn helfen sich gegenseitig.",
+        "en": "The neighbours help each other.",
+        "img": "/img/vocab/b1/b1-2597-gegenseitig.webp"
       },
       {
         "w": "gründlich",
@@ -20298,6 +21586,20 @@
         "de": "Im 20. Jahrhundert gab es zwei Weltkriege.",
         "en": "There were two world wars in the 20th century.",
         "img": "/img/vocab/b1/b1-1015-das-jahrhundert.webp"
+      },
+      {
+        "w": "das Jahrzehnt",
+        "t": "The decade",
+        "de": "Im letzten Jahrzehnt hat sich viel verändert.",
+        "en": "A lot has changed in the last decade.",
+        "img": "/img/vocab/b1/b1-2477-das-jahrzehnt.webp"
+      },
+      {
+        "w": "das Jahrtausend",
+        "t": "The millennium",
+        "de": "Die Pyramiden sind mehrere Jahrtausende alt.",
+        "en": "The pyramids are several millennia old.",
+        "img": "/img/vocab/b1/b1-2478-das-jahrtausend.webp"
       },
       {
         "w": "der Zweite Weltkrieg",
@@ -20801,6 +22103,13 @@
         "de": "Mit freundlichen Grüßen, Anna Bauer.",
         "en": "Kind regards, Anna Bauer.",
         "img": "/img/vocab/b1/b1-1080-mit-freundlichen-gruessen.webp"
+      },
+      {
+        "w": "telefonisch",
+        "t": "By phone",
+        "de": "Sie erreichen uns telefonisch von 8 bis 16 Uhr.",
+        "en": "You can reach us by phone from 8 a.m. to 4 p.m.",
+        "img": "/img/vocab/b1/b1-2596-telefonisch.webp"
       }
     ]
   },
@@ -21045,6 +22354,20 @@
         "img": "/img/vocab/b1/b1-1110-das-design.webp"
       },
       {
+        "w": "gestalten",
+        "t": "To design / to shape",
+        "de": "Die Schüler gestalten ein Plakat.",
+        "en": "The pupils are designing a poster.",
+        "img": "/img/vocab/b1/b1-2606-gestalten.webp"
+      },
+      {
+        "w": "das Muster",
+        "t": "The pattern / the sample",
+        "de": "Das Kleid hat ein schönes Muster.",
+        "en": "The dress has a beautiful pattern.",
+        "img": "/img/vocab/b1/b1-2607-das-muster.webp"
+      },
+      {
         "w": "die Architektur",
         "t": "Architecture",
         "de": "Der Architekt entwirft ein neues Gebäude.",
@@ -21057,6 +22380,13 @@
         "de": "Der Künstler kreiert ein Kunstwerk.",
         "en": "The artist creates a work of art.",
         "img": "/img/vocab/b1/b1-1112-das-kunstwerk.webp"
+      },
+      {
+        "w": "die Statue",
+        "t": "The statue",
+        "de": "Vor dem Museum steht eine große Statue.",
+        "en": "There is a large statue in front of the museum.",
+        "img": "/img/vocab/b1/b1-2608-die-statue.webp"
       },
       {
         "w": "die Fotografie",
@@ -21085,6 +22415,13 @@
         "de": "Kreativität ist wichtig im Design.",
         "en": "Creativity is important in design.",
         "img": "/img/vocab/b1/b1-1116-kreativ.webp"
+      },
+      {
+        "w": "violett",
+        "t": "Violet / purple",
+        "de": "Sie trägt ein violettes Kleid.",
+        "en": "She is wearing a violet dress.",
+        "img": "/img/vocab/b1/b1-2519-violett.webp"
       }
     ]
   },
@@ -21241,6 +22578,13 @@
         "de": "Sein Herz sank.",
         "en": "His heart sank.",
         "img": "/img/vocab/b1/b1-1136-sinken.webp"
+      },
+      {
+        "w": "existieren",
+        "t": "To exist",
+        "de": "Dinosaurier existieren heute nicht mehr.",
+        "en": "Dinosaurs no longer exist today.",
+        "img": "/img/vocab/b1/b1-2610-existieren.webp"
       }
     ]
   },
@@ -21375,6 +22719,13 @@
         "de": "Gibt es Änderungen im Programm?",
         "en": "Are there changes to the programme?",
         "img": "/img/vocab/b1/b1-1154-die-aenderung.webp"
+      },
+      {
+        "w": "der Anfänger / die Anfängerin",
+        "t": "The beginner (man / woman)",
+        "de": "Der Kurs ist für Anfänger.",
+        "en": "The course is for beginners.",
+        "img": "/img/vocab/b1/b1-2625-der-anfaenger-oder-die-anfaengerin.webp"
       },
       {
         "w": "die Angabe",
@@ -22371,6 +23722,13 @@
         "img": "/img/vocab/b1/b1-1296-die-fabrik.webp"
       },
       {
+        "w": "die Fachfrau",
+        "t": "The expert / the specialist (woman)",
+        "de": "Fragen Sie am besten eine Fachfrau.",
+        "en": "It is best to ask an expert.",
+        "img": "/img/vocab/b1/b1-2521-die-fachfrau.webp"
+      },
+      {
         "w": "die Fachleute (Plural)",
         "t": "Experts",
         "de": "Fachleute warnen vor dem Sturm.",
@@ -22670,6 +24028,13 @@
         "de": "Wir kochen mit Gas.",
         "en": "We cook with gas.",
         "img": "/img/vocab/b1/b1-1339-das-gas.webp"
+      },
+      {
+        "w": "der Gastgeber / die Gastgeberin",
+        "t": "The host (man / woman)",
+        "de": "Die Gastgeberin begrüßt alle Gäste an der Tür.",
+        "en": "The hostess greets all the guests at the door.",
+        "img": "/img/vocab/b1/b1-2621-der-gastgeber-oder-die-gastgeberin.webp"
       },
       {
         "w": "die Gaststätte",
@@ -24190,6 +25555,13 @@
         "de": "Im Sommer fahren wir an die Ostsee.",
         "en": "In summer we go to the Baltic coast.",
         "img": "/img/vocab/b1/b1-1555-die-nordsee-und-die-ostsee.webp"
+      },
+      {
+        "w": "die Not",
+        "t": "The need / the hardship",
+        "de": "Der Verein hilft Menschen in Not.",
+        "en": "The association helps people in need.",
+        "img": "/img/vocab/b1/b1-2624-die-not.webp"
       },
       {
         "w": "der Notausgang",
@@ -26510,6 +27882,13 @@
         "img": "/img/vocab/b1/b1-1885-auswaehlen.webp"
       },
       {
+        "w": "bearbeiten",
+        "t": "To process / to work on",
+        "de": "Das Amt bearbeitet meinen Antrag.",
+        "en": "The office is processing my application.",
+        "img": "/img/vocab/b1/b1-2602-bearbeiten.webp"
+      },
+      {
         "w": "bedienen",
         "t": "To serve / to operate",
         "de": "Wer bedient hier?",
@@ -28647,6 +30026,20 @@
         "img": "/img/vocab/b1/b1-2188-dankbar.webp"
       },
       {
+        "w": "daran",
+        "t": "About it / of it / on it",
+        "de": "Danke, dass du daran gedacht hast!",
+        "en": "Thank you for thinking of it!",
+        "img": "/img/vocab/b1/b1-2570-daran.webp"
+      },
+      {
+        "w": "darum",
+        "t": "That's why",
+        "de": "Ich habe Zahnschmerzen, darum gehe ich zum Zahnarzt.",
+        "en": "I have toothache, that's why I'm going to the dentist.",
+        "img": "/img/vocab/b1/b1-2574-darum.webp"
+      },
+      {
         "w": "dauernd",
         "t": "Constantly",
         "de": "Das Telefon klingelt dauernd.",
@@ -29305,6 +30698,13 @@
         "img": "/img/vocab/b1/b1-2282-irgendwann.webp"
       },
       {
+        "w": "jährlich",
+        "t": "Yearly / annual",
+        "de": "Das Fest findet jährlich im Mai statt.",
+        "en": "The festival takes place every year in May.",
+        "img": "/img/vocab/b1/b1-2475-jaehrlich.webp"
+      },
+      {
         "w": "je",
         "t": "Ever / each / per",
         "de": "Die Karten kosten je zehn Euro.",
@@ -29438,6 +30838,13 @@
         "img": "/img/vocab/b1/b1-2301-locker.webp"
       },
       {
+        "w": "logisch",
+        "t": "Logical / obvious",
+        "de": "Deine Erklärung klingt logisch.",
+        "en": "Your explanation sounds logical.",
+        "img": "/img/vocab/b1/b1-2579-logisch.webp"
+      },
+      {
         "w": "mager",
         "t": "Lean / low-fat",
         "de": "Ich kaufe mageren Joghurt.",
@@ -29521,6 +30928,13 @@
         "de": "Komm möglichst früh.",
         "en": "Come as early as possible.",
         "img": "/img/vocab/b1/b1-2312-moeglichst.webp"
+      },
+      {
+        "w": "monatlich",
+        "t": "Monthly",
+        "de": "Die Miete zahle ich monatlich.",
+        "en": "I pay the rent monthly.",
+        "img": "/img/vocab/b1/b1-2474-monatlich.webp"
       },
       {
         "w": "mündlich",
@@ -30153,6 +31567,13 @@
         "img": "/img/vocab/b1/b1-2402-strafbar.webp"
       },
       {
+        "w": "stündlich",
+        "t": "Hourly / every hour",
+        "de": "Der Bus fährt stündlich.",
+        "en": "The bus runs every hour.",
+        "img": "/img/vocab/b1/b1-2472-stuendlich.webp"
+      },
+      {
         "w": "süchtig",
         "t": "Addicted",
         "de": "Er ist süchtig nach Computerspielen.",
@@ -30510,6 +31931,13 @@
         "img": "/img/vocab/b1/b1-2453-weltweit.webp"
       },
       {
+        "w": "werktags",
+        "t": "On working days",
+        "de": "Das Amt ist nur werktags geöffnet.",
+        "en": "The office is only open on working days.",
+        "img": "/img/vocab/b1/b1-2476-werktags.webp"
+      },
+      {
         "w": "wertlos",
         "t": "Worthless",
         "de": "Die alten Münzen sind wertlos.",
@@ -30543,6 +31971,13 @@
         "de": "Im Wald leben wilde Tiere.",
         "en": "Wild animals live in the forest.",
         "img": "/img/vocab/b1/b1-2458-wild.webp"
+      },
+      {
+        "w": "wöchentlich",
+        "t": "Weekly",
+        "de": "Wir treffen uns wöchentlich im Büro.",
+        "en": "We meet weekly in the office.",
+        "img": "/img/vocab/b1/b1-2473-woechentlich.webp"
       },
       {
         "w": "wohl",

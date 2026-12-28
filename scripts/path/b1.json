@@ -26,7 +26,7 @@
       "de": "Höflich in jeder Kultur"
      },
      "icon": "🙇",
-     "words": ["die Höflichkeit", "das Duzen", "die Körpersprache", "der Augenkontakt", "die Begrüßung", "interkulturelle Unterschiede", "Missverständnisse vermeiden", "die Gastfreundschaft", "der Smalltalk"]
+     "words": ["die Höflichkeit", "das Duzen", "die Körpersprache", "der Augenkontakt", "die Begrüßung", "interkulturelle Unterschiede", "Missverständnisse vermeiden", "die Gastfreundschaft", "der Smalltalk", "das Benehmen", "der Umgang"]
     },
     {
      "title": {
@@ -34,7 +34,7 @@
       "de": "Der Charakter"
      },
      "icon": "🧑",
-     "words": ["ehrlich", "ernst", "frech", "mutig", "neugierig", "treu", "zuverlässig", "tolerant", "schüchtern", "fröhlich", "ordentlich", "vernünftig"]
+     "words": ["ehrlich", "ernst", "frech", "mutig", "neugierig", "treu", "zuverlässig", "tolerant", "schüchtern", "fröhlich", "ordentlich", "vernünftig", "die Eigenschaft"]
     },
     {
      "title": {
@@ -42,7 +42,7 @@
       "de": "Das Aussehen"
      },
      "icon": "💇",
-     "words": ["der Bart", "die Frisur", "die Figur", "die Lippe", "die Haut", "hübsch", "schlank", "blass", "kräftig", "schick / chic", "elegant", "mager"]
+     "words": ["der Bart", "die Frisur", "die Figur", "die Lippe", "die Haut", "hübsch", "schlank", "blass", "kräftig", "schick / chic", "elegant", "mager", "attraktiv"]
     },
     {
      "title": {
@@ -194,7 +194,7 @@
       "de": "Familienleben"
      },
      "icon": "🏠",
-     "words": ["die Scheidung", "die Erziehung", "die Elternzeit", "die Tagesmutter", "das Sorgerecht", "der Unterhalt", "das Testament", "die Beerdigung", "das Ehepaar", "der Pflegedienst", "das Altenheim"]
+     "words": ["die Scheidung", "die Erziehung", "die Elternzeit", "die Tagesmutter", "das Sorgerecht", "der Unterhalt", "das Testament", "die Beerdigung", "das Ehepaar", "der Pflegedienst", "das Altenheim", "die Krippe", "die Kita"]
     },
     {
      "title": {
@@ -327,6 +327,22 @@
      },
      "icon": "🏃",
      "words": ["die Eile", "eilen", "rennen", "der Augenblick", "rechtzeitig", "sobald", "spätestens", "bereits", "beinahe", "kaum", "stehen bleiben", "losfahren"]
+    },
+    {
+     "title": {
+      "en": "How often?",
+      "de": "Wie oft?"
+     },
+     "icon": "📆",
+     "words": ["stündlich", "wöchentlich", "monatlich", "jährlich", "werktags", "momentan", "generell"]
+    },
+    {
+     "title": {
+      "en": "What are you waiting for?",
+      "de": "Worauf wartest du?"
+     },
+     "icon": "❓",
+     "words": ["worauf", "woran", "wovon", "womit", "wofür", "wozu", "daran"]
     }
    ],
    "grammar": [
@@ -370,7 +386,7 @@
       "de": "Eine Wohnung mieten"
      },
      "icon": "📄",
-     "words": ["der Mieter", "die Kaution", "der Mietvertrag", "die Nebenkosten", "einrichten", "das Grundstück", "das Eigentum", "der Makler", "die Wohnfläche", "die Etage", "die Kiste"]
+     "words": ["der Mieter", "die Kaution", "der Mietvertrag", "die Nebenkosten", "einrichten", "das Grundstück", "das Eigentum", "der Makler", "die Wohnfläche", "die Etage", "die Kiste", "das Obergeschoss", "das Untergeschoss"]
     },
     {
      "title": {
@@ -378,7 +394,7 @@
       "de": "Der Wohnungsmarkt"
      },
      "icon": "🏘️",
-     "words": ["der Wohnungsmarkt", "die Gentrifizierung", "der Immobilienpreis", "barrierefrei", "die Wohngemeinschaft", "das Stadtquartier", "die Infrastruktur", "die Lärmbeschwerden", "das Neubaugebiet", "renovierungsbedürftig", "die Nachbarschaft"]
+     "words": ["der Wohnungsmarkt", "die Gentrifizierung", "der Immobilienpreis", "barrierefrei", "die Wohngemeinschaft", "das Stadtquartier", "die Infrastruktur", "die Lärmbeschwerden", "das Neubaugebiet", "renovierungsbedürftig", "die Nachbarschaft", "die Immobilie", "der Interessent / die Interessentin"]
     },
     {
      "title": {
@@ -470,7 +486,7 @@
       "de": "Ein Haus bauen"
      },
      "icon": "🏗️",
-     "words": ["das Gebäude", "der Bauarbeiter", "der Architekt", "das Material", "das Holz", "der Handwerker", "die Wärmeisolierung", "die Baugenehmigung", "die Fassade", "das Dach", "der Dachboden"]
+     "words": ["das Gebäude", "der Bauarbeiter", "der Architekt", "das Material", "das Holz", "der Handwerker", "die Wärmeisolierung", "die Baugenehmigung", "die Fassade", "das Dach", "der Dachboden", "der Zaun"]
     },
     {
      "title": {
@@ -538,7 +554,7 @@
       "de": "Deine Rechte als Kunde"
      },
      "icon": "🧾",
-     "words": ["das Verbraucherrecht", "reklamieren", "umtauschen", "die Gewährleistung", "der Mangel", "erstatten", "der Widerruf", "der Vertragspartner", "der Ombudsmann"]
+     "words": ["das Verbraucherrecht", "reklamieren", "umtauschen", "die Gewährleistung", "der Mangel", "erstatten", "der Widerruf", "der Vertragspartner", "der Ombudsmann", "die Rückgabe", "die Auktion"]
     },
     {
      "title": {
@@ -663,6 +679,14 @@
      },
      "icon": "🍽️",
      "words": ["die Gaststätte", "die Kneipe", "der Wirt", "der Kellner", "das Trinkgeld", "die Reservierung", "der Geschmack", "die Kabine", "inklusive", "ausgezeichnet", "die Empfehlung", "der Metzger", "die Mensa"]
+    },
+    {
+     "title": {
+      "en": "More good food",
+      "de": "Noch mehr Leckeres"
+     },
+     "icon": "🍮",
+     "words": ["das Steak", "der/das Ketchup", "der Quark", "der Pudding", "das Hörnchen", "der Vegetarier / die Vegetarierin", "der Korb"]
     }
    ],
    "grammar": [
@@ -706,7 +730,7 @@
       "de": "Gesund leben 1"
      },
      "icon": "🥗",
-     "words": ["die Ernährung", "sich fit halten", "das Fitnessstudio", "die Entspannung", "die Diät", "das Symptom", "das Wohlbefinden"]
+     "words": ["die Ernährung", "sich fit halten", "das Fitnessstudio", "die Entspannung", "die Diät", "das Symptom", "das Wohlbefinden", "die Hygiene"]
     },
     {
      "title": {
@@ -714,7 +738,7 @@
       "de": "Gesund leben 2"
      },
      "icon": "🥗",
-     "words": ["ausgewogen", "abnehmen", "die Kalorie", "der Alkohol", "zittern", "der Atem", "der Geruch"]
+     "words": ["ausgewogen", "abnehmen", "die Kalorie", "der Alkohol", "zittern", "der Atem", "der Geruch", "das/der Yoga"]
     },
     {
      "title": {
@@ -722,7 +746,7 @@
       "de": "Der Körper"
      },
      "icon": "🦴",
-     "words": ["die Brust", "die Schulter", "das Knie", "der Finger", "die Nase", "das Herz", "das Blut", "der Knochen", "der Muskel", "der Nerv", "atmen", "körperlich"]
+     "words": ["die Brust", "die Schulter", "das Knie", "der Finger", "die Nase", "das Herz", "das Blut", "der Knochen", "der Muskel", "der Nerv", "atmen", "körperlich", "der Daumen"]
     },
     {
      "title": {
@@ -738,7 +762,7 @@
       "de": "Im Körper"
      },
      "icon": "🫀",
-     "words": ["das Immunsystem", "das Herz-Kreislauf-System", "die Psyche", "die Depression", "die Schlafstörung", "die Physiotherapie", "der Herzschlag", "die Wechselwirkung"]
+     "words": ["das Immunsystem", "das Herz-Kreislauf-System", "die Psyche", "die Depression", "die Schlafstörung", "die Physiotherapie", "der Herzschlag", "die Wechselwirkung", "das Gelenk"]
     },
     {
      "title": {
@@ -746,7 +770,7 @@
       "de": "Sich selbst kennen"
      },
      "icon": "🌱",
-     "words": ["die Persönlichkeit", "die Stärke", "das Selbstbewusstsein", "die Motivation", "die Gewohnheit", "die Disziplin", "die Resilienz", "wachsen", "reflektieren", "die Priorität", "die Balance"]
+     "words": ["die Persönlichkeit", "die Stärke", "das Selbstbewusstsein", "die Motivation", "die Gewohnheit", "die Disziplin", "die Resilienz", "wachsen", "reflektieren", "die Priorität", "die Balance", "die Konzentration", "das Bedürfnis"]
     },
     {
      "title": {
@@ -917,6 +941,15 @@
      },
      "sections": ["5.11"],
      "order": ["Temporalsätze"]
+    },
+    {
+     "title": {
+      "en": "One of the best players",
+      "de": "Einer der besten Spieler"
+     },
+     "sections": ["4.7"],
+     "order": ["Vergleichssätze"],
+     "later": true
     }
    ],
    "phrases": ["Diskussion führen"],
@@ -950,7 +983,7 @@
       "de": "Am Flughafen"
      },
      "icon": "🛫",
-     "words": ["die Boarding-Karte", "die Landung", "die Sicherheitskontrolle", "der Anschlussflug", "die Gepäckausgabe", "der Direktflug", "die Fluggesellschaft"]
+     "words": ["die Boarding-Karte", "die Landung", "die Sicherheitskontrolle", "der Anschlussflug", "die Gepäckausgabe", "der Direktflug", "die Fluggesellschaft", "die Stewardess", "das/der Terminal"]
     },
     {
      "title": {
@@ -983,6 +1016,14 @@
      },
      "icon": "🧭",
      "words": ["dorthin", "dahin", "hierher", "heim", "hinauf", "hinein", "hinüber", "herbei", "rüber", "umher", "rauf / rauf- (zum Beispiel raufkommen)", "raus / raus- (zum Beispiel rausgehen)", "herunter- / runter- (zum Beispiel herunterladen)"]
+    },
+    {
+     "title": {
+      "en": "Camping and mountains",
+      "de": "Camping und Berge"
+     },
+     "icon": "⛺",
+     "words": ["das Camping", "campen", "das Camp", "der Swimmingpool", "das Becken", "der Bikini", "der Gipfel", "der Pfad", "der Sonnenaufgang", "das Mountainbike", "der Helm"]
     }
    ],
    "grammar": [
@@ -1110,7 +1151,7 @@
       "de": "Wo liegt das?"
      },
      "icon": "📍",
-     "words": ["sich befinden in", "liegt", "grenzen", "sich erstrecken über", "sich verteilen auf", "zentral gelegen", "stadtauswärts", "die Umgebung", "der Mittelpunkt", "betreten"]
+     "words": ["sich befinden in", "liegt", "grenzen", "sich erstrecken über", "sich verteilen auf", "zentral gelegen", "stadtauswärts", "die Umgebung", "der Mittelpunkt", "betreten", "davor", "dahinter", "dazwischen"]
     },
     {
      "title": {
@@ -1134,7 +1175,7 @@
       "de": "Wie die Natur funktioniert"
      },
      "icon": "🔬",
-     "words": ["die Verdampfung", "die Kondensation", "der Kreislauf", "die Photosynthese", "die Evolution", "die Zellteilung", "das Ökosystem", "die Nahrungskette", "die Erosion", "aufgehen", "sinken"]
+     "words": ["die Verdampfung", "die Kondensation", "der Kreislauf", "die Photosynthese", "die Evolution", "die Zellteilung", "das Ökosystem", "die Nahrungskette", "die Erosion", "aufgehen", "sinken", "existieren"]
     },
     {
      "title": {
@@ -1143,6 +1184,14 @@
      },
      "icon": "📏",
      "words": ["innen", "außen", "mitten", "nirgendwo", "woanders", "irgend- / irgendein (zum Beispiel irgendwo)", "innere / innerer / inneres", "äußerlich", "obere / oberer / oberes", "mittlere / mittlerer / mittleres", "vordere / vorderer / vorderes", "vorne", "drin"]
+    },
+    {
+     "title": {
+      "en": "More animals",
+      "de": "Noch mehr Tiere"
+     },
+     "icon": "🐻",
+     "words": ["der Bär", "die Biene", "der Elefant", "die Ente", "der Hase", "das Krokodil", "die Maus", "die Mücke", "der Pinguin", "das Schaf", "die Schildkröte", "der Jäger"]
     }
    ],
    "grammar": [
@@ -1262,7 +1311,7 @@
       "de": "Energietechnik"
      },
      "icon": "🔋",
-     "words": ["die Wärmepumpe", "das Blockheizkraftwerk", "das Smart Grid", "der Wasserstoff", "die Geothermie", "die CO₂-Steuer", "das Netzentgelt", "die Energiearmut", "der Energiemix", "die Photovoltaik"]
+     "words": ["die Wärmepumpe", "das Blockheizkraftwerk", "das Smart Grid", "der Wasserstoff", "die Geothermie", "die CO₂-Steuer", "das Netzentgelt", "die Energiearmut", "der Energiemix", "die Photovoltaik", "erzeugen"]
     },
     {
      "title": {
@@ -1330,7 +1379,7 @@
       "de": "Stadtplanung"
      },
      "icon": "🌳",
-     "words": ["die Stadtplanung", "der öffentliche Nahverkehr", "die Fußgängerzone", "die Grünfläche", "die Lärmbeschränkung", "das erneuerbare Energienetz", "die Elektromobilität", "das Fahrradnetz", "der Bebauungsplan", "die Abwasseranlage", "das Solardach", "der Klimaplan"]
+     "words": ["die Stadtplanung", "der öffentliche Nahverkehr", "die Fußgängerzone", "die Grünfläche", "die Lärmbeschränkung", "das erneuerbare Energienetz", "die Elektromobilität", "das Fahrradnetz", "der Bebauungsplan", "die Abwasseranlage", "das Solardach", "der Klimaplan", "der Brunnen"]
     },
     {
      "title": {
@@ -1338,7 +1387,7 @@
       "de": "Wohnraum für alle"
      },
      "icon": "🧱",
-     "words": ["der soziale Wohnungsbau", "die Wohnungsnot", "die Mietpreisbremse", "die Eigentumsquote", "das Bauprojekt", "der Leerstand", "die Zweckentfremdung", "energieeffizient", "der Hausverwalter"]
+     "words": ["der soziale Wohnungsbau", "die Wohnungsnot", "die Mietpreisbremse", "die Eigentumsquote", "das Bauprojekt", "der Leerstand", "die Zweckentfremdung", "energieeffizient", "der Hausverwalter", "die Siedlung", "der Umbau"]
     },
     {
      "title": {
@@ -1373,6 +1422,15 @@
      },
      "sections": ["7.4"],
      "order": ["Grundsätze"]
+    },
+    {
+     "title": {
+      "en": "The same street: derselbe, dieselbe, dasselbe",
+      "de": "Derselbe, dieselbe, dasselbe"
+     },
+     "sections": ["3.8"],
+     "order": ["Grundsätze"],
+     "later": true
     }
    ],
    "phrases": ["Vorschläge machen"],
@@ -1398,7 +1456,7 @@
       "de": "In der Prüfung"
      },
      "icon": "📋",
-     "words": ["zuordnen", "übertragen", "der Antwortbogen", "unterstreichen", "ergänzen", "das Zertifikat", "der Lebenslauf", "zusammenfassen"]
+     "words": ["zuordnen", "übertragen", "der Antwortbogen", "unterstreichen", "ergänzen", "das Zertifikat", "der Lebenslauf", "zusammenfassen", "das Hilfsmittel", "das Modul", "die Folie", "die Rückmeldung", "die Lücke"]
     },
     {
      "title": {
@@ -1406,7 +1464,7 @@
       "de": "Das Bildungssystem"
      },
      "icon": "🎓",
-     "words": ["die Bildungspolitik", "der Bildungsweg", "der Hochschulabschluss", "der Numerus clausus", "das Auslandssemester", "die Berufsberatung", "die Kompetenzen", "das E-Learning", "die Anerkennung", "der Nachhilfelehrer"]
+     "words": ["die Bildungspolitik", "der Bildungsweg", "der Hochschulabschluss", "der Numerus clausus", "das Auslandssemester", "die Berufsberatung", "die Kompetenzen", "das E-Learning", "die Anerkennung", "der Nachhilfelehrer", "die Realschule", "die Gesamtschule", "die Hochschule"]
     },
     {
      "title": {
@@ -1430,7 +1488,7 @@
       "de": "Ziele und Ergebnisse"
      },
      "icon": "🎯",
-     "words": ["der Abschluss", "das Diplom", "befriedigend", "gelingen", "versäumen", "sich konzentrieren", "die Intelligenz", "die Voraussetzung", "sich eignen"]
+     "words": ["der Abschluss", "das Diplom", "befriedigend", "gelingen", "versäumen", "sich konzentrieren", "die Intelligenz", "die Voraussetzung", "sich eignen", "mangelhaft", "ungenügend", "auswendig"]
     },
     {
      "title": {
@@ -1506,7 +1564,7 @@
       "de": "Weiterbildung"
      },
      "icon": "📈",
-     "words": ["die Weiterbildung", "die Fortbildung", "die Umschulung", "die Volkshochschule", "der Fernkurs", "das Seminar", "die Berufserfahrung sammeln", "die Qualifikation", "beibringen", "die Lektion"]
+     "words": ["die Weiterbildung", "die Fortbildung", "die Umschulung", "die Volkshochschule", "der Fernkurs", "das Seminar", "die Berufserfahrung sammeln", "die Qualifikation", "beibringen", "die Lektion", "der Anfänger / die Anfängerin"]
     },
     {
      "title": {
@@ -1632,6 +1690,14 @@
      },
      "icon": "🪄",
      "words": ["würde", "könnte", "sollte", "müsste", "dürfte", "wäre", "hätte", "wenn … wäre", "an Ihrer Stelle würde ich …", "das Passiv: werden plus Partizip II", "wurde plus Partizip II (Passiv in der Vergangenheit)", "ist … worden (Perfekt Passiv)"]
+    },
+    {
+     "title": {
+      "en": "Good at your job",
+      "de": "Gut im Beruf"
+     },
+     "icon": "💼",
+     "words": ["die Fachfrau", "motiviert", "professionell", "sorgfältig", "unabhängig", "die Frühschicht", "telefonisch"]
     }
    ],
    "grammar": [
@@ -1726,6 +1792,15 @@
      },
      "sections": ["8.4"],
      "order": ["Konnektoren"]
+    },
+    {
+     "title": {
+      "en": "You don't need to come: brauchen, sein and haben with zu",
+      "de": "Nicht brauchen zu, sein zu, haben zu"
+     },
+     "sections": ["5.14"],
+     "order": ["Infinitiv mit zu"],
+     "later": true
     }
    ],
    "phrases": ["Meinung einholen & auf andere eingehen"],
@@ -1751,7 +1826,7 @@
       "de": "Auf der Bank"
      },
      "icon": "💶",
-     "words": ["der Zinssatz", "die Schulden", "das Budget", "die Versicherung", "der Antrag", "die Behörde", "beantragen", "das Formular ausfüllen", "die Sozialleistungen", "das Kindergeld"]
+     "words": ["der Zinssatz", "die Schulden", "das Budget", "die Versicherung", "der Antrag", "die Behörde", "beantragen", "das Formular ausfüllen", "die Sozialleistungen", "das Kindergeld", "bearbeiten", "die Filiale"]
     },
     {
      "title": {
@@ -1759,7 +1834,7 @@
       "de": "Post und Anmeldung"
      },
      "icon": "📮",
-     "words": ["das Paket aufgeben", "zustellen", "der Briefkasten", "das Einwohnermeldeamt", "das Standesamt", "das Finanzamt", "die Meldepflicht"]
+     "words": ["das Paket aufgeben", "zustellen", "der Briefkasten", "das Einwohnermeldeamt", "das Standesamt", "das Finanzamt", "die Meldepflicht", "der Fingerabdruck"]
     },
     {
      "title": {
@@ -1767,7 +1842,7 @@
       "de": "Formelle Briefe"
      },
      "icon": "✉️",
-     "words": ["die Beschwerde", "die Anfrage", "die Bestätigung", "die Mahnung", "der Widerspruch", "die Vollmacht", "hiermit", "bezüglich"]
+     "words": ["die Beschwerde", "die Anfrage", "die Bestätigung", "die Mahnung", "der Widerspruch", "die Vollmacht", "hiermit", "bezüglich", "das Bedauern"]
     },
     {
      "title": {
@@ -1827,7 +1902,7 @@
       "de": "Handel und Wirtschaft"
      },
      "icon": "🚢",
-     "words": ["der Handel", "der Export", "der Import", "die Inflation", "das Bruttoinlandsprodukt", "die Rezession", "die Subvention", "der Aktienkurs", "das Startup", "die Innovation"]
+     "words": ["der Handel", "der Export", "der Import", "die Inflation", "das Bruttoinlandsprodukt", "die Rezession", "die Subvention", "der Aktienkurs", "das Startup", "die Innovation", "global"]
     },
     {
      "title": {
@@ -1859,7 +1934,7 @@
       "de": "Firmen"
      },
      "icon": "🏭",
-     "words": ["gründen", "eröffnen", "die Eröffnung", "der Konsum", "konsumieren", "finanzieren", "die Reklame", "das Risiko", "die Krise", "entlassen", "die Entlassung"]
+     "words": ["gründen", "eröffnen", "die Eröffnung", "der Konsum", "konsumieren", "finanzieren", "die Reklame", "das Risiko", "die Krise", "entlassen", "die Entlassung", "der Manager / die Managerin", "werben"]
     },
     {
      "title": {
@@ -1911,7 +1986,7 @@
       "de": "Journalismus"
      },
      "icon": "🗞️",
-     "words": ["der Beitrag", "der Journalist", "die Fake News", "die Meinungsfreiheit", "die Medien", "der Podcast", "viral gehen"]
+     "words": ["der Beitrag", "der Journalist", "die Fake News", "die Meinungsfreiheit", "die Medien", "der Podcast", "viral gehen", "das Medium"]
     },
     {
      "title": {
@@ -1919,7 +1994,7 @@
       "de": "Leben im Netz"
      },
      "icon": "📲",
-     "words": ["das Profil", "abonnieren", "liken", "der Influencer", "das Cybermobbing", "die Privatsphäre", "der Phishing-Angriff", "die Bildschirmzeit", "der Streaming-Dienst", "der Content", "digital kompetent"]
+     "words": ["das Profil", "abonnieren", "liken", "der Influencer", "das Cybermobbing", "die Privatsphäre", "der Phishing-Angriff", "die Bildschirmzeit", "der Streaming-Dienst", "der Content", "digital kompetent", "das Abo"]
     },
     {
      "title": {
@@ -1927,7 +2002,7 @@
       "de": "Englische Wörter und Abkürzungen"
      },
      "icon": "🔡",
-     "words": ["bloggen", "googeln", "das E-Bike", "der Azubi / der Auszubildende", "die WG / die Wohngemeinschaft", "der ICE / der Intercity-Express", "das Kfz / das Kraftfahrzeug", "die GmbH / die Gesellschaft mit beschränkter Haftung"]
+     "words": ["bloggen", "googeln", "das E-Bike", "der Azubi / der Auszubildende", "die WG / die Wohngemeinschaft", "der ICE / der Intercity-Express", "das Kfz / das Kraftfahrzeug", "die GmbH / die Gesellschaft mit beschränkter Haftung", "der Pkw"]
     },
     {
      "title": {
@@ -1952,6 +2027,22 @@
      },
      "icon": "🕵️",
      "words": ["die Tatsache", "tatsächlich", "die Realität", "die Wirklichkeit", "behaupten", "vermuten", "vermutlich", "offensichtlich", "offenbar", "bestimmt", "der Zweifel", "der Beweis", "übertreiben"]
+    },
+    {
+     "title": {
+      "en": "English words in German 1",
+      "de": "Englische Wörter im Deutschen 1"
+     },
+     "icon": "📱",
+     "words": ["okay", "cool", "checken", "mailen", "der Chat", "twittern", "der User / die Userin", "das Smartphone", "der CD-Player", "der Chip", "live"]
+    },
+    {
+     "title": {
+      "en": "English words in German 2",
+      "de": "Englische Wörter im Deutschen 2"
+     },
+     "icon": "🎤",
+     "words": ["die Show", "die Castingshow", "der Spot", "der Song", "der Jazz", "das Puzzle", "der Killer", "jobben", "die City", "angucken"]
     }
    ],
    "grammar": [
@@ -1987,7 +2078,7 @@
       "de": "Digitales Leben 1"
      },
      "icon": "🖥️",
-     "words": ["die Technologie", "der Akku", "die Software", "das Netzwerk", "der Datenschutz", "hacken", "soziale Medien", "der Algorithmus", "künstliche Intelligenz"]
+     "words": ["die Technologie", "der Akku", "die Software", "das Netzwerk", "der Datenschutz", "hacken", "soziale Medien", "der Algorithmus", "künstliche Intelligenz", "der Standard"]
     },
     {
      "title": {
@@ -2071,7 +2162,7 @@
       "de": "Forschung 2"
      },
      "icon": "🧪",
-     "words": ["die Chemie", "die Physik", "die Biologie", "die Statistik", "die Studie", "veröffentlichen", "die Astronomie", "die Galaxie"]
+     "words": ["die Chemie", "die Physik", "die Biologie", "die Statistik", "die Studie", "veröffentlichen", "die Astronomie", "die Galaxie", "die Philosophie"]
     },
     {
      "title": {
@@ -2155,7 +2246,7 @@
       "de": "Design und Kunst"
      },
      "icon": "🖼️",
-     "words": ["das Design", "die Architektur", "das Kunstwerk", "die Fotografie", "das Copyright", "das Handwerk", "kreativ"]
+     "words": ["das Design", "die Architektur", "das Kunstwerk", "die Fotografie", "das Copyright", "das Handwerk", "kreativ", "violett", "gestalten", "das Muster", "die Statue"]
     },
     {
      "title": {
@@ -2223,7 +2314,7 @@
       "de": "Feste 1"
      },
      "icon": "🎪",
-     "words": ["der Karneval", "das Oktoberfest", "der Weihnachtsmarkt", "das Erntedankfest", "die Tracht", "die Sage", "das Denkmal", "das kulturelle Angebot"]
+     "words": ["der Karneval", "das Oktoberfest", "der Weihnachtsmarkt", "das Erntedankfest", "die Tracht", "die Sage", "das Denkmal", "das kulturelle Angebot", "Pfingsten"]
     },
     {
      "title": {
@@ -2247,7 +2338,7 @@
       "de": "Feiern"
      },
      "icon": "🎈",
-     "words": ["die Tradition", "der Fasching", "die Gratulation", "dekorieren", "die Religion", "der Gott", "die Aktivität", "zusagen", "absagen"]
+     "words": ["die Tradition", "der Fasching", "die Gratulation", "dekorieren", "die Religion", "der Gott", "die Aktivität", "zusagen", "absagen", "der Gastgeber / die Gastgeberin", "der Spruch", "das Missgeschick"]
     },
     {
      "title": {
@@ -2307,7 +2398,7 @@
       "de": "Anderen helfen"
      },
      "icon": "🫶",
-     "words": ["das Ehrenamt", "das Vorurteil", "die Obdachlosigkeit", "die Inklusion", "die Benachteiligung", "der Zusammenhalt", "die Spende"]
+     "words": ["das Ehrenamt", "das Vorurteil", "die Obdachlosigkeit", "die Inklusion", "die Benachteiligung", "der Zusammenhalt", "die Spende", "gegenseitig", "die Not"]
     },
     {
      "title": {
@@ -2358,6 +2449,15 @@
      },
      "sections": ["9.2"],
      "order": ["dass-Satz"]
+    },
+    {
+     "title": {
+      "en": "With each other: miteinander, füreinander",
+      "de": "Einander, miteinander, füreinander"
+     },
+     "sections": ["3.9"],
+     "order": ["Grundsätze"],
+     "later": true
     }
    ],
    "phrases": [],
@@ -2399,7 +2499,7 @@
       "de": "Regierung 1"
      },
      "icon": "🗳️",
-     "words": ["die Verfassung", "der Minister", "die Koalition", "die Opposition", "das Wahlrecht", "der Bürgermeister", "das Referendum"]
+     "words": ["die Verfassung", "der Minister", "die Koalition", "die Opposition", "das Wahlrecht", "der Bürgermeister", "das Referendum", "die Regierung", "der Bundeskanzler / die Bundeskanzlerin", "der Bundespräsident / die Bundespräsidentin", "der Bund", "die Bundesrepublik"]
     },
     {
      "title": {
@@ -2407,7 +2507,7 @@
       "de": "Regierung 2"
      },
      "icon": "🗳️",
-     "words": ["die Steuerpolitik", "die internationale Gemeinschaft", "der Diplomat", "das Abkommen", "die Sanktion", "die Menschenrechtsverletzung", "der Aktivismus"]
+     "words": ["die Steuerpolitik", "die internationale Gemeinschaft", "der Diplomat", "das Abkommen", "die Sanktion", "die Menschenrechtsverletzung", "der Aktivismus", "demokratisch", "konservativ", "liberal", "staatlich"]
     },
     {
      "title": {
@@ -2578,6 +2678,15 @@
      },
      "sections": ["13.9"],
      "order": ["Konjunktiv II", "wenn-Satz"]
+    },
+    {
+     "title": {
+      "en": "It depends: je nachdem, soweit, dadurch dass",
+      "de": "Je nachdem, soweit, dadurch dass"
+     },
+     "sections": ["17.5"],
+     "order": ["Konnektoren"],
+     "later": true
     }
    ],
    "phrases": ["Hypothesen & Bedingungen"],
@@ -2611,7 +2720,7 @@
       "de": "Geschichte"
      },
      "icon": "📜",
-     "words": ["das Jahrhundert", "der Zweite Weltkrieg", "die Erinnerungskultur", "die Demokratisierung", "der Frieden", "der Wiederaufbau", "die Revolution", "das Erbe"]
+     "words": ["das Jahrhundert", "der Zweite Weltkrieg", "die Erinnerungskultur", "die Demokratisierung", "der Frieden", "der Wiederaufbau", "die Revolution", "das Erbe", "das Jahrzehnt", "das Jahrtausend"]
     },
     {
      "title": {
@@ -2771,7 +2880,7 @@
       "de": "Lob und Kritik"
      },
      "icon": "⭐",
-     "words": ["beurteilen", "abraten", "konstruktiv", "sachlich", "überzeugend", "stichhaltig", "berechtigt"]
+     "words": ["beurteilen", "abraten", "konstruktiv", "sachlich", "überzeugend", "stichhaltig", "berechtigt", "die Bewertung", "bewerten", "äußern", "unnötig"]
     },
     {
      "title": {
@@ -2795,7 +2904,7 @@
       "de": "Texte schreiben"
      },
      "icon": "✍️",
-     "words": ["der Aufsatz", "der formelle Brief", "die Bewerbung", "die Zusammenfassung", "der Leserbrief", "die Einleitung", "die These", "belegen", "strukturieren"]
+     "words": ["der Aufsatz", "der formelle Brief", "die Bewerbung", "die Zusammenfassung", "der Leserbrief", "die Einleitung", "die These", "belegen", "strukturieren", "der Textaufbau", "das Stichwort"]
     },
     {
      "title": {
@@ -2804,6 +2913,14 @@
      },
      "icon": "📌",
      "words": ["trotz", "während", "statt", "innerhalb", "aufgrund", "mithilfe", "Wechselpräpositionen", "sofern", "sodass"]
+    },
+    {
+     "title": {
+      "en": "So, therefore, otherwise",
+      "de": "Darum, somit, ansonsten"
+     },
+     "icon": "🧩",
+     "words": ["beziehungsweise", "darum", "dadurch", "somit", "sowie", "ansonsten", "logisch", "der Aspekt", "der Hauptgrund"]
     }
    ],
    "grammar": [
@@ -2847,7 +2964,7 @@
       "de": "Pläne"
      },
      "icon": "🗺️",
-     "words": ["vorhaben", "beabsichtigen", "ins Auge fassen", "in Betracht ziehen", "damit rechnen", "entschieden haben", "auf etwas verzichten", "sich vornehmen", "das Vorhaben", "beschließen"]
+     "words": ["vorhaben", "beabsichtigen", "ins Auge fassen", "in Betracht ziehen", "damit rechnen", "entschieden haben", "auf etwas verzichten", "sich vornehmen", "das Vorhaben", "beschließen", "die Option", "die Variante", "die Perspektive"]
     },
     {
      "title": {
@@ -2855,7 +2972,7 @@
       "de": "Vielleicht, wahrscheinlich"
      },
      "icon": "🎲",
-     "words": ["möglicherweise", "sicherlich", "ausgeschlossen", "es könnte sein, dass", "es scheint, als ob", "soweit ich weiß", "ich bin mir nicht sicher, ob", "es hängt davon ab, ob"]
+     "words": ["möglicherweise", "sicherlich", "ausgeschlossen", "es könnte sein, dass", "es scheint, als ob", "soweit ich weiß", "ich bin mir nicht sicher, ob", "es hängt davon ab, ob", "definitiv", "unsicher", "unmöglich"]
     },
     {
      "title": {
@@ -2914,6 +3031,15 @@
      },
      "sections": ["13.10"],
      "order": ["Konnektoren", "Doppelkonnektoren"]
+    },
+    {
+     "title": {
+      "en": "As if nothing had happened: als ob",
+      "de": "Als ob, als wenn"
+     },
+     "sections": ["15.4"],
+     "order": ["Konjunktiv II"],
+     "later": true
     }
    ],
    "phrases": ["Zeit gewinnen, Feedback & Informationen erfragen", "Anrede & Einleitung"],

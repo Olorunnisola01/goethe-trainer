@@ -4,13 +4,13 @@
   "en": "Elementary A2",
   "de": "Grundlagen A2"
  },
- "v": "f4f1882ba9",
+ "v": "186acbe3c9",
  "counts": {
-  "words": 819,
+  "words": 842,
   "grammar": 43,
   "dialogues": 100,
   "stories": 100,
-  "lessons": 297
+  "lessons": 298
  },
  "chapters": [
   {
@@ -256,7 +256,7 @@
       "en": "How often and when?",
       "de": "Wie oft und wann?"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0748-manchmal.webp",
      "steps": 3
     },
@@ -713,7 +713,7 @@
       "en": "What's on the table?",
       "de": "Lebensmittel"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0431-der-kaese.webp",
      "steps": 3
     },
@@ -1521,7 +1521,7 @@
       "en": "Celebrations",
       "de": "Feste"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0140-weihnachten.webp",
      "steps": 3
     },
@@ -1889,16 +1889,6 @@
      "steps": 4
     },
     {
-     "id": "a2-12-rd",
-     "type": "reading",
-     "title": {
-      "en": "Reading: Ein Wochenende in Hamburg",
-      "de": "Lesen: Ein Wochenende in Hamburg"
-     },
-     "min": 7,
-     "steps": 3
-    },
-    {
      "id": "a2-12-w2",
      "type": "words",
      "title": {
@@ -1910,23 +1900,23 @@
      "steps": 3
     },
     {
+     "id": "a2-12-rd",
+     "type": "reading",
+     "title": {
+      "en": "Reading: Ein Wochenende in Hamburg",
+      "de": "Lesen: Ein Wochenende in Hamburg"
+     },
+     "min": 7,
+     "steps": 3
+    },
+    {
      "id": "a2-12-p",
      "type": "phrases",
      "title": {
       "en": "Useful phrases: Buying Tickets & Using Public Transport, Making Plans and Suggestions",
       "de": "Redemittel: Fahrkarten & Tickets kaufen, Pläne machen und Vorschläge"
      },
-     "min": 7,
-     "steps": 3
-    },
-    {
-     "id": "a2-12-l",
-     "type": "listening",
-     "title": {
-      "en": "Listening practice",
-      "de": "Hören"
-     },
-     "min": 4,
+     "min": 6,
      "steps": 2
     },
     {
@@ -1951,6 +1941,16 @@
      "steps": 3
     },
     {
+     "id": "a2-12-l",
+     "type": "listening",
+     "title": {
+      "en": "Listening practice",
+      "de": "Hören"
+     },
+     "min": 4,
+     "steps": 2
+    },
+    {
      "id": "a2-12-g2",
      "type": "grammar",
      "title": {
@@ -1959,6 +1959,17 @@
      },
      "min": 18,
      "videos": 2,
+     "steps": 3
+    },
+    {
+     "id": "a2-12-w4",
+     "type": "words",
+     "title": {
+      "en": "Countries and languages",
+      "de": "Länder und Sprachen"
+     },
+     "min": 7,
+     "img": "/img/vocab/a2/a2-0279-deutschland.webp",
      "steps": 3
     },
     {
@@ -1982,14 +1993,14 @@
      "steps": 3
     },
     {
-     "id": "a2-12-w4",
+     "id": "a2-12-w5",
      "type": "words",
      "title": {
-      "en": "Countries and languages",
-      "de": "Länder und Sprachen"
+      "en": "Austria, Switzerland and languages",
+      "de": "Österreich, die Schweiz und Sprachen"
      },
-     "min": 7,
-     "img": "/img/vocab/a2/a2-0279-deutschland.webp",
+     "min": 5,
+     "img": "/img/vocab/a2/a2-0824-oesterreich.webp",
      "steps": 3
     },
     {
@@ -2205,7 +2216,7 @@
       "en": "Schools and subjects",
       "de": "Schulen und Fächer"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0061-die-grundschule.webp",
      "steps": 3
     },
@@ -2486,7 +2497,7 @@
       "en": "For, against and why",
       "de": "Dafür, dagegen und warum"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0453-die-meinung.webp",
      "steps": 3
     },
@@ -2776,7 +2787,7 @@
       "en": "On the internet",
       "de": "Im Internet"
      },
-     "min": 7,
+     "min": 8,
      "img": "/img/vocab/a2/a2-0761-online.webp",
      "steps": 3
     },
@@ -2808,7 +2819,7 @@
       "en": "News and entertainment",
       "de": "Nachrichten und Unterhaltung"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0082-die-nachricht.webp",
      "steps": 3
     },
@@ -2869,7 +2880,7 @@
       "en": "At the bank",
       "de": "Auf der Bank"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a2/a2-0133-der-kontostand.webp",
      "steps": 3
     },

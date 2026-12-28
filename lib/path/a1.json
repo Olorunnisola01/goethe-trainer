@@ -4,13 +4,13 @@
   "en": "Beginner A1",
   "de": "Anfänger A1"
  },
- "v": "5c5578ccdc",
+ "v": "f3261d6aa0",
  "counts": {
-  "words": 888,
+  "words": 903,
   "grammar": 54,
   "dialogues": 100,
   "stories": 100,
-  "lessons": 272
+  "lessons": 273
  },
  "chapters": [
   {
@@ -699,7 +699,7 @@
       "en": "Weights, measures and order",
       "de": "Maße und Reihenfolge"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a1/a1-0440-das-kilogramm.webp",
      "steps": 3
     },
@@ -782,7 +782,7 @@
       "en": "Days of the week",
       "de": "Wochentage"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a1/a1-0128-der-tag.webp",
      "steps": 3
     },
@@ -845,7 +845,7 @@
       "en": "Seasons and dates",
       "de": "Jahreszeiten und Datum"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a1/a1-0131-der-monat.webp",
      "steps": 3
     },
@@ -867,7 +867,7 @@
       "en": "When and how often?",
       "de": "Wann und wie oft?"
      },
-     "min": 6,
+     "min": 7,
      "img": "/img/vocab/a1/a1-0133-heute.webp",
      "steps": 3
     },
@@ -2140,8 +2140,8 @@
       "en": "Useful phrases: Asking for Directions",
       "de": "Redemittel"
      },
-     "min": 5,
-     "steps": 3
+     "min": 3,
+     "steps": 2
     },
     {
      "id": "a1-14-w4",
@@ -2152,6 +2152,17 @@
      },
      "min": 6,
      "img": "/img/vocab/a1/a1-0674-das-schild.webp",
+     "steps": 3
+    },
+    {
+     "id": "a1-14-w5",
+     "type": "words",
+     "title": {
+      "en": "North, south, Europe",
+      "de": "Norden, Süden, Europa"
+     },
+     "min": 4,
+     "img": "/img/vocab/a1/a1-0898-der-europaeer.webp",
      "steps": 3
     },
     {

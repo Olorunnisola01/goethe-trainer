@@ -83,7 +83,7 @@ export function GrammatikClient() {
   const openVideo = (no: string, t = 0) => setStart(s => ({ no, t, key: (s?.key ?? 0) + 1 }));
 
   useEffect(() => {
-    fetch('/data/grammar.json?v=5')
+    fetch('/data/grammar.json?v=6')
       .then(r => r.json())
       .then((data: GrammarChapter[]) => {
         setChapters(data);

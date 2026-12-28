@@ -8,6 +8,7 @@ import { useT } from '@/context/LanguageContext';
 import { warmUpVoices, speakDE } from '@/lib/cloudVoice';
 import { getRate } from '@/lib/speechRates';
 import { VOCAB_URL } from '@/lib/dataUrls';
+import { loadWordNotes, noteOf, type WordNotes } from '@/lib/wordNotes';
 import { shareScoreCard } from '@/lib/shareCard';
 import { createChallenge, challengeUrl } from '@/lib/challenge';
 import { useMobileFilter, FilterToggleButton, MobileFilterDrawer } from '@/components/layout/MobileFilterDrawer';
@@ -16,9 +17,10 @@ import {
   describeSelection, selectedLevels, selectionKey, groupLabel,
 } from '@/components/vocab/GroupPicker';
 import { Icon, LevelTag, QuizProgress, ScoreRing } from '@/components/vocab/QuizParts';
+import { WordNotePanel } from '@/components/vocab/WordNote';
 import s from '@/components/vocab/quiz.module.css';
 
-interface VocabEntry { w: string; t: string; img?: string; }
+interface VocabEntry { w: string; t: string; de?: string; en?: string; img?: string; }
 interface VocabCategory { id: string; emoji: string; title: string; level: Level; entries: VocabEntry[]; }
 
 interface Question { word: string; correct: string; options: string[]; catTitle: string; catEmoji: string; level: Level; }
@@ -48,6 +50,7 @@ interface SavedQuiz {
 }
 
 const SAVE_KEY = 'dl_vquiz_v1';
+const NOTE_KEY = 'dl_vquiz_note';   // '1': the learner keeps the explanations open
 const MAX_ROUNDS = 6;   // remember the round progress of this many selections
 
 /** Length of the longest word: decides how large the headword can be on one line */
@@ -181,6 +184,8 @@ export function QuizClient() {
   const [challengeLink, setChallengeLink] = useState('');
   const [quizLength, setQuizLength] = useState<'10' | 'all'>('10');  // 10 questions vs. all remaining words
   const [adaptive, setAdaptive]     = useState(true);                // adaptive selection (multi-level)
+  const [notes, setNotes]           = useState<Record<string, WordNotes>>({});  // word explanations by level
+  const [noteOpen, setNoteOpen]     = useState(false);
   const skipSpeak = useRef(false);  // don't read the word aloud when a saved quiz is restored on page load
 
   useEffect(() => { warmUpVoices(); }, []);
@@ -205,6 +210,7 @@ export function QuizClient() {
             if (saved.view === 'quiz') { skipSpeak.current = true; setView('quiz'); }
           }
         }
+        try { setNoteOpen(localStorage.getItem(NOTE_KEY) === '1'); } catch { /* storage blocked */ }
         setHydrated(true);
         setLoading(false);
       })
@@ -227,17 +233,17 @@ export function QuizClient() {
     return out;
   }, [allCategories, sel]);
 
-  /* Picture of every word, by word and meaning (saved quizzes store only the words) */
-  const pictures = useMemo(() => {
-    const m = new Map<string, string>();
+  /* Card of every word, by word and meaning (saved quizzes store only the words) */
+  const cards = useMemo(() => {
+    const m = new Map<string, VocabEntry>();
     allCategories.forEach(c => c.entries.forEach(e => {
-      if (!e.img) return;
-      m.set(`${e.w}|${e.t}`, e.img);
-      if (!m.has(e.w)) m.set(e.w, e.img);
+      m.set(`${e.w}|${e.t}`, e);
+      if (!m.has(e.w)) m.set(e.w, e);
     }));
     return m;
   }, [allCategories]);
-  const pictureOf = (word: string, meaning: string) => pictures.get(`${word}|${meaning}`) ?? pictures.get(word);
+  const cardOf = useCallback((word: string, meaning: string) => cards.get(`${word}|${meaning}`) ?? cards.get(word), [cards]);
+  const pictureOf = (word: string, meaning: string) => cardOf(word, meaning)?.img;
 
   /* Four pictures of the chosen groups for the start screen */
   const samples = useMemo(() => {
@@ -298,10 +304,24 @@ export function QuizClient() {
   useEffect(() => {
     if (!inQuiz || finished) return;
     questions.slice(qIdx + 1, qIdx + 3).forEach(q => {
-      const src = pictures.get(`${q.word}|${q.correct}`) ?? pictures.get(q.word);
+      const src = cardOf(q.word, q.correct)?.img;
       if (src) { const im = new Image(); im.src = src; im.decode().catch(() => {}); }
     });
-  }, [inQuiz, finished, questions, qIdx, pictures]);
+  }, [inQuiz, finished, questions, qIdx, cardOf]);
+
+  /* Explanations of the levels in this quiz, ready before the first answer */
+  const quizLevels = useMemo(() => Array.from(new Set(questions.map(q => q.level))).join(), [questions]);
+  useEffect(() => {
+    if (!inQuiz || !quizLevels) return;
+    let live = true;
+    quizLevels.split(',').forEach(l => loadWordNotes(l).then(n => { if (live) setNotes(prev => (prev[l] === n ? prev : { ...prev, [l]: n })); }));
+    return () => { live = false; };
+  }, [inQuiz, quizLevels]);
+  const note = current && selected !== null ? noteOf(notes[current.level], current.word, current.correct) : undefined;
+  const showNote = (open: boolean) => {
+    setNoteOpen(open);
+    try { localStorage.setItem(NOTE_KEY, open ? '1' : '0'); } catch { /* storage blocked */ }
+  };
 
   const advanceQuestion = () => {
     if (!run) return;
@@ -338,6 +358,7 @@ export function QuizClient() {
   useEffect(() => {
     if (!inQuiz || finished) return;
     const h = (e: KeyboardEvent) => {
+      if ((e.target as HTMLElement | null)?.closest?.('[data-word-note]')) return;   // Enter and Space belong to the explanation there
       if (e.key >= '1' && e.key <= '4' && current && selected === null) {
         const i = Number(e.key) - 1;
         if (i < current.options.length) { e.preventDefault(); choose(current.options[i]); }
@@ -641,6 +662,19 @@ export function QuizClient() {
                     </div>
                   </div>
                 </section>
+              )}
+
+              {/* The word explained: folded, below the picture, the question and the answers */}
+              {current && note && (
+                <WordNotePanel
+                  key={qIdx} word={current.word} note={note}
+                  de={cardOf(current.word, current.correct)?.de} en={cardOf(current.word, current.correct)?.en}
+                  open={noteOpen} onToggle={showNote} onSpeak={text => speakDE(text, getRate('deSentence'))}
+                >
+                  <button type="button" className={`${s.btn} ${s.noteNext}`} onClick={advanceQuestion}>
+                    {qIdx + 1 >= questions.length ? 'Ergebnis ansehen' : 'Weiter'} <Icon name="next" />
+                  </button>
+                </WordNotePanel>
               )}
             </div>
           )}

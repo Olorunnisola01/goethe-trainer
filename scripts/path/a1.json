@@ -318,7 +318,7 @@
       "en": "Big numbers",
       "de": "Große Zahlen"
      },
-     "words": ["dreißig", "vierzig", "fünfzig", "sechzig", "siebzig", "achtzig", "neunzig", "hundert", "tausend"]
+     "words": ["dreißig", "vierzig", "fünfzig", "sechzig", "siebzig", "achtzig", "neunzig", "hundert", "tausend", "die Million", "die Milliarde"]
     },
     {
      "title": {
@@ -332,7 +332,7 @@
       "en": "Weights, measures and order",
       "de": "Maße und Reihenfolge"
      },
-     "words": ["das Kilogramm", "das Gramm", "der Liter", "der Kilometer", "der Meter", "der Zentimeter", "das Gewicht", "erste", "zweite", "dritte", "einmal"]
+     "words": ["das Kilogramm", "das Gramm", "der Liter", "der Kilometer", "der Meter", "der Zentimeter", "das Gewicht", "erste", "zweite", "dritte", "einmal", "das Kilo", "das Pfund"]
     }
    ],
    "grammar": [
@@ -382,7 +382,7 @@
       "en": "Days of the week",
       "de": "Wochentage"
      },
-     "words": ["der Tag", "die Woche", "das Wochenende", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+     "words": ["der Tag", "die Woche", "das Wochenende", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag", "der Wochentag", "der Sonnabend"]
     },
     {
      "title": {
@@ -396,14 +396,14 @@
       "en": "Seasons and dates",
       "de": "Jahreszeiten und Datum"
      },
-     "words": ["der Monat", "das Jahr", "der Frühling", "der Sommer", "der Herbst", "der Winter", "das Datum", "im Sommer", "im Winter", "nächste / nächster / nächstes", "letzte / letzter / letztes"]
+     "words": ["der Monat", "das Jahr", "der Frühling", "der Sommer", "der Herbst", "der Winter", "das Datum", "im Sommer", "im Winter", "nächste / nächster / nächstes", "letzte / letzter / letztes", "das Frühjahr"]
     },
     {
      "title": {
       "en": "When and how often?",
       "de": "Wann und wie oft?"
      },
-     "words": ["heute", "gestern", "morgen", "jetzt", "morgens", "abends", "nachts", "mittags", "oft", "nie", "immer"]
+     "words": ["heute", "gestern", "morgen", "jetzt", "morgens", "abends", "nachts", "mittags", "oft", "nie", "immer", "der Vormittag", "der Nachmittag"]
     }
    ],
    "grammar": [
@@ -1007,6 +1007,14 @@
       "de": "Schilder und Sicherheit"
      },
      "words": ["das Schild", "Achtung", "die Vorsicht", "das Feuer", "die Hilfe", "drücken", "halten", "rauchen", "die Zigarette", "das Problem", "die Halle"]
+    },
+    {
+     "title": {
+      "en": "North, south, Europe",
+      "de": "Norden, Süden, Europa"
+     },
+     "icon": "🧭",
+     "words": ["der Europäer", "europäisch", "der Norden", "der Süden", "der Osten", "der Westen"]
     }
    ],
    "grammar": [

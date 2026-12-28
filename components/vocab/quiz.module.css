@@ -74,6 +74,8 @@
 .note .good { color: var(--green); font-weight: 700; }
 .note .bad { color: var(--red); font-weight: 700; }
 .keys { display: none; }
+.noteNext { align-self: flex-start; }   /* below the open explanation (WordNote.tsx); left, clear of the round AI button */
+@media (max-width: 767.9px) { .noteNext { align-self: stretch; } }
 
 @media (max-height: 800px) {   /* small laptop window: picture beside the word, so that all answers fit */
   @container quiz (min-width: 420px) and (max-width: 699.9px) {
