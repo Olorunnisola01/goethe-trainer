@@ -119,7 +119,13 @@ export function RedemittelQuizClient() {
     warmUpVoices();   // preload best German voice so the FIRST play isn't robotic
     fetch('/data/redemittel.json')
       .then(r => r.json())
-      .then((data: RedemittelCat[]) => { setAllCats(data); setLoading(false); })
+      .then((data: RedemittelCat[]) => {
+        // Link to one category, as in the study plan: ?level=A1&cat=Sich vorstellen
+        const link = new URLSearchParams(window.location.search);
+        const set = data.find(c => c.level === link.get('level') && c.cat === link.get('cat'));
+        if (set) { setLevelFilter(set.level); setSelectedCat(set.cat); }
+        setAllCats(data); setLoading(false);
+      })
       .catch(() => setLoading(false));
   }, []);
 

@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useMemo, useCallback, useRef, type CSSProperties } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
 import { useProgress } from '@/hooks/useProgress';
 import { useGame } from '@/context/GamificationContext';
@@ -8,6 +9,8 @@ import { useT } from '@/context/LanguageContext';
 import { warmUpVoices, speakDE } from '@/lib/cloudVoice';
 import { getRate } from '@/lib/speechRates';
 import { VOCAB_URL } from '@/lib/dataUrls';
+import { levelOf, loadChapter } from '@/lib/path';
+import { loadRoad } from '@/lib/path/useRoad';
 import { loadWordNotes, noteOf, type WordNotes } from '@/lib/wordNotes';
 import { shareScoreCard } from '@/lib/shareCard';
 import { createChallenge, challengeUrl } from '@/lib/challenge';
@@ -50,6 +53,7 @@ interface SavedQuiz {
 }
 
 const SAVE_KEY = 'dl_vquiz_v1';
+const CHAPTER_KEY = 'dl_vquiz_chapter';   // quiz about a chapter of the learning path: the learner's own quiz stays untouched
 const NOTE_KEY = 'dl_vquiz_note';   // '1': the learner keeps the explanations open
 const MAX_ROUNDS = 6;   // remember the round progress of this many selections
 
@@ -142,9 +146,9 @@ function addAsked(prev: Record<string, string[]>, key: string, word: string): Re
   return next;
 }
 
-function readSaved(): SavedQuiz | null {
+function readSaved(key: string): SavedQuiz | null {
   try {
-    const raw = localStorage.getItem(SAVE_KEY);
+    const raw = localStorage.getItem(key);
     if (!raw) return null;
     const s = JSON.parse(raw) as Partial<SavedQuiz>;
     const run = s.run;
@@ -165,7 +169,24 @@ function speak(text: string) {
   speakDE(text, getRate('deWord'));
 }
 
+/** The words of one chapter of the learning path, as a single group */
+async function chapterGroup(id: string): Promise<VocabCategory[]> {
+  const road = await loadRoad(levelOf(id));
+  const info = road.chapters.find(c => c.id === id);
+  if (!info) throw new Error(`Unknown chapter ${id}`);
+  const { words, lessons } = await loadChapter(road, id);
+  const mine = Object.values(lessons).flat().flatMap(step => (step.k === 'words' ? step.w : []));
+  return [{ id, emoji: info.icon, title: info.title.de, level: road.level as Level, entries: [...new Set(mine)].map(w => words[w]) }];
+}
+
+/** ?chapter=a1-04 (study plan): a quiz about the words of that chapter */
 export function QuizClient() {
+  const chapter = useSearchParams().get('chapter') ?? '';
+  return <Quiz key={chapter} chapter={chapter} />;
+}
+
+function Quiz({ chapter }: { chapter: string }) {
+  const saveKey = chapter ? CHAPTER_KEY : SAVE_KEY;
   const { user } = useAuth();
   const { trackQuiz } = useProgress(user?.uid ?? null);
   const { record, markPerfectQuiz, state: game } = useGame();
@@ -192,11 +213,11 @@ export function QuizClient() {
 
   /* Load the words, then restore the saved selection and quiz run */
   useEffect(() => {
-    fetch(VOCAB_URL)
-      .then(r => r.json())
-      .then((data: VocabCategory[]) => {
+    const groups: Promise<VocabCategory[]> = chapter ? chapterGroup(chapter) : fetch(VOCAB_URL).then(r => r.json());
+    groups
+      .then(data => {
         setAllCategories(data);
-        const saved = readSaved();
+        const saved = readSaved(saveKey);
         const valid = new Set(data.map(c => c.id));
         const kept = saved ? saved.sel.filter(id => valid.has(id)) : [];
         // First visit (or the saved groups no longer exist): every group of every level
@@ -205,7 +226,7 @@ export function QuizClient() {
           setQuizLength(saved.quizLength);
           setAdaptive(saved.adaptive);
           setAsked(saved.asked);
-          if (saved.run) {
+          if (saved.run && (!chapter || kept.length)) {
             setRun(saved.run);
             if (saved.view === 'quiz') { skipSpeak.current = true; setView('quiz'); }
           }
@@ -215,14 +236,14 @@ export function QuizClient() {
         setLoading(false);
       })
       .catch(() => setLoading(false));
-  }, []);
+  }, [chapter, saveKey]);
 
   /* Save after every change (selection, options, each answer) */
   useEffect(() => {
     if (!hydrated) return;
     const data: SavedQuiz = { sel: Array.from(sel), quizLength, adaptive, view, run, asked };
-    try { localStorage.setItem(SAVE_KEY, JSON.stringify(data)); } catch { /* storage full or blocked */ }
-  }, [hydrated, sel, quizLength, adaptive, view, run, asked]);
+    try { localStorage.setItem(saveKey, JSON.stringify(data)); } catch { /* storage full or blocked */ }
+  }, [hydrated, saveKey, sel, quizLength, adaptive, view, run, asked]);
 
   const pool = useMemo<FlatEntry[]>(() => {
     const out: FlatEntry[] = [];
@@ -252,7 +273,7 @@ export function QuizClient() {
   }, [pool]);
 
   const selKey    = useMemo(() => selectionKey(sel), [sel]);
-  const selLabel  = useMemo(() => describeSelection(allCategories, sel), [allCategories, sel]);
+  const selLabel  = useMemo(() => (chapter ? allCategories[0]?.title ?? '' : describeSelection(allCategories, sel)), [chapter, allCategories, sel]);
   const selLevels = useMemo(() => selectedLevels(allCategories, sel), [allCategories, sel]);
   const selGroups = useMemo(() => allCategories.filter(c => sel.has(c.id)), [allCategories, sel]);
 
@@ -445,21 +466,21 @@ export function QuizClient() {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', height: isMobile ? 'auto' : 'calc(100vh - 51px)', overflow: isMobile ? 'visible' : 'hidden' }}>
 
-      {/* ── Filter bar ── */}
-      <div className="ub-bar" style={{ position: 'static', flexShrink: 0 }}>
+      {/* ── Filter bar (a chapter quiz has nothing to choose) ── */}
+      {!chapter && <div className="ub-bar" style={{ position: 'static', flexShrink: 0 }}>
         {isMobile && (
           <FilterToggleButton onClick={() => setFilterOpen(true)} label="⚙ Gruppen" />
         )}
         <span className="fl-lbl">Level:</span>
         {!loading && <LevelChips groups={allCategories} selected={sel} onChange={handleSelChange} />}
         <span className="ub-note">{selGroups.length} Gruppen · {pool.length} Wörter</span>
-      </div>
+      </div>}
 
       {/* ── Layout: sidebar (desktop) + quiz pane ── */}
-      <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '280px 1fr', flex: 1, minHeight: 0, overflow: isMobile ? 'visible' : 'hidden' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: isMobile || chapter ? '1fr' : '280px 1fr', flex: 1, minHeight: 0, overflow: isMobile ? 'visible' : 'hidden' }}>
 
         {/* Left sidebar — group picker (desktop only; mobile uses drawer) */}
-        {!isMobile && (
+        {!isMobile && !chapter && (
           <aside style={{
             borderRight: '1px solid var(--border)',
             background: 'var(--bg2)',

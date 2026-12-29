@@ -2,8 +2,9 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 import { useAuth } from '@/context/AuthContext';
+import { PLAN_HOME } from '@/components/plan/usePlan';
 import { useGame } from '@/context/GamificationContext';
 import { useT } from '@/context/LanguageContext';
 import { useProgress } from '@/hooks/useProgress';
@@ -54,6 +55,7 @@ function Sitting({ exam, entry, mod, uid }: { exam: Exam; entry: ExamEntry; mod:
   const { record } = useGame();
   const { trackRead } = useProgress(uid ?? null);
   const router = useRouter();
+  const fromPlan = useSearchParams().has('plan');   // opened from the study plan: leads back to it
   const mic = useRecorder();
   const info = MODULE_INFO[mod];
   const fresh = (): Run => ({ left: info.min * 60, answers: {} });
@@ -142,7 +144,7 @@ function Sitting({ exam, entry, mod, uid }: { exam: Exam; entry: ExamEntry; mod:
   return (
     <div className="lp-player ex" role="region" aria-label={`${info.de}, ${t('exam.title', { n: entry.no })}`}>
       <header className="lp-top">
-        <button type="button" className="lp-icon" onClick={() => router.push(EXAM_HOME)} aria-label={t('exam.leave')}>✕</button>
+        <button type="button" className="lp-icon" onClick={() => router.push(fromPlan ? PLAN_HOME : EXAM_HOME)} aria-label={t('exam.leave')}>✕</button>
         <div className="ex-top-title"><b>{info.icon} {info.de}</b><small>{t('exam.title', { n: entry.no })}</small></div>
         {clockOn && <Clock key={round} from={run.left} onSave={left => update({ left }, false)} onEnd={() => (mod === 'speaking' ? go(1) : handIn(true))} />}
       </header>
@@ -156,7 +158,7 @@ function Sitting({ exam, entry, mod, uid }: { exam: Exam; entry: ExamEntry; mod:
             note={timeUp ? t('exam.timeUp') : flat.length ? t('exam.rightOf', { n: result.rows.reduce((s, r) => s + (r.got ?? 0), 0), of: 30 }) : t(result.points === undefined ? 'exam.rateHow' : 'exam.rated')}>
             <button type="button" className="lp-btn" onClick={() => go(tabs[0])}>{t(flat.length ? 'exam.check' : 'exam.compare')}</button>
             <button type="button" className="lp-btn ghost" onClick={restart}>{t('exam.retry')}</button>
-            <Link className="lp-btn ghost" href={EXAM_HOME}>{t('exam.toHome')}</Link>
+            {fromPlan ? <Link className="lp-btn ghost" href={PLAN_HOME}>Back to your study plan</Link> : <Link className="lp-btn ghost" href={EXAM_HOME}>{t('exam.toHome')}</Link>}
           </Score>
         ) : mod === 'reading' ? <Reading data={exam.reading.parts} {...common} />
           : mod === 'listening' ? <Listening data={exam.listening.parts} entry={entry} heard={run.heard ?? []} onHeard={id => update({ heard: [...(live.current.heard ?? []), id] })} {...common} />

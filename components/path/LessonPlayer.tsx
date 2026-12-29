@@ -12,6 +12,8 @@ import {
 } from '@/lib/path';
 import type { ChapterContent, Step } from '@/lib/path/types';
 import { useRoad } from '@/lib/path/useRoad';
+import { nextToday, planHas, type PlanItem } from '@/lib/plan';
+import { PLAN_HOME, useOverview } from '@/components/plan/usePlan';
 import { AutoSound, Frame, Next } from './Frame';
 import type { Miss, QuizResult } from './QuizRunner';
 import { StepView } from './Steps';
@@ -22,7 +24,8 @@ import { StepView } from './Steps';
 const SOUND = 'dlpath_sound';
 
 export function LessonPlayer() {
-  const id = useSearchParams().get('id') ?? '';
+  const params = useSearchParams();
+  const id = params.get('id') ?? '';
   const level = levelOf(id);
   const { road, failed } = useRoad(level);
   const { ready } = useGame();
@@ -31,7 +34,7 @@ export function LessonPlayer() {
   if (!ready || (!road && PATH_LEVELS.includes(level))) return <div className="lp-player" />;
   const place = road && findLesson(road, id);
   if (!place) return <Message text={t('path.unknown')} href={pathHref(road ? level : PATH_LEVELS[0])} />;
-  return <Lesson key={id} place={place} />;
+  return <Lesson key={id} place={place} fromPlan={params.has('plan')} />;
 }
 
 function Message({ text, href, onRetry }: { text: string; href: string; onRetry?: () => void }) {
@@ -49,13 +52,15 @@ function Message({ text, href, onRetry }: { text: string; href: string; onRetry?
 
 interface Result { score: number; passed: boolean; right: number; total: number; missed: Miss[] }
 
-function Lesson({ place }: { place: LessonPlace }) {
+/** fromPlan: opened from the study plan, which is where it leads back to */
+function Lesson({ place, fromPlan }: { place: LessonPlace; fromPlan: boolean }) {
   const { path, chapter, chapterNo, lesson } = place;
   const { t, lang } = useT();
   const { state, finishLessons, markPerfectQuiz } = useGame();
   const router = useRouter();
 
-  const [locked] = useState(() => !isOpen(place, settled(path, state.path)));
+  const [locked] = useState(() => !isOpen(place, settled(path, state.path)) && !planHas(state.plan, path.level, chapter.id, lesson.type));
+  const plan = useOverview(fromPlan);
   const [resume] = useState(() => readStep(lesson.id));
   const [content, setContent] = useState<ChapterContent | null>(null);
   const [failed, setFailed] = useState(false);
@@ -75,9 +80,9 @@ function Lesson({ place }: { place: LessonPlace }) {
     return () => { gone = true; };
   }, [path, chapter.id, locked, attempt]);
 
-  const home = pathHref(path.level);
-  if (locked) return <Message text={t('path.locked')} href={home} />;
-  if (failed) return <Message text={t('path.loadError')} href={home} onRetry={() => { setFailed(false); setAttempt(a => a + 1); }} />;
+  const road = pathHref(path.level);
+  if (locked) return <Message text={t('path.locked')} href={road} />;
+  if (failed) return <Message text={t('path.loadError')} href={road} onRetry={() => { setFailed(false); setAttempt(a => a + 1); }} />;
 
   const steps: Step[] = content?.lessons[lesson.id] ?? [];
 
@@ -120,7 +125,7 @@ function Lesson({ place }: { place: LessonPlace }) {
     <AutoSound.Provider value={sound}>
       <div className="lp-player" role="region" aria-label={lesson.title[lang]}>
         <header className="lp-top">
-          <button type="button" className="lp-icon" onClick={() => router.push(home)} aria-label={t('path.close')}>✕</button>
+          <button type="button" className="lp-icon" onClick={() => router.push(fromPlan ? PLAN_HOME : road)} aria-label={t('path.close')}>✕</button>
           <div className="lp-top-mid">
             <div className="lp-top-title">{t('path.chapter', { n: chapterNo })} · {lesson.title[lang]}</div>
             <div className="lp-bar" role="progressbar" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(done * 100)}><span style={{ width: `${done * 100}%` }} /></div>
@@ -128,7 +133,7 @@ function Lesson({ place }: { place: LessonPlace }) {
           <button type="button" className="lp-icon" onClick={toggleSound} aria-pressed={sound} aria-label={t('path.autoSound')} title={t('path.autoSound')}>{sound ? '🔊' : '🔇'}</button>
         </header>
         {result
-          ? <Finished place={place} result={result} onRestart={restart} />
+          ? <Finished place={place} result={result} onRestart={restart} plan={fromPlan ? { next: plan && nextToday(plan, lesson.id) } : undefined} />
           : content && steps[at]
             ? <StepView key={`${attempt}-${at}`} step={steps[at]} content={content} onProgress={setShare} onDone={stepDone} />
             : <div className="lp-body"><div className="lp-loading">{t('path.loading')}</div></div>}
@@ -137,7 +142,8 @@ function Lesson({ place }: { place: LessonPlace }) {
   );
 }
 
-function Finished({ place, result, onRestart }: { place: LessonPlace; result: Result; onRestart: () => void }) {
+/** plan: the lesson was opened from the study plan; next is what comes after it today */
+function Finished({ place, result, onRestart, plan }: { place: LessonPlace; result: Result; onRestart: () => void; plan?: { next: PlanItem | null } }) {
   const { path, chapter, chapterNo, lesson } = place;
   const { t, lang } = useT();
   const { state } = useGame();
@@ -156,15 +162,19 @@ function Finished({ place, result, onRestart }: { place: LessonPlace; result: Re
   // Same page, only the address changes: router.replace() does nothing here in the static
   // export, while Next follows the history call at once (and it works offline too)
   const onward = () => { if (!next) router.push(pathHref(after ?? path.level)); else window.history.replaceState(null, '', lessonHref(next.id)); };
+  const planned = plan?.next;
+  const inPlan = () => { if (planned?.kind === 'lesson') window.history.replaceState(null, '', planned.href); else router.push(planned?.href ?? PLAN_HOME); };
 
   return (
     <Frame foot={
       <div className="lp-foot-col">
-        {passed
+        {passed && plan
+          ? <Next onNext={inPlan} label={planned ? `Next in your plan: ${planned.de}` : 'Back to your study plan'} />
+          : passed
           ? <Next onNext={onward} label={next ? t('path.end.next', { title: next.title[lang] }) : after ? t('path.end.nextLevel', { level: after }) : t('path.toPath')} />
           : <Next onNext={onRestart} label={t('path.end.tryAgain')} />}
         <div className="lp-foot-links">
-          <Link href={pathHref(path.level)}>{t('path.toPath')}</Link>
+          {!plan ? <Link href={pathHref(path.level)}>{t('path.toPath')}</Link> : (planned || !passed) && <Link href={PLAN_HOME}>Back to your study plan</Link>}
           {passed && <button type="button" onClick={onRestart}>{t('path.end.repeat')}</button>}
         </div>
       </div>
@@ -176,6 +186,7 @@ function Finished({ place, result, onRestart }: { place: LessonPlace; result: Re
         {total > 0 && <p className={`lp-score${passed ? '' : ' no'}`}>{score} %<small>{t('path.end.first', { n: right, of: total })}</small></p>}
         {!passed && <p className="lp-sub">{t('path.end.need', { n: PASS_MARK })}</p>}
         {passed && !next && <p className="lp-sub">{t('path.end.levelText')}</p>}
+        {passed && plan && !planned && <p className="lp-sub">That was everything your study plan has for today.</p>}
         {missed.filter(m => m.a).length > 0 && (
           <section className="lp-card lp-missed">
             <h3 className="lp-h3">{t('path.end.look')}</h3>

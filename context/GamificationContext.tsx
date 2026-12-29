@@ -18,6 +18,7 @@ import {
   ActivityType, Achievement, rankForXp, SrsCard, ACHIEVEMENTS,
 } from '@/lib/gamification';
 import { loadPath, mergePath, savePath, type PathProgress } from '@/lib/path';
+import { loadPlan, mergePlan, savePlan, type StudyPlan } from '@/lib/plan';
 
 export interface Toast { id: number; kind: 'xp' | 'achievement' | 'goal' | 'rank'; icon: string; title: string; sub?: string; }
 
@@ -28,6 +29,8 @@ interface GamificationValue {
   record: (opts: { type: ActivityType; correct: boolean; word?: { de: string; en: string }; quiet?: boolean }) => void;
   /** Learning path: lessons just finished, with their score in percent (the best score is kept). */
   finishLessons: (scores: PathProgress) => void;
+  /** Study plan: replaces or changes it; null removes it. */
+  changePlan: (change: (plan: StudyPlan | null) => StudyPlan | null) => void;
   /** SM-2 review for a flashcard; quality 0 (again) / 3 (hard) / 4 (good) / 5 (easy). */
   reviewCard: (key: string, quality: number) => void;
   getCard: (key: string) => SrsCard;
@@ -71,7 +74,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
       const raw = localStorage.getItem(LS(uid));
       if (raw) loaded = { ...emptyGameState(), ...JSON.parse(raw) };
     } catch { /* ignore */ }
-    loaded = { ...rollToToday(loaded), path: loadPath(uid, loaded.path) };
+    loaded = { ...rollToToday(loaded), path: loadPath(uid, loaded.path), ...loadPlan(uid, loaded) };
     prevRankIdx.current = rankForXp(loaded.xp).index;
     setState(loaded);
     setReady(true);
@@ -91,7 +94,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
             // Cloud wins when it has more XP (the device that practised more).
             const winner = cloud.xp >= local.xp ? cloud : local;
             // The learning path is never lost: lessons done on either side stay done.
-            const rolled = { ...rollToToday(winner), path: mergePath(cloud.path, local.path) };
+            const rolled = { ...rollToToday(winner), path: mergePath(cloud.path, local.path), ...mergePlan(cloud, local) };
             prevRankIdx.current = rankForXp(rolled.xp).index;
             return rolled;
           });
@@ -107,6 +110,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
     if (!ready) return;
     try { localStorage.setItem(LS(uid), JSON.stringify(state)); } catch { /* ignore */ }
     savePath(uid, state.path);
+    savePlan(uid, state);
     if (!user || !cloudReady.current) return;
     if (saveTimer.current) clearTimeout(saveTimer.current);
     saveTimer.current = setTimeout(() => {
@@ -138,6 +142,9 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
   const finishLessons = useCallback((scores: PathProgress) =>
     setState(prev => ({ ...prev, path: mergePath(prev.path, scores), updatedAt: Date.now() })), []);
 
+  const changePlan = useCallback<GamificationValue['changePlan']>(change =>
+    setState(prev => ({ ...prev, plan: change(prev.plan), planAt: Date.now(), updatedAt: Date.now() })), []);
+
   const reviewCard = useCallback((key: string, quality: number) => {
     setState(prev => {
       const card = prev.srs[key] ?? newSrsCard();
@@ -168,7 +175,7 @@ export function GamificationProvider({ children }: { children: ReactNode }) {
 
   return (
     <Ctx.Provider value={{
-      state, ready, record, finishLessons, reviewCard, getCard, setDailyGoal,
+      state, ready, record, finishLessons, changePlan, reviewCard, getCard, setDailyGoal,
       markPerfectQuiz, completeOnboarding, resetWeakWord, toasts, dismissToast,
     }}>
       {children}

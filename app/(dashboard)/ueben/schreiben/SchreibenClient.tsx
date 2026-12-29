@@ -127,7 +127,11 @@ export function SchreibenClient() {
   useEffect(() => {
     fetch('/data/write.json?v=2')
       .then(r => r.json())
-      .then((data: WriteExercise[]) => { setExercises(data); setLoading(false); })
+      .then((data: WriteExercise[]) => {
+        const wanted = data.find(e => e.id === new URLSearchParams(window.location.search).get('id'));   // link from the study plan
+        if (wanted) { setLevelFilter(wanted.level); setSelectedIdx(data.filter(e => e.level === wanted.level).indexOf(wanted)); }
+        setExercises(data); setLoading(false);
+      })
       .catch(() => setLoading(false));
   }, []);
 

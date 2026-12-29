@@ -260,7 +260,11 @@ export function VerbQuizClient() {
   useEffect(() => {
     fetch('/data/verbquiz.json?v=3')
       .then(r => r.json())
-      .then((d: VerbQuestion[]) => { setAllItems(d); setLoading(false); })
+      .then((d: VerbQuestion[]) => {
+        const level = new URLSearchParams(window.location.search).get('level');   // link from the study plan
+        if (d.some(i => i.level === level)) setLevelFilter(level as Level);
+        setAllItems(d); setLoading(false);
+      })
       .catch(() => setLoading(false));
   }, []);
 

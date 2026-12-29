@@ -8,6 +8,8 @@
    activity history (for charts), and SM-2 spaced repetition for flashcards.
    ────────────────────────────────────────────────────────────────────────── */
 
+import type { StudyPlan } from '@/lib/plan';
+
 /* ── Date helpers (local-time YYYY-MM-DD) ─────────────────────────────────── */
 export function todayKey(d: Date = new Date()): string {
   const y = d.getFullYear();
@@ -127,6 +129,8 @@ export interface GameState {
   cefr: string | null;                   // self-declared A1/A2/B1/B2
   interests: string[];
   path: Record<string, number>;          // learning path: lesson id → best score in percent (-1 = skipped)
+  plan: StudyPlan | null;                // study plan (lib/plan), null = none
+  planAt: number;                        // when the plan was last changed
   updatedAt: number;
 }
 
@@ -136,7 +140,7 @@ export function emptyGameState(): GameState {
     todayDate: todayKey(), todayCount: 0, goalsHit: 0,
     totalExercises: 0, totalCorrect: 0, perfectQuizzes: 0, nightOwl: false,
     skillCounts: {}, achievements: [], activity: [], weakWords: {}, srs: {},
-    onboarded: false, cefr: null, interests: [], path: {}, updatedAt: Date.now(),
+    onboarded: false, cefr: null, interests: [], path: {}, plan: null, planAt: 0, updatedAt: Date.now(),
   };
 }
 

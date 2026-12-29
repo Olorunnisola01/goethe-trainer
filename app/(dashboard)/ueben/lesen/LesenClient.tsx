@@ -23,6 +23,9 @@ interface ReadingExercise {
 
 const LEVEL_LABELS: Record<string, string> = { A1: '#15803d', A2: '#1d4ed8', B1: '#7c3aed' };
 
+/** The options come in a new order each time a text is opened */
+const mixed = (ex: ReadingExercise): ReadingExercise => ({ ...ex, questions: ex.questions.map(q => (q.type === 'MCQ' ? shuffleOptions(q) : q)) });
+
 export function LesenClient() {
   const { user } = useAuth();
   const { trackRead } = useProgress(user?.uid ?? null);
@@ -41,7 +44,11 @@ export function LesenClient() {
   useEffect(() => {
     fetch('/data/read.json')
       .then(r => r.json())
-      .then((data: ReadingExercise[]) => { setExercises(data); setLoading(false); })
+      .then((data: ReadingExercise[]) => {
+        const wanted = data.find(e => e.id === new URLSearchParams(window.location.search).get('id'));   // link from the study plan
+        if (wanted) { setLevelFilter(wanted.level); setSelected(mixed(wanted)); }
+        setExercises(data); setLoading(false);
+      })
       .catch(() => setLoading(false));
   }, []);
 
@@ -57,9 +64,8 @@ export function LesenClient() {
     [exercises, levelFilter]
   );
 
-  /* The options come in a new order each time a text is opened */
   const openExercise = (ex: ReadingExercise) => {
-    setSelected({ ...ex, questions: ex.questions.map(q => (q.type === 'MCQ' ? shuffleOptions(q) : q)) });
+    setSelected(mixed(ex));
     setAnswers({}); setFinished(false); setScore(0);
   };
 

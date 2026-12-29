@@ -131,7 +131,14 @@ export function GramQuizClient() {
   useEffect(() => {
     fetch('/data/gramquiz.json?v=6')
       .then(r => r.json())
-      .then((data: GramQuizItem[]) => { setAllItems(data); setLoading(false); })
+      .then((data: GramQuizItem[]) => {
+        // Link to one topic, as in the study plan: ?level=A1&chapter=Articles
+        const link = new URLSearchParams(window.location.search);
+        const [level, ch] = [link.get('level'), link.get('chapter')];
+        if (data.some(i => i.level === level)) setLevelFilter(level as Level);
+        if (ch && data.some(i => i.ch === ch && (!level || i.level === level))) setChapterFilter(ch);
+        setAllItems(data); setLoading(false);
+      })
       .catch(() => setLoading(false));
   }, []);
 

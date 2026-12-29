@@ -89,7 +89,11 @@ export function HoerenClient() {
       fetch('/data/listen_exams.json').then(r => r.json()),
       fetch('/data/listen.json').then(r => r.json()),
     ]).then(([ex, bas]) => {
-      setExams((ex as ListenExam[]).map(withPlayLimit));
+      const sets = (ex as ListenExam[]).map(withPlayLimit);
+      const wanted = sets.find(e => e.id === new URLSearchParams(window.location.search).get('id'));   // link from the study plan
+      const open = wanted && shuffleExam(wanted);
+      if (open) { setLevelFilter(open.level); setSelectedExam(open); }
+      setExams(open ? sets.map(e => (e.id === open.id ? open : e)) : sets);
       setBasics(bas);
       setLoading(false);
     }).catch(() => setLoading(false));

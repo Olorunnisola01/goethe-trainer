@@ -1,14 +1,17 @@
 'use client';
 
-import { useState } from 'react';
+import { Suspense, useState } from 'react';
+import { PlanBack, PlanTick } from '@/components/plan/PlanReturn';
 import { PronunciationPanel } from '@/components/pronunciation/PronunciationPanel';
 
 interface TopbarProps {
   title: string;
   children?: React.ReactNode;
+  /** Pages that are English in every language of the site */
+  english?: boolean;
 }
 
-export function Topbar({ title, children }: TopbarProps) {
+export function Topbar({ title, children, english }: TopbarProps) {
   const [pronOpen, setPronOpen] = useState(false);
 
   return (
@@ -24,6 +27,7 @@ export function Topbar({ title, children }: TopbarProps) {
         alignItems: 'center',
         gap: 12,
       }}>
+        <Suspense><PlanBack /></Suspense>
         <h1 className="topbar-title" style={{
           fontFamily: 'var(--font-lora, Lora), serif',
           fontSize: 16,
@@ -38,13 +42,14 @@ export function Topbar({ title, children }: TopbarProps) {
         }}>
           {title}
         </h1>
+        <Suspense><PlanTick /></Suspense>
         {children}
         <button
           type="button"
           className="topbar-ai-btn"
           onClick={() => window.dispatchEvent(new CustomEvent('open-ai-tutor'))}
-          title="AI Tutor öffnen"
-          aria-label="AI Tutor öffnen"
+          title={english ? 'Open the AI tutor' : 'AI Tutor öffnen'}
+          aria-label={english ? 'Open the AI tutor' : 'AI Tutor öffnen'}
         >
           🤖 AI
         </button>
@@ -74,7 +79,7 @@ export function Topbar({ title, children }: TopbarProps) {
             e.currentTarget.style.color = 'var(--green)';
           }}
         >
-          🔊 Aussprache
+          🔊 {english ? 'Pronunciation' : 'Aussprache'}
         </button>
       </header>
 

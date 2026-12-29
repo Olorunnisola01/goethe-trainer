@@ -1,0 +1,5465 @@
+{
+ "A1": {
+  "chapters": 20,
+  "lessons": 273,
+  "words": 903,
+  "min": 2313,
+  "extra": {
+   "a1-01": [
+    {
+     "id": "a1-01-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Alphabet und Aussprache",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Alphabet",
+     "after": "a1-01-g1"
+    },
+    {
+     "id": "a1-01-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Begrüßen und Verabschieden",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Begruessen+und+Verabschieden",
+     "after": "a1-01-p"
+    },
+    {
+     "id": "a1-01-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Hallo!",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-01"
+    }
+   ],
+   "a1-02": [
+    {
+     "id": "a1-02-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Pronomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Pronouns",
+     "after": "a1-02-g1"
+    },
+    {
+     "id": "a1-02-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: sein",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=sein",
+     "after": "a1-02-g1"
+    },
+    {
+     "id": "a1-02-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-02-v"
+    },
+    {
+     "id": "a1-02-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Sich vorstellen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Sich+vorstellen",
+     "after": "a1-02-p"
+    },
+    {
+     "id": "a1-02-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Das bin ich",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-02"
+    },
+    {
+     "id": "a1-02-xW101",
+     "skill": "speaking",
+     "de": "Schreiben: Sich vorstellen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W101",
+     "after": "a1-02-ws"
+    },
+    {
+     "id": "a1-02-xW171",
+     "skill": "speaking",
+     "de": "Schreiben: Sich vorstellen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W171",
+     "after": "a1-02-ws"
+    }
+   ],
+   "a1-03": [
+    {
+     "id": "a1-03-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Nouns",
+     "after": "a1-03-g1"
+    },
+    {
+     "id": "a1-03-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-03-v"
+    },
+    {
+     "id": "a1-03-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Im Kursraum",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Im+Kursraum",
+     "after": "a1-03-p"
+    },
+    {
+     "id": "a1-03-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Im Deutschkurs",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-03"
+    },
+    {
+     "id": "a1-03-xW103",
+     "skill": "speaking",
+     "de": "Schreiben: Anmeldeformular",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W103",
+     "after": "a1-03-ws"
+    },
+    {
+     "id": "a1-03-xW196",
+     "skill": "speaking",
+     "de": "Schreiben: Personalpronomen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W196",
+     "after": "a1-03-ws"
+    }
+   ],
+   "a1-04": [
+    {
+     "id": "a1-04-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Fragewörter",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Question+Words",
+     "after": "a1-04-g1"
+    },
+    {
+     "id": "a1-04-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: W-Fragen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=W-Fragen",
+     "after": "a1-04-g1"
+    },
+    {
+     "id": "a1-04-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-04-v"
+    },
+    {
+     "id": "a1-04-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Small Talk",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Kleines+Gespraech+%28Small+Talk%29",
+     "after": "a1-04-p"
+    },
+    {
+     "id": "a1-04-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Fragen stellen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-04"
+    },
+    {
+     "id": "a1-04-xW181",
+     "skill": "speaking",
+     "de": "Schreiben: Artikel im Nominativ",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W181",
+     "after": "a1-04-ws"
+    }
+   ],
+   "a1-05": [
+    {
+     "id": "a1-05-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Zahlen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Numerals",
+     "after": "a1-05-g1"
+    },
+    {
+     "id": "a1-05-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Zahlen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Zahlen",
+     "after": "a1-05-g1"
+    },
+    {
+     "id": "a1-05-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-05-v"
+    },
+    {
+     "id": "a1-05-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Zahlen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-05"
+    },
+    {
+     "id": "a1-05-xW182",
+     "skill": "speaking",
+     "de": "Schreiben: Verben konjugieren (Präsens)",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W182",
+     "after": "a1-05-ws"
+    }
+   ],
+   "a1-06": [
+    {
+     "id": "a1-06-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Zahlen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Numerals",
+     "after": "a1-06-g1"
+    },
+    {
+     "id": "a1-06-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Zeit",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Zeit",
+     "after": "a1-06-g1"
+    },
+    {
+     "id": "a1-06-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-06-v"
+    },
+    {
+     "id": "a1-06-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Datum und Uhrzeit",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Datum+und+Uhrzeit",
+     "after": "a1-06-p"
+    },
+    {
+     "id": "a1-06-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Zeit und Datum",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-06"
+    },
+    {
+     "id": "a1-06-xW120",
+     "skill": "speaking",
+     "de": "Schreiben: Zahlen im Alltag",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W120",
+     "after": "a1-06-ws"
+    }
+   ],
+   "a1-07": [
+    {
+     "id": "a1-07-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Pronomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Pronouns",
+     "after": "a1-07-g1"
+    },
+    {
+     "id": "a1-07-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Familie",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Familie",
+     "after": "a1-07-g1"
+    },
+    {
+     "id": "a1-07-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-07-v"
+    },
+    {
+     "id": "a1-07-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Familie und Freunde",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Familie+und+Freunde",
+     "after": "a1-07-p"
+    },
+    {
+     "id": "a1-07-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Familie und Freunde",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-07"
+    },
+    {
+     "id": "a1-07-xW116",
+     "skill": "speaking",
+     "de": "Schreiben: Uhrzeiten & Tagesablauf",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W116",
+     "after": "a1-07-ws"
+    },
+    {
+     "id": "a1-07-xW186",
+     "skill": "speaking",
+     "de": "Schreiben: Zahlen & Datum",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W186",
+     "after": "a1-07-ws"
+    },
+    {
+     "id": "a1-07-xEXA1_1",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 1",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA1_1",
+     "after": "a1-07-l"
+    }
+   ],
+   "a1-08": [
+    {
+     "id": "a1-08-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Nouns",
+     "after": "a1-08-g1"
+    },
+    {
+     "id": "a1-08-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-08-g1"
+    },
+    {
+     "id": "a1-08-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-08-v"
+    },
+    {
+     "id": "a1-08-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Im Café und Restaurant",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Im+Cafe+und+Restaurant",
+     "after": "a1-08-p"
+    },
+    {
+     "id": "a1-08-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Essen und Trinken",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-08"
+    },
+    {
+     "id": "a1-08-xW108",
+     "skill": "speaking",
+     "de": "Schreiben: Steckbrief – Meine Familie",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W108",
+     "after": "a1-08-ws"
+    },
+    {
+     "id": "a1-08-xW118",
+     "skill": "speaking",
+     "de": "Schreiben: Familie vorstellen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W118",
+     "after": "a1-08-ws"
+    }
+   ],
+   "a1-09": [
+    {
+     "id": "a1-09-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Artikel",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Articles",
+     "after": "a1-09-g1"
+    },
+    {
+     "id": "a1-09-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-09-g2"
+    },
+    {
+     "id": "a1-09-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-09-v"
+    },
+    {
+     "id": "a1-09-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Einkaufen und Preise",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Einkaufen+und+Preise",
+     "after": "a1-09-p"
+    },
+    {
+     "id": "a1-09-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Einkaufen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-09"
+    },
+    {
+     "id": "a1-09-xW113",
+     "skill": "speaking",
+     "de": "Schreiben: Im Restaurant bestellen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W113",
+     "after": "a1-09-ws"
+    },
+    {
+     "id": "a1-09-xW193",
+     "skill": "speaking",
+     "de": "Schreiben: Mein Lieblingsessen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W193",
+     "after": "a1-09-ws"
+    }
+   ],
+   "a1-10": [
+    {
+     "id": "a1-10-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Verbs",
+     "after": "a1-10-g1"
+    },
+    {
+     "id": "a1-10-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Verben",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Verben",
+     "after": "a1-10-g1"
+    },
+    {
+     "id": "a1-10-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-10-v"
+    },
+    {
+     "id": "a1-10-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Einfache Bitten und Reaktionen (Alltag)",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Einfache+Bitten+und+Reaktionen+%28Alltag%29",
+     "after": "a1-10-p"
+    },
+    {
+     "id": "a1-10-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Mein Tag",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-10"
+    },
+    {
+     "id": "a1-10-xW106",
+     "skill": "speaking",
+     "de": "Schreiben: Einkaufsliste",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W106",
+     "after": "a1-10-ws"
+    },
+    {
+     "id": "a1-10-xW117",
+     "skill": "speaking",
+     "de": "Schreiben: Farben & Kleidung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W117",
+     "after": "a1-10-ws"
+    },
+    {
+     "id": "a1-10-xW122",
+     "skill": "speaking",
+     "de": "Schreiben: Im Supermarkt",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W122",
+     "after": "a1-10-ws"
+    }
+   ],
+   "a1-11": [
+    {
+     "id": "a1-11-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Prepositions",
+     "after": "a1-11-g1"
+    },
+    {
+     "id": "a1-11-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-11-g1"
+    },
+    {
+     "id": "a1-11-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-11-v"
+    },
+    {
+     "id": "a1-11-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Wohnen und Zuhause",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Wohnen+und+Zuhause",
+     "after": "a1-11-p"
+    },
+    {
+     "id": "a1-11-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Mein Zuhause",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-11"
+    },
+    {
+     "id": "a1-11-xW109",
+     "skill": "speaking",
+     "de": "Schreiben: Mein erster Schultag",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W109",
+     "after": "a1-11-ws"
+    },
+    {
+     "id": "a1-11-xEXA1_2",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 2",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA1_2",
+     "after": "a1-11-l"
+    }
+   ],
+   "a1-12": [
+    {
+     "id": "a1-12-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Verbs",
+     "after": "a1-12-g1"
+    },
+    {
+     "id": "a1-12-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-12-g1"
+    },
+    {
+     "id": "a1-12-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-12-v"
+    },
+    {
+     "id": "a1-12-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Hobbys und Freizeit",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Hobbys+und+Freizeit",
+     "after": "a1-12-p"
+    },
+    {
+     "id": "a1-12-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Freizeit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-12"
+    },
+    {
+     "id": "a1-12-xW111",
+     "skill": "speaking",
+     "de": "Schreiben: Mein Zimmer beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W111",
+     "after": "a1-12-ws"
+    },
+    {
+     "id": "a1-12-xW114",
+     "skill": "speaking",
+     "de": "Schreiben: Wohnung suchen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W114",
+     "after": "a1-12-ws"
+    }
+   ],
+   "a1-13": [
+    {
+     "id": "a1-13-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Adjectives",
+     "after": "a1-13-g1"
+    },
+    {
+     "id": "a1-13-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: sein",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=sein",
+     "after": "a1-13-g1"
+    },
+    {
+     "id": "a1-13-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-13-v"
+    },
+    {
+     "id": "a1-13-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Beschreiben",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-13"
+    },
+    {
+     "id": "a1-13-xW123",
+     "skill": "speaking",
+     "de": "Schreiben: Hobbys und Freizeit",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W123",
+     "after": "a1-13-ws"
+    },
+    {
+     "id": "a1-13-xEXA1_3",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 3",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA1_3",
+     "after": "a1-13-l"
+    }
+   ],
+   "a1-14": [
+    {
+     "id": "a1-14-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Prepositions",
+     "after": "a1-14-g1"
+    },
+    {
+     "id": "a1-14-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: W-Fragen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=W-Fragen",
+     "after": "a1-14-g1"
+    },
+    {
+     "id": "a1-14-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-14-v"
+    },
+    {
+     "id": "a1-14-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Nach dem Weg fragen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Nach+dem+Weg+fragen",
+     "after": "a1-14-p"
+    },
+    {
+     "id": "a1-14-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: In der Stadt",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-14"
+    },
+    {
+     "id": "a1-14-xW175",
+     "skill": "speaking",
+     "de": "Schreiben: Mein Haustier",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W175",
+     "after": "a1-14-ws"
+    }
+   ],
+   "a1-15": [
+    {
+     "id": "a1-15-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Prepositions",
+     "after": "a1-15-g1"
+    },
+    {
+     "id": "a1-15-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-15-g1"
+    },
+    {
+     "id": "a1-15-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-15-v"
+    },
+    {
+     "id": "a1-15-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Reisen und Verkehrsmittel",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Reisen+und+Verkehrsmittel",
+     "after": "a1-15-p"
+    },
+    {
+     "id": "a1-15-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Unterwegs",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-15"
+    },
+    {
+     "id": "a1-15-xW107",
+     "skill": "speaking",
+     "de": "Schreiben: Nach dem Weg fragen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W107",
+     "after": "a1-15-ws"
+    },
+    {
+     "id": "a1-15-xEXA1_4",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 4",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA1_4",
+     "after": "a1-15-l"
+    }
+   ],
+   "a1-16": [
+    {
+     "id": "a1-16-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Pronomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Pronouns",
+     "after": "a1-16-g1"
+    },
+    {
+     "id": "a1-16-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-16-g1"
+    },
+    {
+     "id": "a1-16-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-16-v"
+    },
+    {
+     "id": "a1-16-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wetter und Natur",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-16"
+    },
+    {
+     "id": "a1-16-xW104",
+     "skill": "speaking",
+     "de": "Schreiben: Verabredung absagen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W104",
+     "after": "a1-16-ws"
+    }
+   ],
+   "a1-17": [
+    {
+     "id": "a1-17-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Conjunctions",
+     "after": "a1-17-g1"
+    },
+    {
+     "id": "a1-17-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-17-g1"
+    },
+    {
+     "id": "a1-17-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-17-v"
+    },
+    {
+     "id": "a1-17-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Beim Arzt und in der Apotheke",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Beim+Arzt+und+in+der+Apotheke",
+     "after": "a1-17-p"
+    },
+    {
+     "id": "a1-17-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gesundheit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-17"
+    },
+    {
+     "id": "a1-17-xW119",
+     "skill": "speaking",
+     "de": "Schreiben: Wetter beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W119",
+     "after": "a1-17-ws"
+    },
+    {
+     "id": "a1-17-xW124",
+     "skill": "speaking",
+     "de": "Schreiben: Lieblingstier beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W124",
+     "after": "a1-17-ws"
+    },
+    {
+     "id": "a1-17-xEXA1_5",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 5",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA1_5",
+     "after": "a1-17-l"
+    }
+   ],
+   "a1-18": [
+    {
+     "id": "a1-18-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Pronomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Pronouns",
+     "after": "a1-18-g1"
+    },
+    {
+     "id": "a1-18-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Negation",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Negation",
+     "after": "a1-18-g1"
+    },
+    {
+     "id": "a1-18-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-18-v"
+    },
+    {
+     "id": "a1-18-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Arbeit und Nachrichten",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-18"
+    },
+    {
+     "id": "a1-18-xW110",
+     "skill": "speaking",
+     "de": "Schreiben: Krankmeldung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W110",
+     "after": "a1-18-ws"
+    },
+    {
+     "id": "a1-18-xW121",
+     "skill": "speaking",
+     "de": "Schreiben: Beim Arzt",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W121",
+     "after": "a1-18-ws"
+    }
+   ],
+   "a1-19": [
+    {
+     "id": "a1-19-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Verbs",
+     "after": "a1-19-g1"
+    },
+    {
+     "id": "a1-19-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Zeit",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Zeit",
+     "after": "a1-19-g1"
+    },
+    {
+     "id": "a1-19-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-19-v"
+    },
+    {
+     "id": "a1-19-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Im Urlaub",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-19"
+    },
+    {
+     "id": "a1-19-xW125",
+     "skill": "speaking",
+     "de": "Schreiben: Kursnachricht",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W125",
+     "after": "a1-19-ws"
+    },
+    {
+     "id": "a1-19-xEXA1_6",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 6",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA1_6",
+     "after": "a1-19-l"
+    }
+   ],
+   "a1-20": [
+    {
+     "id": "a1-20-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Interjektionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A1&chapter=Interjections",
+     "after": "a1-20-g1"
+    },
+    {
+     "id": "a1-20-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A1&topic=Grunds%C3%A4tze",
+     "after": "a1-20-g1"
+    },
+    {
+     "id": "a1-20-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A1",
+     "after": "a1-20-v"
+    },
+    {
+     "id": "a1-20-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Bitten, Danken und Entschuldigen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A1&cat=Bitten%2C+Danken+und+Entschuldigen",
+     "after": "a1-20-p"
+    },
+    {
+     "id": "a1-20-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Feiern und Prüfung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a1-20"
+    },
+    {
+     "id": "a1-20-xW102",
+     "skill": "speaking",
+     "de": "Schreiben: Urlaub in Deutschland",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W102",
+     "after": "a1-20-ws"
+    },
+    {
+     "id": "a1-20-xW105",
+     "skill": "speaking",
+     "de": "Schreiben: Freund einladen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W105",
+     "after": "a1-20-ws"
+    },
+    {
+     "id": "a1-20-xW112",
+     "skill": "speaking",
+     "de": "Schreiben: Geburtstagswunsch",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W112",
+     "after": "a1-20-ws"
+    },
+    {
+     "id": "a1-20-xW115",
+     "skill": "speaking",
+     "de": "Schreiben: Dankeschön-Nachricht",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W115",
+     "after": "a1-20-ws"
+    }
+   ]
+  }
+ },
+ "A2": {
+  "chapters": 20,
+  "lessons": 301,
+  "words": 842,
+  "min": 2322,
+  "extra": {
+   "a2-01": [
+    {
+     "id": "a2-01-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Verbs",
+     "after": "a2-01-g1"
+    },
+    {
+     "id": "a2-01-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Perfekt",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Perfekt",
+     "after": "a2-01-g1"
+    },
+    {
+     "id": "a2-01-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-01-v"
+    },
+    {
+     "id": "a2-01-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Persönliche Informationen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Pers%C3%B6nliche+Informationen",
+     "after": "a2-01-p"
+    },
+    {
+     "id": "a2-01-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Menschen um mich herum",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-01"
+    }
+   ],
+   "a2-02": [
+    {
+     "id": "a2-02-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Pronomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Pronouns",
+     "after": "a2-02-g1"
+    },
+    {
+     "id": "a2-02-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-02-g1"
+    },
+    {
+     "id": "a2-02-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-02-v"
+    },
+    {
+     "id": "a2-02-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Tagesablauf beschreiben",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Tagesablauf+beschreiben",
+     "after": "a2-02-p"
+    },
+    {
+     "id": "a2-02-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Mein Alltag",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-02"
+    },
+    {
+     "id": "a2-02-xW199",
+     "skill": "speaking",
+     "de": "Schreiben: Beschreibung einer Person",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W199",
+     "after": "a2-02-ws"
+    }
+   ],
+   "a2-03": [
+    {
+     "id": "a2-03-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Prepositions",
+     "after": "a2-03-g1"
+    },
+    {
+     "id": "a2-03-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Präpositionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Pr%C3%A4positionen",
+     "after": "a2-03-g1"
+    },
+    {
+     "id": "a2-03-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-03-v"
+    },
+    {
+     "id": "a2-03-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Personen, Orte & Gegenstände beschreiben",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Personen%2C+Orte+%26+Gegenst%C3%A4nde+beschreiben",
+     "after": "a2-03-p"
+    },
+    {
+     "id": "a2-03-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Eine neue Wohnung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-03"
+    },
+    {
+     "id": "a2-03-xW134",
+     "skill": "speaking",
+     "de": "Schreiben: Tagesablauf beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W134",
+     "after": "a2-03-ws"
+    },
+    {
+     "id": "a2-03-xW189",
+     "skill": "speaking",
+     "de": "Schreiben: Trennbare Verben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W189",
+     "after": "a2-03-ws"
+    }
+   ],
+   "a2-04": [
+    {
+     "id": "a2-04-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Adjectives",
+     "after": "a2-04-g1"
+    },
+    {
+     "id": "a2-04-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-04-g1"
+    },
+    {
+     "id": "a2-04-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-04-v"
+    },
+    {
+     "id": "a2-04-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Einkaufen & Bestellen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Einkaufen+%26+Bestellen",
+     "after": "a2-04-p"
+    },
+    {
+     "id": "a2-04-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Kleidung und Einkaufen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-04"
+    },
+    {
+     "id": "a2-04-xW140",
+     "skill": "speaking",
+     "de": "Schreiben: Wohnung suchen – Gespräch",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W140",
+     "after": "a2-04-ws"
+    },
+    {
+     "id": "a2-04-xW172",
+     "skill": "speaking",
+     "de": "Schreiben: Das Wohnzimmer",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W172",
+     "after": "a2-04-ws"
+    },
+    {
+     "id": "a2-04-xW187",
+     "skill": "speaking",
+     "de": "Schreiben: Wechselpräpositionen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W187",
+     "after": "a2-04-ws"
+    }
+   ],
+   "a2-05": [
+    {
+     "id": "a2-05-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Adjectives",
+     "after": "a2-05-g1"
+    },
+    {
+     "id": "a2-05-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-05-g1"
+    },
+    {
+     "id": "a2-05-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-05-v"
+    },
+    {
+     "id": "a2-05-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Positive Rückmeldung & Informationen erfragen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Positive+R%C3%BCckmeldung+%26+Informationen+erfragen",
+     "after": "a2-05-p"
+    },
+    {
+     "id": "a2-05-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Essen und Kochen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-05"
+    },
+    {
+     "id": "a2-05-xW132",
+     "skill": "speaking",
+     "de": "Schreiben: Beschwerde über Lieferung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W132",
+     "after": "a2-05-ws"
+    },
+    {
+     "id": "a2-05-xEXA2_1",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 1",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA2_1",
+     "after": "a2-05-l"
+    }
+   ],
+   "a2-06": [
+    {
+     "id": "a2-06-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Adjectives",
+     "after": "a2-06-g1"
+    },
+    {
+     "id": "a2-06-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-06-g1"
+    },
+    {
+     "id": "a2-06-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-06-v"
+    },
+    {
+     "id": "a2-06-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Hobbys & Freizeit",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Hobbys+%26+Freizeit",
+     "after": "a2-06-p"
+    },
+    {
+     "id": "a2-06-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Freizeit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-06"
+    },
+    {
+     "id": "a2-06-xW184",
+     "skill": "speaking",
+     "de": "Schreiben: Präpositionen mit Akkusativ",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W184",
+     "after": "a2-06-ws"
+    }
+   ],
+   "a2-07": [
+    {
+     "id": "a2-07-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Adjectives",
+     "after": "a2-07-g1"
+    },
+    {
+     "id": "a2-07-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Komparativ",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Komparativ",
+     "after": "a2-07-g1"
+    },
+    {
+     "id": "a2-07-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-07-v"
+    },
+    {
+     "id": "a2-07-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Vergangenheit erzählen (Wochenende, Ausflug)",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Vergangenheit+erz%C3%A4hlen+%28Wochenende%2C+Ausflug%29",
+     "after": "a2-07-p"
+    },
+    {
+     "id": "a2-07-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sport und Körper",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-07"
+    },
+    {
+     "id": "a2-07-xW145",
+     "skill": "speaking",
+     "de": "Schreiben: Einen Film beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W145",
+     "after": "a2-07-ws"
+    },
+    {
+     "id": "a2-07-xEXA2_2",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 2",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA2_2",
+     "after": "a2-07-l"
+    }
+   ],
+   "a2-08": [
+    {
+     "id": "a2-08-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Verbs",
+     "after": "a2-08-g1"
+    },
+    {
+     "id": "a2-08-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Modalverben",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Modalverben",
+     "after": "a2-08-g1"
+    },
+    {
+     "id": "a2-08-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-08-v"
+    },
+    {
+     "id": "a2-08-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Beschwerden ausdrücken",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Beschwerden+ausdr%C3%BCcken",
+     "after": "a2-08-p"
+    },
+    {
+     "id": "a2-08-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gesundheit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-08"
+    },
+    {
+     "id": "a2-08-xW142",
+     "skill": "speaking",
+     "de": "Schreiben: Gesundheitstipps geben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W142",
+     "after": "a2-08-ws"
+    }
+   ],
+   "a2-09": [
+    {
+     "id": "a2-09-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Conjunctions",
+     "after": "a2-09-g1"
+    },
+    {
+     "id": "a2-09-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Konnektoren",
+     "after": "a2-09-g1"
+    },
+    {
+     "id": "a2-09-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-09-v"
+    },
+    {
+     "id": "a2-09-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Sich entschuldigen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Sich+entschuldigen",
+     "after": "a2-09-p"
+    },
+    {
+     "id": "a2-09-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gefühle",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-09"
+    },
+    {
+     "id": "a2-09-xW183",
+     "skill": "speaking",
+     "de": "Schreiben: Modalverben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W183",
+     "after": "a2-09-ws"
+    },
+    {
+     "id": "a2-09-xW194",
+     "skill": "speaking",
+     "de": "Schreiben: In der Apotheke",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W194",
+     "after": "a2-09-ws"
+    }
+   ],
+   "a2-10": [
+    {
+     "id": "a2-10-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Sentence+Structure",
+     "after": "a2-10-g1"
+    },
+    {
+     "id": "a2-10-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-10-g1"
+    },
+    {
+     "id": "a2-10-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-10-v"
+    },
+    {
+     "id": "a2-10-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Einladungen aussprechen & darauf reagieren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Einladungen+aussprechen+%26+darauf+reagieren",
+     "after": "a2-10-p"
+    },
+    {
+     "id": "a2-10-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Einladungen und Feste",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-10"
+    },
+    {
+     "id": "a2-10-xW127",
+     "skill": "speaking",
+     "de": "Schreiben: Entschuldigung schreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W127",
+     "after": "a2-10-ws"
+    }
+   ],
+   "a2-11": [
+    {
+     "id": "a2-11-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Prepositions",
+     "after": "a2-11-g1"
+    },
+    {
+     "id": "a2-11-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Präpositionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Pr%C3%A4positionen",
+     "after": "a2-11-g1"
+    },
+    {
+     "id": "a2-11-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-11-v"
+    },
+    {
+     "id": "a2-11-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Nach dem Weg fragen & Wegbeschreibung geben",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Nach+dem+Weg+fragen+%26+Wegbeschreibung+geben",
+     "after": "a2-11-p"
+    },
+    {
+     "id": "a2-11-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: In der Stadt",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-11"
+    },
+    {
+     "id": "a2-11-xW126",
+     "skill": "speaking",
+     "de": "Schreiben: Einladung schreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W126",
+     "after": "a2-11-ws"
+    },
+    {
+     "id": "a2-11-xW138",
+     "skill": "speaking",
+     "de": "Schreiben: Konjunktiv II – Höflichkeit",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W138",
+     "after": "a2-11-ws"
+    },
+    {
+     "id": "a2-11-xW141",
+     "skill": "speaking",
+     "de": "Schreiben: Absage schreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W141",
+     "after": "a2-11-ws"
+    }
+   ],
+   "a2-12": [
+    {
+     "id": "a2-12-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Prepositions",
+     "after": "a2-12-g1"
+    },
+    {
+     "id": "a2-12-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Präpositionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Pr%C3%A4positionen",
+     "after": "a2-12-g1"
+    },
+    {
+     "id": "a2-12-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-12-v"
+    },
+    {
+     "id": "a2-12-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Fahrkarten & Tickets kaufen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Fahrkarten+%26+Tickets+kaufen",
+     "after": "a2-12-p"
+    },
+    {
+     "id": "a2-12-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Unterwegs",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-12"
+    },
+    {
+     "id": "a2-12-xW137",
+     "skill": "speaking",
+     "de": "Schreiben: Stadtbeschreibung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W137",
+     "after": "a2-12-ws"
+    }
+   ],
+   "a2-13": [
+    {
+     "id": "a2-13-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Conjunctions",
+     "after": "a2-13-g1"
+    },
+    {
+     "id": "a2-13-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Konnektoren",
+     "after": "a2-13-g1"
+    },
+    {
+     "id": "a2-13-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-13-v"
+    },
+    {
+     "id": "a2-13-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Bild beschreiben",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Bild+beschreiben+%E2%80%94+Sprechen+Teil+1",
+     "after": "a2-13-p"
+    },
+    {
+     "id": "a2-13-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wetter und Natur",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-13"
+    },
+    {
+     "id": "a2-13-xW136",
+     "skill": "speaking",
+     "de": "Schreiben: Urlaub planen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W136",
+     "after": "a2-13-ws"
+    },
+    {
+     "id": "a2-13-xW173",
+     "skill": "speaking",
+     "de": "Schreiben: Reiseplanung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W173",
+     "after": "a2-13-ws"
+    }
+   ],
+   "a2-14": [
+    {
+     "id": "a2-14-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Nouns",
+     "after": "a2-14-g1"
+    },
+    {
+     "id": "a2-14-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-14-g1"
+    },
+    {
+     "id": "a2-14-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-14-v"
+    },
+    {
+     "id": "a2-14-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Klärung & Verständnis",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Kl%C3%A4rung+%26+Verst%C3%A4ndnis",
+     "after": "a2-14-p"
+    },
+    {
+     "id": "a2-14-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Schule und Lernen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-14"
+    },
+    {
+     "id": "a2-14-xW131",
+     "skill": "speaking",
+     "de": "Schreiben: Ausflug beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W131",
+     "after": "a2-14-ws"
+    },
+    {
+     "id": "a2-14-xEXA2_3",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 3",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA2_3",
+     "after": "a2-14-l"
+    }
+   ],
+   "a2-15": [
+    {
+     "id": "a2-15-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Sentence+Structure",
+     "after": "a2-15-g1"
+    },
+    {
+     "id": "a2-15-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Infinitiv mit zu",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Infinitiv+mit+zu",
+     "after": "a2-15-g1"
+    },
+    {
+     "id": "a2-15-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-15-v"
+    },
+    {
+     "id": "a2-15-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Meinung & Überzeugung",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Meinung+%26+%C3%9Cberzeugung",
+     "after": "a2-15-p"
+    },
+    {
+     "id": "a2-15-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Studium und Meinung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-15"
+    },
+    {
+     "id": "a2-15-xW129",
+     "skill": "speaking",
+     "de": "Schreiben: Feedback geben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W129",
+     "after": "a2-15-ws"
+    },
+    {
+     "id": "a2-15-xW139",
+     "skill": "speaking",
+     "de": "Schreiben: Kurs anmelden",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W139",
+     "after": "a2-15-ws"
+    },
+    {
+     "id": "a2-15-xEXA2_4",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 4",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA2_4",
+     "after": "a2-15-l"
+    }
+   ],
+   "a2-16": [
+    {
+     "id": "a2-16-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Conjunctions",
+     "after": "a2-16-g1"
+    },
+    {
+     "id": "a2-16-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Konnektoren",
+     "after": "a2-16-g1"
+    },
+    {
+     "id": "a2-16-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-16-v"
+    },
+    {
+     "id": "a2-16-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Modalpartikeln mit Beispielen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Modalpartikeln+mit+Beispielen",
+     "after": "a2-16-p"
+    },
+    {
+     "id": "a2-16-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Arbeit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-16"
+    },
+    {
+     "id": "a2-16-xW144",
+     "skill": "speaking",
+     "de": "Schreiben: Empfehlung schreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W144",
+     "after": "a2-16-ws"
+    },
+    {
+     "id": "a2-16-xEXA2_5",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 5",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXA2_5",
+     "after": "a2-16-l"
+    }
+   ],
+   "a2-17": [
+    {
+     "id": "a2-17-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Sentence+Structure",
+     "after": "a2-17-g1"
+    },
+    {
+     "id": "a2-17-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-17-g1"
+    },
+    {
+     "id": "a2-17-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-17-v"
+    },
+    {
+     "id": "a2-17-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Telefongespräche",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Telefongespr%C3%A4che",
+     "after": "a2-17-p"
+    },
+    {
+     "id": "a2-17-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Handy und Medien",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-17"
+    },
+    {
+     "id": "a2-17-xW128",
+     "skill": "speaking",
+     "de": "Schreiben: Dankesbrief nach Bewerbung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W128",
+     "after": "a2-17-ws"
+    },
+    {
+     "id": "a2-17-xW130",
+     "skill": "speaking",
+     "de": "Schreiben: Meinen Beruf beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W130",
+     "after": "a2-17-ws"
+    },
+    {
+     "id": "a2-17-xW197",
+     "skill": "speaking",
+     "de": "Schreiben: Mein Arbeitsplatz",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W197",
+     "after": "a2-17-ws"
+    }
+   ],
+   "a2-18": [
+    {
+     "id": "a2-18-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Prepositions",
+     "after": "a2-18-g1"
+    },
+    {
+     "id": "a2-18-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-18-g1"
+    },
+    {
+     "id": "a2-18-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-18-v"
+    },
+    {
+     "id": "a2-18-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Danken & Bitten",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Danken+%26+Bitten",
+     "after": "a2-18-p"
+    },
+    {
+     "id": "a2-18-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Geld und Ämter",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-18"
+    },
+    {
+     "id": "a2-18-xW133",
+     "skill": "speaking",
+     "de": "Schreiben: Telefongespräch führen",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W133",
+     "after": "a2-18-ws"
+    },
+    {
+     "id": "a2-18-xW176",
+     "skill": "speaking",
+     "de": "Schreiben: Terminbestätigung",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W176",
+     "after": "a2-18-ws"
+    }
+   ],
+   "a2-19": [
+    {
+     "id": "a2-19-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Interjektionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Interjections",
+     "after": "a2-19-g1"
+    },
+    {
+     "id": "a2-19-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Grunds%C3%A4tze",
+     "after": "a2-19-g1"
+    },
+    {
+     "id": "a2-19-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-19-v"
+    },
+    {
+     "id": "a2-19-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Prüfung beginnen & reagieren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Pr%C3%BCfung+beginnen+%26+reagieren",
+     "after": "a2-19-p"
+    },
+    {
+     "id": "a2-19-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Geschichten erzählen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-19"
+    },
+    {
+     "id": "a2-19-xW135",
+     "skill": "speaking",
+     "de": "Schreiben: Wohnung mieten – Anfrage",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W135",
+     "after": "a2-19-ws"
+    }
+   ],
+   "a2-20": [
+    {
+     "id": "a2-20-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=A2&chapter=Sentence+Structure",
+     "after": "a2-20-g1"
+    },
+    {
+     "id": "a2-20-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=A2&topic=Konnektoren",
+     "after": "a2-20-g1"
+    },
+    {
+     "id": "a2-20-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz A2",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=A2",
+     "after": "a2-20-v"
+    },
+    {
+     "id": "a2-20-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Anrede",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=A2&cat=Anrede",
+     "after": "a2-20-p"
+    },
+    {
+     "id": "a2-20-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Fit für die Prüfung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=a2-20"
+    },
+    {
+     "id": "a2-20-xW143",
+     "skill": "speaking",
+     "de": "Schreiben: Vergangenheit – Perfekt",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W143",
+     "after": "a2-20-ws"
+    },
+    {
+     "id": "a2-20-xW178",
+     "skill": "speaking",
+     "de": "Schreiben: An einen Brieffreund",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W178",
+     "after": "a2-20-ws"
+    },
+    {
+     "id": "a2-20-xW191",
+     "skill": "speaking",
+     "de": "Schreiben: Wochenende beschreiben",
+     "en": "A second version of this writing task",
+     "min": 9,
+     "href": "/ueben/schreiben?id=W191",
+     "after": "a2-20-ws"
+    }
+   ]
+  }
+ },
+ "B1": {
+  "chapters": 36,
+  "lessons": 601,
+  "words": 2638,
+  "min": 3853,
+  "extra": {
+   "b1-01": [
+    {
+     "id": "b1-01-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-01-g1"
+    },
+    {
+     "id": "b1-01-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Relativsatz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Relativsatz",
+     "after": "b1-01-g1"
+    },
+    {
+     "id": "b1-01-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-01-v"
+    },
+    {
+     "id": "b1-01-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Gesprächsführung",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Gespr%C3%A4chsf%C3%BChrung",
+     "after": "b1-01-p"
+    },
+    {
+     "id": "b1-01-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Neue Leute",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-01"
+    }
+   ],
+   "b1-02": [
+    {
+     "id": "b1-02-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Verbs",
+     "after": "b1-02-g1"
+    },
+    {
+     "id": "b1-02-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Negation",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Negation",
+     "after": "b1-02-g1"
+    },
+    {
+     "id": "b1-02-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-02-v"
+    },
+    {
+     "id": "b1-02-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Überraschung & Unglaube ausdrücken",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=%C3%9Cberraschung+%26+Unglaube+ausdr%C3%BCcken",
+     "after": "b1-02-p"
+    },
+    {
+     "id": "b1-02-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Freundschaft und Gefühle",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-02"
+    },
+    {
+     "id": "b1-02-xW162",
+     "skill": "speaking",
+     "de": "Schreiben: Relativsätze",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W162",
+     "after": "b1-02-ws"
+    }
+   ],
+   "b1-03": [
+    {
+     "id": "b1-03-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-03-g1"
+    },
+    {
+     "id": "b1-03-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Relativsatz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Relativsatz",
+     "after": "b1-03-g1"
+    },
+    {
+     "id": "b1-03-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-03-v"
+    },
+    {
+     "id": "b1-03-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Vergangenes berichten",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Vergangenes+berichten",
+     "after": "b1-03-p"
+    },
+    {
+     "id": "b1-03-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Familie und Generationen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-03"
+    },
+    {
+     "id": "b1-03-xW185",
+     "skill": "speaking",
+     "de": "Schreiben: Nebensätze mit Konnektoren",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W185",
+     "after": "b1-03-ws"
+    }
+   ],
+   "b1-04": [
+    {
+     "id": "b1-04-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Verbs",
+     "after": "b1-04-g1"
+    },
+    {
+     "id": "b1-04-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Infinitiv mit zu",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Infinitiv+mit+zu",
+     "after": "b1-04-g1"
+    },
+    {
+     "id": "b1-04-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-04-v"
+    },
+    {
+     "id": "b1-04-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Einladungen & Verabredungen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Einladungen+%26+Verabredungen+%28B1%29",
+     "after": "b1-04-p"
+    },
+    {
+     "id": "b1-04-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Der Alltag",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-04"
+    },
+    {
+     "id": "b1-04-xW180",
+     "skill": "speaking",
+     "de": "Schreiben: Elternbrief an die Schule",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W180",
+     "after": "b1-04-ws"
+    }
+   ],
+   "b1-05": [
+    {
+     "id": "b1-05-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Adjectives",
+     "after": "b1-05-g1"
+    },
+    {
+     "id": "b1-05-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b1-05-g1"
+    },
+    {
+     "id": "b1-05-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-05-v"
+    },
+    {
+     "id": "b1-05-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Informationen anfragen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Informationen+anfragen",
+     "after": "b1-05-p"
+    },
+    {
+     "id": "b1-05-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wohnungssuche",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-05"
+    }
+   ],
+   "b1-06": [
+    {
+     "id": "b1-06-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-06-g1"
+    },
+    {
+     "id": "b1-06-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b1-06-g1"
+    },
+    {
+     "id": "b1-06-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-06-v"
+    },
+    {
+     "id": "b1-06-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Bitten & Dankbarkeit ausdrücken",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Bitten+%26+Dankbarkeit+ausdr%C3%BCcken",
+     "after": "b1-06-p"
+    },
+    {
+     "id": "b1-06-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Reparaturen und Nachbarn",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-06"
+    },
+    {
+     "id": "b1-06-xW151",
+     "skill": "speaking",
+     "de": "Schreiben: Kündigung schreiben",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W151",
+     "after": "b1-06-ws"
+    }
+   ],
+   "b1-07": [
+    {
+     "id": "b1-07-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Adjectives",
+     "after": "b1-07-g1"
+    },
+    {
+     "id": "b1-07-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Vergleichssätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Vergleichss%C3%A4tze",
+     "after": "b1-07-g1"
+    },
+    {
+     "id": "b1-07-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-07-v"
+    },
+    {
+     "id": "b1-07-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Zustimmung & Ablehnung beim Planen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Zustimmung+%26+Ablehnung+beim+Planen",
+     "after": "b1-07-p"
+    },
+    {
+     "id": "b1-07-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Einkaufen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-07"
+    },
+    {
+     "id": "b1-07-xW147",
+     "skill": "speaking",
+     "de": "Schreiben: Beschwerdebrief",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W147",
+     "after": "b1-07-ws"
+    },
+    {
+     "id": "b1-07-xW163",
+     "skill": "speaking",
+     "de": "Schreiben: Passiv bilden",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W163",
+     "after": "b1-07-ws"
+    }
+   ],
+   "b1-08": [
+    {
+     "id": "b1-08-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Adjectives",
+     "after": "b1-08-g1"
+    },
+    {
+     "id": "b1-08-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Vergleichssätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Vergleichss%C3%A4tze",
+     "after": "b1-08-g1"
+    },
+    {
+     "id": "b1-08-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-08-v"
+    },
+    {
+     "id": "b1-08-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Vor- und Nachteile nennen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Vor-+und+Nachteile+nennen",
+     "after": "b1-08-p"
+    },
+    {
+     "id": "b1-08-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Kochen und Essen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-08"
+    },
+    {
+     "id": "b1-08-xW159",
+     "skill": "speaking",
+     "de": "Schreiben: Reklamation – Produkt",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W159",
+     "after": "b1-08-ws"
+    }
+   ],
+   "b1-09": [
+    {
+     "id": "b1-09-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Conjunctions",
+     "after": "b1-09-g1"
+    },
+    {
+     "id": "b1-09-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Doppelkonnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Doppelkonnektoren",
+     "after": "b1-09-g1"
+    },
+    {
+     "id": "b1-09-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-09-v"
+    },
+    {
+     "id": "b1-09-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Ratschläge geben",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Ratschl%C3%A4ge+geben",
+     "after": "b1-09-p"
+    },
+    {
+     "id": "b1-09-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Körper und Seele",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-09"
+    },
+    {
+     "id": "b1-09-xW179",
+     "skill": "speaking",
+     "de": "Schreiben: Für und gegen vegetarische Ernährung",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W179",
+     "after": "b1-09-ws"
+    }
+   ],
+   "b1-10": [
+    {
+     "id": "b1-10-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-10-g1"
+    },
+    {
+     "id": "b1-10-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b1-10-g1"
+    },
+    {
+     "id": "b1-10-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-10-v"
+    },
+    {
+     "id": "b1-10-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Telefongespräche",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Telefongespr%C3%A4che+%28B1%29",
+     "after": "b1-10-p"
+    },
+    {
+     "id": "b1-10-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Im Krankenhaus",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-10"
+    },
+    {
+     "id": "b1-10-xEXB1_1",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 1",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXB1_1",
+     "after": "b1-10-l"
+    }
+   ],
+   "b1-11": [
+    {
+     "id": "b1-11-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Verben",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Verbs",
+     "after": "b1-11-g1"
+    },
+    {
+     "id": "b1-11-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Temporalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Temporals%C3%A4tze",
+     "after": "b1-11-g1"
+    },
+    {
+     "id": "b1-11-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-11-v"
+    },
+    {
+     "id": "b1-11-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Diskussion führen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Diskussion+f%C3%BChren",
+     "after": "b1-11-p"
+    },
+    {
+     "id": "b1-11-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sport",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-11"
+    },
+    {
+     "id": "b1-11-xW160",
+     "skill": "speaking",
+     "de": "Schreiben: Gesundheitssystem diskutieren",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W160",
+     "after": "b1-11-ws"
+    }
+   ],
+   "b1-12": [
+    {
+     "id": "b1-12-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Partikeln",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Particles",
+     "after": "b1-12-g2"
+    },
+    {
+     "id": "b1-12-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Temporalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Temporals%C3%A4tze",
+     "after": "b1-12-g1"
+    },
+    {
+     "id": "b1-12-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-12-v"
+    },
+    {
+     "id": "b1-12-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Gemeinsam planen – Was, Wann, Wo, Absagen & Zusagen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Gemeinsam+planen+%E2%80%93+Was%2C+Wann%2C+Wo%2C+Absagen+%26+Zusagen",
+     "after": "b1-12-p"
+    },
+    {
+     "id": "b1-12-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Reisen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-12"
+    },
+    {
+     "id": "b1-12-xW195",
+     "skill": "speaking",
+     "de": "Schreiben: Sport und Gesellschaft",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W195",
+     "after": "b1-12-ws"
+    }
+   ],
+   "b1-13": [
+    {
+     "id": "b1-13-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Prepositions",
+     "after": "b1-13-g1"
+    },
+    {
+     "id": "b1-13-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b1-13-g1"
+    },
+    {
+     "id": "b1-13-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-13-v"
+    },
+    {
+     "id": "b1-13-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Termin & Organisation vereinbaren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Termin+%26+Organisation+vereinbaren",
+     "after": "b1-13-p"
+    },
+    {
+     "id": "b1-13-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Im Straßenverkehr",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-13"
+    },
+    {
+     "id": "b1-13-xW167",
+     "skill": "speaking",
+     "de": "Schreiben: Vor- und Nachteile des Reisens",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W167",
+     "after": "b1-13-ws"
+    }
+   ],
+   "b1-14": [
+    {
+     "id": "b1-14-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Nouns",
+     "after": "b1-14-g2"
+    },
+    {
+     "id": "b1-14-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Relativsatz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Relativsatz",
+     "after": "b1-14-g1"
+    },
+    {
+     "id": "b1-14-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-14-v"
+    },
+    {
+     "id": "b1-14-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Persönliche Erfahrung einbringen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Pers%C3%B6nliche+Erfahrung+einbringen",
+     "after": "b1-14-p"
+    },
+    {
+     "id": "b1-14-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Natur und Landschaft",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-14"
+    },
+    {
+     "id": "b1-14-xW153",
+     "skill": "speaking",
+     "de": "Schreiben: Öffentlicher Nahverkehr",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W153",
+     "after": "b1-14-ws"
+    }
+   ],
+   "b1-15": [
+    {
+     "id": "b1-15-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-15-g1"
+    },
+    {
+     "id": "b1-15-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Infinitiv mit zu",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Infinitiv+mit+zu",
+     "after": "b1-15-g1"
+    },
+    {
+     "id": "b1-15-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-15-v"
+    },
+    {
+     "id": "b1-15-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Wichtigkeit, Überzeugung & Zurückhaltung",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Wichtigkeit%2C+%C3%9Cberzeugung+%26+Zur%C3%BCckhaltung",
+     "after": "b1-15-p"
+    },
+    {
+     "id": "b1-15-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Umweltschutz",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-15"
+    },
+    {
+     "id": "b1-15-xEXB1_2",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 2",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXB1_2",
+     "after": "b1-15-l"
+    }
+   ],
+   "b1-16": [
+    {
+     "id": "b1-16-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Finalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Finals%C3%A4tze",
+     "after": "b1-16-g1"
+    },
+    {
+     "id": "b1-16-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-16-v"
+    },
+    {
+     "id": "b1-16-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Diskussion und Reagieren – Erweiterungen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Diskussion+und+Reagieren+%E2%80%93+Erweiterungen+%28B1%29",
+     "after": "b1-16-p"
+    },
+    {
+     "id": "b1-16-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Energie für morgen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-16"
+    },
+    {
+     "id": "b1-16-xW155",
+     "skill": "speaking",
+     "de": "Schreiben: Klimawandel – Ursachen und Folgen",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W155",
+     "after": "b1-16-ws"
+    }
+   ],
+   "b1-17": [
+    {
+     "id": "b1-17-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Präpositionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Prepositions",
+     "after": "b1-17-g1"
+    },
+    {
+     "id": "b1-17-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b1-17-g1"
+    },
+    {
+     "id": "b1-17-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-17-v"
+    },
+    {
+     "id": "b1-17-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Vorschläge machen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Vorschl%C3%A4ge+machen",
+     "after": "b1-17-p"
+    },
+    {
+     "id": "b1-17-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Stadt",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-17"
+    },
+    {
+     "id": "b1-17-xW198",
+     "skill": "speaking",
+     "de": "Schreiben: Zweck und Folge (um zu / sodass)",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W198",
+     "after": "b1-17-ws"
+    }
+   ],
+   "b1-18": [
+    {
+     "id": "b1-18-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-18-g1"
+    },
+    {
+     "id": "b1-18-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: ob-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=ob-Satz",
+     "after": "b1-18-g1"
+    },
+    {
+     "id": "b1-18-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-18-v"
+    },
+    {
+     "id": "b1-18-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Klärung & Verständnis",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Kl%C3%A4rung+%26+Verst%C3%A4ndnis",
+     "after": "b1-18-p"
+    },
+    {
+     "id": "b1-18-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Schule und Prüfungen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-18"
+    },
+    {
+     "id": "b1-18-xW156",
+     "skill": "speaking",
+     "de": "Schreiben: Anfrage an Behörde",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W156",
+     "after": "b1-18-ws"
+    }
+   ],
+   "b1-19": [
+    {
+     "id": "b1-19-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Negation",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Negation",
+     "after": "b1-19-g1"
+    },
+    {
+     "id": "b1-19-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-19-v"
+    },
+    {
+     "id": "b1-19-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Präsentationsfeedback geben und auf Fragen reagieren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Pr%C3%A4sentationsfeedback+geben+und+auf+Fragen+reagieren+%28B1%29",
+     "after": "b1-19-p"
+    },
+    {
+     "id": "b1-19-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sprachen lernen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-19"
+    },
+    {
+     "id": "b1-19-xW150",
+     "skill": "speaking",
+     "de": "Schreiben: Bildung und Schule",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W150",
+     "after": "b1-19-ws"
+    }
+   ],
+   "b1-20": [
+    {
+     "id": "b1-20-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-20-g1"
+    },
+    {
+     "id": "b1-20-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b1-20-g1"
+    },
+    {
+     "id": "b1-20-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-20-v"
+    },
+    {
+     "id": "b1-20-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Selbstpräsentation, Stärken & Interesse",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Selbstpr%C3%A4sentation%2C+St%C3%A4rken+%26+Interesse",
+     "after": "b1-20-p"
+    },
+    {
+     "id": "b1-20-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Bewerbung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-20"
+    },
+    {
+     "id": "b1-20-xW177",
+     "skill": "speaking",
+     "de": "Schreiben: Digitale Bildung",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W177",
+     "after": "b1-20-ws"
+    },
+    {
+     "id": "b1-20-xEXB1_4",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 4",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXB1_4",
+     "after": "b1-20-l"
+    }
+   ],
+   "b1-21": [
+    {
+     "id": "b1-21-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Conjunctions",
+     "after": "b1-21-g1"
+    },
+    {
+     "id": "b1-21-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konnektoren",
+     "after": "b1-21-g1"
+    },
+    {
+     "id": "b1-21-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-21-v"
+    },
+    {
+     "id": "b1-21-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Meinung einholen & auf andere eingehen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Meinung+einholen+%26+auf+andere+eingehen",
+     "after": "b1-21-p"
+    },
+    {
+     "id": "b1-21-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Am Arbeitsplatz",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-21"
+    },
+    {
+     "id": "b1-21-xW146",
+     "skill": "speaking",
+     "de": "Schreiben: Bewerbungsschreiben",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W146",
+     "after": "b1-21-ws"
+    },
+    {
+     "id": "b1-21-xW168",
+     "skill": "speaking",
+     "de": "Schreiben: Anfrage für Praktikum",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W168",
+     "after": "b1-21-ws"
+    }
+   ],
+   "b1-22": [
+    {
+     "id": "b1-22-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Nouns",
+     "after": "b1-22-g1"
+    },
+    {
+     "id": "b1-22-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b1-22-g1"
+    },
+    {
+     "id": "b1-22-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-22-v"
+    },
+    {
+     "id": "b1-22-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Sich entschuldigen (schriftlich)",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Sich+entschuldigen+%28schriftlich%29",
+     "after": "b1-22-p"
+    },
+    {
+     "id": "b1-22-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Geld und Behörden",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-22"
+    },
+    {
+     "id": "b1-22-xW149",
+     "skill": "speaking",
+     "de": "Schreiben: Vor- und Nachteile – Homeoffice",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W149",
+     "after": "b1-22-ws"
+    }
+   ],
+   "b1-23": [
+    {
+     "id": "b1-23-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Adjectives",
+     "after": "b1-23-g1"
+    },
+    {
+     "id": "b1-23-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b1-23-g1"
+    },
+    {
+     "id": "b1-23-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-23-v"
+    },
+    {
+     "id": "b1-23-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Thema, Begründung & Gliederung",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Thema%2C+Begr%C3%BCndung+%26+Gliederung",
+     "after": "b1-23-p"
+    },
+    {
+     "id": "b1-23-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Wirtschaft",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-23"
+    },
+    {
+     "id": "b1-23-xW174",
+     "skill": "speaking",
+     "de": "Schreiben: Arbeitslosigkeit",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W174",
+     "after": "b1-23-ws"
+    },
+    {
+     "id": "b1-23-xW188",
+     "skill": "speaking",
+     "de": "Schreiben: Genitiv",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W188",
+     "after": "b1-23-ws"
+    }
+   ],
+   "b1-24": [
+    {
+     "id": "b1-24-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Partikeln",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Particles",
+     "after": "b1-24-g1"
+    },
+    {
+     "id": "b1-24-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: W-Fragen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=W-Fragen",
+     "after": "b1-24-g1"
+    },
+    {
+     "id": "b1-24-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-24-v"
+    },
+    {
+     "id": "b1-24-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Auf Visuals verweisen & Publikum ansprechen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Auf+Visuals+verweisen+%26+Publikum+ansprechen",
+     "after": "b1-24-p"
+    },
+    {
+     "id": "b1-24-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Nachrichten und soziale Medien",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-24"
+    },
+    {
+     "id": "b1-24-xW170",
+     "skill": "speaking",
+     "de": "Schreiben: Globalisierung – Fluch oder Segen?",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W170",
+     "after": "b1-24-ws"
+    }
+   ],
+   "b1-25": [
+    {
+     "id": "b1-25-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-25-g1"
+    },
+    {
+     "id": "b1-25-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b1-25-g1"
+    },
+    {
+     "id": "b1-25-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-25-v"
+    },
+    {
+     "id": "b1-25-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Schluss, Zusammenfassung & Fragen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Schluss%2C+Zusammenfassung+%26+Fragen",
+     "after": "b1-25-p"
+    },
+    {
+     "id": "b1-25-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Technik",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-25"
+    },
+    {
+     "id": "b1-25-xW158",
+     "skill": "speaking",
+     "de": "Schreiben: Vorteile und Nachteile sozialer Medien",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W158",
+     "after": "b1-25-ws"
+    }
+   ],
+   "b1-26": [
+    {
+     "id": "b1-26-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Partizipialkonstruktionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Partizipialkonstruktionen",
+     "after": "b1-26-g1"
+    },
+    {
+     "id": "b1-26-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-26-v"
+    },
+    {
+     "id": "b1-26-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Schreiben: Textstruktur & Konnektoren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Schreiben%3A+Textstruktur+%26+Konnektoren+%28B1%29",
+     "after": "b1-26-p"
+    },
+    {
+     "id": "b1-26-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wissenschaft und Forschung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-26"
+    },
+    {
+     "id": "b1-26-xW152",
+     "skill": "speaking",
+     "de": "Schreiben: Technologie im Alltag",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W152",
+     "after": "b1-26-ws"
+    },
+    {
+     "id": "b1-26-xEXB1_6",
+     "skill": "listening",
+     "de": "Hören: Prüfungssatz 6",
+     "en": "A complete listening test, as in the exam",
+     "min": 10,
+     "href": "/ueben/hoeren?id=EXB1_6",
+     "after": "b1-26-l"
+    }
+   ],
+   "b1-27": [
+    {
+     "id": "b1-27-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-27-g2"
+    },
+    {
+     "id": "b1-27-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Partizipialkonstruktionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Partizipialkonstruktionen",
+     "after": "b1-27-g1"
+    },
+    {
+     "id": "b1-27-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-27-v"
+    },
+    {
+     "id": "b1-27-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Wünsche & Träume ausdrücken — Konjunktiv II",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=W%C3%BCnsche+%26+Tr%C3%A4ume+ausdr%C3%BCcken+%E2%80%94+Konjunktiv+II",
+     "after": "b1-27-p"
+    },
+    {
+     "id": "b1-27-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Kunst und Kultur",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-27"
+    },
+    {
+     "id": "b1-27-xW164",
+     "skill": "speaking",
+     "de": "Schreiben: Indirekte Rede",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W164",
+     "after": "b1-27-ws"
+    }
+   ],
+   "b1-28": [
+    {
+     "id": "b1-28-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Interjektionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Interjections",
+     "after": "b1-28-g1"
+    },
+    {
+     "id": "b1-28-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Imperativ",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Imperativ",
+     "after": "b1-28-g1"
+    },
+    {
+     "id": "b1-28-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-28-v"
+    },
+    {
+     "id": "b1-28-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Auf Einladungen reagieren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Auf+Einladungen+reagieren",
+     "after": "b1-28-p"
+    },
+    {
+     "id": "b1-28-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Feste und Traditionen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-28"
+    },
+    {
+     "id": "b1-28-xW154",
+     "skill": "speaking",
+     "de": "Schreiben: Kulturveranstaltung beschreiben",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W154",
+     "after": "b1-28-ws"
+    }
+   ],
+   "b1-29": [
+    {
+     "id": "b1-29-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Pronomen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Pronouns",
+     "after": "b1-29-g2"
+    },
+    {
+     "id": "b1-29-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: dass-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=dass-Satz",
+     "after": "b1-29-g1"
+    },
+    {
+     "id": "b1-29-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-29-v"
+    },
+    {
+     "id": "b1-29-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sich engagieren",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-29"
+    },
+    {
+     "id": "b1-29-xW165",
+     "skill": "speaking",
+     "de": "Schreiben: Zweiteilige Konnektoren",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W165",
+     "after": "b1-29-ws"
+    }
+   ],
+   "b1-30": [
+    {
+     "id": "b1-30-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Finalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Finals%C3%A4tze",
+     "after": "b1-30-g1"
+    },
+    {
+     "id": "b1-30-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-30-v"
+    },
+    {
+     "id": "b1-30-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Meinung begründen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Meinung+begr%C3%BCnden",
+     "after": "b1-30-p"
+    },
+    {
+     "id": "b1-30-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Politik und Gesellschaft",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-30"
+    },
+    {
+     "id": "b1-30-xW166",
+     "skill": "speaking",
+     "de": "Schreiben: Ehrenamt und Gesellschaft",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W166",
+     "after": "b1-30-ws"
+    }
+   ],
+   "b1-31": [
+    {
+     "id": "b1-31-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adjektive",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Adjectives",
+     "after": "b1-31-g1"
+    },
+    {
+     "id": "b1-31-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b1-31-g1"
+    },
+    {
+     "id": "b1-31-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-31-v"
+    },
+    {
+     "id": "b1-31-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Auf andere Meinungen reagieren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Auf+andere+Meinungen+reagieren",
+     "after": "b1-31-p"
+    },
+    {
+     "id": "b1-31-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Recht und Sicherheit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-31"
+    },
+    {
+     "id": "b1-31-xW192",
+     "skill": "speaking",
+     "de": "Schreiben: Demokratie und Bürgerrechte",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W192",
+     "after": "b1-31-ws"
+    }
+   ],
+   "b1-32": [
+    {
+     "id": "b1-32-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-32-g1"
+    },
+    {
+     "id": "b1-32-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b1-32-g1"
+    },
+    {
+     "id": "b1-32-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-32-v"
+    },
+    {
+     "id": "b1-32-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Hypothesen & Bedingungen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Hypothesen+%26+Bedingungen",
+     "after": "b1-32-p"
+    },
+    {
+     "id": "b1-32-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Ankommen in einem neuen Land",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-32"
+    }
+   ],
+   "b1-33": [
+    {
+     "id": "b1-33-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b1-33-g1"
+    },
+    {
+     "id": "b1-33-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-33-v"
+    },
+    {
+     "id": "b1-33-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Welt und Geschichte",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-33"
+    },
+    {
+     "id": "b1-33-xW157",
+     "skill": "speaking",
+     "de": "Schreiben: Integration und Gesellschaft",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W157",
+     "after": "b1-33-ws"
+    },
+    {
+     "id": "b1-33-xW161",
+     "skill": "speaking",
+     "de": "Schreiben: Konjunktiv II – Wünsche",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W161",
+     "after": "b1-33-ws"
+    }
+   ],
+   "b1-34": [
+    {
+     "id": "b1-34-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Adverbien",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Adverbs",
+     "after": "b1-34-g2"
+    },
+    {
+     "id": "b1-34-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: weil-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=weil-Satz",
+     "after": "b1-34-g1"
+    },
+    {
+     "id": "b1-34-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-34-v"
+    },
+    {
+     "id": "b1-34-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Hauptteil — Übergänge",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Hauptteil+%E2%80%94+%C3%9Cberg%C3%A4nge",
+     "after": "b1-34-p"
+    },
+    {
+     "id": "b1-34-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wandel und Trends",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-34"
+    },
+    {
+     "id": "b1-34-xW169",
+     "skill": "speaking",
+     "de": "Schreiben: Migration und Identität",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W169",
+     "after": "b1-34-ws"
+    }
+   ],
+   "b1-35": [
+    {
+     "id": "b1-35-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: dass-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=dass-Satz",
+     "after": "b1-35-g1"
+    },
+    {
+     "id": "b1-35-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-35-v"
+    },
+    {
+     "id": "b1-35-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Modalpartikeln mit Beispielen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Modalpartikeln+mit+Beispielen+%28B1%29",
+     "after": "b1-35-p"
+    },
+    {
+     "id": "b1-35-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Meinungen und Argumente",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-35"
+    },
+    {
+     "id": "b1-35-xW190",
+     "skill": "speaking",
+     "de": "Schreiben: Gleichstellung der Geschlechter",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W190",
+     "after": "b1-35-ws"
+    }
+   ],
+   "b1-36": [
+    {
+     "id": "b1-36-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Satzbau",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B1&chapter=Sentence+Structure",
+     "after": "b1-36-g1"
+    },
+    {
+     "id": "b1-36-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konnektoren",
+     "after": "b1-36-g1"
+    },
+    {
+     "id": "b1-36-xv",
+     "skill": "verbs",
+     "de": "Verb-Quiz B1",
+     "en": "10 questions about verb forms",
+     "min": 6,
+     "href": "/ueben/verb-quiz?level=B1",
+     "after": "b1-36-v"
+    },
+    {
+     "id": "b1-36-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Zeit gewinnen, Feedback & Informationen erfragen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B1&cat=Zeit+gewinnen%2C+Feedback+%26+Informationen+erfragen",
+     "after": "b1-36-p"
+    },
+    {
+     "id": "b1-36-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Pläne für die Zukunft",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b1-36"
+    },
+    {
+     "id": "b1-36-xW148",
+     "skill": "speaking",
+     "de": "Schreiben: Meinung zum Thema Umwelt",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W148",
+     "after": "b1-36-ws"
+    },
+    {
+     "id": "b1-36-xW200",
+     "skill": "speaking",
+     "de": "Schreiben: Zukunft der Arbeit",
+     "en": "A second version of this writing task",
+     "min": 12,
+     "href": "/ueben/schreiben?id=W200",
+     "after": "b1-36-ws"
+    }
+   ]
+  }
+ },
+ "B2": {
+  "chapters": 32,
+  "lessons": 496,
+  "words": 2270,
+  "min": 2597,
+  "extra": {
+   "b2-01": [
+    {
+     "id": "b2-01-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktiv II",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konjunktiv+II",
+     "after": "b2-01-g1"
+    },
+    {
+     "id": "b2-01-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b2-01-g1"
+    },
+    {
+     "id": "b2-01-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Heimat und Aufbruch",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-01"
+    },
+    {
+     "id": "b2-01-xB2_R11",
+     "skill": "reading",
+     "de": "Lesen: Eine Altersgrenze für soziale Medien?",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R11",
+     "after": "b2-01-rd"
+    }
+   ],
+   "b2-02": [
+    {
+     "id": "b2-02-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nebensätze",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Nebens%C3%A4tze",
+     "after": "b2-02-g1"
+    },
+    {
+     "id": "b2-02-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: weil-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=weil-Satz",
+     "after": "b2-02-g1"
+    },
+    {
+     "id": "b2-02-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Zustimmen & widersprechen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Zustimmen+%26+widersprechen",
+     "after": "b2-02-p"
+    },
+    {
+     "id": "b2-02-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Zwischen den Kulturen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-02"
+    }
+   ],
+   "b2-03": [
+    {
+     "id": "b2-03-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Passiv",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Passiv",
+     "after": "b2-03-g1"
+    },
+    {
+     "id": "b2-03-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b2-03-g1"
+    },
+    {
+     "id": "b2-03-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Bewerbung & formelle Kommunikation",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Bewerbung+%26+formelle+Kommunikation",
+     "after": "b2-03-p"
+    },
+    {
+     "id": "b2-03-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Bewerbung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-03"
+    },
+    {
+     "id": "b2-03-xB2_R15",
+     "skill": "reading",
+     "de": "Lesen: Die Vier-Tage-Woche — ein Modell der Zukunft?",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R15",
+     "after": "b2-03-rd"
+    }
+   ],
+   "b2-04": [
+    {
+     "id": "b2-04-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konnektoren",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konnektoren",
+     "after": "b2-04-g1"
+    },
+    {
+     "id": "b2-04-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Doppelkonnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Doppelkonnektoren",
+     "after": "b2-04-g1"
+    },
+    {
+     "id": "b2-04-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Verhandeln & Kompromisse finden",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Verhandeln+%26+Kompromisse+finden",
+     "after": "b2-04-p"
+    },
+    {
+     "id": "b2-04-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Arbeitswelt",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-04"
+    }
+   ],
+   "b2-05": [
+    {
+     "id": "b2-05-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktiv II",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konjunktiv+II",
+     "after": "b2-05-g1"
+    },
+    {
+     "id": "b2-05-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b2-05-g1"
+    },
+    {
+     "id": "b2-05-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gefühle und Entscheidungen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-05"
+    },
+    {
+     "id": "b2-05-xB2_R16",
+     "skill": "reading",
+     "de": "Lesen: Künstliche Intelligenz und die Arbeitswelt",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R16",
+     "after": "b2-05-rd"
+    }
+   ],
+   "b2-06": [
+    {
+     "id": "b2-06-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nebensätze",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Nebens%C3%A4tze",
+     "after": "b2-06-g1"
+    },
+    {
+     "id": "b2-06-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Relativsatz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Relativsatz",
+     "after": "b2-06-g1"
+    },
+    {
+     "id": "b2-06-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Familie und Generationen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-06"
+    },
+    {
+     "id": "b2-06-xB2_R17",
+     "skill": "reading",
+     "de": "Lesen: Interview mit einer Klimaforscherin",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R17",
+     "after": "b2-06-rd"
+    }
+   ],
+   "b2-07": [
+    {
+     "id": "b2-07-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: dass-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=dass-Satz",
+     "after": "b2-07-g1"
+    },
+    {
+     "id": "b2-07-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Meinung äußern & begründen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Meinung+%C3%A4u%C3%9Fern+%26+begr%C3%BCnden",
+     "after": "b2-07-p"
+    },
+    {
+     "id": "b2-07-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wahrheit, Lüge und Verhalten",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-07"
+    }
+   ],
+   "b2-08": [
+    {
+     "id": "b2-08-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Partizipialkonstruktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Partizipialkonstruktionen",
+     "after": "b2-08-g1"
+    },
+    {
+     "id": "b2-08-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Finalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Finals%C3%A4tze",
+     "after": "b2-08-g1"
+    },
+    {
+     "id": "b2-08-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gesund leben",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-08"
+    },
+    {
+     "id": "b2-08-xB2_R18",
+     "skill": "reading",
+     "de": "Lesen: Der Brief",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R18",
+     "after": "b2-08-rd"
+    }
+   ],
+   "b2-09": [
+    {
+     "id": "b2-09-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Passiv",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Passiv",
+     "after": "b2-09-g1"
+    },
+    {
+     "id": "b2-09-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b2-09-g1"
+    },
+    {
+     "id": "b2-09-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Das Gesundheitssystem",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-09"
+    },
+    {
+     "id": "b2-09-xB2_R22",
+     "skill": "reading",
+     "de": "Lesen: Streit um die gerechte Sprache",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R22",
+     "after": "b2-09-rd"
+    }
+   ],
+   "b2-10": [
+    {
+     "id": "b2-10-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konnektoren",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konnektoren",
+     "after": "b2-10-g1"
+    },
+    {
+     "id": "b2-10-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-10-g1"
+    },
+    {
+     "id": "b2-10-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sprache und Identität",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-10"
+    }
+   ],
+   "b2-11": [
+    {
+     "id": "b2-11-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-11-g1"
+    },
+    {
+     "id": "b2-11-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sprachwandel",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-11"
+    },
+    {
+     "id": "b2-11-xB2_R24",
+     "skill": "reading",
+     "de": "Lesen: Ein Psychologe über Resilienz",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R24",
+     "after": "b2-11-rd"
+    }
+   ],
+   "b2-12": [
+    {
+     "id": "b2-12-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nebensätze",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Nebens%C3%A4tze",
+     "after": "b2-12-g1"
+    },
+    {
+     "id": "b2-12-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Finalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Finals%C3%A4tze",
+     "after": "b2-12-g1"
+    },
+    {
+     "id": "b2-12-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Schule und Lernen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-12"
+    }
+   ],
+   "b2-13": [
+    {
+     "id": "b2-13-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konnektoren",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konnektoren",
+     "after": "b2-13-g1"
+    },
+    {
+     "id": "b2-13-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-13-g1"
+    },
+    {
+     "id": "b2-13-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Texte zusammenfassen & referieren",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Texte+zusammenfassen+%26+referieren",
+     "after": "b2-13-p"
+    },
+    {
+     "id": "b2-13-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Wissenschaft und Forschung",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-13"
+    },
+    {
+     "id": "b2-13-xB2_R26",
+     "skill": "reading",
+     "de": "Lesen: Ein Vormittag bei der Tafel",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R26",
+     "after": "b2-13-rd"
+    }
+   ],
+   "b2-14": [
+    {
+     "id": "b2-14-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: dass-Satz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=dass-Satz",
+     "after": "b2-14-g1"
+    },
+    {
+     "id": "b2-14-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Medien und Internet",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-14"
+    },
+    {
+     "id": "b2-14-xB2_R29",
+     "skill": "reading",
+     "de": "Lesen: Leserbrief: Mehr Platz für Radfahrer",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R29",
+     "after": "b2-14-rd"
+    }
+   ],
+   "b2-15": [
+    {
+     "id": "b2-15-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktiv II",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konjunktiv+II",
+     "after": "b2-15-g1"
+    },
+    {
+     "id": "b2-15-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b2-15-g1"
+    },
+    {
+     "id": "b2-15-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Geld und Konsum",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-15"
+    }
+   ],
+   "b2-16": [
+    {
+     "id": "b2-16-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Partizipialkonstruktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Partizipialkonstruktionen",
+     "after": "b2-16-g1"
+    },
+    {
+     "id": "b2-16-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Partizipialkonstruktionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Partizipialkonstruktionen",
+     "after": "b2-16-g1"
+    },
+    {
+     "id": "b2-16-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Wirtschaft",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-16"
+    },
+    {
+     "id": "b2-16-xB2_R34",
+     "skill": "reading",
+     "de": "Lesen: Lärm — die unterschätzte Gefahr",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R34",
+     "after": "b2-16-rd"
+    }
+   ],
+   "b2-17": [
+    {
+     "id": "b2-17-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nebensätze",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Nebens%C3%A4tze",
+     "after": "b2-17-g1"
+    },
+    {
+     "id": "b2-17-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Temporalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Temporals%C3%A4tze",
+     "after": "b2-17-g1"
+    },
+    {
+     "id": "b2-17-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Kunst und Kultur",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-17"
+    },
+    {
+     "id": "b2-17-xB2_R35",
+     "skill": "reading",
+     "de": "Lesen: Keine Zeit!",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R35",
+     "after": "b2-17-rd"
+    }
+   ],
+   "b2-18": [
+    {
+     "id": "b2-18-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Relativsatz",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Relativsatz",
+     "after": "b2-18-g1"
+    },
+    {
+     "id": "b2-18-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Bühne, Musik und Bücher",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-18"
+    }
+   ],
+   "b2-19": [
+    {
+     "id": "b2-19-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-19-g1"
+    },
+    {
+     "id": "b2-19-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Probleme beschreiben & Lösungen vorschlagen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Probleme+beschreiben+%26+L%C3%B6sungen+vorschlagen",
+     "after": "b2-19-p"
+    },
+    {
+     "id": "b2-19-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Stadt und Wohnen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-19"
+    },
+    {
+     "id": "b2-19-xB2_R36",
+     "skill": "reading",
+     "de": "Lesen: Mehrsprachigkeit als Chance",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R36",
+     "after": "b2-19-rd"
+    }
+   ],
+   "b2-20": [
+    {
+     "id": "b2-20-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-20-g1"
+    },
+    {
+     "id": "b2-20-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Natur und Tiere",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-20"
+    }
+   ],
+   "b2-21": [
+    {
+     "id": "b2-21-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Nebensätze",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Nebens%C3%A4tze",
+     "after": "b2-21-g1"
+    },
+    {
+     "id": "b2-21-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Finalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Finals%C3%A4tze",
+     "after": "b2-21-g1"
+    },
+    {
+     "id": "b2-21-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Klima und Umwelt",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-21"
+    },
+    {
+     "id": "b2-21-xB2_R37",
+     "skill": "reading",
+     "de": "Lesen: Sollte Sport benotet werden?",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R37",
+     "after": "b2-21-rd"
+    }
+   ],
+   "b2-22": [
+    {
+     "id": "b2-22-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Passiv",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Passiv",
+     "after": "b2-22-g1"
+    },
+    {
+     "id": "b2-22-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b2-22-g1"
+    },
+    {
+     "id": "b2-22-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Vor- und Nachteile abwägen",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Vor-+und+Nachteile+abw%C3%A4gen",
+     "after": "b2-22-p"
+    },
+    {
+     "id": "b2-22-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Technik",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-22"
+    },
+    {
+     "id": "b2-22-xB2_R38",
+     "skill": "reading",
+     "de": "Lesen: Eine Architektin über nachhaltiges Bauen",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R38",
+     "after": "b2-22-rd"
+    }
+   ],
+   "b2-23": [
+    {
+     "id": "b2-23-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Passiv",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Passiv",
+     "after": "b2-23-g1"
+    },
+    {
+     "id": "b2-23-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Passiv",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Passiv",
+     "after": "b2-23-g1"
+    },
+    {
+     "id": "b2-23-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Recht und Kriminalität",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-23"
+    }
+   ],
+   "b2-24": [
+    {
+     "id": "b2-24-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konnektoren",
+     "after": "b2-24-g1"
+    },
+    {
+     "id": "b2-24-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gesellschaft und Gerechtigkeit",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-24"
+    },
+    {
+     "id": "b2-24-xB2_R39",
+     "skill": "reading",
+     "de": "Lesen: Warum wir Dinge aufschieben",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R39"
+    }
+   ],
+   "b2-25": [
+    {
+     "id": "b2-25-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konnektoren",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konnektoren",
+     "after": "b2-25-g1"
+    },
+    {
+     "id": "b2-25-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-25-g1"
+    },
+    {
+     "id": "b2-25-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Politik",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-25"
+    },
+    {
+     "id": "b2-25-xB2_R41",
+     "skill": "reading",
+     "de": "Lesen: Ein Tag im Tierheim",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R41",
+     "after": "b2-25-rd"
+    }
+   ],
+   "b2-26": [
+    {
+     "id": "b2-26-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Temporalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Temporals%C3%A4tze",
+     "after": "b2-26-g1"
+    },
+    {
+     "id": "b2-26-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Geschichte",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-26"
+    }
+   ],
+   "b2-27": [
+    {
+     "id": "b2-27-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Partizipialkonstruktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Partizipialkonstruktionen",
+     "after": "b2-27-g1"
+    },
+    {
+     "id": "b2-27-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Partizipialkonstruktionen",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Partizipialkonstruktionen",
+     "after": "b2-27-g1"
+    },
+    {
+     "id": "b2-27-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Migration und Menschenrechte",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-27"
+    },
+    {
+     "id": "b2-27-xB2_R45",
+     "skill": "reading",
+     "de": "Lesen: Eine Altenpflegerin über ihren Beruf",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R45"
+    }
+   ],
+   "b2-28": [
+    {
+     "id": "b2-28-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Partizipialkonstruktionen",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Partizipialkonstruktionen",
+     "after": "b2-28-g1"
+    },
+    {
+     "id": "b2-28-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Finalsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Finals%C3%A4tze",
+     "after": "b2-28-g1"
+    },
+    {
+     "id": "b2-28-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Frieden und Diplomatie",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-28"
+    }
+   ],
+   "b2-29": [
+    {
+     "id": "b2-29-xg",
+     "skill": "grammar",
+     "de": "Grammatik-Quiz: Konjunktiv II",
+     "en": "10 questions about this grammar",
+     "min": 6,
+     "href": "/ueben/grammatik-quiz?level=B2&chapter=Konjunktiv+II",
+     "after": "b2-29-g1"
+    },
+    {
+     "id": "b2-29-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konjunktiv II",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konjunktiv+II",
+     "after": "b2-29-g1"
+    },
+    {
+     "id": "b2-29-xp",
+     "skill": "phrases",
+     "de": "Redemittel-Quiz: Hypothesen & Bedingungen ausdrücken",
+     "en": "What do these phrases mean?",
+     "min": 4,
+     "href": "/ueben/redemittel-quiz?level=B2&cat=Hypothesen+%26+Bedingungen+ausdr%C3%BCcken",
+     "after": "b2-29-p"
+    },
+    {
+     "id": "b2-29-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Philosophie",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-29"
+    },
+    {
+     "id": "b2-29-xB2_R47",
+     "skill": "reading",
+     "de": "Lesen: Achtsamkeit im Alltag",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R47"
+    }
+   ],
+   "b2-30": [
+    {
+     "id": "b2-30-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Grundsätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Grunds%C3%A4tze",
+     "after": "b2-30-g1"
+    },
+    {
+     "id": "b2-30-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Gut schreiben",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-30"
+    },
+    {
+     "id": "b2-30-xB2_R48",
+     "skill": "reading",
+     "de": "Lesen: Reparieren statt wegwerfen",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R48"
+    }
+   ],
+   "b2-31": [
+    {
+     "id": "b2-31-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Vergleichssätze",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Vergleichss%C3%A4tze",
+     "after": "b2-31-g1"
+    },
+    {
+     "id": "b2-31-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Sport und Redewendungen",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-31"
+    }
+   ],
+   "b2-32": [
+    {
+     "id": "b2-32-xo",
+     "skill": "grammar",
+     "de": "Satzstellung: Konnektoren",
+     "en": "Put the words in the right order",
+     "min": 7,
+     "href": "/ueben/satzstellung?level=B1&topic=Konnektoren",
+     "after": "b2-32-g1"
+    },
+    {
+     "id": "b2-32-xw",
+     "skill": "words",
+     "de": "Vokabel-Quiz: Die Zukunft",
+     "en": "All words of this chapter, with pictures",
+     "min": 8,
+     "href": "/ueben/quiz?chapter=b2-32"
+    },
+    {
+     "id": "b2-32-xB2_R50",
+     "skill": "reading",
+     "de": "Lesen: Die unterschätzte Kunst des Zuhörens",
+     "en": "Another text with questions",
+     "min": 7,
+     "href": "/ueben/lesen?id=B2_R50"
+    }
+   ]
+  }
+ }
+}

@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import { Topbar } from '@/components/layout/Topbar';
 import { QuizClient } from './QuizClient';
@@ -11,7 +12,9 @@ export default function QuizPage() {
   return (
     <>
       <Topbar title="Vokabel-Quiz" />
-      <QuizClient />
+      <Suspense>
+        <QuizClient />
+      </Suspense>
     </>
   );
 }
