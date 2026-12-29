@@ -26,7 +26,7 @@
       "Jollof Reis",
       "Anna"
     ],
-    "tip": "Die E-Mail-Betreffzeile nennt das Thema. \"Herzlichen Grüßen\" ist ein formeller Abschluss."
+    "tip": "The subject line (\"Betreff\") names the topic of the e-mail. After \"weil\" (because) the verb goes to the end: \"weil ich in Deutschland studieren möchte\"."
   },
   {
     "id": "W02",
@@ -55,7 +55,7 @@
       "Currywurst",
       "freue"
     ],
-    "tip": "\"freuen\" ist reflexiv: ich freue MICH. Das Wetter in Deutschland kann sehr wechselhaft sein!"
+    "tip": "\"sich freuen\" = to be happy. It is reflexive, so it needs \"mich\", \"dich\" and so on: \"ich freue mich\", \"du freust dich\"."
   },
   {
     "id": "W03",
@@ -80,7 +80,7 @@
       "Nigerianisch",
       "15.06.1995"
     ],
-    "tip": "Das Geburtsdatum schreibt man auf Deutsch: Tag.Monat.Jahr (z.B. 15.06.1995)."
+    "tip": "In German, a date of birth is written day.month.year, for example 15.06.1995."
   },
   {
     "id": "W04",
@@ -109,7 +109,7 @@
       "schicken",
       "Liebe"
     ],
-    "tip": "\"Tut mir leid\" bedeutet \"Es tut mir leid\" – ein häufiger informeller Ausdruck. \"zu Hause bleiben\" = at home."
+    "tip": "\"Tut mir leid\" is the short, informal form of \"Es tut mir leid\" (I am sorry). \"zu Hause bleiben\" = to stay at home."
   },
   {
     "id": "W05",
@@ -138,7 +138,7 @@
       "Essen und Getränke",
       "schreib"
     ],
-    "tip": "\"Schreib mir\" ist Imperativ (informell). Das Datum auf Deutsch: \"am Samstag, dem 15. Juni\"."
+    "tip": "\"Schreib mir\" (write to me) is an informal command. A date with the day of the week: \"am Samstag, dem 15. Juni\"."
   },
   {
     "id": "W06",
@@ -167,7 +167,7 @@
       "Käse",
       "Äpfel"
     ],
-    "tip": "Mengenwörter: 1 Kilo, 2 Liter, 500 Gramm – sie bleiben meistens unverändert (ohne Plural-s)."
+    "tip": "\"Kilo\", \"Gramm\" and \"Liter\" stay the same after a number: \"2 Kilo Kartoffeln\", \"3 Liter Wasser\"."
   },
   {
     "id": "W07",
@@ -196,7 +196,7 @@
       "biegen Sie",
       "linken"
     ],
-    "tip": "\"Biegen Sie ... ab\" = turn. \"auf der linken Seite\" = on the left side. Der Imperativ mit \"Sie\" ist höflich."
+    "tip": "\"auf der linken Seite\" = on the left side. \"Biegen Sie links ab\" = turn left. In polite directions the verb comes first and \"Sie\" follows it: \"Gehen Sie geradeaus.\""
   },
   {
     "id": "W08",
@@ -224,7 +224,7 @@
       "Lagos",
       "Wochenende"
     ],
-    "tip": "\"heißen\" = to be called. \"Ich habe zwei Geschwister\" – \"Geschwister\" ist Plural für Bruder/Schwester zusammen."
+    "tip": "\"heißen\" = to be called. \"Geschwister\" = brothers and sisters together. It is a plural word: \"Ich habe zwei Geschwister.\""
   },
   {
     "id": "W09",
@@ -253,7 +253,7 @@
       "Vokabeln",
       "Grammatik"
     ],
-    "tip": "Im Tagebuch benutzen wir oft das Perfekt: \"Ich habe ... kennengelernt\" = I got to know..."
+    "tip": "In a diary we often use the Perfekt to talk about the past: \"Ich habe neue Mitschüler kennengelernt\" = I got to know new classmates."
   },
   {
     "id": "W10",
@@ -282,7 +282,7 @@
       "drei",
       "[Dein Name]"
     ],
-    "tip": "\"Sehr geehrter Herr...\" ist sehr formell. \"Mit freundlichen Grüßen\" ist ein formeller Abschluss."
+    "tip": "\"Sehr geehrter Herr ...\" is a formal greeting. \"Mit freundlichen Grüßen\" is the formal ending that goes with it."
   },
   {
     "id": "W11",
@@ -311,7 +311,7 @@
       "Bett",
       "neben"
     ],
-    "tip": "Wechselpräpositionen mit Dativ bei Lage: \"neben DEM Schreibtisch\". Das Verb \"hängen/stehen/liegen\" zeigt Lage."
+    "tip": "To say where something is, use the dative after \"an\", \"auf\" and \"neben\": \"an der Wand\", \"auf dem Tisch\", \"neben dem Bett\". The verbs \"hängen\", \"stehen\" and \"liegen\" describe the position."
   },
   {
     "id": "W12",
@@ -340,7 +340,7 @@
       "großen",
       "können"
     ],
-    "tip": "\"Herzlichen Glückwunsch zum Geburtstag!\" ist die klassische Formulierung. \"Alles Gute\" = all the best."
+    "tip": "\"Herzlichen Glückwunsch zum Geburtstag!\" is the classic birthday wish. \"Alles Gute\" = all the best."
   },
   {
     "id": "W13",
@@ -369,7 +369,7 @@
       "Möchten",
       "Nachtisch"
     ],
-    "tip": "\"Ich hätte gerne...\" = I would like (höflicher als \"Ich will\"). Konjunktiv II für höfliche Bitten."
+    "tip": "\"Ich hätte gerne ...\" = I would like ... It is more polite than \"Ich will\". German uses the Konjunktiv II for polite requests."
   },
   {
     "id": "W14",
@@ -398,7 +398,7 @@
       "verfügbar",
       "besichtigen"
     ],
-    "tip": "\"Sehr geehrte Damen und Herren\" = Dear Sir or Madam (formelle Anrede ohne Namen). \"besichtigen\" = to view/inspect."
+    "tip": "\"Sehr geehrte Damen und Herren\" = Dear Sir or Madam. Use it when you do not know the name. \"besichtigen\" = to view (a flat)."
   },
   {
     "id": "W15",
@@ -427,7 +427,7 @@
       "ordentlich",
       "freue"
     ],
-    "tip": "\"ich hätte nicht geschafft\" = Konjunktiv II der Vergangenheit. \"mich bedanken\" = to express thanks (reflexiv)."
+    "tip": "\"Ich hätte das nicht geschafft\" = I would not have managed it. This is the Konjunktiv II for the past. \"sich bedanken\" = to say thank you (reflexive)."
   },
   {
     "id": "W16",
@@ -456,7 +456,7 @@
       "Abendessen",
       "lange"
     ],
-    "tip": "\"Viertel nach acht\" = 8:15. \"Viertel vor acht\" = 7:45. \"halb acht\" = 7:30!"
+    "tip": "Be careful with the clock: \"Viertel nach acht\" = 8:15, \"Viertel vor acht\" = 7:45, \"halb acht\" = 7:30 (not 8:30!)."
   },
   {
     "id": "W17",
@@ -485,7 +485,7 @@
       "warme",
       "gestreift"
     ],
-    "tip": "Adjektivendungen: \"ein rotes Kleid\" (Nominativ neutral) aber \"einen blauen Pullover\" (Akkusativ maskulin)."
+    "tip": "What somebody wears is in the accusative, and the adjective ending shows the gender: \"ein neues Kleid\" (neuter), \"einen neuen Pullover\" (masculine), \"eine neue Brille\" (feminine)."
   },
   {
     "id": "W18",
@@ -512,7 +512,7 @@
       "besucht",
       "Schwester"
     ],
-    "tip": "Konjugation: er/sie/es + Verb + \"t\" meistens (kommt, wohnt, arbeitet). Ausnahmen: ist, hat."
+    "tip": "With \"er\", \"sie\" (she) and \"es\", most verbs end in -t: \"kommt\", \"wohnt\", \"arbeitet\". Two important exceptions are \"ist\" (sein) and \"hat\" (haben)."
   },
   {
     "id": "W19",
@@ -541,7 +541,7 @@
       "warm",
       "Herbst"
     ],
-    "tip": "Die vier Jahreszeiten: Frühling (spring), Sommer (summer), Herbst (autumn), Winter (winter). Mit \"im\" + Jahreszzeit."
+    "tip": "The four seasons: Frühling (spring), Sommer (summer), Herbst (autumn), Winter (winter). Use \"im\" to say \"in\": \"im Sommer\" = in summer."
   },
   {
     "id": "W20",
@@ -570,7 +570,7 @@
       "5",
       "drei"
     ],
-    "tip": "Ordinalzahlen: der erste, zweite, DRITTE (Ausnahme!), vierte, fünfte... im Dativ mit \"-en\": \"im dritten Stock\"."
+    "tip": "Ordinal numbers: \"erste\", \"zweite\", \"dritte\", \"vierte\", \"fünfte\" ... (\"erste\" and \"dritte\" are irregular). After \"im\" they end in -en: \"im vierten Stock\" = on the fourth floor."
   },
   {
     "id": "W21",
@@ -599,7 +599,7 @@
       "gebe",
       "Tabletten"
     ],
-    "tip": "\"Was fehlt Ihnen?\" = Was ist Ihr Problem? Dativ! \"Sich fühlen\" = to feel (reflexiv). Dreimal täglich = 3x pro Tag."
+    "tip": "\"Was fehlt Ihnen?\" = What is the matter with you? (\"Ihnen\" is dative.) \"sich fühlen\" = to feel (reflexive). \"dreimal täglich\" = three times a day."
   },
   {
     "id": "W22",
@@ -628,7 +628,7 @@
       "frisch",
       "zwei"
     ],
-    "tip": "\"Was kostet das?\" oder \"Wie viel kostet das?\" = How much does it cost? Reihe = aisle/row."
+    "tip": "\"Was kostet das?\" and \"Wie viel kostet das?\" both mean: How much does it cost? \"die Reihe\" = row, aisle."
   },
   {
     "id": "W23",
@@ -657,7 +657,7 @@
       "schwimmen",
       "höre"
     ],
-    "tip": "\"gerne\" drückt Vorliebe aus. Trennbare Verben: \"spazieren gehen\" (gehen kommt ans Ende). \"hören\" = to listen."
+    "tip": "\"gerne\" shows that you like doing something: \"Ich koche gerne\" = I like cooking. \"lieber\" = rather. In \"spazieren gehen\" (to go for a walk), \"spazieren\" goes to the end: \"Wir gehen heute spazieren.\""
   },
   {
     "id": "W24",
@@ -686,7 +686,7 @@
       "laufen",
       "bellen"
     ],
-    "tip": "\"der Hund\" ist maskulin → \"Er ist braun\". Tiere haben das Genus ihres Substantivs. \"Es lebt in + Dativ\"."
+    "tip": "The pronoun follows the gender of the noun: \"der Hund\" → \"Er ist klein\", \"die Katze\" → \"Sie ist klein\". \"leben in\" + dative = to live in."
   },
   {
     "id": "W25",
@@ -715,7 +715,7 @@
       "Vokabeln",
       "helfen"
     ],
-    "tip": "\"Wir müssen\" = we must (Modalverb). Der Infinitiv steht am Satzende: \"Wir müssen lesen.\""
+    "tip": "\"müssen\" = must, to have to. It is a modal verb, so the second verb goes to the end: \"Wir müssen heute Deutsch lernen.\""
   },
   {
     "id": "W26",
@@ -744,7 +744,7 @@
       "schreib",
       "kannst"
     ],
-    "tip": "\"herzlich einladen\" = to warmly invite. \"Ich werde... vorbereiten\" = Futur I. \"ob du kommen kannst\" = Nebensatz!"
+    "tip": "\"herzlich einladen\" = to invite warmly. \"Ich werde ... vorbereiten\" = I will prepare ... (Futur I). After \"ob\" (whether) the verb goes to the end: \"ob du Zeit hast\"."
   },
   {
     "id": "W27",
@@ -773,7 +773,7 @@
       "Aufgaben",
       "Büro"
     ],
-    "tip": "\"Sich entschuldigen\" = to apologize (reflexiv). \"die Abwesenheit\" = absence. \"verschieben\" = to postpone."
+    "tip": "\"sich entschuldigen für\" + accusative = to apologise for (reflexive). \"die Abwesenheit\" = absence. \"verschieben\" = to postpone."
   },
   {
     "id": "W28",
@@ -802,7 +802,7 @@
       "gespannt",
       "besser"
     ],
-    "tip": "\"sich interessieren für + Akkusativ\" = to be interested in. \"gespannt sein\" = to be excited/curious. Das \".\" nach Zahl ist das Ordinalzeichen."
+    "tip": "\"sich interessieren für\" + accusative = to be interested in. \"gespannt sein\" = to be curious, to look forward to it. The dot after a number makes it an ordinal number: \"am 5. Mai\" = \"am fünften Mai\"."
   },
   {
     "id": "W29",
@@ -831,7 +831,7 @@
       "Temperatur",
       "zu warm"
     ],
-    "tip": "\"Besonders gut fand ich...\" = I especially liked... (Adjektiv + Nomen im Akkusativ). \"Allerdings\" = however."
+    "tip": "\"Besonders gut fand ich ...\" = I especially liked ... The thing you liked is in the accusative: \"Besonders gut fand ich den Lehrer.\" \"allerdings\" = however."
   },
   {
     "id": "W30",
@@ -860,7 +860,7 @@
       "Projekte planen",
       "mit Kollegen zusammenarbeiten"
     ],
-    "tip": "\"von Beruf\" = by profession. \"Ich arbeite bei + Dativ\". \"Meine Hauptaufgaben sind...\" = my main tasks are..."
+    "tip": "\"von Beruf\" = by profession. \"arbeiten bei\" + dative = to work for (a company). \"Meine Hauptaufgaben sind ...\" = My main tasks are ..."
   },
   {
     "id": "W31",
@@ -889,7 +889,7 @@
       "das Museum",
       "haben"
     ],
-    "tip": "\"abfahren\" ist trennbar + Hilfsverb \"sein\" im Perfekt: \"wir sind abgefahren\". Zeitadverbien: zuerst, danach, dann..."
+    "tip": "\"abfahren\" (to depart) is separable and forms the Perfekt with \"sein\": \"Der Zug ist abgefahren.\" Words that show the order: \"zuerst\" (first), \"danach\" (after that), \"dann\" (then)."
   },
   {
     "id": "W32",
@@ -917,7 +917,7 @@
       "ankommen",
       "lösen"
     ],
-    "tip": "\"Beschwerde einlegen/schreiben\" = to file a complaint. \"innerhalb von + Dativ\" = within. \"lösen\" = to solve/resolve."
+    "tip": "\"eine Beschwerde schreiben\" = to write a complaint. \"innerhalb von\" + dative = within. \"ein Problem lösen\" = to solve a problem."
   },
   {
     "id": "W33",
@@ -947,7 +947,7 @@
       "Überweisung",
       "dann"
     ],
-    "tip": "\"Einen Termin vereinbaren\" = to make an appointment. \"Wie wäre es mit...?\" = How about...? Konjunktiv II."
+    "tip": "\"einen Termin vereinbaren\" = to make an appointment. \"Wie wäre es mit ...?\" = How about ...? (\"wäre\" is Konjunktiv II and sounds polite.)"
   },
   {
     "id": "W34",
@@ -976,7 +976,7 @@
       "17 Uhr",
       "entspanne ich"
     ],
-    "tip": "\"Mittagspause\" = lunch break. \"an Projekten arbeiten\" = to work on projects. Temporale Adverbien zeigen die Reihenfolge."
+    "tip": "\"die Mittagspause\" = lunch break. \"an Projekten arbeiten\" = to work on projects. Time words such as \"danach\" and \"am Nachmittag\" show the order of events."
   },
   {
     "id": "W35",
@@ -1005,7 +1005,7 @@
       "Einkommen",
       "Besichtigungstermin"
     ],
-    "tip": "\"sich interessieren für + Akkusativ\" = to be interested in. \"ab sofort\" = from now on/immediately. \"betragen\" = to amount to."
+    "tip": "\"sich interessieren für\" + accusative = to be interested in. \"ab sofort\" = from now on, immediately. \"betragen\" = to amount to."
   },
   {
     "id": "W36",
@@ -1034,7 +1034,7 @@
       "450",
       "hältst"
     ],
-    "tip": "\"Was hältst du davon?\" = What do you think of it? \"Wir könnten...\" = Konjunktiv II für Vorschläge."
+    "tip": "\"Was hältst du davon?\" = What do you think of it? \"Wir könnten ...\" = We could ... (Konjunktiv II for suggestions)."
   },
   {
     "id": "W37",
@@ -1063,7 +1063,7 @@
       "warm und feucht",
       "liebe"
     ],
-    "tip": "\"bekannt sein für + Akkusativ\" = to be known for. Adjektivendungen nach unbestimmtem Artikel: eine große Stadt."
+    "tip": "\"bekannt sein für\" + accusative = to be known for. After \"eine\", the adjective ends in -e: \"eine schöne Stadt\"."
   },
   {
     "id": "W38",
@@ -1092,7 +1092,7 @@
       "wäre",
       "wollte"
     ],
-    "tip": "Konjunktiv II: hätte (haben), wäre (sein), könnte (können), würde + Infinitiv. Für höfliche Bitten und irreale Situationen."
+    "tip": "Konjunktiv II: \"hätte\" (haben), \"wäre\" (sein), \"könnte\" (können), \"würde\" + infinitive. Use it for polite requests and for situations that are not real."
   },
   {
     "id": "W39",
@@ -1121,7 +1121,7 @@
       "grundlegende",
       "Kursgebühren"
     ],
-    "tip": "\"hiermit\" = hereby (formell). \"Kenntnisse\" = knowledge/skills. \"Kursgebühren\" = course fees. \"mitteilen\" = to inform."
+    "tip": "\"hiermit\" = hereby (formal). \"Kenntnisse\" = knowledge, skills. \"Kursgebühren\" = course fees. \"mitteilen\" = to inform."
   },
   {
     "id": "W40",
@@ -1179,7 +1179,7 @@
       "nächste Woche",
       "verschieben"
     ],
-    "tip": "\"jdm. mitteilen, dass...\" = to inform sb. that... \"teilnehmen an + Dativ\" = to take part in. \"verschieben\" = to postpone."
+    "tip": "\"jemandem mitteilen, dass ...\" = to inform somebody that ... \"teilnehmen an\" + dative = to take part in. \"verschieben\" = to postpone."
   },
   {
     "id": "W42",
@@ -1208,7 +1208,7 @@
       "pro Woche",
       "Schlaf"
     ],
-    "tip": "\"Es ist wichtig, zu + Infinitiv\" = It is important to... \"meiden\" = to avoid. \"pro Woche\" = per week."
+    "tip": "\"Es ist wichtig, ... zu\" + infinitive = It is important to ... \"meiden\" = to avoid. \"pro Woche\" = per week."
   },
   {
     "id": "W43",
@@ -1241,7 +1241,7 @@
       "gelesen",
       "gefahren"
     ],
-    "tip": "Perfekt mit \"sein\": gehen→gegangen, fahren→gefahren, kommen→gekommen (Bewegung/Zustandsänderung). Mit \"haben\": kaufen, machen, arbeiten..."
+    "tip": "Verbs of movement and change form the Perfekt with \"sein\": \"kommen → ist gekommen\", \"fliegen → ist geflogen\". Most other verbs use \"haben\": \"machen → hat gemacht\", \"arbeiten → hat gearbeitet\"."
   },
   {
     "id": "W44",
@@ -1270,7 +1270,7 @@
       "gemütlich",
       "sehr gut"
     ],
-    "tip": "\"Das Preis-Leistungs-Verhältnis\" = value for money. \"Du solltest\" = you should (Konjunktiv II von sollen)."
+    "tip": "\"das Preis-Leistungs-Verhältnis\" = value for money. \"Du solltest ...\" = You should ... (Konjunktiv II of \"sollen\")."
   },
   {
     "id": "W45",
@@ -1299,7 +1299,7 @@
       "toll",
       "definitiv"
     ],
-    "tip": "\"handeln von + Dativ\" = to be about. \"spielen\" bei Film = \"der Film spielt in...\" = the movie is set in... \"weiterempfehlen\" = to recommend."
+    "tip": "\"handeln von\" + dative = to be about. \"Der Film spielt in ...\" = The film is set in ... \"weiterempfehlen\" = to recommend to others."
   },
   {
     "id": "W46",
@@ -1328,7 +1328,7 @@
       "Berufserfahrung",
       "Zuverlässigkeit"
     ],
-    "tip": "\"sich bewerben für + Akkusativ\" = to apply for. \"abgeschlossene Ausbildung\" = completed training/apprenticeship. \"verfügen über\" = to have/possess."
+    "tip": "\"sich bewerben um\" or \"für\" + accusative = to apply for. \"eine abgeschlossene Ausbildung\" = completed vocational training. \"verfügen über\" + accusative = to have, to possess."
   },
   {
     "id": "W47",
@@ -1361,7 +1361,7 @@
       "5",
       "einleiten"
     ],
-    "tip": "\"feststellen\" = to notice/establish. \"Ich fordere Sie auf, zu + Infinitiv\" = I request you to... \"rechtliche Schritte einleiten\" = to take legal steps."
+    "tip": "\"feststellen\" = to notice, to find out. \"Ich fordere Sie auf, ... zu\" + infinitive = I demand that you ... \"rechtliche Schritte einleiten\" = to take legal action."
   },
   {
     "id": "W48",
@@ -1394,7 +1394,7 @@
       "regionale",
       "vermeiden"
     ],
-    "tip": "\"beitragen zu + Dativ\" = to contribute to. \"Abfall trennen\" = to sort waste. \"Energie verbrauchen\" = to consume energy."
+    "tip": "\"beitragen zu\" + dative = to contribute to. \"Abfall trennen\" = to sort waste. \"Energie verbrauchen\" = to consume energy."
   },
   {
     "id": "W49",
@@ -1427,7 +1427,7 @@
       "Insgesamt",
       "selbstständig"
     ],
-    "tip": "\"Einerseits... Andererseits...\" = On the one hand... On the other hand. \"pendeln\" = to commute. \"sich konzentrieren\" = to concentrate."
+    "tip": "\"einerseits ..., andererseits ...\" = on the one hand ..., on the other hand ... \"pendeln\" = to commute. \"sich konzentrieren\" = to concentrate."
   },
   {
     "id": "W50",
@@ -1460,7 +1460,7 @@
       "Deshalb",
       "gesundes"
     ],
-    "tip": "\"Meiner Meinung nach\" = In my opinion. \"Kreativität hemmen\" = to inhibit creativity. \"Deshalb\" steht am Satzanfang → Verb an 2. Stelle!"
+    "tip": "\"meiner Meinung nach\" = in my opinion. \"Kreativität hemmen\" = to hold back creativity. When \"deshalb\" (therefore) starts the sentence, the verb comes straight after it."
   },
   {
     "id": "W51",
@@ -1489,7 +1489,7 @@
       "12345678",
       "schriftliche"
     ],
-    "tip": "\"kündigen\" = to terminate/cancel. \"zum nächstmöglichen Termin\" = at the earliest possible date. Vertragsart + Kündigung = formeller Brief."
+    "tip": "\"kündigen\" = to cancel, to give notice. \"zum nächstmöglichen Termin\" = at the earliest possible date. A cancellation is a formal letter, so name the contract and your customer number."
   },
   {
     "id": "W52",
@@ -1522,7 +1522,7 @@
       "bewussten",
       "finden"
     ],
-    "tip": "\"nicht mehr wegzudenken\" = indispensable. \"automatisiert werden\" = Passiv. \"einen bewussten Umgang finden\" = to find a mindful approach."
+    "tip": "\"nicht mehr wegzudenken\" = impossible to imagine life without. \"automatisiert werden\" = to be automated (passive). \"einen bewussten Umgang mit etwas finden\" = to find a mindful way of using something."
   },
   {
     "id": "W53",
@@ -1555,7 +1555,7 @@
       "Klimaschutz",
       "würde"
     ],
-    "tip": "\"dafür sein\" = to be in favour of. \"dazu beitragen, dass...\" = to contribute to the fact that. \"stehen lassen\" = to leave behind."
+    "tip": "\"dafür sein\" = to be in favour of it. \"dazu beitragen, dass ...\" = to help to bring about that ... \"das Auto stehen lassen\" = to leave the car at home."
   },
   {
     "id": "W54",
@@ -1588,7 +1588,7 @@
       "Kostüme",
       "ausgelassen"
     ],
-    "tip": "\"beeindruckend\" = impressive. \"ausgelassen\" = exuberant/lively. Berichte im Perfekt erzählen vergangene Ereignisse."
+    "tip": "\"beeindruckend\" = impressive. \"ausgelassen\" = lively, exuberant. A report about the past often mixes the Perfekt (\"ich habe ... besucht\") and the Präteritum (\"es gab\", \"es war\")."
   },
   {
     "id": "W55",
@@ -1715,7 +1715,7 @@
       "empfehlenswert",
       "Vorteile"
     ],
-    "tip": "\"in Kontakt bleiben\" = to stay in touch. \"verbreiten\" = to spread. \"empfehlenswert\" = recommendable. Passiv: \"können verbreitet werden\"."
+    "tip": "\"in Kontakt bleiben\" = to stay in touch. \"verbreiten\" = to spread. \"empfehlenswert\" = advisable. Passive with a modal verb: \"können verbreitet werden\" = can be spread."
   },
   {
     "id": "W59",
@@ -1748,7 +1748,7 @@
       "Umtausch",
       "Rückerstattung"
     ],
-    "tip": "\"aufhören zu + Infinitiv\" = to stop doing something. \"Garantie\" = warranty. \"Rückerstattung\" = refund. \"Umtausch\" = exchange."
+    "tip": "\"aufhören zu\" + infinitive = to stop doing something. \"die Garantie\" = warranty. \"die Rückerstattung\" = refund. \"der Umtausch\" = exchange."
   },
   {
     "id": "W60",
@@ -1810,7 +1810,7 @@
       "lernten",
       "möchte"
     ],
-    "tip": "Konjunktiv II Typ 1: Wenn-Satz = Konjunktiv, Hauptsatz = würde + Inf. ODER Konjunktiv. \"wäre, hätte, könnte, müsste\" direkt!"
+    "tip": "For unreal conditions, use the Konjunktiv II in both parts: \"Wenn ich reich wäre, würde ich ein Haus kaufen.\" \"haben\", \"sein\" and the modal verbs have their own forms: \"hätte\", \"wäre\", \"könnte\", \"müsste\"."
   },
   {
     "id": "W62",
@@ -1835,7 +1835,7 @@
       "in dem",
       "der"
     ],
-    "tip": "Relativpronomen richten sich nach dem Genus des Bezugsnomens: der→der/dem, die→die/der, das→das/dem. Mit Präp.: \"in dem\"→\"in dem\"."
+    "tip": "A relative pronoun takes its gender from the noun before it and its case from its job in the relative clause: \"der Freund, dem ich schreibe\" (dative). A preposition comes before the pronoun: \"der Zug, mit dem ich fahre\"."
   },
   {
     "id": "W63",
@@ -1864,7 +1864,7 @@
       "wird",
       "serviert"
     ],
-    "tip": "Passiv Präsens: werden + Partizip II. \"Das Haus wird gebaut.\" Agent mit \"von + Dativ\": \"von der Lehrerin erklärt.\""
+    "tip": "The passive in the present: \"werden\" + Partizip II: \"Der Brief wird geschrieben.\" The person who does it follows \"von\" + dative: \"von meinem Bruder\"."
   },
   {
     "id": "W64",
@@ -1893,7 +1893,7 @@
       "dass",
       "hätten"
     ],
-    "tip": "Indirekte Rede: \"ob\" für Ja/Nein-Fragen, \"dass\" für Aussagen. Konjunktiv I: sein→sei, haben→habe, kommen→komme."
+    "tip": "In reported speech, \"ob\" introduces a yes/no question and \"dass\" introduces a statement. The Konjunktiv I shows that you are repeating somebody else's words: \"er sei\" (sein), \"er habe\" (haben), \"er komme\" (kommen)."
   },
   {
     "id": "W65",
@@ -1926,7 +1926,7 @@
       "mit",
       "oder"
     ],
-    "tip": "Zweiteilige Konnektoren: sowohl...als auch, weder...noch, entweder...oder, nicht nur...sondern auch, je...desto."
+    "tip": "Two-part connectors: \"sowohl ... als auch\" (both ... and), \"weder ... noch\" (neither ... nor), \"entweder ... oder\" (either ... or), \"nicht nur ..., sondern auch\" (not only ... but also), \"je ..., desto\" (the more ..., the more)."
   },
   {
     "id": "W66",
@@ -1959,7 +1959,7 @@
       "Fähigkeiten",
       "persönliche"
     ],
-    "tip": "\"zur Verfügung stellen\" = to make available. \"Fähigkeiten\" = skills/abilities. \"ehrenamtlich\" = voluntary/honorary. \"knüpfen\" = to forge/build."
+    "tip": "\"zur Verfügung stellen\" = to make available. \"Fähigkeiten\" = skills, abilities. \"ehrenamtlich\" = voluntary, unpaid. \"Kontakte knüpfen\" = to make contacts."
   },
   {
     "id": "W67",
@@ -2025,7 +2025,7 @@
       "Ihnen",
       "Unterlagen"
     ],
-    "tip": "\"mit großem Interesse\" = with great interest. \"sich erkundigen nach\" = to enquire about. \"Unterlagen\" = documents/application materials."
+    "tip": "\"mit großem Interesse\" = with great interest. \"sich erkundigen nach\" + dative = to ask about. \"Unterlagen\" = documents, application papers."
   },
   {
     "id": "W69",
@@ -2058,7 +2058,7 @@
       "Teil",
       "Zeit"
     ],
-    "tip": "\"Herausforderungen\" = challenges. \"bewahren\" = to preserve. \"sich gewöhnen an + Akkusativ\" = to get used to. \"Migrationshintergrund\" = migration background."
+    "tip": "\"Herausforderungen\" = challenges. \"bewahren\" = to preserve. \"sich gewöhnen an\" + accusative = to get used to. \"der Migrationshintergrund\" = migration background."
   },
   {
     "id": "W70",
@@ -2091,7 +2091,7 @@
       "bedeutet",
       "Homogenisierung"
     ],
-    "tip": "\"Homogenisierung\" = homogenization (Vereinheitlichung von Kulturen). \"Armut\" = poverty. \"Reichtum\" = wealth. \"weltweiter Handel\" = global trade."
+    "tip": "\"die Homogenisierung\" = cultures becoming more and more alike. \"die Armut\" = poverty. \"der Reichtum\" = wealth. \"der weltweite Handel\" = global trade."
   },
   {
     "id": "W71",
@@ -2120,7 +2120,7 @@
       "lerne",
       "ein"
     ],
-    "tip": "\"heißen\" = to be called. \"Lernst du?\" – Verb kommt an erste Stelle bei Ja/Nein-Fragen. \"seit + Dativ\" für Zeitdauer."
+    "tip": "\"heißen\" = to be called. In a yes/no question the verb comes first: \"Hast du heute Zeit?\" \"seit\" + dative = for, since: \"seit einem Jahr\" = for a year."
   },
   {
     "id": "W72",
@@ -2149,7 +2149,7 @@
       "Holz",
       "weiß"
     ],
-    "tip": "Adjektivendungen beim unbestimmten Artikel: \"ein blaues Sofa\" (N neutr). Präpositionen der Lage immer mit Dativ."
+    "tip": "After \"ein\", an adjective before a neuter noun ends in -es: \"ein neues Haus\". To say where something is, use the dative after \"an\", \"in\" and \"vor\": \"an der Tür\", \"vor dem Haus\"."
   },
   {
     "id": "W73",
@@ -2178,7 +2178,7 @@
       "das Museum besuchen",
       "spazieren gehen"
     ],
-    "tip": "\"Wer ist dabei?\" = Who is in? Ich schlage vor, dass + Nebensatz (Verb ans Ende!). \"dauern\" = to take (time)."
+    "tip": "\"Wer ist dabei?\" = Who is in? \"Ich schlage vor, dass ...\" = I suggest that ... After \"dass\" the verb goes to the end. \"dauern\" = to take (time)."
   },
   {
     "id": "W74",
@@ -2240,7 +2240,7 @@
       "Wasser",
       "ihm"
     ],
-    "tip": "\"mit ihm\" – Dativ von \"er\" (maskulin). Das Pronomen richtet sich nach dem Genus des Tieres!"
+    "tip": "\"mit\" always takes the dative: \"mit ihm\" (masculine and neuter), \"mit ihr\" (feminine). The pronoun follows the gender of the animal: \"der Hund\" → \"er\", \"die Katze\" → \"sie\"."
   },
   {
     "id": "W76",
@@ -2335,7 +2335,7 @@
       "heiß und sonnig",
       "möchte"
     ],
-    "tip": "Briefe beginnen mit Ort und Datum. \"Ich freue mich über + Akkusativ\" = I am happy about. \"einen Brief beantworten\" = to reply to a letter."
+    "tip": "A letter starts with the place and the date. \"sich freuen über\" + accusative = to be happy about. \"einen Brief beantworten\" = to answer a letter."
   },
   {
     "id": "W79",
@@ -2370,7 +2370,7 @@
       "genug",
       "bewusster"
     ],
-    "tip": "\"sich ernähren\" = to eat/nourish oneself (reflexiv). \"schonen\" = to protect/spare. \"Eisen\" = iron (mineral). \"vegan\" = vegan."
+    "tip": "\"sich ernähren\" = to eat, to follow a diet (reflexive). \"schonen\" = to protect, to go easy on. \"das Eisen\" = iron (the mineral)."
   },
   {
     "id": "W80",
@@ -2427,7 +2427,7 @@
       "Die",
       "Das"
     ],
-    "tip": "Artikel: maskulin = der, feminin = die, neutral = das. \"das Mädchen\" ist neutral, obwohl weiblich! Genus muss auswendig gelernt werden."
+    "tip": "The articles: \"der\" = masculine, \"die\" = feminine, \"das\" = neuter. \"das Mädchen\" (the girl) is neuter because all nouns ending in -chen are neuter. Learn every noun together with its article."
   },
   {
     "id": "W82",
@@ -2456,7 +2456,7 @@
       "bin",
       "hast"
     ],
-    "tip": "Regelmäßige Verben: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. \"sein\" und \"haben\" sind unregelmäßig."
+    "tip": "Regular verb endings: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. \"sein\" and \"haben\" are irregular."
   },
   {
     "id": "W83",
@@ -2485,7 +2485,7 @@
       "müssen",
       "Kannst"
     ],
-    "tip": "Modalverben: ich/er/sie/es hat keine Endung: ich kann, er will, sie muss! Im Satz: Modalverb + Infinitiv am Ende."
+    "tip": "With \"ich\" and \"er/sie/es\", \"können\", \"müssen\", \"dürfen\", \"wollen\" and \"sollen\" have no ending: \"ich kann\", \"er will\", \"sie muss\". The second verb stands at the end as an infinitive: \"Ich kann gut schwimmen.\""
   },
   {
     "id": "W84",
@@ -2514,7 +2514,7 @@
       "die",
       "für"
     ],
-    "tip": "Präpositionen mit immer Akkusativ: durch, für, gegen, ohne, um, bis, entlang (nach dem Nomen). Merksatz: DuFür GeGe ohne Um!"
+    "tip": "These prepositions always take the accusative: \"durch\" (through), \"für\" (for), \"gegen\" (against), \"ohne\" (without), \"um\" (around), \"bis\" (until). \"entlang\" (along) comes after the noun: \"den Fluss entlang\"."
   },
   {
     "id": "W85",
@@ -2539,7 +2539,7 @@
       "obwohl",
       "bevor"
     ],
-    "tip": "\"damit\" = so that (für Ziel). \"weil\" = because (für Grund). \"obwohl\" = although. \"bevor/nachdem\" = before/after. Alle schieben das Verb ans Ende!"
+    "tip": "\"damit\" = so that (a goal). \"weil\" = because (a reason). \"obwohl\" = although. \"bevor\" = before. \"nachdem\" = after. All of them send the verb to the end."
   },
   {
     "id": "W86",
@@ -2568,7 +2568,7 @@
       "vor",
       "zwölf"
     ],
-    "tip": "\"am + Ordinalzahl + Monat\": am fünften Mai. Ordinalzahlen: 1.=erste, 2.=zweite, 3.=dritte, dann ...te/-ste. \"halb neun\" = 8:30!"
+    "tip": "Dates use ordinal numbers. After \"am\" they end in -en: \"am zehnten Mai\" = on the tenth of May. Up to 19 add -t (zehnt-), from 20 on add -st (zwanzigst-). \"halb neun\" = 8:30!"
   },
   {
     "id": "W87",
@@ -2594,7 +2594,7 @@
       "die",
       "das"
     ],
-    "tip": "Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen. Lage → Dativ (wo?). Bewegung → Akkusativ (wohin?)."
+    "tip": "Two-way prepositions: an, auf, hinter, in, neben, über, unter, vor, zwischen. Where is it? (\"wo?\") → dative. Where is it going? (\"wohin?\") → accusative."
   },
   {
     "id": "W88",
@@ -2619,7 +2619,7 @@
       "des",
       "seiner"
     ],
-    "tip": "Genitiv: maskulin/neutral = des+Nomen+(e)s. feminin/Plural = der. Präpositionen mit Genitiv: trotz, wegen, während, anstatt."
+    "tip": "The genitive: masculine and neuter nouns take \"des\" and add -s or -es: \"des Mannes\". Feminine and plural nouns take \"der\": \"der Frau\". \"trotz\" (despite), \"wegen\" (because of), \"während\" (during) and \"anstatt\" (instead of) take the genitive."
   },
   {
     "id": "W89",
@@ -2656,7 +2656,7 @@
       "leite",
       "weiter"
     ],
-    "tip": "Trennbare Verben: Präfix geht ans Satzende! \"aufstehen\" → ich stehe ... auf. Im Infinitiv/Nebensatz bleiben sie zusammen."
+    "tip": "Separable verbs: in a main clause the prefix goes to the end: \"einkaufen\" → \"Ich kaufe heute ein.\" In the infinitive and after words like \"weil\" and \"dass\", the verb stays together: \"weil ich heute einkaufe\"."
   },
   {
     "id": "W90",
@@ -2718,7 +2718,7 @@
       "gekocht",
       "Musik"
     ],
-    "tip": "Wochenendberichte = Perfekt! Verben mit \"sein\": gehen→gegangen, kommen→gekommen. Mit \"haben\": essen→gegessen, trinken→getrunken."
+    "tip": "To talk about your weekend, use the Perfekt. With \"sein\": \"kommen → ist gekommen\", \"fahren → ist gefahren\". With \"haben\": \"lesen → hat gelesen\", \"spielen → hat gespielt\"."
   },
   {
     "id": "W92",
@@ -2782,7 +2782,7 @@
       "esse",
       "Wochenende"
     ],
-    "tip": "\"schmecken\" = to taste/to be delicious. \"würzig\" = spicy/flavorful. \"Man kocht es\" = one cooks it / it is cooked (unpersönliches Subjekt)."
+    "tip": "\"schmecken\" = to taste. \"würzig\" = full of flavour (\"scharf\" = hot, spicy). \"man\" = people in general: \"Man isst es mit Reis\" = You eat it with rice."
   },
   {
     "id": "W94",
@@ -2811,7 +2811,7 @@
       "dreimal",
       "kostet"
     ],
-    "tip": "\"Was kann ich für Sie tun?\" = How can I help you? \"ein Rezept\" = a prescription. \"dreimal pro/am Tag\" = three times a day."
+    "tip": "\"Was kann ich für Sie tun?\" = How can I help you? \"ein Rezept\" = a prescription. \"dreimal pro Tag\" and \"dreimal am Tag\" both mean three times a day."
   },
   {
     "id": "W95",
@@ -2844,7 +2844,7 @@
       "zunehmende",
       "kritisiert"
     ],
-    "tip": "\"Zugehörigkeit\" = belonging/solidarity. \"Schattenseiten\" = dark sides. \"Kommerzialisierung\" = commercialization. Passiv: \"wird kritisiert\"."
+    "tip": "\"die Zugehörigkeit\" = belonging. \"Schattenseiten\" = dark sides. \"die Kommerzialisierung\" = commercialisation. Passive: \"wird kritisiert\" = is criticised."
   },
   {
     "id": "W96",
@@ -2873,7 +2873,7 @@
       "ihn",
       "es"
     ],
-    "tip": "Nominativ: er/sie/es. Akkusativ: ihn/sie/es. Dativ: ihm/ihr/ihm. \"ihn\" = maskulin Akkusativ! \"ihm\" = maskulin Dativ."
+    "tip": "Nominative: er/sie/es. Accusative: ihn/sie/es. Dative: ihm/ihr/ihm. Do not mix up \"ihn\" (him, accusative) and \"ihm\" (to him, dative)."
   },
   {
     "id": "W97",
@@ -2906,7 +2906,7 @@
       "Schönste",
       "freundliche"
     ],
-    "tip": "\"seit + Dativ\" für Zeitdauer die noch läuft: \"seit zwei Jahren\" (ich arbeite noch dort). \"bestehen aus + Dativ\" = to consist of."
+    "tip": "\"seit\" + dative, with the present tense, for something that is still going on: \"Ich wohne seit drei Jahren hier\" = I have been living here for three years. \"bestehen aus\" + dative = to consist of."
   },
   {
     "id": "W98",
@@ -2930,7 +2930,7 @@
       "zu",
       "sodass"
     ],
-    "tip": "\"um...zu + Infinitiv\" = in order to (gleiche Subjekt!). \"sodass + Nebensatz\" = so that/with the result that. \"damit\" wenn verschiedene Subjekte!"
+    "tip": "\"um ... zu\" + infinitive = in order to. Use it when both parts have the same subject. If the subjects are different, use \"damit\". \"sodass\" shows a result = so that, with the result that."
   },
   {
     "id": "W99",
@@ -2963,7 +2963,7 @@
       "ehrlicher",
       "loyaler"
     ],
-    "tip": "Adjektive ohne Artikel: starke Endung: \"ehrlicher Mensch\" (Nominativ maskulin). \"hilfsbereit\" = helpful. \"loyal\" = loyal."
+    "tip": "After \"ein\", an adjective before a masculine noun ends in -er (nominative): \"ein netter Mann\" = a nice man. \"hilfsbereit\" = helpful. \"ehrlich\" = honest."
   },
   {
     "id": "W100",
@@ -3025,7 +3025,7 @@
       "Jollof Reis",
       "Anna"
     ],
-    "tip": "Die E-Mail-Betreffzeile nennt das Thema. \"Herzlichen Grüßen\" ist ein formeller Abschluss."
+    "tip": "The subject line (\"Betreff\") names the topic of the e-mail. After \"weil\" (because) the verb goes to the end: \"weil ich in Deutschland studieren möchte\"."
   },
   {
     "id": "W102",
@@ -3054,7 +3054,7 @@
       "Currywurst",
       "freue"
     ],
-    "tip": "\"freuen\" ist reflexiv: ich freue MICH. Das Wetter in Deutschland kann sehr wechselhaft sein!"
+    "tip": "\"sich freuen\" = to be happy. It is reflexive, so it needs \"mich\", \"dich\" and so on: \"ich freue mich\", \"du freust dich\"."
   },
   {
     "id": "W103",
@@ -3079,7 +3079,7 @@
       "Nigerianisch",
       "15.06.1995"
     ],
-    "tip": "Das Geburtsdatum schreibt man auf Deutsch: Tag.Monat.Jahr (z.B. 15.06.1995)."
+    "tip": "In German, a date of birth is written day.month.year, for example 15.06.1995."
   },
   {
     "id": "W104",
@@ -3108,7 +3108,7 @@
       "schicken",
       "Liebe"
     ],
-    "tip": "\"Tut mir leid\" bedeutet \"Es tut mir leid\" – ein häufiger informeller Ausdruck. \"zu Hause bleiben\" = at home."
+    "tip": "\"Tut mir leid\" is the short, informal form of \"Es tut mir leid\" (I am sorry). \"zu Hause bleiben\" = to stay at home."
   },
   {
     "id": "W105",
@@ -3137,7 +3137,7 @@
       "Essen und Getränke",
       "schreib"
     ],
-    "tip": "\"Schreib mir\" ist Imperativ (informell). Das Datum auf Deutsch: \"am Samstag, dem 15. Juni\"."
+    "tip": "\"Schreib mir\" (write to me) is an informal command. A date with the day of the week: \"am Samstag, dem 15. Juni\"."
   },
   {
     "id": "W106",
@@ -3166,7 +3166,7 @@
       "Käse",
       "Äpfel"
     ],
-    "tip": "Mengenwörter: 1 Kilo, 2 Liter, 500 Gramm – sie bleiben meistens unverändert (ohne Plural-s)."
+    "tip": "\"Kilo\", \"Gramm\" and \"Liter\" stay the same after a number: \"2 Kilo Kartoffeln\", \"3 Liter Wasser\"."
   },
   {
     "id": "W107",
@@ -3195,7 +3195,7 @@
       "biegen Sie",
       "linken"
     ],
-    "tip": "\"Biegen Sie ... ab\" = turn. \"auf der linken Seite\" = on the left side. Der Imperativ mit \"Sie\" ist höflich."
+    "tip": "\"auf der linken Seite\" = on the left side. \"Biegen Sie links ab\" = turn left. In polite directions the verb comes first and \"Sie\" follows it: \"Gehen Sie geradeaus.\""
   },
   {
     "id": "W108",
@@ -3223,7 +3223,7 @@
       "Lagos",
       "Wochenende"
     ],
-    "tip": "\"heißen\" = to be called. \"Ich habe zwei Geschwister\" – \"Geschwister\" ist Plural für Bruder/Schwester zusammen."
+    "tip": "\"heißen\" = to be called. \"Geschwister\" = brothers and sisters together. It is a plural word: \"Ich habe zwei Geschwister.\""
   },
   {
     "id": "W109",
@@ -3252,7 +3252,7 @@
       "Vokabeln",
       "Grammatik"
     ],
-    "tip": "Im Tagebuch benutzen wir oft das Perfekt: \"Ich habe ... kennengelernt\" = I got to know..."
+    "tip": "In a diary we often use the Perfekt to talk about the past: \"Ich habe neue Mitschüler kennengelernt\" = I got to know new classmates."
   },
   {
     "id": "W110",
@@ -3281,7 +3281,7 @@
       "drei",
       "[Dein Name]"
     ],
-    "tip": "\"Sehr geehrter Herr...\" ist sehr formell. \"Mit freundlichen Grüßen\" ist ein formeller Abschluss."
+    "tip": "\"Sehr geehrter Herr ...\" is a formal greeting. \"Mit freundlichen Grüßen\" is the formal ending that goes with it."
   },
   {
     "id": "W111",
@@ -3310,7 +3310,7 @@
       "Bett",
       "neben"
     ],
-    "tip": "Wechselpräpositionen mit Dativ bei Lage: \"neben DEM Schreibtisch\". Das Verb \"hängen/stehen/liegen\" zeigt Lage."
+    "tip": "To say where something is, use the dative after \"an\", \"auf\" and \"neben\": \"an der Wand\", \"auf dem Tisch\", \"neben dem Bett\". The verbs \"hängen\", \"stehen\" and \"liegen\" describe the position."
   },
   {
     "id": "W112",
@@ -3339,7 +3339,7 @@
       "großen",
       "können"
     ],
-    "tip": "\"Herzlichen Glückwunsch zum Geburtstag!\" ist die klassische Formulierung. \"Alles Gute\" = all the best."
+    "tip": "\"Herzlichen Glückwunsch zum Geburtstag!\" is the classic birthday wish. \"Alles Gute\" = all the best."
   },
   {
     "id": "W113",
@@ -3368,7 +3368,7 @@
       "Möchten",
       "Nachtisch"
     ],
-    "tip": "\"Ich hätte gerne...\" = I would like (höflicher als \"Ich will\"). Konjunktiv II für höfliche Bitten."
+    "tip": "\"Ich hätte gerne ...\" = I would like ... It is more polite than \"Ich will\". German uses the Konjunktiv II for polite requests."
   },
   {
     "id": "W114",
@@ -3397,7 +3397,7 @@
       "verfügbar",
       "besichtigen"
     ],
-    "tip": "\"Sehr geehrte Damen und Herren\" = Dear Sir or Madam (formelle Anrede ohne Namen). \"besichtigen\" = to view/inspect."
+    "tip": "\"Sehr geehrte Damen und Herren\" = Dear Sir or Madam. Use it when you do not know the name. \"besichtigen\" = to view (a flat)."
   },
   {
     "id": "W115",
@@ -3426,7 +3426,7 @@
       "ordentlich",
       "freue"
     ],
-    "tip": "\"ich hätte nicht geschafft\" = Konjunktiv II der Vergangenheit. \"mich bedanken\" = to express thanks (reflexiv)."
+    "tip": "\"Ich hätte das nicht geschafft\" = I would not have managed it. This is the Konjunktiv II for the past. \"sich bedanken\" = to say thank you (reflexive)."
   },
   {
     "id": "W116",
@@ -3455,7 +3455,7 @@
       "Abendessen",
       "lange"
     ],
-    "tip": "\"Viertel nach acht\" = 8:15. \"Viertel vor acht\" = 7:45. \"halb acht\" = 7:30!"
+    "tip": "Be careful with the clock: \"Viertel nach acht\" = 8:15, \"Viertel vor acht\" = 7:45, \"halb acht\" = 7:30 (not 8:30!)."
   },
   {
     "id": "W117",
@@ -3484,7 +3484,7 @@
       "warme",
       "gestreift"
     ],
-    "tip": "Adjektivendungen: \"ein rotes Kleid\" (Nominativ neutral) aber \"einen blauen Pullover\" (Akkusativ maskulin)."
+    "tip": "What somebody wears is in the accusative, and the adjective ending shows the gender: \"ein neues Kleid\" (neuter), \"einen neuen Pullover\" (masculine), \"eine neue Brille\" (feminine)."
   },
   {
     "id": "W118",
@@ -3511,7 +3511,7 @@
       "besucht",
       "Schwester"
     ],
-    "tip": "Konjugation: er/sie/es + Verb + \"t\" meistens (kommt, wohnt, arbeitet). Ausnahmen: ist, hat."
+    "tip": "With \"er\", \"sie\" (she) and \"es\", most verbs end in -t: \"kommt\", \"wohnt\", \"arbeitet\". Two important exceptions are \"ist\" (sein) and \"hat\" (haben)."
   },
   {
     "id": "W119",
@@ -3540,7 +3540,7 @@
       "warm",
       "Herbst"
     ],
-    "tip": "Die vier Jahreszeiten: Frühling (spring), Sommer (summer), Herbst (autumn), Winter (winter). Mit \"im\" + Jahreszzeit."
+    "tip": "The four seasons: Frühling (spring), Sommer (summer), Herbst (autumn), Winter (winter). Use \"im\" to say \"in\": \"im Sommer\" = in summer."
   },
   {
     "id": "W120",
@@ -3569,7 +3569,7 @@
       "5",
       "drei"
     ],
-    "tip": "Ordinalzahlen: der erste, zweite, DRITTE (Ausnahme!), vierte, fünfte... im Dativ mit \"-en\": \"im dritten Stock\"."
+    "tip": "Ordinal numbers: \"erste\", \"zweite\", \"dritte\", \"vierte\", \"fünfte\" ... (\"erste\" and \"dritte\" are irregular). After \"im\" they end in -en: \"im vierten Stock\" = on the fourth floor."
   },
   {
     "id": "W121",
@@ -3598,7 +3598,7 @@
       "gebe",
       "Tabletten"
     ],
-    "tip": "\"Was fehlt Ihnen?\" = Was ist Ihr Problem? Dativ! \"Sich fühlen\" = to feel (reflexiv). Dreimal täglich = 3x pro Tag."
+    "tip": "\"Was fehlt Ihnen?\" = What is the matter with you? (\"Ihnen\" is dative.) \"sich fühlen\" = to feel (reflexive). \"dreimal täglich\" = three times a day."
   },
   {
     "id": "W122",
@@ -3627,7 +3627,7 @@
       "frisch",
       "zwei"
     ],
-    "tip": "\"Was kostet das?\" oder \"Wie viel kostet das?\" = How much does it cost? Reihe = aisle/row."
+    "tip": "\"Was kostet das?\" and \"Wie viel kostet das?\" both mean: How much does it cost? \"die Reihe\" = row, aisle."
   },
   {
     "id": "W123",
@@ -3656,7 +3656,7 @@
       "schwimmen",
       "höre"
     ],
-    "tip": "\"gerne\" drückt Vorliebe aus. Trennbare Verben: \"spazieren gehen\" (gehen kommt ans Ende). \"hören\" = to listen."
+    "tip": "\"gerne\" shows that you like doing something: \"Ich koche gerne\" = I like cooking. \"lieber\" = rather. In \"spazieren gehen\" (to go for a walk), \"spazieren\" goes to the end: \"Wir gehen heute spazieren.\""
   },
   {
     "id": "W124",
@@ -3685,7 +3685,7 @@
       "laufen",
       "bellen"
     ],
-    "tip": "\"der Hund\" ist maskulin → \"Er ist braun\". Tiere haben das Genus ihres Substantivs. \"Es lebt in + Dativ\"."
+    "tip": "The pronoun follows the gender of the noun: \"der Hund\" → \"Er ist klein\", \"die Katze\" → \"Sie ist klein\". \"leben in\" + dative = to live in."
   },
   {
     "id": "W125",
@@ -3714,7 +3714,7 @@
       "Vokabeln",
       "helfen"
     ],
-    "tip": "\"Wir müssen\" = we must (Modalverb). Der Infinitiv steht am Satzende: \"Wir müssen lesen.\""
+    "tip": "\"müssen\" = must, to have to. It is a modal verb, so the second verb goes to the end: \"Wir müssen heute Deutsch lernen.\""
   },
   {
     "id": "W126",
@@ -3743,7 +3743,7 @@
       "schreib",
       "kannst"
     ],
-    "tip": "\"herzlich einladen\" = to warmly invite. \"Ich werde... vorbereiten\" = Futur I. \"ob du kommen kannst\" = Nebensatz!"
+    "tip": "\"herzlich einladen\" = to invite warmly. \"Ich werde ... vorbereiten\" = I will prepare ... (Futur I). After \"ob\" (whether) the verb goes to the end: \"ob du Zeit hast\"."
   },
   {
     "id": "W127",
@@ -3772,7 +3772,7 @@
       "Aufgaben",
       "Büro"
     ],
-    "tip": "\"Sich entschuldigen\" = to apologize (reflexiv). \"die Abwesenheit\" = absence. \"verschieben\" = to postpone."
+    "tip": "\"sich entschuldigen für\" + accusative = to apologise for (reflexive). \"die Abwesenheit\" = absence. \"verschieben\" = to postpone."
   },
   {
     "id": "W128",
@@ -3801,7 +3801,7 @@
       "gespannt",
       "besser"
     ],
-    "tip": "\"sich interessieren für + Akkusativ\" = to be interested in. \"gespannt sein\" = to be excited/curious. Das \".\" nach Zahl ist das Ordinalzeichen."
+    "tip": "\"sich interessieren für\" + accusative = to be interested in. \"gespannt sein\" = to be curious, to look forward to it. The dot after a number makes it an ordinal number: \"am 5. Mai\" = \"am fünften Mai\"."
   },
   {
     "id": "W129",
@@ -3830,7 +3830,7 @@
       "Temperatur",
       "zu warm"
     ],
-    "tip": "\"Besonders gut fand ich...\" = I especially liked... (Adjektiv + Nomen im Akkusativ). \"Allerdings\" = however."
+    "tip": "\"Besonders gut fand ich ...\" = I especially liked ... The thing you liked is in the accusative: \"Besonders gut fand ich den Lehrer.\" \"allerdings\" = however."
   },
   {
     "id": "W130",
@@ -3859,7 +3859,7 @@
       "Projekte planen",
       "mit Kollegen zusammenarbeiten"
     ],
-    "tip": "\"von Beruf\" = by profession. \"Ich arbeite bei + Dativ\". \"Meine Hauptaufgaben sind...\" = my main tasks are..."
+    "tip": "\"von Beruf\" = by profession. \"arbeiten bei\" + dative = to work for (a company). \"Meine Hauptaufgaben sind ...\" = My main tasks are ..."
   },
   {
     "id": "W131",
@@ -3888,7 +3888,7 @@
       "das Museum",
       "haben"
     ],
-    "tip": "\"abfahren\" ist trennbar + Hilfsverb \"sein\" im Perfekt: \"wir sind abgefahren\". Zeitadverbien: zuerst, danach, dann..."
+    "tip": "\"abfahren\" (to depart) is separable and forms the Perfekt with \"sein\": \"Der Zug ist abgefahren.\" Words that show the order: \"zuerst\" (first), \"danach\" (after that), \"dann\" (then)."
   },
   {
     "id": "W132",
@@ -3916,7 +3916,7 @@
       "ankommen",
       "lösen"
     ],
-    "tip": "\"Beschwerde einlegen/schreiben\" = to file a complaint. \"innerhalb von + Dativ\" = within. \"lösen\" = to solve/resolve."
+    "tip": "\"eine Beschwerde schreiben\" = to write a complaint. \"innerhalb von\" + dative = within. \"ein Problem lösen\" = to solve a problem."
   },
   {
     "id": "W133",
@@ -3946,7 +3946,7 @@
       "Überweisung",
       "dann"
     ],
-    "tip": "\"Einen Termin vereinbaren\" = to make an appointment. \"Wie wäre es mit...?\" = How about...? Konjunktiv II."
+    "tip": "\"einen Termin vereinbaren\" = to make an appointment. \"Wie wäre es mit ...?\" = How about ...? (\"wäre\" is Konjunktiv II and sounds polite.)"
   },
   {
     "id": "W134",
@@ -3975,7 +3975,7 @@
       "17 Uhr",
       "entspanne ich"
     ],
-    "tip": "\"Mittagspause\" = lunch break. \"an Projekten arbeiten\" = to work on projects. Temporale Adverbien zeigen die Reihenfolge."
+    "tip": "\"die Mittagspause\" = lunch break. \"an Projekten arbeiten\" = to work on projects. Time words such as \"danach\" and \"am Nachmittag\" show the order of events."
   },
   {
     "id": "W135",
@@ -4004,7 +4004,7 @@
       "Einkommen",
       "Besichtigungstermin"
     ],
-    "tip": "\"sich interessieren für + Akkusativ\" = to be interested in. \"ab sofort\" = from now on/immediately. \"betragen\" = to amount to."
+    "tip": "\"sich interessieren für\" + accusative = to be interested in. \"ab sofort\" = from now on, immediately. \"betragen\" = to amount to."
   },
   {
     "id": "W136",
@@ -4033,7 +4033,7 @@
       "450",
       "hältst"
     ],
-    "tip": "\"Was hältst du davon?\" = What do you think of it? \"Wir könnten...\" = Konjunktiv II für Vorschläge."
+    "tip": "\"Was hältst du davon?\" = What do you think of it? \"Wir könnten ...\" = We could ... (Konjunktiv II for suggestions)."
   },
   {
     "id": "W137",
@@ -4062,7 +4062,7 @@
       "warm und feucht",
       "liebe"
     ],
-    "tip": "\"bekannt sein für + Akkusativ\" = to be known for. Adjektivendungen nach unbestimmtem Artikel: eine große Stadt."
+    "tip": "\"bekannt sein für\" + accusative = to be known for. After \"eine\", the adjective ends in -e: \"eine schöne Stadt\"."
   },
   {
     "id": "W138",
@@ -4091,7 +4091,7 @@
       "wäre",
       "wollte"
     ],
-    "tip": "Konjunktiv II: hätte (haben), wäre (sein), könnte (können), würde + Infinitiv. Für höfliche Bitten und irreale Situationen."
+    "tip": "Konjunktiv II: \"hätte\" (haben), \"wäre\" (sein), \"könnte\" (können), \"würde\" + infinitive. Use it for polite requests and for situations that are not real."
   },
   {
     "id": "W139",
@@ -4120,7 +4120,7 @@
       "grundlegende",
       "Kursgebühren"
     ],
-    "tip": "\"hiermit\" = hereby (formell). \"Kenntnisse\" = knowledge/skills. \"Kursgebühren\" = course fees. \"mitteilen\" = to inform."
+    "tip": "\"hiermit\" = hereby (formal). \"Kenntnisse\" = knowledge, skills. \"Kursgebühren\" = course fees. \"mitteilen\" = to inform."
   },
   {
     "id": "W140",
@@ -4178,7 +4178,7 @@
       "nächste Woche",
       "verschieben"
     ],
-    "tip": "\"jdm. mitteilen, dass...\" = to inform sb. that... \"teilnehmen an + Dativ\" = to take part in. \"verschieben\" = to postpone."
+    "tip": "\"jemandem mitteilen, dass ...\" = to inform somebody that ... \"teilnehmen an\" + dative = to take part in. \"verschieben\" = to postpone."
   },
   {
     "id": "W142",
@@ -4207,7 +4207,7 @@
       "pro Woche",
       "Schlaf"
     ],
-    "tip": "\"Es ist wichtig, zu + Infinitiv\" = It is important to... \"meiden\" = to avoid. \"pro Woche\" = per week."
+    "tip": "\"Es ist wichtig, ... zu\" + infinitive = It is important to ... \"meiden\" = to avoid. \"pro Woche\" = per week."
   },
   {
     "id": "W143",
@@ -4240,7 +4240,7 @@
       "gelesen",
       "gefahren"
     ],
-    "tip": "Perfekt mit \"sein\": gehen→gegangen, fahren→gefahren, kommen→gekommen (Bewegung/Zustandsänderung). Mit \"haben\": kaufen, machen, arbeiten..."
+    "tip": "Verbs of movement and change form the Perfekt with \"sein\": \"kommen → ist gekommen\", \"fliegen → ist geflogen\". Most other verbs use \"haben\": \"machen → hat gemacht\", \"arbeiten → hat gearbeitet\"."
   },
   {
     "id": "W144",
@@ -4269,7 +4269,7 @@
       "gemütlich",
       "sehr gut"
     ],
-    "tip": "\"Das Preis-Leistungs-Verhältnis\" = value for money. \"Du solltest\" = you should (Konjunktiv II von sollen)."
+    "tip": "\"das Preis-Leistungs-Verhältnis\" = value for money. \"Du solltest ...\" = You should ... (Konjunktiv II of \"sollen\")."
   },
   {
     "id": "W145",
@@ -4298,7 +4298,7 @@
       "toll",
       "definitiv"
     ],
-    "tip": "\"handeln von + Dativ\" = to be about. \"spielen\" bei Film = \"der Film spielt in...\" = the movie is set in... \"weiterempfehlen\" = to recommend."
+    "tip": "\"handeln von\" + dative = to be about. \"Der Film spielt in ...\" = The film is set in ... \"weiterempfehlen\" = to recommend to others."
   },
   {
     "id": "W146",
@@ -4327,7 +4327,7 @@
       "Berufserfahrung",
       "Zuverlässigkeit"
     ],
-    "tip": "\"sich bewerben für + Akkusativ\" = to apply for. \"abgeschlossene Ausbildung\" = completed training/apprenticeship. \"verfügen über\" = to have/possess."
+    "tip": "\"sich bewerben um\" or \"für\" + accusative = to apply for. \"eine abgeschlossene Ausbildung\" = completed vocational training. \"verfügen über\" + accusative = to have, to possess."
   },
   {
     "id": "W147",
@@ -4360,7 +4360,7 @@
       "5",
       "einleiten"
     ],
-    "tip": "\"feststellen\" = to notice/establish. \"Ich fordere Sie auf, zu + Infinitiv\" = I request you to... \"rechtliche Schritte einleiten\" = to take legal steps."
+    "tip": "\"feststellen\" = to notice, to find out. \"Ich fordere Sie auf, ... zu\" + infinitive = I demand that you ... \"rechtliche Schritte einleiten\" = to take legal action."
   },
   {
     "id": "W148",
@@ -4393,7 +4393,7 @@
       "regionale",
       "vermeiden"
     ],
-    "tip": "\"beitragen zu + Dativ\" = to contribute to. \"Abfall trennen\" = to sort waste. \"Energie verbrauchen\" = to consume energy."
+    "tip": "\"beitragen zu\" + dative = to contribute to. \"Abfall trennen\" = to sort waste. \"Energie verbrauchen\" = to consume energy."
   },
   {
     "id": "W149",
@@ -4426,7 +4426,7 @@
       "Insgesamt",
       "selbstständig"
     ],
-    "tip": "\"Einerseits... Andererseits...\" = On the one hand... On the other hand. \"pendeln\" = to commute. \"sich konzentrieren\" = to concentrate."
+    "tip": "\"einerseits ..., andererseits ...\" = on the one hand ..., on the other hand ... \"pendeln\" = to commute. \"sich konzentrieren\" = to concentrate."
   },
   {
     "id": "W150",
@@ -4459,7 +4459,7 @@
       "Deshalb",
       "gesundes"
     ],
-    "tip": "\"Meiner Meinung nach\" = In my opinion. \"Kreativität hemmen\" = to inhibit creativity. \"Deshalb\" steht am Satzanfang → Verb an 2. Stelle!"
+    "tip": "\"meiner Meinung nach\" = in my opinion. \"Kreativität hemmen\" = to hold back creativity. When \"deshalb\" (therefore) starts the sentence, the verb comes straight after it."
   },
   {
     "id": "W151",
@@ -4488,7 +4488,7 @@
       "12345678",
       "schriftliche"
     ],
-    "tip": "\"kündigen\" = to terminate/cancel. \"zum nächstmöglichen Termin\" = at the earliest possible date. Vertragsart + Kündigung = formeller Brief."
+    "tip": "\"kündigen\" = to cancel, to give notice. \"zum nächstmöglichen Termin\" = at the earliest possible date. A cancellation is a formal letter, so name the contract and your customer number."
   },
   {
     "id": "W152",
@@ -4521,7 +4521,7 @@
       "bewussten",
       "finden"
     ],
-    "tip": "\"nicht mehr wegzudenken\" = indispensable. \"automatisiert werden\" = Passiv. \"einen bewussten Umgang finden\" = to find a mindful approach."
+    "tip": "\"nicht mehr wegzudenken\" = impossible to imagine life without. \"automatisiert werden\" = to be automated (passive). \"einen bewussten Umgang mit etwas finden\" = to find a mindful way of using something."
   },
   {
     "id": "W153",
@@ -4554,7 +4554,7 @@
       "Klimaschutz",
       "würde"
     ],
-    "tip": "\"dafür sein\" = to be in favour of. \"dazu beitragen, dass...\" = to contribute to the fact that. \"stehen lassen\" = to leave behind."
+    "tip": "\"dafür sein\" = to be in favour of it. \"dazu beitragen, dass ...\" = to help to bring about that ... \"das Auto stehen lassen\" = to leave the car at home."
   },
   {
     "id": "W154",
@@ -4587,7 +4587,7 @@
       "Kostüme",
       "ausgelassen"
     ],
-    "tip": "\"beeindruckend\" = impressive. \"ausgelassen\" = exuberant/lively. Berichte im Perfekt erzählen vergangene Ereignisse."
+    "tip": "\"beeindruckend\" = impressive. \"ausgelassen\" = lively, exuberant. A report about the past often mixes the Perfekt (\"ich habe ... besucht\") and the Präteritum (\"es gab\", \"es war\")."
   },
   {
     "id": "W155",
@@ -4714,7 +4714,7 @@
       "empfehlenswert",
       "Vorteile"
     ],
-    "tip": "\"in Kontakt bleiben\" = to stay in touch. \"verbreiten\" = to spread. \"empfehlenswert\" = recommendable. Passiv: \"können verbreitet werden\"."
+    "tip": "\"in Kontakt bleiben\" = to stay in touch. \"verbreiten\" = to spread. \"empfehlenswert\" = advisable. Passive with a modal verb: \"können verbreitet werden\" = can be spread."
   },
   {
     "id": "W159",
@@ -4747,7 +4747,7 @@
       "Umtausch",
       "Rückerstattung"
     ],
-    "tip": "\"aufhören zu + Infinitiv\" = to stop doing something. \"Garantie\" = warranty. \"Rückerstattung\" = refund. \"Umtausch\" = exchange."
+    "tip": "\"aufhören zu\" + infinitive = to stop doing something. \"die Garantie\" = warranty. \"die Rückerstattung\" = refund. \"der Umtausch\" = exchange."
   },
   {
     "id": "W160",
@@ -4809,7 +4809,7 @@
       "lernten",
       "möchte"
     ],
-    "tip": "Konjunktiv II Typ 1: Wenn-Satz = Konjunktiv, Hauptsatz = würde + Inf. ODER Konjunktiv. \"wäre, hätte, könnte, müsste\" direkt!"
+    "tip": "For unreal conditions, use the Konjunktiv II in both parts: \"Wenn ich reich wäre, würde ich ein Haus kaufen.\" \"haben\", \"sein\" and the modal verbs have their own forms: \"hätte\", \"wäre\", \"könnte\", \"müsste\"."
   },
   {
     "id": "W162",
@@ -4834,7 +4834,7 @@
       "in dem",
       "der"
     ],
-    "tip": "Relativpronomen richten sich nach dem Genus des Bezugsnomens: der→der/dem, die→die/der, das→das/dem. Mit Präp.: \"in dem\"→\"in dem\"."
+    "tip": "A relative pronoun takes its gender from the noun before it and its case from its job in the relative clause: \"der Freund, dem ich schreibe\" (dative). A preposition comes before the pronoun: \"der Zug, mit dem ich fahre\"."
   },
   {
     "id": "W163",
@@ -4863,7 +4863,7 @@
       "wird",
       "serviert"
     ],
-    "tip": "Passiv Präsens: werden + Partizip II. \"Das Haus wird gebaut.\" Agent mit \"von + Dativ\": \"von der Lehrerin erklärt.\""
+    "tip": "The passive in the present: \"werden\" + Partizip II: \"Der Brief wird geschrieben.\" The person who does it follows \"von\" + dative: \"von meinem Bruder\"."
   },
   {
     "id": "W164",
@@ -4892,7 +4892,7 @@
       "dass",
       "hätten"
     ],
-    "tip": "Indirekte Rede: \"ob\" für Ja/Nein-Fragen, \"dass\" für Aussagen. Konjunktiv I: sein→sei, haben→habe, kommen→komme."
+    "tip": "In reported speech, \"ob\" introduces a yes/no question and \"dass\" introduces a statement. The Konjunktiv I shows that you are repeating somebody else's words: \"er sei\" (sein), \"er habe\" (haben), \"er komme\" (kommen)."
   },
   {
     "id": "W165",
@@ -4925,7 +4925,7 @@
       "mit",
       "oder"
     ],
-    "tip": "Zweiteilige Konnektoren: sowohl...als auch, weder...noch, entweder...oder, nicht nur...sondern auch, je...desto."
+    "tip": "Two-part connectors: \"sowohl ... als auch\" (both ... and), \"weder ... noch\" (neither ... nor), \"entweder ... oder\" (either ... or), \"nicht nur ..., sondern auch\" (not only ... but also), \"je ..., desto\" (the more ..., the more)."
   },
   {
     "id": "W166",
@@ -4958,7 +4958,7 @@
       "Fähigkeiten",
       "persönliche"
     ],
-    "tip": "\"zur Verfügung stellen\" = to make available. \"Fähigkeiten\" = skills/abilities. \"ehrenamtlich\" = voluntary/honorary. \"knüpfen\" = to forge/build."
+    "tip": "\"zur Verfügung stellen\" = to make available. \"Fähigkeiten\" = skills, abilities. \"ehrenamtlich\" = voluntary, unpaid. \"Kontakte knüpfen\" = to make contacts."
   },
   {
     "id": "W167",
@@ -5024,7 +5024,7 @@
       "Ihnen",
       "Unterlagen"
     ],
-    "tip": "\"mit großem Interesse\" = with great interest. \"sich erkundigen nach\" = to enquire about. \"Unterlagen\" = documents/application materials."
+    "tip": "\"mit großem Interesse\" = with great interest. \"sich erkundigen nach\" + dative = to ask about. \"Unterlagen\" = documents, application papers."
   },
   {
     "id": "W169",
@@ -5057,7 +5057,7 @@
       "Teil",
       "Zeit"
     ],
-    "tip": "\"Herausforderungen\" = challenges. \"bewahren\" = to preserve. \"sich gewöhnen an + Akkusativ\" = to get used to. \"Migrationshintergrund\" = migration background."
+    "tip": "\"Herausforderungen\" = challenges. \"bewahren\" = to preserve. \"sich gewöhnen an\" + accusative = to get used to. \"der Migrationshintergrund\" = migration background."
   },
   {
     "id": "W170",
@@ -5090,7 +5090,7 @@
       "bedeutet",
       "Homogenisierung"
     ],
-    "tip": "\"Homogenisierung\" = homogenization (Vereinheitlichung von Kulturen). \"Armut\" = poverty. \"Reichtum\" = wealth. \"weltweiter Handel\" = global trade."
+    "tip": "\"die Homogenisierung\" = cultures becoming more and more alike. \"die Armut\" = poverty. \"der Reichtum\" = wealth. \"der weltweite Handel\" = global trade."
   },
   {
     "id": "W171",
@@ -5119,7 +5119,7 @@
       "lerne",
       "ein"
     ],
-    "tip": "\"heißen\" = to be called. \"Lernst du?\" – Verb kommt an erste Stelle bei Ja/Nein-Fragen. \"seit + Dativ\" für Zeitdauer."
+    "tip": "\"heißen\" = to be called. In a yes/no question the verb comes first: \"Hast du heute Zeit?\" \"seit\" + dative = for, since: \"seit einem Jahr\" = for a year."
   },
   {
     "id": "W172",
@@ -5148,7 +5148,7 @@
       "Holz",
       "weiß"
     ],
-    "tip": "Adjektivendungen beim unbestimmten Artikel: \"ein blaues Sofa\" (N neutr). Präpositionen der Lage immer mit Dativ."
+    "tip": "After \"ein\", an adjective before a neuter noun ends in -es: \"ein neues Haus\". To say where something is, use the dative after \"an\", \"in\" and \"vor\": \"an der Tür\", \"vor dem Haus\"."
   },
   {
     "id": "W173",
@@ -5177,7 +5177,7 @@
       "das Museum besuchen",
       "spazieren gehen"
     ],
-    "tip": "\"Wer ist dabei?\" = Who is in? Ich schlage vor, dass + Nebensatz (Verb ans Ende!). \"dauern\" = to take (time)."
+    "tip": "\"Wer ist dabei?\" = Who is in? \"Ich schlage vor, dass ...\" = I suggest that ... After \"dass\" the verb goes to the end. \"dauern\" = to take (time)."
   },
   {
     "id": "W174",
@@ -5239,7 +5239,7 @@
       "Wasser",
       "ihm"
     ],
-    "tip": "\"mit ihm\" – Dativ von \"er\" (maskulin). Das Pronomen richtet sich nach dem Genus des Tieres!"
+    "tip": "\"mit\" always takes the dative: \"mit ihm\" (masculine and neuter), \"mit ihr\" (feminine). The pronoun follows the gender of the animal: \"der Hund\" → \"er\", \"die Katze\" → \"sie\"."
   },
   {
     "id": "W176",
@@ -5334,7 +5334,7 @@
       "heiß und sonnig",
       "möchte"
     ],
-    "tip": "Briefe beginnen mit Ort und Datum. \"Ich freue mich über + Akkusativ\" = I am happy about. \"einen Brief beantworten\" = to reply to a letter."
+    "tip": "A letter starts with the place and the date. \"sich freuen über\" + accusative = to be happy about. \"einen Brief beantworten\" = to answer a letter."
   },
   {
     "id": "W179",
@@ -5369,7 +5369,7 @@
       "genug",
       "bewusster"
     ],
-    "tip": "\"sich ernähren\" = to eat/nourish oneself (reflexiv). \"schonen\" = to protect/spare. \"Eisen\" = iron (mineral). \"vegan\" = vegan."
+    "tip": "\"sich ernähren\" = to eat, to follow a diet (reflexive). \"schonen\" = to protect, to go easy on. \"das Eisen\" = iron (the mineral)."
   },
   {
     "id": "W180",
@@ -5426,7 +5426,7 @@
       "Die",
       "Das"
     ],
-    "tip": "Artikel: maskulin = der, feminin = die, neutral = das. \"das Mädchen\" ist neutral, obwohl weiblich! Genus muss auswendig gelernt werden."
+    "tip": "The articles: \"der\" = masculine, \"die\" = feminine, \"das\" = neuter. \"das Mädchen\" (the girl) is neuter because all nouns ending in -chen are neuter. Learn every noun together with its article."
   },
   {
     "id": "W182",
@@ -5455,7 +5455,7 @@
       "bin",
       "hast"
     ],
-    "tip": "Regelmäßige Verben: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. \"sein\" und \"haben\" sind unregelmäßig."
+    "tip": "Regular verb endings: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. \"sein\" and \"haben\" are irregular."
   },
   {
     "id": "W183",
@@ -5484,7 +5484,7 @@
       "müssen",
       "Kannst"
     ],
-    "tip": "Modalverben: ich/er/sie/es hat keine Endung: ich kann, er will, sie muss! Im Satz: Modalverb + Infinitiv am Ende."
+    "tip": "With \"ich\" and \"er/sie/es\", \"können\", \"müssen\", \"dürfen\", \"wollen\" and \"sollen\" have no ending: \"ich kann\", \"er will\", \"sie muss\". The second verb stands at the end as an infinitive: \"Ich kann gut schwimmen.\""
   },
   {
     "id": "W184",
@@ -5513,7 +5513,7 @@
       "die",
       "für"
     ],
-    "tip": "Präpositionen mit immer Akkusativ: durch, für, gegen, ohne, um, bis, entlang (nach dem Nomen). Merksatz: DuFür GeGe ohne Um!"
+    "tip": "These prepositions always take the accusative: \"durch\" (through), \"für\" (for), \"gegen\" (against), \"ohne\" (without), \"um\" (around), \"bis\" (until). \"entlang\" (along) comes after the noun: \"den Fluss entlang\"."
   },
   {
     "id": "W185",
@@ -5538,7 +5538,7 @@
       "obwohl",
       "bevor"
     ],
-    "tip": "\"damit\" = so that (für Ziel). \"weil\" = because (für Grund). \"obwohl\" = although. \"bevor/nachdem\" = before/after. Alle schieben das Verb ans Ende!"
+    "tip": "\"damit\" = so that (a goal). \"weil\" = because (a reason). \"obwohl\" = although. \"bevor\" = before. \"nachdem\" = after. All of them send the verb to the end."
   },
   {
     "id": "W186",
@@ -5567,7 +5567,7 @@
       "vor",
       "zwölf"
     ],
-    "tip": "\"am + Ordinalzahl + Monat\": am fünften Mai. Ordinalzahlen: 1.=erste, 2.=zweite, 3.=dritte, dann ...te/-ste. \"halb neun\" = 8:30!"
+    "tip": "Dates use ordinal numbers. After \"am\" they end in -en: \"am zehnten Mai\" = on the tenth of May. Up to 19 add -t (zehnt-), from 20 on add -st (zwanzigst-). \"halb neun\" = 8:30!"
   },
   {
     "id": "W187",
@@ -5593,7 +5593,7 @@
       "die",
       "das"
     ],
-    "tip": "Wechselpräpositionen: an, auf, hinter, in, neben, über, unter, vor, zwischen. Lage → Dativ (wo?). Bewegung → Akkusativ (wohin?)."
+    "tip": "Two-way prepositions: an, auf, hinter, in, neben, über, unter, vor, zwischen. Where is it? (\"wo?\") → dative. Where is it going? (\"wohin?\") → accusative."
   },
   {
     "id": "W188",
@@ -5618,7 +5618,7 @@
       "des",
       "seiner"
     ],
-    "tip": "Genitiv: maskulin/neutral = des+Nomen+(e)s. feminin/Plural = der. Präpositionen mit Genitiv: trotz, wegen, während, anstatt."
+    "tip": "The genitive: masculine and neuter nouns take \"des\" and add -s or -es: \"des Mannes\". Feminine and plural nouns take \"der\": \"der Frau\". \"trotz\" (despite), \"wegen\" (because of), \"während\" (during) and \"anstatt\" (instead of) take the genitive."
   },
   {
     "id": "W189",
@@ -5655,7 +5655,7 @@
       "leite",
       "weiter"
     ],
-    "tip": "Trennbare Verben: Präfix geht ans Satzende! \"aufstehen\" → ich stehe ... auf. Im Infinitiv/Nebensatz bleiben sie zusammen."
+    "tip": "Separable verbs: in a main clause the prefix goes to the end: \"einkaufen\" → \"Ich kaufe heute ein.\" In the infinitive and after words like \"weil\" and \"dass\", the verb stays together: \"weil ich heute einkaufe\"."
   },
   {
     "id": "W190",
@@ -5717,7 +5717,7 @@
       "gekocht",
       "Musik"
     ],
-    "tip": "Wochenendberichte = Perfekt! Verben mit \"sein\": gehen→gegangen, kommen→gekommen. Mit \"haben\": essen→gegessen, trinken→getrunken."
+    "tip": "To talk about your weekend, use the Perfekt. With \"sein\": \"kommen → ist gekommen\", \"fahren → ist gefahren\". With \"haben\": \"lesen → hat gelesen\", \"spielen → hat gespielt\"."
   },
   {
     "id": "W192",
@@ -5781,7 +5781,7 @@
       "esse",
       "Wochenende"
     ],
-    "tip": "\"schmecken\" = to taste/to be delicious. \"würzig\" = spicy/flavorful. \"Man kocht es\" = one cooks it / it is cooked (unpersönliches Subjekt)."
+    "tip": "\"schmecken\" = to taste. \"würzig\" = full of flavour (\"scharf\" = hot, spicy). \"man\" = people in general: \"Man isst es mit Reis\" = You eat it with rice."
   },
   {
     "id": "W194",
@@ -5810,7 +5810,7 @@
       "dreimal",
       "kostet"
     ],
-    "tip": "\"Was kann ich für Sie tun?\" = How can I help you? \"ein Rezept\" = a prescription. \"dreimal pro/am Tag\" = three times a day."
+    "tip": "\"Was kann ich für Sie tun?\" = How can I help you? \"ein Rezept\" = a prescription. \"dreimal pro Tag\" and \"dreimal am Tag\" both mean three times a day."
   },
   {
     "id": "W195",
@@ -5843,7 +5843,7 @@
       "zunehmende",
       "kritisiert"
     ],
-    "tip": "\"Zugehörigkeit\" = belonging/solidarity. \"Schattenseiten\" = dark sides. \"Kommerzialisierung\" = commercialization. Passiv: \"wird kritisiert\"."
+    "tip": "\"die Zugehörigkeit\" = belonging. \"Schattenseiten\" = dark sides. \"die Kommerzialisierung\" = commercialisation. Passive: \"wird kritisiert\" = is criticised."
   },
   {
     "id": "W196",
@@ -5872,7 +5872,7 @@
       "ihn",
       "es"
     ],
-    "tip": "Nominativ: er/sie/es. Akkusativ: ihn/sie/es. Dativ: ihm/ihr/ihm. \"ihn\" = maskulin Akkusativ! \"ihm\" = maskulin Dativ."
+    "tip": "Nominative: er/sie/es. Accusative: ihn/sie/es. Dative: ihm/ihr/ihm. Do not mix up \"ihn\" (him, accusative) and \"ihm\" (to him, dative)."
   },
   {
     "id": "W197",
@@ -5905,7 +5905,7 @@
       "Schönste",
       "freundliche"
     ],
-    "tip": "\"seit + Dativ\" für Zeitdauer die noch läuft: \"seit zwei Jahren\" (ich arbeite noch dort). \"bestehen aus + Dativ\" = to consist of."
+    "tip": "\"seit\" + dative, with the present tense, for something that is still going on: \"Ich wohne seit drei Jahren hier\" = I have been living here for three years. \"bestehen aus\" + dative = to consist of."
   },
   {
     "id": "W198",
@@ -5929,7 +5929,7 @@
       "zu",
       "sodass"
     ],
-    "tip": "\"um...zu + Infinitiv\" = in order to (gleiche Subjekt!). \"sodass + Nebensatz\" = so that/with the result that. \"damit\" wenn verschiedene Subjekte!"
+    "tip": "\"um ... zu\" + infinitive = in order to. Use it when both parts have the same subject. If the subjects are different, use \"damit\". \"sodass\" shows a result = so that, with the result that."
   },
   {
     "id": "W199",
@@ -5962,7 +5962,7 @@
       "ehrlicher",
       "loyaler"
     ],
-    "tip": "Adjektive ohne Artikel: starke Endung: \"ehrlicher Mensch\" (Nominativ maskulin). \"hilfsbereit\" = helpful. \"loyal\" = loyal."
+    "tip": "After \"ein\", an adjective before a masculine noun ends in -er (nominative): \"ein netter Mann\" = a nice man. \"hilfsbereit\" = helpful. \"ehrlich\" = honest."
   },
   {
     "id": "W200",

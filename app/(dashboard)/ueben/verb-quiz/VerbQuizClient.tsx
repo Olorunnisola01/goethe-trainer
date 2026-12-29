@@ -749,7 +749,7 @@ export function VerbQuizClient() {
                       onChange={e => setTyped(e.target.value)}
                       onKeyDown={e => { if (e.key === 'Enter' && !fitgDone) submitFITG(); }}
                       disabled={fitgDone}
-                      placeholder="Konjugierte Form eingeben…"
+                      placeholder="Type the conjugated form…"
                       style={{
                         flex: 1, padding: '11px 16px', borderRadius: 8, fontSize: 15, fontWeight: 600,
                         fontFamily: 'var(--font-lora, Lora), serif',
@@ -897,7 +897,7 @@ export function VerbQuizClient() {
               <div style={{ fontFamily: 'var(--font-lora, Lora), serif', fontSize: 16, fontWeight: 600, marginBottom: 6 }}>
                 Keine Fragen gefunden
               </div>
-              <div style={{ fontSize: 13 }}>Bitte Filter in der Seitenleiste anpassen.</div>
+              <div style={{ fontSize: 13 }}>Please change the filters in the side panel.</div>
             </div>
           )}
         </div>

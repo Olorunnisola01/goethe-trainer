@@ -123,7 +123,7 @@ export function KonversationClient() {
               <RolePlay />
               <div className="ub-empty" style={{ paddingTop: 20 }}>
                 <div style={{ fontSize: 32, marginBottom: 10 }}>💬</div>
-                <div>…oder wähle links einen vorgefertigten Dialog zum Anhören.</div>
+                <div>… or choose a ready-made dialogue from the list and listen to it.</div>
               </div>
             </div>
           ) : (
@@ -197,10 +197,11 @@ export function KonversationClient() {
 
               {/* Practice tip */}
               <div style={{ marginTop: 24, background: 'var(--amber-bg)', border: '1px solid var(--amber-bd)', borderRadius: 10, padding: '14px 16px' }}>
-                <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--amber)', textTransform: 'uppercase', letterSpacing: '.05em', marginBottom: 6 }}>💡 Übungstipp</div>
+                <div style={{ fontSize: 11.5, fontWeight: 700, color: 'var(--amber)', textTransform: 'uppercase', letterSpacing: '.05em', marginBottom: 6 }}>💡 Practice tip</div>
                 <div style={{ fontSize: 12.5, color: 'var(--ink2)', lineHeight: 1.6 }}>
-                  Höre den Dialog zuerst komplett an. Dann spiele eine Rolle nach:
-                  klicke auf 🔊 bei jeder Zeile und spreche nach. Nutze „Übersetzung zeigen" zum Verständnis-Check.
+                  First, listen to the whole dialogue. Then choose one person and play that role:
+                  tap 🔊 on each of their lines, listen, and repeat it out loud. The English under each line
+                  helps you check that you have understood.
                 </div>
               </div>
             </div>

@@ -265,7 +265,7 @@ export function SprechenClient() {
             <div className="ub-empty" style={{ paddingTop: 80 }}>
               <div style={{ fontSize: 52, marginBottom: 14 }}>🎙</div>
               <div style={{ fontFamily: 'var(--font-lora)', fontWeight: 600, fontSize: 16, color: 'var(--ink2)', fontStyle: 'normal', marginBottom: 6 }}>Sprechen üben</div>
-              <div>Wähle eine Aufgabe aus der Liste</div>
+              <div>Choose a task from the list</div>
             </div>
           ) : (
             <div style={{ maxWidth: 680 }}>
@@ -326,16 +326,16 @@ export function SprechenClient() {
                   <button
                     className={`ub-mic${recording ? ' recording' : ''}`}
                     onClick={recording ? stopRecording : startRecording}
-                    title={recording ? 'Aufnahme stoppen' : 'Aufnahme starten'}
+                    title={recording ? 'Stop recording' : 'Start recording'}
                   >
                     {recording ? '⏹' : '🎤'}
                   </button>
                   <div>
                     <div style={{ fontSize: 13, fontWeight: 600, color: recording ? 'var(--red)' : 'var(--ink2)' }}>
-                      {recording ? '🔴 Aufnahme läuft…' : 'Zum Sprechen klicken'}
+                      {recording ? '🔴 Recording…' : 'Tap the microphone to speak'}
                     </div>
                     <div style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 3 }}>
-                      Spracherkennungs-API (Chrome empfohlen)
+                      Speech recognition works best in Chrome
                     </div>
                   </div>
                 </div>
@@ -343,7 +343,7 @@ export function SprechenClient() {
                 {/* Transcript */}
                 <div className="ub-section-h" style={{ marginTop: 14 }}>Deine Antwort</div>
                 <div className={`ub-transcript${!transcript ? ' empty' : ''}`}>
-                  {transcript || 'Deine gesprochene Antwort erscheint hier…'}
+                  {transcript || 'What you say will appear here…'}
                 </div>
                 {recError && (
                   <div style={{ fontSize: 12, color: 'var(--red)', background: '#fef2f2', border: '1px solid #fecaca', borderRadius: 8, padding: '7px 10px', marginTop: 8 }}>
@@ -426,13 +426,13 @@ export function SprechenClient() {
 
                 {showScript && (
                   <div className="ub-feedback good" style={{ marginTop: 12 }}>
-                    <h4>✏️ Leitfragen für deine Antwort</h4>
+                    <h4>✏️ How to build your answer</h4>
                     <p style={{ fontSize: 12.5, color: 'var(--ink2)', lineHeight: 1.65 }}>
-                      Beantworte die Aufgabe vollständig und strukturiert. Nutze vollständige Sätze auf Deutsch.
-                      Überprüfe danach deine Antwort mit den Bewertungskriterien.
+                      Answer every part of the task in a clear order, and speak in full German sentences.
+                      Then check your answer against the assessment criteria (Bewertungskriterien).
                     </p>
                     <p style={{ fontSize: 11.5, color: 'var(--muted)', marginTop: 8 }}>
-                      💡 Tipp: Übe zuerst ohne Zeitlimit, dann mit Timer.
+                      💡 Tip: Practise without a time limit first, then with the timer.
                     </p>
                   </div>
                 )}

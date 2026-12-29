@@ -517,7 +517,7 @@ export function GramQuizClient() {
               <div style={{ fontFamily: 'var(--font-lora, Lora), serif', fontSize: 16, fontWeight: 600, marginBottom: 6 }}>
                 Keine Fragen gefunden
               </div>
-              <div style={{ fontSize: 13 }}>Bitte Filter in der Seitenleiste anpassen.</div>
+              <div style={{ fontSize: 13 }}>Please change the filters in the side panel.</div>
             </div>
           )}
         </div>

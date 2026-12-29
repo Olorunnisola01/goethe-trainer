@@ -256,7 +256,7 @@ export function HoerenClient() {
             <div className="ub-empty" style={{ paddingTop: 80 }}>
               <div style={{ fontSize: 52, marginBottom: 14 }}>🎧</div>
               <div style={{ fontFamily: 'var(--font-lora)', fontWeight: 600, fontSize: 16, color: 'var(--ink2)', fontStyle: 'normal', marginBottom: 6 }}>Hörverstehen üben</div>
-              <div>Wähle eine Einheit aus der Liste</div>
+              <div>Choose a unit from the list</div>
             </div>
           ) : selectedExam ? (
             <ExamPane
@@ -342,7 +342,7 @@ function ExamPane({
             </span>
             <span>{teil.title}</span>
             <span style={{ marginLeft: 'auto', fontSize: 11, color: 'var(--muted)', background: 'var(--faint)', padding: '2px 8px', borderRadius: 100 }}>
-              Max. {teil.maxPlays}× anhören
+              Plays allowed: {teil.maxPlays}
             </span>
           </div>
           <div className="lst-teil-instr">{teil.instructions}</div>

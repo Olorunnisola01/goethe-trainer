@@ -125,7 +125,7 @@ export function SchreibenClient() {
 
   /* fetch exercises */
   useEffect(() => {
-    fetch('/data/write.json?v=2')
+    fetch('/data/write.json?v=3')
       .then(r => r.json())
       .then((data: WriteExercise[]) => {
         const wanted = data.find(e => e.id === new URLSearchParams(window.location.search).get('id'));   // link from the study plan
@@ -282,7 +282,7 @@ export function SchreibenClient() {
             <div className="ub-empty" style={{ paddingTop: 80 }}>
               <div style={{ fontSize: 52, marginBottom: 14 }}>✍️</div>
               <div style={{ fontFamily: 'var(--font-lora)', fontWeight: 600, fontSize: 16, color: 'var(--ink2)', fontStyle: 'normal', marginBottom: 6 }}>Schreibübungen</div>
-              <div style={{ color: 'var(--muted)', fontSize: 13 }}>Wähle eine Übung aus der Liste</div>
+              <div style={{ color: 'var(--muted)', fontSize: 13 }}>Choose an exercise from the list</div>
               <div style={{ marginTop: 20, display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center' }}>
                 {(['A1','A2','B1','B2'] as Level[]).map(lv => (
                   <div key={lv} style={{ padding: '8px 16px', borderRadius: 10, background: LEVEL_BG[lv], border: `1px solid ${LEVEL_BD[lv]}`, fontSize: 12, color: LEVEL_COLOR[lv], fontWeight: 700 }}>
@@ -332,7 +332,7 @@ export function SchreibenClient() {
                   borderRadius: 12, padding: '12px 16px', marginBottom: 18,
                 }}>
                   <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: '.06em', marginBottom: 10 }}>
-                    📦 Wortbox — klicke ein Wort zum Einfügen
+                    📦 Word box: tap a word to put it in a gap
                   </div>
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: 7 }}>
                     {selected.bank.map((word, i) => {
@@ -490,7 +490,7 @@ export function SchreibenClient() {
                 background: 'var(--amber-bg)', border: '1px solid var(--amber-bd)',
                 borderRadius: 10, padding: '12px 16px',
               }}>
-                <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--amber)', textTransform: 'uppercase', letterSpacing: '.05em' }}>💡 Grammatik-Tipp: </span>
+                <span style={{ fontSize: 11, fontWeight: 700, color: 'var(--amber)', textTransform: 'uppercase', letterSpacing: '.05em' }}>💡 Grammar tip: </span>
                 <span style={{ fontSize: 12.5, color: 'var(--ink2)', lineHeight: 1.6 }}>{selected.tip}</span>
               </div>
 

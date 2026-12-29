@@ -153,7 +153,7 @@ export function LesenClient() {
             <div className="ub-empty" style={{ paddingTop: 80 }}>
               <div style={{ fontSize: 52, marginBottom: 14 }}>📖</div>
               <div style={{ fontFamily: 'var(--font-lora)', fontWeight: 600, fontSize: 16, color: 'var(--ink2)', fontStyle: 'normal', marginBottom: 6 }}>Leseverstehen</div>
-              <div>Wähle einen Text aus der Liste</div>
+              <div>Choose a text from the list</div>
             </div>
           ) : (
             <div style={{ maxWidth: 680 }}>

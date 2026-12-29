@@ -42,12 +42,12 @@ export function WritingFeedback({ scenario, level }: { scenario: string; level: 
   return (
     <div style={{ marginTop: 18, background: 'var(--bg2)', border: '1px solid var(--border)', borderRadius: 12, padding: '14px 16px' }}>
       <div style={{ fontSize: 10.5, fontWeight: 700, color: 'var(--muted)', textTransform: 'uppercase', letterSpacing: '.06em', marginBottom: 8 }}>
-        ✍️ Freie Antwort schreiben — KI korrigiert
+        ✍️ Write your own answer and let the AI correct it
       </div>
       <textarea
         value={text}
         onChange={e => setText(e.target.value)}
-        placeholder="Schreibe hier deine eigene Antwort auf Deutsch…"
+        placeholder="Write your own answer in German here…"
         rows={4}
         style={{ width: '100%', resize: 'vertical', padding: '10px 12px', borderRadius: 10, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)', fontSize: 14, fontFamily: 'inherit', lineHeight: 1.6, outline: 'none' }}
       />

@@ -240,7 +240,7 @@ export function KarteikartenClient() {
           onClick={() => setSrsMode(m => !m)}
           className={clsx('px-4 py-1.5 rounded-full text-xs font-semibold border transition-colors ml-auto',
             srsMode ? 'bg-violet-600 text-white border-violet-600' : 'bg-white text-gray-600 border-gray-200 hover:border-violet-300')}
-          title="Intelligente Wiederholung (SM-2): nur fällige Karten"
+          title="Smart review (SM-2): shows only the cards that are due"
         >
           🧠 SRS{srsMode ? ` · ${dueCount} fällig` : ''}
         </button>
@@ -288,7 +288,7 @@ export function KarteikartenClient() {
         <div className="border border-gray-200 rounded-2xl p-10 text-center space-y-3">
           <div className="text-5xl">✅</div>
           <h2 className="text-xl font-bold" style={{ color: 'var(--ink)' }}>Alles wiederholt!</h2>
-          <p className="text-sm" style={{ color: 'var(--muted)' }}>Für dieses Level sind aktuell keine Karten fällig. Komm später wieder — oder schalte SRS aus, um frei zu üben.</p>
+          <p className="text-sm" style={{ color: 'var(--muted)' }}>No cards are due for this level right now. Come back later, or switch SRS off to practise freely.</p>
           <button onClick={() => setSrsMode(false)} className="px-6 py-2.5 bg-green-600 text-white rounded-xl font-semibold text-sm">Frei üben</button>
         </div>
       ) : done ? (
@@ -327,7 +327,7 @@ export function KarteikartenClient() {
           {!flipped ? (
             <>
               <p className="text-3xl font-bold text-gray-900 mb-2">{current.w}</p>
-              <p className="text-xs text-gray-400 mt-4">Tippen zum Aufdecken</p>
+              <p className="text-xs text-gray-400 mt-4">Tap to see the answer</p>
             </>
           ) : (
             <>
@@ -384,9 +384,10 @@ export function KarteikartenClient() {
         </button>
       )}
       {!done && current && (
-        <p className="text-center text-xs" style={{ color: 'var(--muted)' }}>
-          💡 Wischen: → bekannt · ← nochmal &nbsp;·&nbsp; Tasten: Leertaste umdrehen, ←/→ bewerten, R vorlesen
-        </p>
+        <div className="text-center text-xs" style={{ color: 'var(--muted)', lineHeight: 1.7 }}>
+          <p>💡 Turn the card over first. Then swipe right if you know the word (Bekannt), or swipe left to see it again (Nochmal).</p>
+          <p>On a keyboard: Space turns the card, → means Bekannt, ← means Nochmal, and R reads the word aloud.</p>
+        </div>
       )}
     </div>
   );

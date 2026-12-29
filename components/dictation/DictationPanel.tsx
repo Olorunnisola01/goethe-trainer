@@ -90,7 +90,7 @@ export function DictationPanel({ script }: { script: string }) {
         value={input}
         onChange={e => !checked && setInput(e.target.value)}
         disabled={checked}
-        placeholder="Tippe, was du hörst…"
+        placeholder="Type what you hear…"
         rows={2}
         onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); checked ? next() : check(); } }}
         style={{ width: '100%', resize: 'vertical', padding: '10px 12px', borderRadius: 10, border: '1px solid var(--border)', background: 'var(--bg)', color: 'var(--ink)', fontSize: 14.5, fontFamily: 'inherit', lineHeight: 1.6, outline: 'none' }}

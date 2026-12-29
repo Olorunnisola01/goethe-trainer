@@ -208,7 +208,7 @@ function WordTip({ tip, onClose, onSpeak }: { tip: WordTipState; onClose: () => 
             display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 8,
             cursor: dragging ? 'grabbing' : 'grab',
           }}
-          title="Zum Verschieben ziehen"
+          title="Drag to move"
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: 7, minWidth: 0 }}>
             <span style={{ fontSize: 15 }}>🇩🇪</span>
@@ -522,7 +522,7 @@ function StoryReader({
 
       {/* Hint for word click */}
       <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 14, display: 'flex', alignItems: 'center', gap: 6 }}>
-        <span style={{ borderBottom: '1px dotted rgba(0,0,0,0.3)' }}>Wort</span> antippen für Übersetzung &amp; Wortart
+        <span>Tap a <span style={{ borderBottom: '1px dotted rgba(0,0,0,0.3)' }}>word</span> to see its translation and part of speech</span>
       </div>
 
       {/* German text */}
@@ -914,7 +914,7 @@ export function GeschichtenClient() {
           <div className="ub-empty" style={{ paddingTop: 60 }}>
             <div style={{ fontSize: 52, marginBottom: 14 }}>📖</div>
             <div style={{ fontFamily: 'var(--font-lora)', fontWeight: 600, fontSize: 16, color: 'var(--ink2)', fontStyle: 'normal', marginBottom: 6 }}>Kurzgeschichten</div>
-            <div>Wähle eine Geschichte aus der Liste</div>
+            <div>Choose a story from the list</div>
             <div style={{ marginTop: 20, display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'center' }}>
               {levelsPresent.map(lv => (
                 <div key={lv} style={{ padding: '8px 16px', borderRadius: 10, background: LEVEL_BG[lv], border: `1px solid ${LEVEL_BD[lv]}`, fontSize: 12, color: LEVEL_COLOR[lv], fontWeight: 700 }}>

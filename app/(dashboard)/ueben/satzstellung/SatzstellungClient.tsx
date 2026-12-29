@@ -718,7 +718,7 @@ export function SatzstellungClient() {
 
                   {/* Instruction */}
                   <p style={{ fontSize: 13, color: 'var(--muted)', marginBottom: 12 }}>
-                    Bringe die Wörter in die richtige Reihenfolge. Klicke oder ziehe die Wörter.
+                    Put the words in the correct order. Tap or drag the words.
                   </p>
 
                   {/* ── ANSWER ROW (drop zone) ── */}
@@ -935,7 +935,7 @@ export function SatzstellungClient() {
               <div style={{ fontFamily: 'var(--font-lora,Lora),serif', fontSize: 16, fontWeight: 600, marginBottom: 6 }}>
                 Keine Sätze gefunden
               </div>
-              <div style={{ fontSize: 13 }}>Bitte Filter in der Seitenleiste anpassen.</div>
+              <div style={{ fontSize: 13 }}>Please change the filters in the side panel.</div>
             </div>
           )}
         </div>

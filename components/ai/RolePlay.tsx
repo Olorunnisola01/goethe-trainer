@@ -110,7 +110,7 @@ export function RolePlay() {
     return (
       <div style={{ background: 'var(--bg2)', border: '1px solid var(--border)', borderRadius: 16, padding: '18px 20px', marginBottom: 24 }}>
         <div style={{ fontFamily: 'var(--font-lora, Lora), serif', fontSize: 17, fontWeight: 800, color: 'var(--ink)', marginBottom: 4 }}>🎭 KI-Rollenspiel</div>
-        <div style={{ fontSize: 12.5, color: 'var(--muted)', marginBottom: 14 }}>Wähle eine Situation und sprich (oder tippe) auf Deutsch mit der KI. Sie bleibt in ihrer Rolle und korrigiert dich sanft.</div>
+        <div style={{ fontSize: 12.5, color: 'var(--muted)', marginBottom: 14 }}>Choose a situation and speak (or type) in German with the AI. It stays in its role and gently corrects you.</div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: 10 }}>
           {SCENARIOS.map(s => (
             <button key={s.id} onClick={() => start(s)}
