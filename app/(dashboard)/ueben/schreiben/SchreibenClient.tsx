@@ -125,7 +125,7 @@ export function SchreibenClient() {
 
   /* fetch exercises */
   useEffect(() => {
-    fetch('/data/write.json?v=3')
+    fetch('/data/write.json?v=4')
       .then(r => r.json())
       .then((data: WriteExercise[]) => {
         const wanted = data.find(e => e.id === new URLSearchParams(window.location.search).get('id'));   // link from the study plan
