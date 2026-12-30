@@ -147,18 +147,38 @@
 .collage span { position: relative; overflow: hidden; }
 
 /* ── Results ── */
-.result { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px 26px; padding: 22px 18px; }
-.ring { position: relative; flex-shrink: 0; width: 128px; height: 128px; }
+.result { display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 22px 16px 16px; }
+.ring { position: relative; flex-shrink: 0; width: 124px; height: 124px; }
 .ring svg { display: block; width: 100%; height: 100%; transform: rotate(-90deg); }
 .ring circle { fill: none; stroke: var(--border); stroke-width: 9; }
 .ring .val { stroke: var(--tone); stroke-linecap: round; }
-.ring div { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; font-size: 28px; font-weight: 800; line-height: 1.1; color: var(--ink); font-variant-numeric: tabular-nums; }
-.ring small { font-size: 12.5px; font-weight: 600; color: var(--muted); }
-.verdict { flex: 1 1 240px; max-width: 460px; }
+.ring div { position: absolute; inset: 0; display: grid; place-content: center; font-size: 35px; font-weight: 800; line-height: 1; letter-spacing: -.02em; color: var(--ink); font-variant-numeric: tabular-nums; }
+.ring small { margin-left: 2px; font-size: 18px; font-weight: 700; letter-spacing: 0; color: var(--muted); }
+.verdict { width: 100%; min-width: 0; text-align: center; }
 .verdict h2 { font-family: var(--font-lora), serif; font-size: 23px; font-weight: 700; color: var(--ink); }
-.verdict > p { margin: 4px 0 14px !important; font-size: 14px; color: var(--ink2); }
+.verdict > p { margin-top: 4px; font-size: 14px; color: var(--muted); }
+.tally { margin: 14px 0 !important; text-align: left; }
+.tally dt { display: flex; align-items: center; gap: 4px; }
+.tally dd { font-size: 24px; line-height: 1.25; }
+.good :is(dt, dd) { color: var(--green); }
+.bad :is(dt, dd) { color: var(--red); }
 .row { display: flex; flex-wrap: wrap; gap: 10px; }
 .row .btn { flex: 1 1 170px; }
+.verdict .btn { flex: 1 1 auto; padding: 0 14px; white-space: nowrap; }
+@container quiz (min-width: 560px) {
+  .result { flex-direction: row; gap: 30px; padding: 24px 28px; }
+  .ring { width: 150px; height: 150px; }
+  .ring div { font-size: 41px; }
+  .ring small { font-size: 20px; }
+  .verdict { flex: 1; width: auto; text-align: left; }
+  .tally div { padding: 9px 16px; }
+}
+@container quiz (max-width: 300px) {   /* tablet with the group list open */
+  .tally div { padding: 8px; }
+  .tally dd { font-size: 20px; }
+  .verdict .btn { max-width: 100%; padding: 0 8px; font-size: 13px; white-space: normal; }
+  .review .thumb { display: none; }
+}
 .review h2 { padding: 14px 16px 10px; font-size: 15px; font-weight: 700; color: var(--ink); }
 .review ul { margin: 0; padding: 0; list-style: none; }
 .review li { display: flex; align-items: center; gap: 12px; padding: 9px 16px; border-top: 1px solid var(--border); }

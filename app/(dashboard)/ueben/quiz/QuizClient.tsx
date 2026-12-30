@@ -583,6 +583,11 @@ function Quiz({ chapter }: { chapter: string }) {
                       : 'Noch etwas üben, du schaffst das!'}
                   </h2>
                   <p>{runLabel}</p>
+                  <dl className={`${s.stats} ${s.tally}`}>
+                    <div className={s.good}><dt><Icon name="check" size={13} /> Richtig</dt><dd>{nf(score)}</dd></div>
+                    <div className={score < questions.length ? s.bad : undefined}><dt><Icon name="cross" size={13} /> Falsch</dt><dd>{nf(questions.length - score)}</dd></div>
+                    <div><dt>Fragen</dt><dd>{nf(questions.length)}</dd></div>
+                  </dl>
                   <div className={s.row}>
                     <button type="button" className={`${s.btn} ${s.primary}`} onClick={startQuiz} disabled={pool.length < 4}>
                       {remaining.length > 0 ? `Weiter: ${nextCount} neue Wörter` : 'Neue Runde starten'} <Icon name="next" />

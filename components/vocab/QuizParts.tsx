@@ -49,17 +49,19 @@ export function QuizProgress({ total, index, results }: { total: number; index: 
   );
 }
 
+/** Result in percent; the numbers behind it stand beside the ring, where long ones have room */
 export function ScoreRing({ score, total }: { score: number; total: number }) {
   const share = total ? score / total : 0;
   const around = 2 * Math.PI * 44;
+  const cap = share < 1 ? 9 : 0;   // the round ends of the line reach beyond it: without this 95 % looks closed
   const tone = share >= 0.8 ? 'var(--green)' : share >= 0.5 ? 'var(--blue)' : 'var(--amber)';
   return (
     <div className={s.ring} style={{ '--tone': tone } as CSSProperties}>
       <svg viewBox="0 0 100 100" aria-hidden="true">
         <circle cx="50" cy="50" r="44" />
-        {score > 0 && <circle className={s.val} cx="50" cy="50" r="44" strokeDasharray={`${around * share} ${around}`} />}
+        {score > 0 && <circle className={s.val} cx="50" cy="50" r="44" strokeDasharray={`${Math.max(around * share - cap, .1)} ${around}`} strokeDashoffset={-cap / 2} />}
       </svg>
-      <div>{score}/{total}<small>{Math.round(share * 100)} %</small></div>
+      <div><span>{score < total ? Math.min(99, Math.round(share * 100)) : 100}<small>%</small></span></div>
     </div>
   );
 }
