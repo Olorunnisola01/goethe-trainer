@@ -3,6 +3,8 @@
    quality, with a free, keyless fallback (MyMemory) so translation always
    works — and a localStorage cache so each sentence is translated once. */
 
+import { askGroq } from '@/lib/groq';
+
 const EN_CACHE_KEY = 'de_en_cache_v2';
 
 function readCache(): Record<string, string> {
@@ -46,10 +48,11 @@ async function llmTranslate(de: string): Promise<string> {
     if (!res.ok) throw new Error('translate failed');
     const data = await res.json();
     reply = data.candidates?.[0]?.content?.parts?.[0]?.text ?? '';
+  } else if (provider === 'groq') {
+    reply = await askGroq({ apiKey, model, system: sys, messages: [{ role: 'user', content: de }], maxTokens: 600 });
   } else {
     const endpoint =
-      provider === 'groq'       ? 'https://api.groq.com/openai/v1/chat/completions'
-    : provider === 'openai'     ? 'https://api.openai.com/v1/chat/completions'
+      provider === 'openai'     ? 'https://api.openai.com/v1/chat/completions'
     : provider === 'openrouter' ? 'https://openrouter.ai/api/v1/chat/completions'
     : provider === 'huggingface' ? 'https://router.huggingface.co/v1/chat/completions'
     : '';
